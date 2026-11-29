@@ -785,6 +785,11 @@ msgstr "Zurück"
 
 #, fuzzy
 #| msgid "Dynamic background"
+msgid "Background blur"
+msgstr "Dynamischer Hintergrund"
+
+#, fuzzy
+#| msgid "Dynamic background"
 msgid "Background"
 msgstr "Dynamischer Hintergrund"
 
@@ -865,6 +870,14 @@ msgstr "Blau"
 
 msgid "Bottom bar"
 msgstr "Untere Leiste"
+
+msgid "Box opacity"
+msgstr ""
+
+#, fuzzy
+#| msgid "Ends around {time}"
+msgid "Boxes around views"
+msgstr "Endet gegen {time}"
 
 msgid "Brightness (%)"
 msgstr "Helligkeit (%)"

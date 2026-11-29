@@ -780,6 +780,9 @@ msgstr ""
 msgid "Back"
 msgstr "返回"
 
+msgid "Background blur"
+msgstr ""
+
 msgid "Background"
 msgstr ""
 
@@ -879,6 +882,12 @@ msgid "Blue"
 msgstr "藍色"
 
 msgid "Bottom bar"
+msgstr ""
+
+msgid "Box opacity"
+msgstr ""
+
+msgid "Boxes around views"
 msgstr ""
 
 msgid "Brightness (%)"

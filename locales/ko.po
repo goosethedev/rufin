@@ -673,6 +673,9 @@ msgstr ""
 msgid "Back"
 msgstr ""
 
+msgid "Background blur"
+msgstr ""
+
 msgid "Background"
 msgstr ""
 
@@ -752,6 +755,12 @@ msgid "Blue"
 msgstr ""
 
 msgid "Bottom bar"
+msgstr ""
+
+msgid "Box opacity"
+msgstr ""
+
+msgid "Boxes around views"
 msgstr ""
 
 msgid "Brightness (%)"

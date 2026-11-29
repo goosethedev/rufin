@@ -775,6 +775,11 @@ msgstr "Voltar"
 
 #, fuzzy
 #| msgid "Dynamic background"
+msgid "Background blur"
+msgstr "Fundo dinâmico"
+
+#, fuzzy
+#| msgid "Dynamic background"
 msgid "Background"
 msgstr "Fundo dinâmico"
 
@@ -855,6 +860,14 @@ msgstr "Azul"
 
 msgid "Bottom bar"
 msgstr "Barra inferior"
+
+msgid "Box opacity"
+msgstr ""
+
+#, fuzzy
+#| msgid "Ends around {time}"
+msgid "Boxes around views"
+msgstr "Termina por volta de {time}"
 
 msgid "Brightness (%)"
 msgstr "Brilho (%)"

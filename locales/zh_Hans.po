@@ -689,6 +689,11 @@ msgstr "已重新加入房间"
 msgid "Back"
 msgstr "返回"
 
+#, fuzzy
+#| msgid "Background"
+msgid "Background blur"
+msgstr "后台服务"
+
 msgid "Background"
 msgstr "后台服务"
 
@@ -769,6 +774,14 @@ msgstr "蓝色"
 
 msgid "Bottom bar"
 msgstr "底栏"
+
+msgid "Box opacity"
+msgstr ""
+
+#, fuzzy
+#| msgid "Ends around {time}"
+msgid "Boxes around views"
+msgstr "约在 {time} 结束"
 
 msgid "Brightness (%)"
 msgstr "亮度 (%)"

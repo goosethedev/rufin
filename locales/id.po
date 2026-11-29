@@ -802,6 +802,11 @@ msgstr "Kembali"
 
 #, fuzzy
 #| msgid "Dynamic background"
+msgid "Background blur"
+msgstr "Latar belakang dinamis"
+
+#, fuzzy
+#| msgid "Dynamic background"
 msgid "Background"
 msgstr "Latar belakang dinamis"
 
@@ -887,6 +892,14 @@ msgstr "Biru"
 
 msgid "Bottom bar"
 msgstr "Bar bawah"
+
+msgid "Box opacity"
+msgstr ""
+
+#, fuzzy
+#| msgid "Ends around {time}"
+msgid "Boxes around views"
+msgstr "Selesai sekitar {time}"
 
 msgid "Brightness (%)"
 msgstr "Kecerahan (%)"

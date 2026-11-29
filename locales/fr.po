@@ -783,6 +783,11 @@ msgstr "De retour dans le salon"
 msgid "Back"
 msgstr "Retour"
 
+#, fuzzy
+#| msgid "Background"
+msgid "Background blur"
+msgstr "Arrière-plan"
+
 msgid "Background"
 msgstr "Arrière-plan"
 
@@ -863,6 +868,14 @@ msgstr "Bleu"
 
 msgid "Bottom bar"
 msgstr "Barre du bas"
+
+msgid "Box opacity"
+msgstr ""
+
+#, fuzzy
+#| msgid "Ends around {time}"
+msgid "Boxes around views"
+msgstr "Se termine vers {time}"
 
 msgid "Brightness (%)"
 msgstr "Luminosité (%)"

@@ -780,6 +780,11 @@ msgstr "Вернуться в комнату"
 msgid "Back"
 msgstr "Назад"
 
+#, fuzzy
+#| msgid "Background"
+msgid "Background blur"
+msgstr "Фон"
+
 msgid "Background"
 msgstr "Фон"
 
@@ -860,6 +865,14 @@ msgstr "Синий"
 
 msgid "Bottom bar"
 msgstr "Нижняя панель"
+
+msgid "Box opacity"
+msgstr ""
+
+#, fuzzy
+#| msgid "Ends around {time}"
+msgid "Boxes around views"
+msgstr "Заканчивается около {time}"
 
 msgid "Brightness (%)"
 msgstr "Яркость (%)"

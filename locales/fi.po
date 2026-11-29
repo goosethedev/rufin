@@ -737,6 +737,11 @@ msgstr "Taaksepäin"
 
 #, fuzzy
 #| msgid "Dynamic background"
+msgid "Background blur"
+msgstr "Dynaaminen tausta"
+
+#, fuzzy
+#| msgid "Dynamic background"
 msgid "Background"
 msgstr "Dynaaminen tausta"
 
@@ -821,6 +826,14 @@ msgstr "Sininen"
 
 msgid "Bottom bar"
 msgstr "Alapalkki"
+
+msgid "Box opacity"
+msgstr ""
+
+#, fuzzy
+#| msgid "Enable background image"
+msgid "Boxes around views"
+msgstr "Käytä taustakuvaa"
 
 msgid "Brightness (%)"
 msgstr "Kirkkaus (%)"

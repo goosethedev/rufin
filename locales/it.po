@@ -802,6 +802,11 @@ msgstr "Indietro"
 
 #, fuzzy
 #| msgid "Dynamic background"
+msgid "Background blur"
+msgstr "Sfondo dinamico"
+
+#, fuzzy
+#| msgid "Dynamic background"
 msgid "Background"
 msgstr "Sfondo dinamico"
 
@@ -883,6 +888,12 @@ msgid "Blue"
 msgstr "Blu"
 
 msgid "Bottom bar"
+msgstr ""
+
+msgid "Box opacity"
+msgstr ""
+
+msgid "Boxes around views"
 msgstr ""
 
 msgid "Brightness (%)"

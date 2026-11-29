@@ -777,6 +777,11 @@ msgstr ""
 msgid "Back"
 msgstr "Atrás"
 
+#, fuzzy
+#| msgid "Background"
+msgid "Background blur"
+msgstr "Fondo"
+
 msgid "Background"
 msgstr "Fondo"
 
@@ -857,6 +862,14 @@ msgstr "Azul"
 
 msgid "Bottom bar"
 msgstr "Barra inferior"
+
+msgid "Box opacity"
+msgstr ""
+
+#, fuzzy
+#| msgid "Ends around {time}"
+msgid "Boxes around views"
+msgstr "Terminará aproximadamente en {time}"
 
 msgid "Brightness (%)"
 msgstr "Brillo (%)"

@@ -820,6 +820,11 @@ msgstr "Atpakaļ"
 
 #, fuzzy
 #| msgid "Dynamic background"
+msgid "Background blur"
+msgstr "Dinamisks fons"
+
+#, fuzzy
+#| msgid "Dynamic background"
 msgid "Background"
 msgstr "Dinamisks fons"
 
@@ -908,6 +913,14 @@ msgstr "Zils"
 
 msgid "Bottom bar"
 msgstr ""
+
+msgid "Box opacity"
+msgstr ""
+
+#, fuzzy
+#| msgid "Enable background image"
+msgid "Boxes around views"
+msgstr "Ieslēgt fona attēlu"
 
 msgid "Brightness (%)"
 msgstr ""

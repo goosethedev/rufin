@@ -769,6 +769,11 @@ msgstr ""
 msgid "Back"
 msgstr "Geri"
 
+#, fuzzy
+#| msgid "Background"
+msgid "Background blur"
+msgstr "Arkaplan"
+
 msgid "Background"
 msgstr "Arkaplan"
 
@@ -849,6 +854,14 @@ msgstr "Mavi"
 
 msgid "Bottom bar"
 msgstr "Alt çubuk"
+
+msgid "Box opacity"
+msgstr ""
+
+#, fuzzy
+#| msgid "Ends around {time}"
+msgid "Boxes around views"
+msgstr "Yaklaşık {time} civarında biter"
 
 msgid "Brightness (%)"
 msgstr "Parlaklık (%)"
