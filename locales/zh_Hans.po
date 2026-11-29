@@ -4747,9 +4747,6 @@ msgstr "此播放列表仅接受来自 {source} 的曲目"
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr "此房间的 Rufin 版本不同，请更新 Rufin。"
 
-msgid "This room uses no relay"
-msgstr "房间未使用中继"
-
 msgid "This source cannot edit this field"
 msgstr "无法在数据源中编辑此字段"
 
@@ -4986,9 +4983,6 @@ msgstr "尽量使用各曲目专属封面"
 
 msgid "Use existing"
 msgstr "使用现有"
-
-msgid "Use for my rooms"
-msgstr "应用于我的房间"
 
 msgid "Use for this output"
 msgstr "应用到此输出"
@@ -5452,6 +5446,12 @@ msgstr "{app_name} 的自动更新选项不可用。"
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "欢迎使用 Rufin 安装程序"
+
+#~ msgid "This room uses no relay"
+#~ msgstr "房间未使用中继"
+
+#~ msgid "Use for my rooms"
+#~ msgstr "应用于我的房间"
 
 #~ msgid ""
 #~ "{room} shares songs: members who have a song play it for listeners who "

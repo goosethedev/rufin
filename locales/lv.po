@@ -5674,9 +5674,6 @@ msgstr "Šajā atskaņošanas sarakstā var ievietot tikai {source} dziesmas"
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 
-msgid "This room uses no relay"
-msgstr ""
-
 msgid "This source cannot edit this field"
 msgstr "Šo lauku nevar rediģēt no šī avota"
 
@@ -5965,9 +5962,6 @@ msgstr "Izmantot katras dziesmas individuālo vāciņu, ja tas ir pieejams"
 #| msgid "Use source setting"
 msgid "Use existing"
 msgstr "Izmantot avota iestatījumu"
-
-msgid "Use for my rooms"
-msgstr ""
 
 msgid "Use for this output"
 msgstr ""

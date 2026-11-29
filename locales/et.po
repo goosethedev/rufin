@@ -5088,9 +5088,6 @@ msgstr "Siia esitusloendisse saab lisada vaid lugusid allikast {source}"
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 
-msgid "This room uses no relay"
-msgstr ""
-
 msgid "This source cannot edit this field"
 msgstr "Sellest allikast ei saa antud välja muuta"
 
@@ -5348,9 +5345,6 @@ msgstr "Kui igal lool on oma kaanepilt olemas, siis kasuta seda"
 
 msgid "Use existing"
 msgstr "Kasta olemasolevat"
-
-msgid "Use for my rooms"
-msgstr ""
 
 msgid "Use for this output"
 msgstr "Kasuta selle väljundi jaoks"

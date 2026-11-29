@@ -4930,9 +4930,6 @@ msgstr "Esta lista de reproducción solo acepta pistas de {source}"
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 
-msgid "This room uses no relay"
-msgstr ""
-
 msgid "This source cannot edit this field"
 msgstr "La fuente no puede editar este campo"
 
@@ -5179,9 +5176,6 @@ msgstr "Usar la portada de cada pista cuando esté disponible"
 
 msgid "Use existing"
 msgstr "Usar existente"
-
-msgid "Use for my rooms"
-msgstr ""
 
 msgid "Use for this output"
 msgstr "Usar para esta salida"

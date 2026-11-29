@@ -4901,9 +4901,6 @@ msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 "Ce salon utilise une autre version de Rufin. Veuillez mettre à jour Rufin."
 
-msgid "This room uses no relay"
-msgstr "Ce salon n’utilise aucun relais"
-
 msgid "This source cannot edit this field"
 msgstr "Cette source ne peut pas modifier ce champ"
 
@@ -5143,9 +5140,6 @@ msgstr ""
 
 msgid "Use existing"
 msgstr "Utiliser les éléments existants"
-
-msgid "Use for my rooms"
-msgstr "Utiliser pour mes salons"
 
 msgid "Use for this output"
 msgstr "Utiliser pour cette sortie"
@@ -5633,6 +5627,12 @@ msgstr "L'option de mise à jour automatique de {app_name} est invalide."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenue dans l’installation de Rufin"
+
+#~ msgid "This room uses no relay"
+#~ msgstr "Ce salon n’utilise aucun relais"
+
+#~ msgid "Use for my rooms"
+#~ msgstr "Utiliser pour mes salons"
 
 #~ msgid ""
 #~ "{room} shares songs: members who have a song play it for listeners who "

@@ -4932,9 +4932,6 @@ msgstr "Esta playlist aceita apenas faixas de {source}"
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 
-msgid "This room uses no relay"
-msgstr ""
-
 msgid "This source cannot edit this field"
 msgstr "Esta fonte não pode editar este campo"
 
@@ -5181,9 +5178,6 @@ msgstr "Usar a capa própria de cada faixa quando disponível"
 
 msgid "Use existing"
 msgstr "Usar existente"
-
-msgid "Use for my rooms"
-msgstr ""
 
 msgid "Use for this output"
 msgstr "Usar para esta saída"
