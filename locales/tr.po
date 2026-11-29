@@ -34,6 +34,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Albums and artists are grouped again from your files' tags, which can take a "
+"while in a large library."
+msgstr ""
+
+msgid ""
 "Approving gives this device access to your profile and saved source logins."
 msgstr ""
 "Onaylamak, bu cihaza profilinize ve kayıtlı kaynak oturumlarınıza erişim "
@@ -3954,7 +3959,17 @@ msgstr "SMB şifrelemesi gerektir"
 msgid "Reset appearance"
 msgstr "Görünümü sıfırla"
 
+#, fuzzy
+#| msgid "Recently played"
+msgid "Reset lyrics display"
+msgstr "Son çalınanlar"
+
 msgid "Reset to defaults"
+msgstr "Varsayılanlara sıfırla"
+
+#, fuzzy
+#| msgid "Reset to defaults"
+msgid "Reset to defaults?"
 msgstr "Varsayılanlara sıfırla"
 
 msgid "Reset"
@@ -3974,6 +3989,9 @@ msgstr "Kaydedilmiş ön ayarları silmeden varsayılanları geri yükle"
 
 msgid "Restore player layout"
 msgstr "Oynatıcı düzenini geri yükle"
+
+msgid "Restore readings, karaoke and fonts; storage stays"
+msgstr ""
 
 msgid "Restore"
 msgstr "Geri yükle"
@@ -4868,6 +4886,9 @@ msgid "The room is unreachable"
 msgstr "Sunucuya ulaşılamıyor"
 
 msgid "The same Wi-Fi or wired network"
+msgstr ""
+
+msgid "The settings in this section go back to their defaults."
 msgstr ""
 
 msgid "The sheet a long press opens. Tap an entry to show or hide it."

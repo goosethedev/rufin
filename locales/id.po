@@ -36,6 +36,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Albums and artists are grouped again from your files' tags, which can take a "
+"while in a large library."
+msgstr ""
+
+msgid ""
 "Approving gives this device access to your profile and saved source logins."
 msgstr ""
 "Dengan menyetujui, perangkat ini bisa mengakses profil dan informasi masuk "
@@ -4140,7 +4145,17 @@ msgstr "Memerlukan enkripsi SMB"
 msgid "Reset appearance"
 msgstr "Reset tampilan"
 
+#, fuzzy
+#| msgid "Recently played"
+msgid "Reset lyrics display"
+msgstr "Baru diputar"
+
 msgid "Reset to defaults"
+msgstr "Reset ke default"
+
+#, fuzzy
+#| msgid "Reset to defaults"
+msgid "Reset to defaults?"
 msgstr "Reset ke default"
 
 #, fuzzy
@@ -4161,6 +4176,9 @@ msgstr "Pulihkan default tanpa menghapus preset tersimpan"
 
 msgid "Restore player layout"
 msgstr "Pulihkan tata letak pemutar"
+
+msgid "Restore readings, karaoke and fonts; storage stays"
+msgstr ""
 
 msgid "Restore"
 msgstr "Pulihkan"
@@ -5076,6 +5094,9 @@ msgid "The room is unreachable"
 msgstr "Server tidak dapat dijangkau"
 
 msgid "The same Wi-Fi or wired network"
+msgstr ""
+
+msgid "The settings in this section go back to their defaults."
 msgstr ""
 
 msgid "The sheet a long press opens. Tap an entry to show or hide it."

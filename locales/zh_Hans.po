@@ -33,6 +33,11 @@ msgid ""
 msgstr "使用令牌保护的中继需要在地址末尾附上令牌：?token=…"
 
 msgid ""
+"Albums and artists are grouped again from your files' tags, which can take a "
+"while in a large library."
+msgstr ""
+
+msgid ""
 "Approving gives this device access to your profile and saved source logins."
 msgstr "授权后此设备可访问你的配置文件及登录凭据。"
 
@@ -3798,7 +3803,17 @@ msgstr "强制 SMB 加密"
 msgid "Reset appearance"
 msgstr "重置外观"
 
+#, fuzzy
+#| msgid "Recently played"
+msgid "Reset lyrics display"
+msgstr "最近播放"
+
 msgid "Reset to defaults"
+msgstr "恢复默认设置"
+
+#, fuzzy
+#| msgid "Reset to defaults"
+msgid "Reset to defaults?"
 msgstr "恢复默认设置"
 
 msgid "Reset"
@@ -3818,6 +3833,9 @@ msgstr "恢复默认，并保留已保存的预设"
 
 msgid "Restore player layout"
 msgstr "恢复播放器布局"
+
+msgid "Restore readings, karaoke and fonts; storage stays"
+msgstr ""
 
 msgid "Restore"
 msgstr "恢复"
@@ -4680,6 +4698,9 @@ msgstr "无法连接房间"
 
 msgid "The same Wi-Fi or wired network"
 msgstr "同一 Wi-Fi 或有线网络"
+
+msgid "The settings in this section go back to their defaults."
+msgstr ""
 
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
 msgstr "长按打开的菜单。点击条目可显示或隐藏。"

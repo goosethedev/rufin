@@ -34,6 +34,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Albums and artists are grouped again from your files' tags, which can take a "
+"while in a large library."
+msgstr ""
+
+msgid ""
 "Approving gives this device access to your profile and saved source logins."
 msgstr ""
 "Durch die Bestätigung erhält dieses Gerät Zugriff auf dein Profil und die "
@@ -3983,7 +3988,17 @@ msgstr "SMB-Verschlüsselung anfordern"
 msgid "Reset appearance"
 msgstr "Darstellung zurücksetzen"
 
+#, fuzzy
+#| msgid "Recently played"
+msgid "Reset lyrics display"
+msgstr "Zuletzt gespielt"
+
 msgid "Reset to defaults"
+msgstr "Auf Standardeinstellungen zurücksetzen"
+
+#, fuzzy
+#| msgid "Reset to defaults"
+msgid "Reset to defaults?"
 msgstr "Auf Standardeinstellungen zurücksetzen"
 
 msgid "Reset"
@@ -4004,6 +4019,9 @@ msgstr ""
 
 msgid "Restore player layout"
 msgstr "Player-Layout wiederherstellen"
+
+msgid "Restore readings, karaoke and fonts; storage stays"
+msgstr ""
 
 msgid "Restore"
 msgstr "Wiederherstellen"
@@ -4881,6 +4899,9 @@ msgid "The room is unreachable"
 msgstr "Server ist nicht erreichbar"
 
 msgid "The same Wi-Fi or wired network"
+msgstr ""
+
+msgid "The settings in this section go back to their defaults."
 msgstr ""
 
 msgid "The sheet a long press opens. Tap an entry to show or hide it."

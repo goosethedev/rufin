@@ -33,6 +33,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Albums and artists are grouped again from your files' tags, which can take a "
+"while in a large library."
+msgstr ""
+
+msgid ""
 "Approving gives this device access to your profile and saved source logins."
 msgstr ""
 
@@ -4576,7 +4581,17 @@ msgstr ""
 msgid "Reset appearance"
 msgstr "外觀"
 
+#, fuzzy
+#| msgid "Recently played"
+msgid "Reset lyrics display"
+msgstr "最近播放"
+
 msgid "Reset to defaults"
+msgstr "重置回預設值"
+
+#, fuzzy
+#| msgid "Reset to defaults"
+msgid "Reset to defaults?"
 msgstr "重置回預設值"
 
 msgid "Reset"
@@ -4595,6 +4610,9 @@ msgid "Restore defaults without deleting saved presets"
 msgstr ""
 
 msgid "Restore player layout"
+msgstr ""
+
+msgid "Restore readings, karaoke and fonts; storage stays"
 msgstr ""
 
 msgid "Restore"
@@ -5639,6 +5657,9 @@ msgid "The room is unreachable"
 msgstr ""
 
 msgid "The same Wi-Fi or wired network"
+msgstr ""
+
+msgid "The settings in this section go back to their defaults."
 msgstr ""
 
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
