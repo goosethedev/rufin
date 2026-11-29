@@ -350,10 +350,6 @@ msgstr ""
 "Du musst dich über die Clients, die du verwendest, mit dem neuen API-"
 "Schlüssel neu verbinden."
 
-msgid ""
-"{room} shares songs: members who have a song play it for listeners who don't"
-msgstr ""
-
 msgid "+1 track"
 msgstr "+1 Titel"
 
@@ -2756,9 +2752,6 @@ msgstr "Maximum"
 msgid "May {year}"
 msgstr "Mai {year}"
 
-msgid "Members who have a song play it for listeners who don't"
-msgstr ""
-
 msgid "Menu"
 msgstr "Menü"
 
@@ -3146,9 +3139,6 @@ msgstr "Noch keine Titel vorhanden"
 
 msgid "No"
 msgstr "Nein"
-
-msgid "Nobody in the room can send this song"
-msgstr ""
 
 msgid "None"
 msgstr "Keines"
@@ -4412,11 +4402,6 @@ msgstr "Schatten"
 msgid "Share invite"
 msgstr "Geteilte Dateigröße"
 
-#, fuzzy
-#| msgid "Share"
-msgid "Share songs"
-msgstr "Freigabe"
-
 msgid "Share"
 msgstr "Freigabe"
 
@@ -4877,9 +4862,6 @@ msgstr ""
 msgid "The room is full"
 msgstr ""
 
-msgid "The room is not playing this song"
-msgstr ""
-
 #, fuzzy
 #| msgid "Server is unreachable"
 msgid "The room is unreachable"
@@ -4936,29 +4918,11 @@ msgstr "Für dieses Element ist kein Link zum Teilen vorhanden"
 msgid "This playlist only accepts {source} tracks"
 msgstr "Diese Playlist akzeptiert nur Titel von {source}"
 
-#, fuzzy
-#| msgid "This item has no link to share"
-msgid "This room does not share songs"
-msgstr "Für dieses Element ist kein Link zum Teilen vorhanden"
-
-#, fuzzy
-#| msgid "The connection no longer exists"
-msgid "This room no longer shares songs"
-msgstr "Die Verbindung existiert nicht mehr"
-
-msgid "This room shares songs with listeners who don't have them"
-msgstr ""
-
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 
 msgid "This room uses no relay"
 msgstr ""
-
-#, fuzzy
-#| msgid "Playing on this device"
-msgid "This song is not on this device"
-msgstr "Wiedergabe auf diesem Gerät"
 
 msgid "This source cannot edit this field"
 msgstr "Diese Quelle kann dieses Feld nicht bearbeiten"
@@ -5712,6 +5676,26 @@ msgstr "Die Option für automatische Updates von {app_name} ist ungültig."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Willkommen beim Rufin-Setup"
+
+#, fuzzy
+#~| msgid "Share"
+#~ msgid "Share songs"
+#~ msgstr "Freigabe"
+
+#, fuzzy
+#~| msgid "This item has no link to share"
+#~ msgid "This room does not share songs"
+#~ msgstr "Für dieses Element ist kein Link zum Teilen vorhanden"
+
+#, fuzzy
+#~| msgid "The connection no longer exists"
+#~ msgid "This room no longer shares songs"
+#~ msgstr "Die Verbindung existiert nicht mehr"
+
+#, fuzzy
+#~| msgid "Playing on this device"
+#~ msgid "This song is not on this device"
+#~ msgstr "Wiedergabe auf diesem Gerät"
 
 #~ msgid "Music"
 #~ msgstr "Musik"

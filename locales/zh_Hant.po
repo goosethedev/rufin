@@ -257,10 +257,6 @@ msgid ""
 "You will need to reconnect through the clients you use with the new API key."
 msgstr ""
 
-msgid ""
-"{room} shares songs: members who have a song play it for listeners who don't"
-msgstr ""
-
 #, fuzzy
 #| msgid "All tracks"
 msgid "+1 track"
@@ -3121,9 +3117,6 @@ msgstr "最大年份"
 msgid "May {year}"
 msgstr "最大年份"
 
-msgid "Members who have a song play it for listeners who don't"
-msgstr ""
-
 msgid "Menu"
 msgstr "選單"
 
@@ -3588,9 +3581,6 @@ msgstr "暫無曲目"
 
 msgid "No"
 msgstr "不"
-
-msgid "Nobody in the room can send this song"
-msgstr ""
 
 msgid "None"
 msgstr "無"
@@ -5080,9 +5070,6 @@ msgstr ""
 msgid "Share invite"
 msgstr ""
 
-msgid "Share songs"
-msgstr ""
-
 msgid "Share"
 msgstr ""
 
@@ -5639,9 +5626,6 @@ msgstr ""
 msgid "The room is full"
 msgstr ""
 
-msgid "The room is not playing this song"
-msgstr ""
-
 msgid "The room is unreachable"
 msgstr ""
 
@@ -5694,25 +5678,11 @@ msgstr ""
 msgid "This playlist only accepts {source} tracks"
 msgstr ""
 
-msgid "This room does not share songs"
-msgstr ""
-
-msgid "This room no longer shares songs"
-msgstr ""
-
-msgid "This room shares songs with listeners who don't have them"
-msgstr ""
-
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 
 msgid "This room uses no relay"
 msgstr ""
-
-#, fuzzy
-#| msgid "Playing on this device"
-msgid "This song is not on this device"
-msgstr "在此裝置上播放"
 
 msgid "This source cannot edit this field"
 msgstr ""
@@ -6506,6 +6476,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Playing on this device"
+#~ msgid "This song is not on this device"
+#~ msgstr "在此裝置上播放"
 
 #, fuzzy
 #~| msgid "All Music"

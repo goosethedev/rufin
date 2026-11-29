@@ -36,8 +36,8 @@ msgstr ""
 msgid ""
 "A relay locked with a token takes it at the end of its address: ?token=..."
 msgstr ""
-"Ретранслятор, защищённый токеном, принимает его в конце своего адреса: "
-"?token=..."
+"Ретранслятор, защищённый токеном, принимает его в конце своего адреса: ?"
+"token=..."
 
 msgid ""
 "Approving gives this device access to your profile and saved source logins."
@@ -354,12 +354,6 @@ msgid ""
 msgstr ""
 "Вам потребуется повторно подключиться через используемые вами приложения, "
 "используя новый ключ API."
-
-msgid ""
-"{room} shares songs: members who have a song play it for listeners who don't"
-msgstr ""
-"{room} делится песнями: участники, у которых есть песня, воспроизводят её "
-"для тех, у кого её нет"
 
 msgid "+1 track"
 msgstr "+1 трек"
@@ -2715,11 +2709,6 @@ msgstr "Максимальная"
 msgid "May {year}"
 msgstr "Май {year}"
 
-msgid "Members who have a song play it for listeners who don't"
-msgstr ""
-"Участники, у которых есть песня, могут воспроизвести её для слушателей, у "
-"которых её нет"
-
 msgid "Menu"
 msgstr "Меню"
 
@@ -3101,9 +3090,6 @@ msgstr "Здесь пока нет ни одного трека"
 
 msgid "No"
 msgstr "Нет"
-
-msgid "Nobody in the room can send this song"
-msgstr "Никто в комнате не может отправить эту песню"
 
 msgid "None"
 msgstr "Нет"
@@ -4357,9 +4343,6 @@ msgstr "Тень"
 msgid "Share invite"
 msgstr "Поделиться приглашением"
 
-msgid "Share songs"
-msgstr "Поделиться песнями"
-
 msgid "Share"
 msgstr "Поделиться"
 
@@ -4802,7 +4785,8 @@ msgid "The anchored track is gone"
 msgstr "Закрепленный трек исчез"
 
 msgid "The closest match wins; on a tie, the higher one."
-msgstr "Побеждает самое близкое соответствие; при равенстве — большее значение."
+msgstr ""
+"Побеждает самое близкое соответствие; при равенстве — большее значение."
 
 msgid "The connection no longer exists"
 msgstr "Соединение больше не существует"
@@ -4815,9 +4799,6 @@ msgstr "Комната закончилась"
 
 msgid "The room is full"
 msgstr "Комната заполнена"
-
-msgid "The room is not playing this song"
-msgstr "В комнате не воспроизводится эта песня"
 
 msgid "The room is unreachable"
 msgstr "Комната недоступна"
@@ -4869,15 +4850,6 @@ msgstr "У этого элемента нет ссылки для общего �
 msgid "This playlist only accepts {source} tracks"
 msgstr "В этот плейлист можно добавлять только треки из источника {source}"
 
-msgid "This room does not share songs"
-msgstr "В этой комнате нет общих песен"
-
-msgid "This room no longer shares songs"
-msgstr "В этой комнате больше не делятся песнями"
-
-msgid "This room shares songs with listeners who don't have them"
-msgstr "В этой комнате песни доступны слушателям, у которых их нет"
-
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 "В этом помещении используется другая версия Rufin. Пожалуйста, обновите "
@@ -4885,9 +4857,6 @@ msgstr ""
 
 msgid "This room uses no relay"
 msgstr "В этой комнате не используется реле"
-
-msgid "This song is not on this device"
-msgstr "Эта песня не найдена на этом устройстве"
 
 msgid "This source cannot edit this field"
 msgstr "Этот источник не может редактировать это поле"
@@ -5633,6 +5602,39 @@ msgstr "Параметр автоматического обновления {ap
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Добро пожаловать в программу установки Rufin"
+
+#~ msgid ""
+#~ "{room} shares songs: members who have a song play it for listeners who "
+#~ "don't"
+#~ msgstr ""
+#~ "{room} делится песнями: участники, у которых есть песня, воспроизводят её "
+#~ "для тех, у кого её нет"
+
+#~ msgid "Members who have a song play it for listeners who don't"
+#~ msgstr ""
+#~ "Участники, у которых есть песня, могут воспроизвести её для слушателей, у "
+#~ "которых её нет"
+
+#~ msgid "Nobody in the room can send this song"
+#~ msgstr "Никто в комнате не может отправить эту песню"
+
+#~ msgid "Share songs"
+#~ msgstr "Поделиться песнями"
+
+#~ msgid "The room is not playing this song"
+#~ msgstr "В комнате не воспроизводится эта песня"
+
+#~ msgid "This room does not share songs"
+#~ msgstr "В этой комнате нет общих песен"
+
+#~ msgid "This room no longer shares songs"
+#~ msgstr "В этой комнате больше не делятся песнями"
+
+#~ msgid "This room shares songs with listeners who don't have them"
+#~ msgstr "В этой комнате песни доступны слушателям, у которых их нет"
+
+#~ msgid "This song is not on this device"
+#~ msgstr "Эта песня не найдена на этом устройстве"
 
 #~ msgid "Music"
 #~ msgstr "Музыка"

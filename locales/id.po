@@ -339,10 +339,6 @@ msgstr ""
 "Anda perlu menghubungkan ulang lewat aplikasi yang Anda gunakan menggunakan "
 "kunci API baru."
 
-msgid ""
-"{room} shares songs: members who have a song play it for listeners who don't"
-msgstr ""
-
 msgid "+1 track"
 msgstr "+1 Lagu"
 
@@ -2866,9 +2862,6 @@ msgstr "Maksimum"
 msgid "May {year}"
 msgstr "Mei {year}"
 
-msgid "Members who have a song play it for listeners who don't"
-msgstr ""
-
 msgid "Menu"
 msgstr "Menu"
 
@@ -3267,9 +3260,6 @@ msgstr "Belum ada lagu di sini"
 
 msgid "No"
 msgstr "Tidak"
-
-msgid "Nobody in the room can send this song"
-msgstr ""
 
 msgid "None"
 msgstr "Tidak ada"
@@ -4588,9 +4578,6 @@ msgstr ""
 msgid "Share invite"
 msgstr ""
 
-msgid "Share songs"
-msgstr ""
-
 msgid "Share"
 msgstr ""
 
@@ -5070,9 +5057,6 @@ msgstr ""
 msgid "The room is full"
 msgstr ""
 
-msgid "The room is not playing this song"
-msgstr ""
-
 #, fuzzy
 #| msgid "Server is unreachable"
 msgid "The room is unreachable"
@@ -5125,25 +5109,11 @@ msgstr ""
 msgid "This playlist only accepts {source} tracks"
 msgstr ""
 
-msgid "This room does not share songs"
-msgstr ""
-
-msgid "This room no longer shares songs"
-msgstr ""
-
-msgid "This room shares songs with listeners who don't have them"
-msgstr ""
-
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 
 msgid "This room uses no relay"
 msgstr ""
-
-#, fuzzy
-#| msgid "Playing on this device"
-msgid "This song is not on this device"
-msgstr "Memutar di perangkat ini"
 
 msgid "This source cannot edit this field"
 msgstr ""
@@ -5892,6 +5862,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Playing on this device"
+#~ msgid "This song is not on this device"
+#~ msgstr "Memutar di perangkat ini"
 
 #~ msgid "Music"
 #~ msgstr "Musik"

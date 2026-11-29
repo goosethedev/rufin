@@ -339,10 +339,6 @@ msgstr ""
 "Yeni API anahtarıyla kullandığınız istemciler üzerinden yeniden bağlanmanız "
 "gerekecek."
 
-msgid ""
-"{room} shares songs: members who have a song play it for listeners who don't"
-msgstr ""
-
 msgid "+1 track"
 msgstr "+1 parça"
 
@@ -2718,9 +2714,6 @@ msgstr "Maksimum"
 msgid "May {year}"
 msgstr "Mayıs {year}"
 
-msgid "Members who have a song play it for listeners who don't"
-msgstr ""
-
 msgid "Menu"
 msgstr "Menü"
 
@@ -3106,9 +3099,6 @@ msgstr "Burada henüz parça yok"
 
 msgid "No"
 msgstr "Hayır"
-
-msgid "Nobody in the room can send this song"
-msgstr ""
 
 msgid "None"
 msgstr "Yok"
@@ -4385,11 +4375,6 @@ msgstr "Gölge"
 msgid "Share invite"
 msgstr "Paylaşılan dosya boyutu"
 
-#, fuzzy
-#| msgid "Share"
-msgid "Share songs"
-msgstr "Paylaş"
-
 msgid "Share"
 msgstr "Paylaş"
 
@@ -4864,9 +4849,6 @@ msgstr ""
 msgid "The room is full"
 msgstr ""
 
-msgid "The room is not playing this song"
-msgstr ""
-
 #, fuzzy
 #| msgid "Server is unreachable"
 msgid "The room is unreachable"
@@ -4922,29 +4904,11 @@ msgstr "Bu öğenin paylaşılacak bağlantısı yok"
 msgid "This playlist only accepts {source} tracks"
 msgstr "Bu çalma listesi yalnızca {source} parçalarını kabul eder"
 
-#, fuzzy
-#| msgid "This item has no link to share"
-msgid "This room does not share songs"
-msgstr "Bu öğenin paylaşılacak bağlantısı yok"
-
-#, fuzzy
-#| msgid "The connection no longer exists"
-msgid "This room no longer shares songs"
-msgstr "Bağlantı artık mevcut değil"
-
-msgid "This room shares songs with listeners who don't have them"
-msgstr ""
-
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 
 msgid "This room uses no relay"
 msgstr ""
-
-#, fuzzy
-#| msgid "Playing on this device"
-msgid "This song is not on this device"
-msgstr "Bu cihazda çalınıyor"
 
 msgid "This source cannot edit this field"
 msgstr "Bu kaynak bu alanı düzenleyemez"
@@ -5708,6 +5672,26 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#, fuzzy
+#~| msgid "Share"
+#~ msgid "Share songs"
+#~ msgstr "Paylaş"
+
+#, fuzzy
+#~| msgid "This item has no link to share"
+#~ msgid "This room does not share songs"
+#~ msgstr "Bu öğenin paylaşılacak bağlantısı yok"
+
+#, fuzzy
+#~| msgid "The connection no longer exists"
+#~ msgid "This room no longer shares songs"
+#~ msgstr "Bağlantı artık mevcut değil"
+
+#, fuzzy
+#~| msgid "Playing on this device"
+#~ msgid "This song is not on this device"
+#~ msgstr "Bu cihazda çalınıyor"
 
 #~ msgid "Music"
 #~ msgstr "Müzik"
