@@ -334,6 +334,10 @@ msgid ""
 msgstr ""
 "Pead looma uue API-võtmega uuesti ühenduse klientide kaudu, mida kasutad."
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 msgid "+1 track"
 msgstr "+1 lugu"
 
@@ -422,6 +426,11 @@ msgstr "Kasutajakonto"
 
 msgid "Actions"
 msgstr "Tegevused"
+
+#, fuzzy
+#| msgid "Active"
+msgid "Active {when}"
+msgstr "Aktiivne"
 
 msgid "Active"
 msgstr "Aktiivne"
@@ -642,6 +651,11 @@ msgstr "Rakenda"
 
 msgid "Approve sign-in in your browser"
 msgstr "Kinnita sisselogimine oma veebibrauseris"
+
+#, fuzzy
+#| msgid "On this device"
+msgid "Approve this device?"
+msgstr "Selles seadmes"
 
 msgid "Approve"
 msgstr "Nõustu"
@@ -1253,6 +1267,11 @@ msgstr "Jätka"
 msgid "Control notifications"
 msgstr "Teavituste haldus"
 
+#, fuzzy
+#| msgid "Controller status"
+msgid "Controller is not running"
+msgstr "Kontrolleri olek"
+
 msgid "Controller status"
 msgstr "Kontrolleri olek"
 
@@ -1539,6 +1558,11 @@ msgstr "Üksikasjad"
 
 msgid "Developers"
 msgstr ""
+
+#, fuzzy
+#| msgid "Device name"
+msgid "Device approved"
+msgstr "Seadme nimi"
 
 msgid "Device invitation"
 msgstr "Seadme kutse"
@@ -1827,6 +1851,12 @@ msgstr "Sisesta serveri aadress ja API-võti"
 
 msgid "Enter a server address, username, and password"
 msgstr "Sisesta serveri aadress, kasutajanimi ja salasõna"
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
+msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr "Logimaks sisse oma brauserist, sisesta oma Nextcloudi serveri aadress"
@@ -3039,6 +3069,11 @@ msgstr "Uus nutikas esitusloend"
 msgid "New and unplayed"
 msgstr "Esitamata"
 
+#, fuzzy
+#| msgid "Seek to {time}"
+msgid "New code in {time}"
+msgstr "Keri {time} ajapunkti"
+
 msgid "New download rule"
 msgstr "Uus allalaadimisreegel"
 
@@ -3764,6 +3799,11 @@ msgstr "Esitusjärjekord"
 msgid "Queued"
 msgstr "Lisatud esitusjärjekorda"
 
+#, fuzzy
+#| msgid "Quick Connect"
+msgid "Quick Connect code"
+msgstr "Kiirühendus"
+
 msgid "Quick Connect"
 msgstr "Kiirühendus"
 
@@ -3954,6 +3994,11 @@ msgid "Remove band"
 msgstr "Eemalda sagedusriba"
 
 msgid "Remove device"
+msgstr "Eemalda seade"
+
+#, fuzzy
+#| msgid "Remove device"
+msgid "Remove device?"
 msgstr "Eemalda seade"
 
 msgid "Remove folder"
@@ -4675,6 +4720,11 @@ msgstr "Logi sisse koodiga"
 msgid "Sign in"
 msgstr "Logi sisse"
 
+#, fuzzy
+#| msgid "Connecting devices"
+msgid "Signed-in devices"
+msgstr "Ühendan seadmeid"
+
 msgid "Signing in..."
 msgstr "Login sisse…"
 
@@ -5059,8 +5109,21 @@ msgstr "Kujundus"
 msgid "These emoji match"
 msgstr "Need emojid klapivad"
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
 msgstr "Peale paardumist võid selle soovi korral välja lülitada"
+
+#, fuzzy
+#| msgid "Playing on this device"
+msgid "This code is not valid or has expired"
+msgstr "Esitamisel selles seadmes"
+
+#, fuzzy
+#| msgid "Item is no longer available"
+msgid "This device is not signed in"
+msgstr "Objekt pole enam saadaval"
 
 #, fuzzy
 #| msgid "This removes the folder from the Local source"
@@ -5283,6 +5346,11 @@ msgstr "Võta tegevus tagasi"
 msgid "Unknown artist"
 msgstr "Tundmatu esitaja"
 
+#, fuzzy
+#| msgid "Unknown artist"
+msgid "Unknown browser"
+msgstr "Tundmatu esitaja"
+
 msgid "Unknown disc"
 msgstr "Tundmatu plaat"
 
@@ -5338,6 +5406,11 @@ msgstr "Kasuta nullist suuremat numbrit"
 
 msgid "Use accent color"
 msgstr "Kasuta aktsentvärvi"
+
+#, fuzzy
+#| msgid "Copy access token"
+msgid "Use access token instead"
+msgstr "Kopeeri ligipääsu tunnusluba"
 
 msgid "Use an existing connection?"
 msgstr "Kas kasutad olemasolevat ühendust?"
@@ -5677,6 +5750,9 @@ msgstr "eile"
 msgid "{action} (Shuffle)"
 msgstr "{action} (segatuna)"
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr "{completed} / {total} ({cached} puhveratud)"
 
@@ -5789,6 +5865,9 @@ msgstr ""
 msgid "{name} played {title}"
 msgstr "Vali {title}"
 
+msgid "{name} will need to sign in again."
+msgstr ""
+
 msgid "{name}'s room"
 msgstr ""
 
@@ -5897,11 +5976,6 @@ msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
 #~| msgid "The connection no longer exists"
 #~ msgid "This room no longer shares songs"
 #~ msgstr "Seda ühendust pole enam olemas"
-
-#, fuzzy
-#~| msgid "Playing on this device"
-#~ msgid "This song is not on this device"
-#~ msgstr "Esitamisel selles seadmes"
 
 #~ msgid "Music"
 #~ msgstr "Muusika"
@@ -6093,9 +6167,6 @@ msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
 #~| msgid "Guest / public access"
 #~ msgid "Asks for music access"
 #~ msgstr "Avalik ligipääs, sh külalistele"
-
-#~ msgid "On this device"
-#~ msgstr "Selles seadmes"
 
 #~ msgid "Privacy and Security"
 #~ msgstr "Privaatsus ja turvalisus"

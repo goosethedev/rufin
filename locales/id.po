@@ -344,6 +344,10 @@ msgstr ""
 "Anda perlu menghubungkan ulang lewat aplikasi yang Anda gunakan menggunakan "
 "kunci API baru."
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 msgid "+1 track"
 msgstr "+1 Lagu"
 
@@ -434,6 +438,11 @@ msgstr "Jumlah bar"
 
 msgid "Actions"
 msgstr "Tindakan"
+
+#, fuzzy
+#| msgid "Activity"
+msgid "Active {when}"
+msgstr "Aktivitas"
 
 #, fuzzy
 #| msgid "Activity"
@@ -676,6 +685,11 @@ msgstr "Terapkan"
 
 msgid "Approve sign-in in your browser"
 msgstr "Setujui proses masuk di browser Anda"
+
+#, fuzzy
+#| msgid "Disconnect this device?"
+msgid "Approve this device?"
+msgstr "Putuskan koneksi perangkat ini?"
 
 msgid "Approve"
 msgstr "Setujui"
@@ -1299,6 +1313,11 @@ msgstr "Lanjutkan"
 msgid "Control notifications"
 msgstr "Kontrol notifikasi"
 
+#, fuzzy
+#| msgid "Controller status"
+msgid "Controller is not running"
+msgstr "Status Pengendali"
+
 msgid "Controller status"
 msgstr "Status Pengendali"
 
@@ -1606,6 +1625,11 @@ msgstr "Detail"
 msgid "Developers"
 msgstr ""
 
+#, fuzzy
+#| msgid "Device name"
+msgid "Device approved"
+msgstr "Nama perangkat"
+
 msgid "Device invitation"
 msgstr "Undangan perangkat"
 
@@ -1907,6 +1931,12 @@ msgstr "Masukan alamat server dan kunci API"
 
 msgid "Enter a server address, username, and password"
 msgstr "Masukan alamat server, nama pengguna, dan kata sandi"
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
+msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr "Masukan alamat server Nextcloud Anda untuk masuk melalui browser"
@@ -3150,6 +3180,11 @@ msgstr "Playlist Pintar Baru"
 msgid "New and unplayed"
 msgstr "Pernah diputar"
 
+#, fuzzy
+#| msgid "Seek to {time}"
+msgid "New code in {time}"
+msgstr "Lompat ke {time}"
+
 msgid "New download rule"
 msgstr "Aturan unduhan baru"
 
@@ -3863,6 +3898,11 @@ msgstr "Antrean"
 msgid "Queued"
 msgstr "Dalam antrean"
 
+#, fuzzy
+#| msgid "Quick Connect"
+msgid "Quick Connect code"
+msgstr "Koneksi Cepat"
+
 msgid "Quick Connect"
 msgstr "Koneksi Cepat"
 
@@ -4055,6 +4095,11 @@ msgid "Remove band"
 msgstr "Hapus pita"
 
 msgid "Remove device"
+msgstr "Hapus perangkat"
+
+#, fuzzy
+#| msgid "Remove device"
+msgid "Remove device?"
 msgstr "Hapus perangkat"
 
 msgid "Remove folder"
@@ -4763,6 +4808,11 @@ msgid "Sign in"
 msgstr ""
 
 #, fuzzy
+#| msgid "Connecting devices"
+msgid "Signed-in devices"
+msgstr "Menghubungkan perangkat"
+
+#, fuzzy
 #| msgid "Finding lyrics..."
 msgid "Signing in..."
 msgstr "Mencari lirik..."
@@ -5126,8 +5176,21 @@ msgstr ""
 msgid "These emoji match"
 msgstr ""
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
 msgstr ""
+
+#, fuzzy
+#| msgid "Playing on this device"
+msgid "This code is not valid or has expired"
+msgstr "Memutar di perangkat ini"
+
+#, fuzzy
+#| msgid "Item is no longer available"
+msgid "This device is not signed in"
+msgstr "Item ini sudah tidak tersedia"
 
 msgid "This device was removed from the profile"
 msgstr ""
@@ -5331,6 +5394,9 @@ msgstr ""
 msgid "Unknown artist"
 msgstr ""
 
+msgid "Unknown browser"
+msgstr ""
+
 msgid "Unknown disc"
 msgstr ""
 
@@ -5386,6 +5452,11 @@ msgstr ""
 
 msgid "Use accent color"
 msgstr ""
+
+#, fuzzy
+#| msgid "Copy access token"
+msgid "Use access token instead"
+msgstr "Salin token akses"
 
 msgid "Use an existing connection?"
 msgstr ""
@@ -5704,6 +5775,9 @@ msgstr ""
 msgid "{action} (Shuffle)"
 msgstr ""
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr ""
 
@@ -5810,6 +5884,9 @@ msgstr ""
 msgid "{name} played {title}"
 msgstr "Pilih {title}"
 
+msgid "{name} will need to sign in again."
+msgstr ""
+
 msgid "{name}'s room"
 msgstr ""
 
@@ -5902,11 +5979,6 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
-
-#, fuzzy
-#~| msgid "Playing on this device"
-#~ msgid "This song is not on this device"
-#~ msgstr "Memutar di perangkat ini"
 
 #~ msgid "Music"
 #~ msgstr "Musik"

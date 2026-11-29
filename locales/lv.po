@@ -314,6 +314,10 @@ msgstr ""
 "Jums būs jāatjauno savienojums, izmantojot jaunās API atslēgas, klientu "
 "lietojumprogrammās, kuras izmantojat."
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 #, fuzzy
 #| msgid "All tracks"
 msgid "+1 track"
@@ -408,6 +412,11 @@ msgstr "Plex konts"
 
 msgid "Actions"
 msgstr "Darbības"
+
+#, fuzzy
+#| msgid "Activity"
+msgid "Active {when}"
+msgstr "Aktivitāte"
 
 #, fuzzy
 #| msgid "Activity"
@@ -678,6 +687,11 @@ msgstr "Pielietot"
 
 msgid "Approve sign-in in your browser"
 msgstr "Apstipriniet pieteikšanos savā pārlūkprogrammā"
+
+#, fuzzy
+#| msgid "On this device"
+msgid "Approve this device?"
+msgstr "Šajā ierīcē"
 
 msgid "Approve"
 msgstr ""
@@ -1408,6 +1422,11 @@ msgstr "Turpināt"
 msgid "Control notifications"
 msgstr "Pārvaldīt paziņojumus"
 
+#, fuzzy
+#| msgid "Controller status"
+msgid "Controller is not running"
+msgstr "Kontroliera statuss"
+
 msgid "Controller status"
 msgstr "Kontroliera statuss"
 
@@ -1754,6 +1773,11 @@ msgstr "Sīkāka informācija"
 msgid "Developers"
 msgstr ""
 
+#, fuzzy
+#| msgid "Filename"
+msgid "Device approved"
+msgstr "Faila nosaukums"
+
 msgid "Device invitation"
 msgstr ""
 
@@ -2090,6 +2114,12 @@ msgstr "Ievadiet servera adresi un API atslēgu"
 
 msgid "Enter a server address, username, and password"
 msgstr "Ievadiet servera adresi, lietotājvārdu un paroli"
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
+msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr ""
@@ -3435,6 +3465,11 @@ msgstr "Jauns viedais atskaņošanas saraksts"
 msgid "New and unplayed"
 msgstr "Nekad neatskaņotie"
 
+#, fuzzy
+#| msgid "Seek to {time}"
+msgid "New code in {time}"
+msgstr "Pārvietot uz {time}"
+
 msgid "New download rule"
 msgstr "Jauns lejupielādes noteikums"
 
@@ -4216,6 +4251,11 @@ msgstr "Rinda"
 msgid "Queued"
 msgstr "Pievienots rindai"
 
+#, fuzzy
+#| msgid "Quick Connect"
+msgid "Quick Connect code"
+msgstr "Ātrā savienošana"
+
 msgid "Quick Connect"
 msgstr "Ātrā savienošana"
 
@@ -4430,6 +4470,11 @@ msgstr "Noņemt un dzēst"
 #, fuzzy
 #| msgid "Remove folder"
 msgid "Remove device"
+msgstr "Dzēst mapi"
+
+#, fuzzy
+#| msgid "Remove folder"
+msgid "Remove device?"
 msgstr "Dzēst mapi"
 
 msgid "Remove folder"
@@ -5219,6 +5264,11 @@ msgid "Sign in"
 msgstr "Pieslēgties"
 
 #, fuzzy
+#| msgid "Connecting to {device}..."
+msgid "Signed-in devices"
+msgstr "Izveido savienojumu ar {device}..."
+
+#, fuzzy
 #| msgid "Sign in"
 msgid "Signing in..."
 msgstr "Pieslēgties"
@@ -5645,8 +5695,21 @@ msgstr "Tēma"
 msgid "These emoji match"
 msgstr ""
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
 msgstr ""
+
+#, fuzzy
+#| msgid "Playing on this device"
+msgid "This code is not valid or has expired"
+msgstr "Atskaņo šajā ierīcē"
+
+#, fuzzy
+#| msgid "Metadata editing is no longer available"
+msgid "This device is not signed in"
+msgstr "Metadatu rediģēšana vairs nav pieejama"
 
 #, fuzzy
 #| msgid "This removes the folder from the Local source"
@@ -5889,6 +5952,11 @@ msgstr "Atcelt"
 msgid "Unknown artist"
 msgstr "Nepazīstams izpildītājs"
 
+#, fuzzy
+#| msgid "Unknown artist"
+msgid "Unknown browser"
+msgstr "Nepazīstams izpildītājs"
+
 msgid "Unknown disc"
 msgstr "Nepazīstams disks"
 
@@ -5948,6 +6016,11 @@ msgstr "Izmantojiet skaitli, kas ir lielāka par nulli"
 
 msgid "Use accent color"
 msgstr "Izmantot akcenta krāsu"
+
+#, fuzzy
+#| msgid "Copy access token"
+msgid "Use access token instead"
+msgstr "Kopēt piekļuves marķieri"
 
 #, fuzzy
 #| msgid "Waiting for connection"
@@ -6305,6 +6378,9 @@ msgstr "vakar"
 msgid "{action} (Shuffle)"
 msgstr "Atskaņot (jauktā secībā)"
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr ""
 
@@ -6443,6 +6519,9 @@ msgstr ""
 msgid "{name} played {title}"
 msgstr "Atlasiet {title}"
 
+msgid "{name} will need to sign in again."
+msgstr ""
+
 msgid "{name}'s room"
 msgstr ""
 
@@ -6553,11 +6632,6 @@ msgstr "Laipni lūdzam Rufin instalācijas programmā"
 #~| msgid "Share"
 #~ msgid "Share songs"
 #~ msgstr "Dalīties"
-
-#, fuzzy
-#~| msgid "Playing on this device"
-#~ msgid "This song is not on this device"
-#~ msgstr "Atskaņo šajā ierīcē"
 
 #, fuzzy
 #~| msgid "My music"
@@ -6745,9 +6819,6 @@ msgstr "Laipni lūdzam Rufin instalācijas programmā"
 #~| msgid "Guest / public access"
 #~ msgid "Asks for music access"
 #~ msgstr "Viesis / publiska piekļuve"
-
-#~ msgid "On this device"
-#~ msgstr "Šajā ierīcē"
 
 #~ msgid "Privacy and Security"
 #~ msgstr "Privātums un drošība"

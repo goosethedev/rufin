@@ -275,6 +275,10 @@ msgid ""
 "You will need to reconnect through the clients you use with the new API key."
 msgstr ""
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 #, fuzzy
 #| msgid "All tracks"
 msgid "+1 track"
@@ -374,6 +378,11 @@ msgstr "Počet přehrání"
 #, fuzzy
 #| msgid "Server Actions"
 msgid "Actions"
+msgstr "Akce serveru"
+
+#, fuzzy
+#| msgid "Server Actions"
+msgid "Active {when}"
 msgstr "Akce serveru"
 
 #, fuzzy
@@ -651,6 +660,11 @@ msgstr ""
 
 msgid "Approve sign-in in your browser"
 msgstr ""
+
+#, fuzzy
+#| msgid "This device"
+msgid "Approve this device?"
+msgstr "Toto zařízení"
 
 msgid "Approve"
 msgstr ""
@@ -1423,6 +1437,11 @@ msgstr "Správa oznámení"
 
 #, fuzzy
 #| msgid "Control notifications"
+msgid "Controller is not running"
+msgstr "Správa oznámení"
+
+#, fuzzy
+#| msgid "Control notifications"
 msgid "Controller status"
 msgstr "Správa oznámení"
 
@@ -1783,6 +1802,11 @@ msgstr "Podrobnosti"
 msgid "Developers"
 msgstr ""
 
+#, fuzzy
+#| msgid "Rename"
+msgid "Device approved"
+msgstr "Přejmenovat"
+
 msgid "Device invitation"
 msgstr ""
 
@@ -2133,6 +2157,12 @@ msgstr "Zadejte adresu serveru a API klíč"
 
 msgid "Enter a server address, username, and password"
 msgstr "Zadejte adresu serveru, uživatelské jméno a heslo"
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
+msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr ""
@@ -3501,6 +3531,9 @@ msgstr "Nový chytrý playlist"
 msgid "New and unplayed"
 msgstr "Nikdy nepřehráno"
 
+msgid "New code in {time}"
+msgstr ""
+
 msgid "New download rule"
 msgstr "Nové pravidlo stahování"
 
@@ -4346,6 +4379,11 @@ msgstr "Ve frontě"
 
 #, fuzzy
 #| msgid "Connect"
+msgid "Quick Connect code"
+msgstr "Připojit"
+
+#, fuzzy
+#| msgid "Connect"
 msgid "Quick Connect"
 msgstr "Připojit"
 
@@ -4570,6 +4608,11 @@ msgstr "Odebrat a smazat"
 #, fuzzy
 #| msgid "Remove folder"
 msgid "Remove device"
+msgstr "Odebrat složku"
+
+#, fuzzy
+#| msgid "Remove folder"
+msgid "Remove device?"
 msgstr "Odebrat složku"
 
 msgid "Remove folder"
@@ -5399,6 +5442,11 @@ msgid "Sign in"
 msgstr ""
 
 #, fuzzy
+#| msgid "Connecting to {device}..."
+msgid "Signed-in devices"
+msgstr "Připojování k {device}..."
+
+#, fuzzy
 #| msgid "Hide lyrics"
 msgid "Signing in..."
 msgstr "Skrýt text skladby"
@@ -5825,8 +5873,21 @@ msgstr "Téma"
 msgid "These emoji match"
 msgstr ""
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
 msgstr ""
+
+#, fuzzy
+#| msgid "Playing on this device"
+msgid "This code is not valid or has expired"
+msgstr "Přehrává se na tomto zařízení"
+
+#, fuzzy
+#| msgid "Metadata editing is no longer available"
+msgid "This device is not signed in"
+msgstr "Úprava metadat již není k dispozici"
 
 msgid "This device was removed from the profile"
 msgstr ""
@@ -6066,6 +6127,9 @@ msgstr "Vrátit zpět"
 msgid "Unknown artist"
 msgstr ""
 
+msgid "Unknown browser"
+msgstr ""
+
 msgid "Unknown disc"
 msgstr ""
 
@@ -6131,6 +6195,11 @@ msgstr "Zadejte číslo větší než nula"
 #| msgid "Accent color"
 msgid "Use accent color"
 msgstr "Barva zvýraznění"
+
+#, fuzzy
+#| msgid "Get token"
+msgid "Use access token instead"
+msgstr "Získat token"
 
 #, fuzzy
 #| msgid "Waiting for connection"
@@ -6479,6 +6548,9 @@ msgstr "včera"
 msgid "{action} (Shuffle)"
 msgstr "Filtr přehrání"
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr ""
 
@@ -6615,6 +6687,9 @@ msgstr ""
 msgid "{name} played {title}"
 msgstr "Vybrat vše"
 
+msgid "{name} will need to sign in again."
+msgstr ""
+
 msgid "{name}'s room"
 msgstr ""
 
@@ -6702,11 +6777,6 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
-
-#, fuzzy
-#~| msgid "Playing on this device"
-#~ msgid "This song is not on this device"
-#~ msgstr "Přehrává se na tomto zařízení"
 
 #, fuzzy
 #~| msgid "All Music"
@@ -6879,11 +6949,6 @@ msgstr ""
 #~| msgid "Slate"
 #~ msgid "Template"
 #~ msgstr "Šedá"
-
-#, fuzzy
-#~| msgid "This device"
-#~ msgid "On this device"
-#~ msgstr "Toto zařízení"
 
 #~ msgid "Privacy and Security"
 #~ msgstr "Soukromí a bezpečnost"

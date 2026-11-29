@@ -344,6 +344,10 @@ msgstr ""
 "Yeni API anahtarıyla kullandığınız istemciler üzerinden yeniden bağlanmanız "
 "gerekecek."
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 msgid "+1 track"
 msgstr "+1 parça"
 
@@ -432,6 +436,11 @@ msgstr "Hesap"
 
 msgid "Actions"
 msgstr "Eylemler"
+
+#, fuzzy
+#| msgid "Active"
+msgid "Active {when}"
+msgstr "Etkin"
 
 msgid "Active"
 msgstr "Etkin"
@@ -652,6 +661,11 @@ msgstr "Uygula"
 
 msgid "Approve sign-in in your browser"
 msgstr "Tarayıcınızda oturum açmayı onaylayın"
+
+#, fuzzy
+#| msgid "Disconnect this device?"
+msgid "Approve this device?"
+msgstr "Bu cihazın bağlantısı kesilsin mi?"
 
 msgid "Approve"
 msgstr "Onayla"
@@ -1256,6 +1270,11 @@ msgstr "Devam"
 msgid "Control notifications"
 msgstr "Bildirimleri kontrol et"
 
+#, fuzzy
+#| msgid "Controller status"
+msgid "Controller is not running"
+msgstr "Denetleyici durumu"
+
 msgid "Controller status"
 msgstr "Denetleyici durumu"
 
@@ -1541,6 +1560,11 @@ msgstr "Ayrıntılar"
 
 msgid "Developers"
 msgstr "Geliştiriciler"
+
+#, fuzzy
+#| msgid "Device name"
+msgid "Device approved"
+msgstr "Cihaz adı"
 
 msgid "Device invitation"
 msgstr "Cihaz daveti"
@@ -1829,6 +1853,12 @@ msgstr "Bir sunucu adresi ve API anahtarı girin"
 
 msgid "Enter a server address, username, and password"
 msgstr "Bir sunucu adresi, kullanıcı adı ve parola girin"
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
+msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr ""
@@ -2989,6 +3019,11 @@ msgstr "Yeni Akıllı Çalma Listesi"
 msgid "New and unplayed"
 msgstr "Hiç çalınmadı"
 
+#, fuzzy
+#| msgid "Seek to {time}"
+msgid "New code in {time}"
+msgstr "{time} konumuna git"
+
 msgid "New download rule"
 msgstr "Yeni indirme kuralı"
 
@@ -3690,6 +3725,11 @@ msgstr "Kuyruk"
 msgid "Queued"
 msgstr "Kuyruğa alındı"
 
+#, fuzzy
+#| msgid "Quick Connect"
+msgid "Quick Connect code"
+msgstr "Hızlı Bağlantı"
+
 msgid "Quick Connect"
 msgstr "Hızlı Bağlantı"
 
@@ -3874,6 +3914,11 @@ msgid "Remove band"
 msgstr "Bandı kaldır"
 
 msgid "Remove device"
+msgstr "Cihazı kaldır"
+
+#, fuzzy
+#| msgid "Remove device"
+msgid "Remove device?"
 msgstr "Cihazı kaldır"
 
 msgid "Remove folder"
@@ -4559,6 +4604,11 @@ msgstr "Kodla oturum aç"
 msgid "Sign in"
 msgstr "Oturum aç"
 
+#, fuzzy
+#| msgid "Connecting devices"
+msgid "Signed-in devices"
+msgstr "Cihazlar bağlanıyor"
+
 msgid "Signing in..."
 msgstr "Oturum açılıyor..."
 
@@ -4919,8 +4969,21 @@ msgstr "Tema"
 msgid "These emoji match"
 msgstr "Bu emojiler eşleşiyor"
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
 msgstr "İsterseniz eşleştirmeden sonra bu kapatılabilir"
+
+#, fuzzy
+#| msgid "Playing on this device"
+msgid "This code is not valid or has expired"
+msgstr "Bu cihazda çalınıyor"
+
+#, fuzzy
+#| msgid "Item is no longer available"
+msgid "This device is not signed in"
+msgstr "Öğe artık kullanılamıyor"
 
 msgid "This device was removed from the profile"
 msgstr "Bu cihaz profilden kaldırıldı"
@@ -5136,6 +5199,11 @@ msgstr "Geri al"
 msgid "Unknown artist"
 msgstr "Bilinmeyen sanatçı"
 
+#, fuzzy
+#| msgid "Unknown artist"
+msgid "Unknown browser"
+msgstr "Bilinmeyen sanatçı"
+
 msgid "Unknown disc"
 msgstr "Bilinmeyen disk"
 
@@ -5189,6 +5257,11 @@ msgstr "Sıfırdan büyük bir sayı kullanın"
 
 msgid "Use accent color"
 msgstr "Vurgu rengini kullan"
+
+#, fuzzy
+#| msgid "Copy access token"
+msgid "Use access token instead"
+msgstr "Erişim token'ını kopyala"
 
 msgid "Use an existing connection?"
 msgstr "Mevcut bir bağlantı kullanılsın mı?"
@@ -5507,6 +5580,9 @@ msgstr "dün"
 msgid "{action} (Shuffle)"
 msgstr "{action} (Karıştır)"
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr "{total} içinden {completed} ({cached} önbellekte)"
 
@@ -5615,6 +5691,9 @@ msgstr ""
 #| msgid "Select {title}"
 msgid "{name} played {title}"
 msgstr "{title} seç"
+
+msgid "{name} will need to sign in again."
+msgstr ""
 
 msgid "{name}'s room"
 msgstr ""
@@ -5727,11 +5806,6 @@ msgstr "Rufin Kurulumuna Hoş Geldiniz"
 #~| msgid "The connection no longer exists"
 #~ msgid "This room no longer shares songs"
 #~ msgstr "Bağlantı artık mevcut değil"
-
-#, fuzzy
-#~| msgid "Playing on this device"
-#~ msgid "This song is not on this device"
-#~ msgstr "Bu cihazda çalınıyor"
 
 #~ msgid "Music"
 #~ msgstr "Müzik"

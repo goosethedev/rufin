@@ -348,6 +348,10 @@ msgstr ""
 "Desde los clientes que utilices, necesitarás conectarlos de nuevo usando la "
 "nueva clave de API."
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 msgid "+1 track"
 msgstr "+1 pista"
 
@@ -436,6 +440,11 @@ msgstr "Cuenta"
 
 msgid "Actions"
 msgstr "Acciones"
+
+#, fuzzy
+#| msgid "Active"
+msgid "Active {when}"
+msgstr "Activo"
 
 msgid "Active"
 msgstr "Activo"
@@ -659,6 +668,11 @@ msgstr "Aplicar"
 
 msgid "Approve sign-in in your browser"
 msgstr "Aprueba el inicio de sesión en tu navegador"
+
+#, fuzzy
+#| msgid "On this device"
+msgid "Approve this device?"
+msgstr "En este dispositivo"
 
 msgid "Approve"
 msgstr "Aprobar"
@@ -1263,6 +1277,11 @@ msgstr "Continuar"
 msgid "Control notifications"
 msgstr "Notificaciones de control"
 
+#, fuzzy
+#| msgid "Controller status"
+msgid "Controller is not running"
+msgstr "Estado del Control"
+
 msgid "Controller status"
 msgstr "Estado del Control"
 
@@ -1546,6 +1565,11 @@ msgstr "Detalles"
 
 msgid "Developers"
 msgstr ""
+
+#, fuzzy
+#| msgid "Device name"
+msgid "Device approved"
+msgstr "Nombre del dispositivo"
 
 msgid "Device invitation"
 msgstr "Invitación de dispositivo"
@@ -1835,6 +1859,12 @@ msgstr "Ingresa una dirección de servidor y una clave de API"
 msgid "Enter a server address, username, and password"
 msgstr ""
 "Ingresa la dirección del servidor, un nombre de usuario y su contraseña"
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
+msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr ""
@@ -3003,6 +3033,11 @@ msgstr "Nueva Lista Inteligente"
 msgid "New and unplayed"
 msgstr "Nuevos y nunca reproducidos"
 
+#, fuzzy
+#| msgid "Seek to {time}"
+msgid "New code in {time}"
+msgstr "Ir a {time}"
+
 msgid "New download rule"
 msgstr "Nueva regla de descargas"
 
@@ -3698,6 +3733,11 @@ msgstr "Cola"
 msgid "Queued"
 msgstr "Puesto en la cola"
 
+#, fuzzy
+#| msgid "Quick Connect"
+msgid "Quick Connect code"
+msgstr "Conexión rápida"
+
 msgid "Quick Connect"
 msgstr "Conexión rápida"
 
@@ -3876,6 +3916,11 @@ msgid "Remove band"
 msgstr "Eliminar banda"
 
 msgid "Remove device"
+msgstr "Dispositivo remoto"
+
+#, fuzzy
+#| msgid "Remove device"
+msgid "Remove device?"
 msgstr "Dispositivo remoto"
 
 msgid "Remove folder"
@@ -4555,6 +4600,11 @@ msgstr "Inicia sesión con un código"
 msgid "Sign in"
 msgstr "Iniciar sesión"
 
+#, fuzzy
+#| msgid "Connecting devices"
+msgid "Signed-in devices"
+msgstr "Conectando dispositivos"
+
 msgid "Signing in..."
 msgstr "Iniciando sesión..."
 
@@ -4908,8 +4958,21 @@ msgstr "Tema"
 msgid "These emoji match"
 msgstr "Estos emojis concuerdan"
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
 msgstr "Esto se puede desactivar después de emparejar si así lo deseas"
+
+#, fuzzy
+#| msgid "Playing on this device"
+msgid "This code is not valid or has expired"
+msgstr "Reproduciendo en este dispositivo"
+
+#, fuzzy
+#| msgid "Item is no longer available"
+msgid "This device is not signed in"
+msgstr "El elemento ya no está disponible"
 
 msgid "This device was removed from the profile"
 msgstr "Este dispositivo fue quitado del perfil"
@@ -5117,6 +5180,11 @@ msgstr "Deshacer"
 msgid "Unknown artist"
 msgstr "Artista desconocido"
 
+#, fuzzy
+#| msgid "Unknown artist"
+msgid "Unknown browser"
+msgstr "Artista desconocido"
+
 msgid "Unknown disc"
 msgstr "Disco desconocido"
 
@@ -5170,6 +5238,11 @@ msgstr "Usa un número que sea mayor a cero"
 
 msgid "Use accent color"
 msgstr "Usar un color de acento"
+
+#, fuzzy
+#| msgid "Copy access token"
+msgid "Use access token instead"
+msgstr "Copiar el token de acceso"
 
 msgid "Use an existing connection?"
 msgstr "¿Usar una conexión existente?"
@@ -5482,6 +5555,9 @@ msgstr "ayer"
 msgid "{action} (Shuffle)"
 msgstr "{acción} (aleatorio)"
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr "{completed} de {total} ({cached} en caché)"
 
@@ -5590,6 +5666,9 @@ msgstr ""
 #| msgid "Select {title}"
 msgid "{name} played {title}"
 msgstr "Seleccionar {title}"
+
+msgid "{name} will need to sign in again."
+msgstr ""
 
 msgid "{name}'s room"
 msgstr ""
@@ -5706,11 +5785,6 @@ msgstr "Bienvenido al instalador de Rufin"
 #~| msgid "The connection no longer exists"
 #~ msgid "This room no longer shares songs"
 #~ msgstr "La conexión ya no existe"
-
-#, fuzzy
-#~| msgid "Playing on this device"
-#~ msgid "This song is not on this device"
-#~ msgstr "Reproduciendo en este dispositivo"
 
 #~ msgid "Music"
 #~ msgstr "Música"
@@ -5905,9 +5979,6 @@ msgstr "Bienvenido al instalador de Rufin"
 #~| msgid "Guest / public access"
 #~ msgid "Asks for music access"
 #~ msgstr "Invitado / Acceso público"
-
-#~ msgid "On this device"
-#~ msgstr "En este dispositivo"
 
 #~ msgid "Privacy and Security"
 #~ msgstr "Privacidad y seguridad"

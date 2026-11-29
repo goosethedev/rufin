@@ -360,6 +360,10 @@ msgstr ""
 "Вам потребуется повторно подключиться через используемые вами приложения, "
 "используя новый ключ API."
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 msgid "+1 track"
 msgstr "+1 трек"
 
@@ -446,6 +450,11 @@ msgstr "Аккаунт"
 
 msgid "Actions"
 msgstr "Действия"
+
+#, fuzzy
+#| msgid "Active"
+msgid "Active {when}"
+msgstr "Активен"
 
 msgid "Active"
 msgstr "Активен"
@@ -663,6 +672,11 @@ msgstr "Применить"
 
 msgid "Approve sign-in in your browser"
 msgstr "Подтвердить вход в системе в вашем браузере"
+
+#, fuzzy
+#| msgid "On this device"
+msgid "Approve this device?"
+msgstr "На этом устройстве"
 
 msgid "Approve"
 msgstr "Одобрить"
@@ -1266,6 +1280,11 @@ msgstr "Продолжить"
 msgid "Control notifications"
 msgstr "Управление уведомлениями"
 
+#, fuzzy
+#| msgid "Controller status"
+msgid "Controller is not running"
+msgstr "Статус контроллера"
+
 msgid "Controller status"
 msgstr "Статус контроллера"
 
@@ -1549,6 +1568,11 @@ msgstr "Подробности"
 
 msgid "Developers"
 msgstr "Разработчики"
+
+#, fuzzy
+#| msgid "Device name"
+msgid "Device approved"
+msgstr "Имя устройства"
 
 msgid "Device invitation"
 msgstr "Приглашение устройства"
@@ -1834,6 +1858,12 @@ msgstr "Введите адрес сервера и API ключ"
 
 msgid "Enter a server address, username, and password"
 msgstr "Введите адрес сервера, имя пользователя и пароль"
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
+msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr "Введите адрес вашего сервера Nextcloud, чтобы войти через браузер"
@@ -2982,6 +3012,11 @@ msgstr "Новый умный плейлист"
 msgid "New and unplayed"
 msgstr "Новые и непрослушанные"
 
+#, fuzzy
+#| msgid "Seek to {time}"
+msgid "New code in {time}"
+msgstr "Перейти к {time}"
+
 msgid "New download rule"
 msgstr "Новое правило загрузки"
 
@@ -3674,6 +3709,11 @@ msgstr "Очередь"
 msgid "Queued"
 msgstr "В очереди"
 
+#, fuzzy
+#| msgid "Quick Connect"
+msgid "Quick Connect code"
+msgstr "Быстрое подключение"
+
 msgid "Quick Connect"
 msgstr "Быстрое подключение"
 
@@ -3852,6 +3892,11 @@ msgid "Remove band"
 msgstr "Удалить полосу"
 
 msgid "Remove device"
+msgstr "Удалить устройство"
+
+#, fuzzy
+#| msgid "Remove device"
+msgid "Remove device?"
 msgstr "Удалить устройство"
 
 msgid "Remove folder"
@@ -4523,6 +4568,11 @@ msgstr "Войти используя код"
 msgid "Sign in"
 msgstr "Войти"
 
+#, fuzzy
+#| msgid "Connecting devices"
+msgid "Signed-in devices"
+msgstr "Подключение устройств"
+
 msgid "Signing in..."
 msgstr "Вход..."
 
@@ -4871,8 +4921,21 @@ msgstr "Тема"
 msgid "These emoji match"
 msgstr "Эти эмодзи соответствуют"
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
 msgstr "Это можно отключить после сопряжения, если вы хотите"
+
+#, fuzzy
+#| msgid "This song is not on this device"
+msgid "This code is not valid or has expired"
+msgstr "Эта песня не найдена на этом устройстве"
+
+#, fuzzy
+#| msgid "This invite is no longer valid"
+msgid "This device is not signed in"
+msgstr "Это приглашение больше недействительно"
 
 msgid "This device was removed from the profile"
 msgstr "Это устройство было удалено из профиля"
@@ -5071,6 +5134,11 @@ msgstr "Отменить"
 msgid "Unknown artist"
 msgstr "Неизвестный исполнитель"
 
+#, fuzzy
+#| msgid "Unknown artist"
+msgid "Unknown browser"
+msgstr "Неизвестный исполнитель"
+
 msgid "Unknown disc"
 msgstr "Неизвестный диск"
 
@@ -5124,6 +5192,11 @@ msgstr "Используйте число больше нуля"
 
 msgid "Use accent color"
 msgstr "Использовать акцентный цвет"
+
+#, fuzzy
+#| msgid "Copy access token"
+msgid "Use access token instead"
+msgstr "Скопировать токен доступа"
 
 msgid "Use an existing connection?"
 msgstr "Использовать существующее подключение?"
@@ -5426,6 +5499,9 @@ msgstr "вчера"
 msgid "{action} (Shuffle)"
 msgstr "{action} (Перемешать)"
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr "{completed} из {total} ({cached} кэшировано)"
 
@@ -5545,6 +5621,9 @@ msgstr "{name} добавил(-а) {title}"
 
 msgid "{name} played {title}"
 msgstr "{name} воспроизвёл {title}"
+
+msgid "{name} will need to sign in again."
+msgstr ""
 
 msgid "{name}'s room"
 msgstr "Комната {name}"
@@ -5680,9 +5759,6 @@ msgstr "Добро пожаловать в программу установки
 
 #~ msgid "This room shares songs with listeners who don't have them"
 #~ msgstr "В этой комнате песни доступны слушателям, у которых их нет"
-
-#~ msgid "This song is not on this device"
-#~ msgstr "Эта песня не найдена на этом устройстве"
 
 #~ msgid "Music"
 #~ msgstr "Музыка"
@@ -5882,9 +5958,6 @@ msgstr "Добро пожаловать в программу установки
 #~| msgid "Guest / public access"
 #~ msgid "Asks for music access"
 #~ msgstr "Гостевой / публичный доступ"
-
-#~ msgid "On this device"
-#~ msgstr "На этом устройстве"
 
 #~ msgid "Privacy and Security"
 #~ msgstr "Конфиденциальность и безопасность"

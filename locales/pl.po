@@ -275,6 +275,10 @@ msgid ""
 "You will need to reconnect through the clients you use with the new API key."
 msgstr ""
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 msgid "+1 track"
 msgstr ""
 
@@ -363,6 +367,9 @@ msgstr "Konto"
 
 msgid "Actions"
 msgstr "Akcje"
+
+msgid "Active {when}"
+msgstr ""
 
 msgid "Active"
 msgstr ""
@@ -578,6 +585,9 @@ msgid "Apply"
 msgstr ""
 
 msgid "Approve sign-in in your browser"
+msgstr ""
+
+msgid "Approve this device?"
 msgstr ""
 
 msgid "Approve"
@@ -1170,6 +1180,9 @@ msgstr ""
 msgid "Control notifications"
 msgstr ""
 
+msgid "Controller is not running"
+msgstr ""
+
 msgid "Controller status"
 msgstr ""
 
@@ -1445,6 +1458,9 @@ msgid "Details"
 msgstr ""
 
 msgid "Developers"
+msgstr ""
+
+msgid "Device approved"
 msgstr ""
 
 msgid "Device invitation"
@@ -1729,6 +1745,12 @@ msgid "Enter a server address and API key"
 msgstr ""
 
 msgid "Enter a server address, username, and password"
+msgstr ""
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
 msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
@@ -2856,6 +2878,9 @@ msgstr ""
 msgid "New and unplayed"
 msgstr ""
 
+msgid "New code in {time}"
+msgstr ""
+
 msgid "New download rule"
 msgstr ""
 
@@ -3537,6 +3562,9 @@ msgstr ""
 msgid "Queued"
 msgstr ""
 
+msgid "Quick Connect code"
+msgstr ""
+
 msgid "Quick Connect"
 msgstr ""
 
@@ -3715,6 +3743,9 @@ msgid "Remove band"
 msgstr ""
 
 msgid "Remove device"
+msgstr ""
+
+msgid "Remove device?"
 msgstr ""
 
 msgid "Remove folder"
@@ -4377,6 +4408,9 @@ msgstr ""
 msgid "Sign in"
 msgstr ""
 
+msgid "Signed-in devices"
+msgstr ""
+
 msgid "Signing in..."
 msgstr ""
 
@@ -4719,7 +4753,16 @@ msgstr ""
 msgid "These emoji match"
 msgstr ""
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
+msgstr ""
+
+msgid "This code is not valid or has expired"
+msgstr ""
+
+msgid "This device is not signed in"
 msgstr ""
 
 msgid "This device was removed from the profile"
@@ -4914,6 +4957,9 @@ msgstr ""
 msgid "Unknown artist"
 msgstr ""
 
+msgid "Unknown browser"
+msgstr ""
+
 msgid "Unknown disc"
 msgstr ""
 
@@ -4967,6 +5013,10 @@ msgstr ""
 
 msgid "Use accent color"
 msgstr ""
+
+#, fuzzy
+msgid "Use access token instead"
+msgstr "Token dostępu"
 
 msgid "Use an existing connection?"
 msgstr ""
@@ -5265,6 +5315,9 @@ msgstr ""
 msgid "{action} (Shuffle)"
 msgstr ""
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr ""
 
@@ -5372,6 +5425,9 @@ msgid "{name} added {title}"
 msgstr ""
 
 msgid "{name} played {title}"
+msgstr ""
+
+msgid "{name} will need to sign in again."
 msgstr ""
 
 msgid "{name}'s room"
