@@ -1250,10 +1250,10 @@ msgstr ""
 msgid "Create a playlist"
 msgstr ""
 
-msgid "Create playlist"
+msgid "Create a room"
 msgstr ""
 
-msgid "Create room"
+msgid "Create playlist"
 msgstr ""
 
 msgid "Create"

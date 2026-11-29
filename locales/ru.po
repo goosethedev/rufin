@@ -1366,11 +1366,13 @@ msgstr "Создать плейлист из очереди"
 msgid "Create a playlist"
 msgstr "Создать плейлист"
 
+#, fuzzy
+#| msgid "Create room"
+msgid "Create a room"
+msgstr "Создать комнату"
+
 msgid "Create playlist"
 msgstr "Создать плейлист"
-
-msgid "Create room"
-msgstr "Создать комнату"
 
 msgid "Create"
 msgstr "Создать"

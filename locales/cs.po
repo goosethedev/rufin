@@ -1568,14 +1568,14 @@ msgid "Create a playlist"
 msgstr "Chytré playlisty"
 
 #, fuzzy
+#| msgid "Create"
+msgid "Create a room"
+msgstr "Vytvořit"
+
+#, fuzzy
 #| msgid "Smart playlists"
 msgid "Create playlist"
 msgstr "Chytré playlisty"
-
-#, fuzzy
-#| msgid "Create"
-msgid "Create room"
-msgstr "Vytvořit"
 
 msgid "Create"
 msgstr "Vytvořit"

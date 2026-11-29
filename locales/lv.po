@@ -1541,14 +1541,14 @@ msgid "Create a playlist"
 msgstr "Eksportēt atskaņošanas sarakstu"
 
 #, fuzzy
+#| msgid "Create"
+msgid "Create a room"
+msgstr "Izveidot"
+
+#, fuzzy
 #| msgid "Export playlist"
 msgid "Create playlist"
 msgstr "Eksportēt atskaņošanas sarakstu"
-
-#, fuzzy
-#| msgid "Create"
-msgid "Create room"
-msgstr "Izveidot"
 
 msgid "Create"
 msgstr "Izveidot"

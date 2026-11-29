@@ -1374,13 +1374,13 @@ msgstr "Playlist aus Warteschlange erstellen"
 msgid "Create a playlist"
 msgstr "Playlist erstellen"
 
-msgid "Create playlist"
-msgstr "Playlist erstellen"
-
 #, fuzzy
 #| msgid "Create"
-msgid "Create room"
+msgid "Create a room"
 msgstr "Erstellen"
+
+msgid "Create playlist"
+msgstr "Playlist erstellen"
 
 msgid "Create"
 msgstr "Erstellen"

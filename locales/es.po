@@ -1365,13 +1365,13 @@ msgstr "Crear una lista de reproducción de esta cola"
 msgid "Create a playlist"
 msgstr "Crear una lista de reproducción"
 
-msgid "Create playlist"
-msgstr "Crear lista de reproducción"
-
 #, fuzzy
 #| msgid "Create"
-msgid "Create room"
+msgid "Create a room"
 msgstr "Crear"
+
+msgid "Create playlist"
+msgstr "Crear lista de reproducción"
 
 msgid "Create"
 msgstr "Crear"

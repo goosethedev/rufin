@@ -1498,14 +1498,14 @@ msgid "Create a playlist"
 msgstr "Cancella Playlist"
 
 #, fuzzy
+#| msgid "Create"
+msgid "Create a room"
+msgstr "Crea"
+
+#, fuzzy
 #| msgid "Delete Playlist"
 msgid "Create playlist"
 msgstr "Cancella Playlist"
-
-#, fuzzy
-#| msgid "Create"
-msgid "Create room"
-msgstr "Crea"
 
 msgid "Create"
 msgstr "Crea"

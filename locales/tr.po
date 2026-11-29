@@ -1360,13 +1360,13 @@ msgstr "Kuyruktan çalma listesi oluştur"
 msgid "Create a playlist"
 msgstr "Çalma listesi oluştur"
 
-msgid "Create playlist"
-msgstr "Çalma listesi oluştur"
-
 #, fuzzy
 #| msgid "Create"
-msgid "Create room"
+msgid "Create a room"
 msgstr "Oluştur"
+
+msgid "Create playlist"
+msgstr "Çalma listesi oluştur"
 
 msgid "Create"
 msgstr "Oluştur"

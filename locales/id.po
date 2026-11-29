@@ -1409,13 +1409,13 @@ msgstr "Buat playlist dari antrean"
 msgid "Create a playlist"
 msgstr "Buat playlist"
 
-msgid "Create playlist"
-msgstr "Buat playlist"
-
 #, fuzzy
 #| msgid "Create"
-msgid "Create room"
+msgid "Create a room"
 msgstr "Buat"
+
+msgid "Create playlist"
+msgstr "Buat playlist"
 
 msgid "Create"
 msgstr "Buat"

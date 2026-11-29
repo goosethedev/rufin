@@ -1355,13 +1355,13 @@ msgstr "Koosta esitusloend esitusjärjekorrast"
 msgid "Create a playlist"
 msgstr "Koosta esitusloend"
 
-msgid "Create playlist"
-msgstr "Koosta esitusloend"
-
 #, fuzzy
 #| msgid "Create"
-msgid "Create room"
+msgid "Create a room"
 msgstr "Loo"
+
+msgid "Create playlist"
+msgstr "Koosta esitusloend"
 
 msgid "Create"
 msgstr "Loo"

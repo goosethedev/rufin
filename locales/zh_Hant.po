@@ -1535,14 +1535,14 @@ msgid "Create a playlist"
 msgstr "智慧播放清單"
 
 #, fuzzy
+#| msgid "Create"
+msgid "Create a room"
+msgstr "建立"
+
+#, fuzzy
 #| msgid "Smart playlists"
 msgid "Create playlist"
 msgstr "智慧播放清單"
-
-#, fuzzy
-#| msgid "Create"
-msgid "Create room"
-msgstr "建立"
 
 msgid "Create"
 msgstr "建立"

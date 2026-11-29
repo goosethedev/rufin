@@ -1369,11 +1369,13 @@ msgstr "Créer une playlist à partir de la file d'attente"
 msgid "Create a playlist"
 msgstr "Créer une playlist"
 
+#, fuzzy
+#| msgid "Create room"
+msgid "Create a room"
+msgstr "Créer un salon"
+
 msgid "Create playlist"
 msgstr "Créer une playlist"
-
-msgid "Create room"
-msgstr "Créer un salon"
 
 msgid "Create"
 msgstr "Créer"

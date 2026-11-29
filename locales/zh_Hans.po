@@ -1269,11 +1269,13 @@ msgstr "从播放队列创建播放列表"
 msgid "Create a playlist"
 msgstr "创建播放列表"
 
+#, fuzzy
+#| msgid "Create room"
+msgid "Create a room"
+msgstr "创建房间"
+
 msgid "Create playlist"
 msgstr "创建播放列表"
-
-msgid "Create room"
-msgstr "创建房间"
 
 msgid "Create"
 msgstr "创建"

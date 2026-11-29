@@ -1372,13 +1372,13 @@ msgstr "Luo soittolista jonosta"
 msgid "Create a playlist"
 msgstr "Luo soittolista"
 
-msgid "Create playlist"
-msgstr "Luo soittolista"
-
 #, fuzzy
 #| msgid "Create"
-msgid "Create room"
+msgid "Create a room"
 msgstr "Luo"
+
+msgid "Create playlist"
+msgstr "Luo soittolista"
 
 msgid "Create"
 msgstr "Luo"

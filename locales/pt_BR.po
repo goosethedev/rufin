@@ -1364,13 +1364,13 @@ msgstr "Criar uma playlist a partir da fila"
 msgid "Create a playlist"
 msgstr "Criar uma playlist"
 
-msgid "Create playlist"
-msgstr "Criar playlist"
-
 #, fuzzy
 #| msgid "Create"
-msgid "Create room"
+msgid "Create a room"
 msgstr "Criar"
+
+msgid "Create playlist"
+msgstr "Criar playlist"
 
 msgid "Create"
 msgstr "Criar"
