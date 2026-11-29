@@ -262,6 +262,10 @@ msgid ""
 "You will need to reconnect through the clients you use with the new API key."
 msgstr ""
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 #, fuzzy
 #| msgid "All tracks"
 msgid "+1 track"
@@ -361,6 +365,11 @@ msgstr "播放次數"
 #, fuzzy
 #| msgid "Collections"
 msgid "Actions"
+msgstr "收藏"
+
+#, fuzzy
+#| msgid "Collections"
+msgid "Active {when}"
 msgstr "收藏"
 
 #, fuzzy
@@ -625,6 +634,9 @@ msgstr "外觀"
 msgid "Application name"
 msgstr "應用程式名稱"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -633,6 +645,11 @@ msgstr ""
 
 msgid "Approve sign-in in your browser"
 msgstr ""
+
+#, fuzzy
+#| msgid "This device"
+msgid "Approve this device?"
+msgstr "此裝置"
 
 msgid "Approve"
 msgstr ""
@@ -1231,6 +1248,9 @@ msgstr ""
 msgid "Combine lyrics and visualizer"
 msgstr "無歌詞"
 
+msgid "Comfortable"
+msgstr ""
+
 #, fuzzy
 #| msgid "Collection"
 msgid "Commands"
@@ -1382,6 +1402,9 @@ msgid "Continue"
 msgstr "繼續"
 
 msgid "Control notifications"
+msgstr ""
+
+msgid "Controller is not running"
 msgstr ""
 
 msgid "Controller status"
@@ -1738,6 +1761,11 @@ msgstr ""
 msgid "Developers"
 msgstr ""
 
+#, fuzzy
+#| msgid "Rename"
+msgid "Device approved"
+msgstr "重新命名"
+
 msgid "Device invitation"
 msgstr ""
 
@@ -2082,6 +2110,12 @@ msgstr "輸入伺服器位置與 API 金鑰"
 
 msgid "Enter a server address, username, and password"
 msgstr "輸入伺服器位置、使用者名稱與密碼"
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
+msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr ""
@@ -2559,6 +2593,12 @@ msgstr "隱藏"
 
 msgid "Hide sidebar"
 msgstr "隱藏側邊欄"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr ""
@@ -3410,6 +3450,9 @@ msgstr "新增智慧播放清單"
 msgid "New and unplayed"
 msgstr "從未播放"
 
+msgid "New code in {time}"
+msgstr ""
+
 msgid "New download rule"
 msgstr "新增下載規則"
 
@@ -4242,6 +4285,11 @@ msgstr "已佇列"
 
 #, fuzzy
 #| msgid "Connect"
+msgid "Quick Connect code"
+msgstr "連接"
+
+#, fuzzy
+#| msgid "Connect"
 msgid "Quick Connect"
 msgstr "連接"
 
@@ -4456,6 +4504,11 @@ msgstr "移除並刪除"
 #, fuzzy
 #| msgid "Remove folder"
 msgid "Remove device"
+msgstr "移除資料夾"
+
+#, fuzzy
+#| msgid "Remove folder"
+msgid "Remove device?"
 msgstr "移除資料夾"
 
 msgid "Remove folder"
@@ -5257,6 +5310,11 @@ msgid "Sign in"
 msgstr ""
 
 #, fuzzy
+#| msgid "Connecting to {device}..."
+msgid "Signed-in devices"
+msgstr "正在連接到 {device}..."
+
+#, fuzzy
 #| msgid "No lyrics"
 msgid "Signing in..."
 msgstr "無歌詞"
@@ -5679,8 +5737,21 @@ msgstr "主題"
 msgid "These emoji match"
 msgstr ""
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
 msgstr ""
+
+#, fuzzy
+#| msgid "Playing on this device"
+msgid "This code is not valid or has expired"
+msgstr "在此裝置上播放"
+
+#, fuzzy
+#| msgid "Metadata editing is no longer available"
+msgid "This device is not signed in"
+msgstr "元資料已經不再能編輯"
 
 msgid "This device was removed from the profile"
 msgstr ""
@@ -5910,6 +5981,9 @@ msgstr ""
 msgid "Unknown artist"
 msgstr ""
 
+msgid "Unknown browser"
+msgstr ""
+
 msgid "Unknown disc"
 msgstr ""
 
@@ -5973,6 +6047,11 @@ msgstr ""
 #| msgid "Accent color"
 msgid "Use accent color"
 msgstr "強調色"
+
+#, fuzzy
+#| msgid "Get token"
+msgid "Use access token instead"
+msgstr "取得登入授權"
 
 #, fuzzy
 #| msgid "Waiting for connection"
@@ -6309,6 +6388,9 @@ msgstr "昨天"
 msgid "{action} (Shuffle)"
 msgstr "播放篩選內容"
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr ""
 
@@ -6413,6 +6495,9 @@ msgstr ""
 msgid "{name} played {title}"
 msgstr "全選"
 
+msgid "{name} will need to sign in again."
+msgstr ""
+
 msgid "{name}'s room"
 msgstr ""
 
@@ -6500,11 +6585,6 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
-
-#, fuzzy
-#~| msgid "Playing on this device"
-#~ msgid "This song is not on this device"
-#~ msgstr "在此裝置上播放"
 
 #, fuzzy
 #~| msgid "All Music"
@@ -6641,11 +6721,6 @@ msgstr ""
 
 #~ msgid "Sort"
 #~ msgstr "排序"
-
-#, fuzzy
-#~| msgid "This device"
-#~ msgid "On this device"
-#~ msgstr "此裝置"
 
 #~ msgid "Privacy and Security"
 #~ msgstr "隱私與安全"

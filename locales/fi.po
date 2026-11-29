@@ -270,6 +270,10 @@ msgid ""
 "You will need to reconnect through the clients you use with the new API key."
 msgstr ""
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 msgid "+1 track"
 msgstr "+1 kappale"
 
@@ -357,6 +361,11 @@ msgstr "Tili"
 
 msgid "Actions"
 msgstr "Toiminnot"
+
+#, fuzzy
+#| msgid "Activity"
+msgid "Active {when}"
+msgstr "Aktiviteetti"
 
 #, fuzzy
 #| msgid "Activity"
@@ -590,6 +599,9 @@ msgstr "Ulkoasu"
 msgid "Application name"
 msgstr "Sovelluksen nimi"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -598,6 +610,11 @@ msgstr "Toteuta"
 
 msgid "Approve sign-in in your browser"
 msgstr "Hyväksy kirjautuminen selaimessa"
+
+#, fuzzy
+#| msgid "On this device"
+msgid "Approve this device?"
+msgstr "Tällä laitteella"
 
 msgid "Approve"
 msgstr "Hyväksy"
@@ -1133,6 +1150,9 @@ msgstr "Sarakkeet"
 msgid "Combine lyrics and visualizer"
 msgstr "Yhdistä sanoitukset ja visualisointi"
 
+msgid "Comfortable"
+msgstr ""
+
 #, fuzzy
 #| msgid "Custom"
 msgid "Commands"
@@ -1257,6 +1277,11 @@ msgstr "Jatka"
 
 msgid "Control notifications"
 msgstr "Säädinilmoitukset"
+
+#, fuzzy
+#| msgid "Controller status"
+msgid "Controller is not running"
+msgstr "Ohjaimen tila"
 
 msgid "Controller status"
 msgstr "Ohjaimen tila"
@@ -1550,6 +1575,11 @@ msgstr ""
 
 msgid "Developers"
 msgstr "Kehittäjät"
+
+#, fuzzy
+#| msgid "Device name"
+msgid "Device approved"
+msgstr "Laitteen nimi"
 
 msgid "Device invitation"
 msgstr "Laitekutsu"
@@ -1860,6 +1890,12 @@ msgstr "Kirjoita palvelimen osoite ja API-avain"
 
 msgid "Enter a server address, username, and password"
 msgstr "Syötä palvelimen osoite, käyttäjätunnus ja salasana"
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
+msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr "Kirjoita Nextcloud-palvelimesi osoite kirjautuaksesi selaimella"
@@ -2279,6 +2315,12 @@ msgstr "Piilotettu"
 
 msgid "Hide sidebar"
 msgstr "Piilota sivupalkki"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr ""
@@ -3100,6 +3142,11 @@ msgstr "Uusi älykäs soittolista"
 msgid "New and unplayed"
 msgstr "Ei koskaan toistettu"
 
+#, fuzzy
+#| msgid "Seek to {time}"
+msgid "New code in {time}"
+msgstr "Siirry kohtaan {time}"
+
 msgid "New download rule"
 msgstr "Uusi lataussääntö"
 
@@ -3853,6 +3900,11 @@ msgstr "Asetettu jonoon"
 
 #, fuzzy
 #| msgid "Connect"
+msgid "Quick Connect code"
+msgstr "Yhdistä"
+
+#, fuzzy
+#| msgid "Connect"
 msgid "Quick Connect"
 msgstr "Yhdistä"
 
@@ -4065,6 +4117,11 @@ msgstr "Poista lataus"
 #, fuzzy
 #| msgid "Remove rule"
 msgid "Remove device"
+msgstr "Poista sääntö"
+
+#, fuzzy
+#| msgid "Remove rule"
+msgid "Remove device?"
 msgstr "Poista sääntö"
 
 msgid "Remove folder"
@@ -4842,6 +4899,11 @@ msgid "Sign in"
 msgstr "Kirjaudu sisään"
 
 #, fuzzy
+#| msgid "Connecting devices"
+msgid "Signed-in devices"
+msgstr "Yhdistetään laitteita"
+
+#, fuzzy
 #| msgid "Sign in"
 msgid "Signing in..."
 msgstr "Kirjaudu sisään"
@@ -5240,8 +5302,21 @@ msgstr "Teema"
 msgid "These emoji match"
 msgstr "Nämä emojit vastaavat"
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
 msgstr ""
+
+#, fuzzy
+#| msgid "Playing on this device"
+msgid "This code is not valid or has expired"
+msgstr "Toistetaan tällä laitteella"
+
+#, fuzzy
+#| msgid "Metadata editing is no longer available"
+msgid "This device is not signed in"
+msgstr "Metatietojen muokkaaminen ei ole enää saatavilla"
 
 msgid "This device was removed from the profile"
 msgstr ""
@@ -5469,6 +5544,11 @@ msgstr "Kumoa"
 msgid "Unknown artist"
 msgstr "Tuntematon esittäjä"
 
+#, fuzzy
+#| msgid "Unknown artist"
+msgid "Unknown browser"
+msgstr "Tuntematon esittäjä"
+
 msgid "Unknown disc"
 msgstr "Tuntematon levy"
 
@@ -5532,6 +5612,11 @@ msgstr ""
 #| msgid "Accent color"
 msgid "Use accent color"
 msgstr "Korostusväri"
+
+#, fuzzy
+#| msgid "Copy access token"
+msgid "Use access token instead"
+msgstr "Kopioi pääsypoletti"
 
 #, fuzzy
 #| msgid "Waiting for connection"
@@ -5875,6 +5960,9 @@ msgstr "eilen"
 msgid "{action} (Shuffle)"
 msgstr ""
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr "{completed}/{total} ({cached} välimuistissa)"
 
@@ -5993,6 +6081,9 @@ msgstr ""
 msgid "{name} played {title}"
 msgstr "{name} toisti {title}"
 
+msgid "{name} will need to sign in again."
+msgstr ""
+
 msgid "{name}'s room"
 msgstr ""
 
@@ -6092,11 +6183,6 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tervetuloa Rufinin asennukseen"
-
-#, fuzzy
-#~| msgid "Playing on this device"
-#~ msgid "This song is not on this device"
-#~ msgstr "Toistetaan tällä laitteella"
 
 #~ msgid "Music"
 #~ msgstr "Musiikki"
@@ -6230,9 +6316,6 @@ msgstr "Tervetuloa Rufinin asennukseen"
 
 #~ msgid "Template"
 #~ msgstr "Mallipohja"
-
-#~ msgid "On this device"
-#~ msgstr "Tällä laitteella"
 
 #~ msgid "Privacy and Security"
 #~ msgstr "Tietosuoja ja turvallisuus"

@@ -355,6 +355,10 @@ msgstr ""
 "Du musst dich über die Clients, die du verwendest, mit dem neuen API-"
 "Schlüssel neu verbinden."
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 msgid "+1 track"
 msgstr "+1 Titel"
 
@@ -445,6 +449,11 @@ msgstr "Konto"
 
 msgid "Actions"
 msgstr "Aktionen"
+
+#, fuzzy
+#| msgid "Active"
+msgid "Active {when}"
+msgstr "Aktiv"
 
 msgid "Active"
 msgstr "Aktiv"
@@ -656,6 +665,9 @@ msgstr "Erscheint auf"
 msgid "Application name"
 msgstr "Anwendungsname"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Gilt separat für Seitenleiste und Vollbild"
 
@@ -664,6 +676,11 @@ msgstr "Anwenden"
 
 msgid "Approve sign-in in your browser"
 msgstr "Bestätige die Anmeldung in deinem Browser"
+
+#, fuzzy
+#| msgid "On this device"
+msgid "Approve this device?"
+msgstr "Auf diesem Gerät"
 
 msgid "Approve"
 msgstr "Bestätigen"
@@ -1147,6 +1164,9 @@ msgstr "Spalten"
 msgid "Combine lyrics and visualizer"
 msgstr "Liedtexte und Visualisierung kombinieren"
 
+msgid "Comfortable"
+msgstr "Komfortabel"
+
 #, fuzzy
 #| msgid "Custom bands"
 msgid "Commands"
@@ -1265,6 +1285,11 @@ msgstr "Fortfahren"
 
 msgid "Control notifications"
 msgstr "Benachrichtigungen verwalten"
+
+#, fuzzy
+#| msgid "Controller status"
+msgid "Controller is not running"
+msgstr "Controller-Status"
 
 msgid "Controller status"
 msgstr "Controller-Status"
@@ -1555,6 +1580,11 @@ msgstr "Details"
 msgid "Developers"
 msgstr ""
 
+#, fuzzy
+#| msgid "Device name"
+msgid "Device approved"
+msgstr "Gerätename"
+
 msgid "Device invitation"
 msgstr "Geräteeinladung"
 
@@ -1842,6 +1872,12 @@ msgstr "Serveradresse und API-Schlüssel eingeben"
 
 msgid "Enter a server address, username, and password"
 msgstr "Serveradresse, Benutzername und Passwort eingeben"
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
+msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr ""
@@ -2252,6 +2288,12 @@ msgstr "Versteckt"
 
 msgid "Hide sidebar"
 msgstr "Seitenleiste ausblenden"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr "High Shelf"
@@ -3015,6 +3057,11 @@ msgstr "Neue Smart-Playlist"
 msgid "New and unplayed"
 msgstr "Neu und ungespielt"
 
+#, fuzzy
+#| msgid "Seek to {time}"
+msgid "New code in {time}"
+msgstr "Zu {time} springen"
+
 msgid "New download rule"
 msgstr "Neue Download-Regel"
 
@@ -3713,6 +3760,11 @@ msgstr "Warteschlange"
 msgid "Queued"
 msgstr "In Warteschlange"
 
+#, fuzzy
+#| msgid "Quick Connect"
+msgid "Quick Connect code"
+msgstr "Quick Connect"
+
 msgid "Quick Connect"
 msgstr "Quick Connect"
 
@@ -3891,6 +3943,11 @@ msgid "Remove band"
 msgstr "Band entfernen"
 
 msgid "Remove device"
+msgstr "Gerät entfernen"
+
+#, fuzzy
+#| msgid "Remove device"
+msgid "Remove device?"
 msgstr "Gerät entfernen"
 
 msgid "Remove folder"
@@ -4570,6 +4627,11 @@ msgstr "Mit einem Code anmelden"
 msgid "Sign in"
 msgstr "Anmelden"
 
+#, fuzzy
+#| msgid "Connecting devices"
+msgid "Signed-in devices"
+msgstr "Geräte werden verbunden"
+
 msgid "Signing in..."
 msgstr "Anmeldung läuft …"
 
@@ -4921,8 +4983,21 @@ msgstr "Design"
 msgid "These emoji match"
 msgstr "Diese Emojis stimmen überein"
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
 msgstr "Dies kann nach dem Koppeln bei Bedarf deaktiviert werden"
+
+#, fuzzy
+#| msgid "Playing on this device"
+msgid "This code is not valid or has expired"
+msgstr "Wiedergabe auf diesem Gerät"
+
+#, fuzzy
+#| msgid "Item is no longer available"
+msgid "This device is not signed in"
+msgstr "Element ist nicht mehr verfügbar"
 
 msgid "This device was removed from the profile"
 msgstr "Dieses Gerät wurde aus dem Profil entfernt"
@@ -5131,6 +5206,11 @@ msgstr "Rückgängig machen"
 msgid "Unknown artist"
 msgstr "Unbekannter Künstler"
 
+#, fuzzy
+#| msgid "Unknown artist"
+msgid "Unknown browser"
+msgstr "Unbekannter Künstler"
+
 msgid "Unknown disc"
 msgstr "Unbekannte Disc"
 
@@ -5184,6 +5264,11 @@ msgstr "Verwende eine Zahl größer als null"
 
 msgid "Use accent color"
 msgstr "Akzentfarbe verwenden"
+
+#, fuzzy
+#| msgid "Copy access token"
+msgid "Use access token instead"
+msgstr "Zugriffstoken kopieren"
 
 msgid "Use an existing connection?"
 msgstr "Vorhandene Verbindung verwenden?"
@@ -5495,6 +5580,9 @@ msgstr "gestern"
 msgid "{action} (Shuffle)"
 msgstr "{action} (Zufallswiedergabe)"
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr "{completed} von {total} ({cached} zwischengespeichert)"
 
@@ -5604,6 +5692,9 @@ msgstr ""
 #| msgid "Select {title}"
 msgid "{name} played {title}"
 msgstr "{title} auswählen"
+
+msgid "{name} will need to sign in again."
+msgstr ""
 
 msgid "{name}'s room"
 msgstr ""
@@ -5719,11 +5810,6 @@ msgstr "Willkommen beim Rufin-Setup"
 #~| msgid "The connection no longer exists"
 #~ msgid "This room no longer shares songs"
 #~ msgstr "Die Verbindung existiert nicht mehr"
-
-#, fuzzy
-#~| msgid "Playing on this device"
-#~ msgid "This song is not on this device"
-#~ msgstr "Wiedergabe auf diesem Gerät"
 
 #~ msgid "Music"
 #~ msgstr "Musik"
@@ -5922,9 +6008,6 @@ msgstr "Willkommen beim Rufin-Setup"
 #~| msgid "Guest / public access"
 #~ msgid "Asks for music access"
 #~ msgstr "Gast-/öffentlicher Zugriff"
-
-#~ msgid "On this device"
-#~ msgstr "Auf diesem Gerät"
 
 #~ msgid "Privacy and Security"
 #~ msgstr "Datenschutz und Sicherheit"
@@ -6447,9 +6530,6 @@ msgstr "Willkommen beim Rufin-Setup"
 
 #~ msgid "Clear Cached Library"
 #~ msgstr "Mediathek-Cache leeren"
-
-#~ msgid "Comfortable"
-#~ msgstr "Komfortabel"
 
 #~ msgid "Configure saved music servers and local playback mappings."
 #~ msgstr ""

@@ -269,6 +269,10 @@ msgid ""
 "You will need to reconnect through the clients you use with the new API key."
 msgstr "需要使用新 API 密钥在各客户端重新连接。"
 
+msgid ""
+"{name} at {address} will be able to control Rufin and manage your library."
+msgstr ""
+
 msgid "+1 track"
 msgstr "添加 1 首曲目"
 
@@ -355,6 +359,11 @@ msgstr "账户"
 
 msgid "Actions"
 msgstr "操作"
+
+#, fuzzy
+#| msgid "Active"
+msgid "Active {when}"
+msgstr "已启用"
 
 msgid "Active"
 msgstr "已启用"
@@ -562,6 +571,9 @@ msgstr "参与作品"
 msgid "Application name"
 msgstr "应用名称"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "侧栏与全屏为独立设置"
 
@@ -570,6 +582,11 @@ msgstr "应用"
 
 msgid "Approve sign-in in your browser"
 msgstr "请在浏览器中授权"
+
+#, fuzzy
+#| msgid "Disconnect this device?"
+msgid "Approve this device?"
+msgstr "断开此设备连接？"
 
 msgid "Approve"
 msgstr "授权"
@@ -1044,6 +1061,9 @@ msgstr "列"
 msgid "Combine lyrics and visualizer"
 msgstr "合并歌词与频谱"
 
+msgid "Comfortable"
+msgstr ""
+
 #, fuzzy
 #| msgid "Custom bands"
 msgid "Commands"
@@ -1162,6 +1182,11 @@ msgstr "继续"
 
 msgid "Control notifications"
 msgstr "操作反馈"
+
+#, fuzzy
+#| msgid "Controller status"
+msgid "Controller is not running"
+msgstr "控制端地址"
 
 msgid "Controller status"
 msgstr "控制端地址"
@@ -1440,6 +1465,11 @@ msgstr "详情"
 
 msgid "Developers"
 msgstr "开发者"
+
+#, fuzzy
+#| msgid "Device name"
+msgid "Device approved"
+msgstr "设备名称"
 
 msgid "Device invitation"
 msgstr "设备邀请"
@@ -1723,6 +1753,12 @@ msgstr "请输入服务器地址和 API 密钥"
 
 msgid "Enter a server address, username, and password"
 msgstr "输入服务器地址、用户名和密码"
+
+msgid "Enter the code shown on the new device."
+msgstr ""
+
+msgid "Enter this code in Rufin on a device that is already signed in."
+msgstr ""
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr "输入你的 Nextcloud 服务器地址以通过浏览器登录"
@@ -2122,6 +2158,12 @@ msgstr "隐藏"
 
 msgid "Hide sidebar"
 msgstr "隐藏侧栏"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr "高频搁架"
@@ -2847,6 +2889,11 @@ msgstr "新建智能播放列表"
 msgid "New and unplayed"
 msgstr "待听新曲"
 
+#, fuzzy
+#| msgid "Seek to {time}"
+msgid "New code in {time}"
+msgstr "跳转到 {time}"
+
 msgid "New download rule"
 msgstr "新建下载规则"
 
@@ -3530,6 +3577,11 @@ msgstr "队列"
 msgid "Queued"
 msgstr "已排队"
 
+#, fuzzy
+#| msgid "Quick Connect"
+msgid "Quick Connect code"
+msgstr "快速连接"
+
 msgid "Quick Connect"
 msgstr "快速连接"
 
@@ -3708,6 +3760,11 @@ msgid "Remove band"
 msgstr "移除频段"
 
 msgid "Remove device"
+msgstr "移除设备"
+
+#, fuzzy
+#| msgid "Remove device"
+msgid "Remove device?"
 msgstr "移除设备"
 
 msgid "Remove folder"
@@ -4375,6 +4432,11 @@ msgstr "使用代码登录"
 msgid "Sign in"
 msgstr "登录"
 
+#, fuzzy
+#| msgid "Connecting devices"
+msgid "Signed-in devices"
+msgstr "正在连接设备"
+
 msgid "Signing in..."
 msgstr "正在登录…"
 
@@ -4717,8 +4779,21 @@ msgstr "主题"
 msgid "These emoji match"
 msgstr "表情符号一致"
 
+msgid "This browser"
+msgstr ""
+
 msgid "This can be turned off after pairing if you want"
 msgstr "配对后可禁用"
+
+#, fuzzy
+#| msgid "This song is not on this device"
+msgid "This code is not valid or has expired"
+msgstr "曲目不在此设备上"
+
+#, fuzzy
+#| msgid "This invite is no longer valid"
+msgid "This device is not signed in"
+msgstr "邀请已失效"
 
 msgid "This device was removed from the profile"
 msgstr "此设备已从配置文件中移除"
@@ -4912,6 +4987,11 @@ msgstr "撤销"
 msgid "Unknown artist"
 msgstr "未知艺人"
 
+#, fuzzy
+#| msgid "Unknown artist"
+msgid "Unknown browser"
+msgstr "未知艺人"
+
 msgid "Unknown disc"
 msgstr "未知碟片"
 
@@ -4965,6 +5045,11 @@ msgstr "请输入大于零的数"
 
 msgid "Use accent color"
 msgstr "使用强调色"
+
+#, fuzzy
+#| msgid "Copy access token"
+msgid "Use access token instead"
+msgstr "复制访问令牌"
 
 msgid "Use an existing connection?"
 msgstr "使用现有连接？"
@@ -5263,6 +5348,9 @@ msgstr "昨天"
 msgid "{action} (Shuffle)"
 msgstr "{action} (随机播放)"
 
+msgid "{browser} on {system}"
+msgstr ""
+
 msgid "{completed} of {total} ({cached} cached)"
 msgstr "{completed} / {total} (已缓存 {cached} 项)"
 
@@ -5350,6 +5438,9 @@ msgstr "{name} 添加了 {title}"
 
 msgid "{name} played {title}"
 msgstr "{name} 播放了 {title}"
+
+msgid "{name} will need to sign in again."
+msgstr ""
 
 msgid "{name}'s room"
 msgstr "{name} 的房间"
@@ -5478,9 +5569,6 @@ msgstr "欢迎使用 Rufin 安装程序"
 
 #~ msgid "This room shares songs with listeners who don't have them"
 #~ msgstr "此房间会将曲目分享给听众"
-
-#~ msgid "This song is not on this device"
-#~ msgstr "曲目不在此设备上"
 
 #~ msgid "Music"
 #~ msgstr "音乐"
