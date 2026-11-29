@@ -611,6 +611,11 @@ msgstr "Autoriser la suppression définitive des morceaux"
 msgid "Allow remote connections"
 msgstr "Autoriser les connexions à distance"
 
+#, fuzzy
+#| msgid "Not in your library"
+msgid "Already in your library"
+msgstr "Absent de votre bibliothèque"
+
 msgid "Also album types and tag suggestions"
 msgstr "Aussi les types d’album et les suggestions de balises"
 
@@ -2864,9 +2869,6 @@ msgstr "Dossiers de musique sur la machine Rufin"
 
 msgid "Music on this device"
 msgstr "Musique sur cet appareil"
-
-msgid "Music"
-msgstr "Musique"
 
 msgid "MusicBrainz album artist ID"
 msgstr "ID d’artiste de l’album MusicBrainz"
@@ -5627,6 +5629,9 @@ msgstr "L'option de mise à jour automatique de {app_name} est invalide."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenue dans l’installation de Rufin"
+
+#~ msgid "Music"
+#~ msgstr "Musique"
 
 #~ msgid "Less"
 #~ msgstr "Moins"

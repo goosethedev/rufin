@@ -508,6 +508,9 @@ msgstr ""
 msgid "Allow remote connections"
 msgstr ""
 
+msgid "Already in your library"
+msgstr ""
+
 msgid "Also album types and tag suggestions"
 msgstr ""
 
@@ -2714,9 +2717,6 @@ msgid "Music folders on the Rufin machine"
 msgstr ""
 
 msgid "Music on this device"
-msgstr ""
-
-msgid "Music"
 msgstr ""
 
 msgid "MusicBrainz album artist ID"

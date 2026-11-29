@@ -609,6 +609,11 @@ msgstr "Dauerhaftes Löschen von Titeln erlauben"
 msgid "Allow remote connections"
 msgstr "Remote-Verbindungen erlauben"
 
+#, fuzzy
+#| msgid "While your library loads"
+msgid "Already in your library"
+msgstr "Während deine Bibliothek geladen wird"
+
 msgid "Also album types and tag suggestions"
 msgstr "Einschließlich Albumtypen und Tag-Vorschlägen"
 
@@ -2897,9 +2902,6 @@ msgstr "Musikordner auf dem Rufin-Rechner"
 #| msgid "Music on this phone"
 msgid "Music on this device"
 msgstr "Musik auf diesem Smartphone"
-
-msgid "Music"
-msgstr "Musik"
 
 msgid "MusicBrainz album artist ID"
 msgstr "MusicBrainz-Album-Künstler-ID"
@@ -5710,6 +5712,9 @@ msgstr "Die Option für automatische Updates von {app_name} ist ungültig."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Willkommen beim Rufin-Setup"
+
+#~ msgid "Music"
+#~ msgstr "Musik"
 
 #~ msgid "Less"
 #~ msgstr "Weniger"

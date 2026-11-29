@@ -596,6 +596,11 @@ msgstr "Parçaların kalıcı olarak silinmesine izin ver"
 msgid "Allow remote connections"
 msgstr "Uzak bağlantılara izin ver"
 
+#, fuzzy
+#| msgid "While your library loads"
+msgid "Already in your library"
+msgstr "Kitaplığınız yüklenirken"
+
 msgid "Also album types and tag suggestions"
 msgstr "Ayrıca albüm türleri ve etiket önerileri"
 
@@ -2857,9 +2862,6 @@ msgstr "Rufin makinesindeki müzik klasörleri"
 #| msgid "Music on this phone"
 msgid "Music on this device"
 msgstr "Bu telefondaki müzik"
-
-msgid "Music"
-msgstr "Müzik"
 
 msgid "MusicBrainz album artist ID"
 msgstr "MusicBrainz albüm sanatçısı kimliği"
@@ -5706,6 +5708,9 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#~ msgid "Music"
+#~ msgstr "Müzik"
 
 #~ msgid "Less"
 #~ msgstr "Daha az"

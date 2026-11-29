@@ -618,6 +618,11 @@ msgstr "Izinkan menghapus lagu secara permanen"
 msgid "Allow remote connections"
 msgstr "Izinkan koneksi jarak jauh"
 
+#, fuzzy
+#| msgid "While your library loads"
+msgid "Already in your library"
+msgstr "Memuat pustaka anda"
+
 msgid "Also album types and tag suggestions"
 msgstr "Termasuk jenis album dan saran tag"
 
@@ -3011,9 +3016,6 @@ msgstr "Folder musik di perangkat Rufin"
 #| msgid "Music on this phone"
 msgid "Music on this device"
 msgstr "Musik di ponsel ini"
-
-msgid "Music"
-msgstr "Musik"
 
 msgid "MusicBrainz album artist ID"
 msgstr "ID artis album MusicBrainz"
@@ -5890,6 +5892,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid "Music"
+#~ msgstr "Musik"
 
 #~ msgid "Less"
 #~ msgstr "Kurangi"

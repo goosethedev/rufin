@@ -614,6 +614,11 @@ msgstr "Разрешить безвозвратное удаление трек�
 msgid "Allow remote connections"
 msgstr "Разрешить удалённые подключения"
 
+#, fuzzy
+#| msgid "While your library loads"
+msgid "Already in your library"
+msgstr "Пока ваша библиотека загружается"
+
 msgid "Also album types and tag suggestions"
 msgstr ""
 
@@ -2993,9 +2998,6 @@ msgstr "Папки с музыкой на устройстве с Rufin"
 #| msgid "Music on this phone"
 msgid "Music on this device"
 msgstr "Музыка на этом телефоне"
-
-msgid "Music"
-msgstr "Музыка"
 
 msgid "MusicBrainz album artist ID"
 msgstr "Идентификатор исполнителя альбома MusicBrainz"
@@ -5977,6 +5979,9 @@ msgstr "Параметр автоматического обновления {ap
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Добро пожаловать в программу установки Rufin"
+
+#~ msgid "Music"
+#~ msgstr "Музыка"
 
 #~ msgid "Less"
 #~ msgstr "Меньше"

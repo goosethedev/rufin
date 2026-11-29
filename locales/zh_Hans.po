@@ -517,6 +517,11 @@ msgstr "允许永久删除曲目"
 msgid "Allow remote connections"
 msgstr "允许远程连接"
 
+#, fuzzy
+#| msgid "Not in your library"
+msgid "Already in your library"
+msgstr "不在你的媒体库中"
+
 msgid "Also album types and tag suggestions"
 msgstr "同时获取专辑类型和标签建议"
 
@@ -2729,9 +2734,6 @@ msgstr "Rufin 设备上的音乐文件夹"
 #| msgid "Music on this phone"
 msgid "Music on this device"
 msgstr "本机音乐"
-
-msgid "Music"
-msgstr "音乐"
 
 msgid "MusicBrainz album artist ID"
 msgstr "MusicBrainz 专辑艺人 ID"
@@ -5442,6 +5444,9 @@ msgstr "{app_name} 的自动更新选项不可用。"
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "欢迎使用 Rufin 安装程序"
+
+#~ msgid "Music"
+#~ msgstr "音乐"
 
 #~ msgid "Less"
 #~ msgstr "减少"

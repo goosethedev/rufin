@@ -600,6 +600,11 @@ msgstr "Permitir la eliminación permanente de pistas"
 msgid "Allow remote connections"
 msgstr "Permitir conexiones en remoto"
 
+#, fuzzy
+#| msgid "While your library loads"
+msgid "Already in your library"
+msgstr "Mientras tu biblioteca carga"
+
 msgid "Also album types and tag suggestions"
 msgstr "También sugerencias para tipos de álbum y etiquetas"
 
@@ -2873,9 +2878,6 @@ msgstr "Carpetas de música en la máquina de Rufin"
 #| msgid "Music on this phone"
 msgid "Music on this device"
 msgstr "Música en este teléfono"
-
-msgid "Music"
-msgstr "Música"
 
 msgid "MusicBrainz album artist ID"
 msgstr "ID de artista del álbum en MusicBrainz"
@@ -5685,6 +5687,9 @@ msgstr "La opción de actualización automática de {app_name} no es válida."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenido al instalador de Rufin"
+
+#~ msgid "Music"
+#~ msgstr "Música"
 
 #~ msgid "Less"
 #~ msgstr "Menos"

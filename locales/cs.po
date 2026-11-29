@@ -587,6 +587,11 @@ msgstr ""
 msgid "Allow remote connections"
 msgstr ""
 
+#, fuzzy
+#| msgid "Add to Playlist"
+msgid "Already in your library"
+msgstr "Přidat do playlistu"
+
 msgid "Also album types and tag suggestions"
 msgstr ""
 
@@ -3359,11 +3364,6 @@ msgstr ""
 #| msgid "This device"
 msgid "Music on this device"
 msgstr "Toto zařízení"
-
-#, fuzzy
-#| msgid "All Music"
-msgid "Music"
-msgstr "Všechna hudba"
 
 #, fuzzy
 #| msgid "MusicBrainz artist ID"
@@ -6696,6 +6696,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "All Music"
+#~ msgid "Music"
+#~ msgstr "Všechna hudba"
 
 #~ msgid "Troubleshooting"
 #~ msgstr "Řešení problémů"

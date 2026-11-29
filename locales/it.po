@@ -604,6 +604,11 @@ msgstr ""
 msgid "Allow remote connections"
 msgstr "Consenti connessioni remote"
 
+#, fuzzy
+#| msgid "Add to Playlist"
+msgid "Already in your library"
+msgstr "Aggiungi alla Playlist"
+
 msgid "Also album types and tag suggestions"
 msgstr ""
 
@@ -3113,11 +3118,6 @@ msgstr ""
 #| msgid "Connecting to {device}..."
 msgid "Music on this device"
 msgstr "Connettendo a {device}..."
-
-#, fuzzy
-#| msgid "All Music"
-msgid "Music"
-msgstr "Tutta la Musica"
 
 msgid "MusicBrainz album artist ID"
 msgstr ""
@@ -6018,6 +6018,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "All Music"
+#~ msgid "Music"
+#~ msgstr "Tutta la Musica"
 
 #, fuzzy
 #~| msgid "Drag to reorder"

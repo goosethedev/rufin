@@ -541,6 +541,11 @@ msgstr "Salli kappaleiden poistaminen pysyvästi"
 msgid "Allow remote connections"
 msgstr "Salli etäyhteydet"
 
+#, fuzzy
+#| msgid "Not in your library"
+msgid "Already in your library"
+msgstr "Ei kirjastossasi"
+
 msgid "Also album types and tag suggestions"
 msgstr ""
 
@@ -2978,9 +2983,6 @@ msgstr "Musiikkikansiot Rufin-laitteella"
 #| msgid "Music on this phone"
 msgid "Music on this device"
 msgstr "Musiikki tällä puhelimella"
-
-msgid "Music"
-msgstr "Musiikki"
 
 #, fuzzy
 #| msgid "MusicBrainz + Last.fm"
@@ -6092,6 +6094,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tervetuloa Rufinin asennukseen"
+
+#~ msgid "Music"
+#~ msgstr "Musiikki"
 
 #~ msgid "Troubleshooting"
 #~ msgstr "Vianmääritys"

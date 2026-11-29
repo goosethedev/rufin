@@ -616,6 +616,11 @@ msgstr ""
 msgid "Allow remote connections"
 msgstr "Atļaut attālinātās savienojumus"
 
+#, fuzzy
+#| msgid "Add music library"
+msgid "Already in your library"
+msgstr "Pievienot mūzikas bibliotēku"
+
 msgid "Also album types and tag suggestions"
 msgstr ""
 
@@ -3289,11 +3294,6 @@ msgstr "Mūzikas mapes Rufin ierīcē"
 #| msgid "On this device"
 msgid "Music on this device"
 msgstr "Šajā ierīcē"
-
-#, fuzzy
-#| msgid "My music"
-msgid "Music"
-msgstr "Mana mūzika"
 
 #, fuzzy
 #| msgid "MusicBrainz artist ID"
@@ -6540,6 +6540,11 @@ msgstr "Lietotnes {app_name} automātiskās atjaunināšanas opcija ir nederīga
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Laipni lūdzam Rufin instalācijas programmā"
+
+#, fuzzy
+#~| msgid "My music"
+#~ msgid "Music"
+#~ msgstr "Mana mūzika"
 
 #~ msgid "Troubleshooting"
 #~ msgstr "Problēmu novēršana"

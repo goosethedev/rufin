@@ -584,6 +584,11 @@ msgstr "Luba lugude lõplik kustutamine"
 msgid "Allow remote connections"
 msgstr "Liba kasutada kaugühendusi"
 
+#, fuzzy
+#| msgid "Add to library"
+msgid "Already in your library"
+msgstr "Lisa meediumikogusse"
+
 msgid "Also album types and tag suggestions"
 msgstr "Samuti albumite tüübid ja siltide soovitused"
 
@@ -2903,9 +2908,6 @@ msgstr "Muusikakaustad arvutis, kus Rufin asub"
 #| msgid "Music on this device"
 msgid "Music on this device"
 msgstr "Muusika selles seadmes"
-
-msgid "Music"
-msgstr "Muusika"
 
 msgid "MusicBrainz album artist ID"
 msgstr "MusicBrainzi albumi esitaja tunnus"
@@ -5879,6 +5881,9 @@ msgstr "Rakenduse automaatse uuenduse seadistus on vigane: {app_name}."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
+
+#~ msgid "Music"
+#~ msgstr "Muusika"
 
 #~ msgid "Troubleshooting"
 #~ msgstr "Veaotsing"

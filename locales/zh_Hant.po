@@ -574,6 +574,11 @@ msgstr ""
 msgid "Allow remote connections"
 msgstr ""
 
+#, fuzzy
+#| msgid "Add to Playlist"
+msgid "Already in your library"
+msgstr "加入播放清單"
+
 msgid "Also album types and tag suggestions"
 msgstr ""
 
@@ -3282,11 +3287,6 @@ msgstr ""
 #| msgid "This device"
 msgid "Music on this device"
 msgstr "此裝置"
-
-#, fuzzy
-#| msgid "All Music"
-msgid "Music"
-msgstr "所有音樂"
 
 #, fuzzy
 #| msgid "MusicBrainz artist ID"
@@ -6506,6 +6506,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "All Music"
+#~ msgid "Music"
+#~ msgstr "所有音樂"
 
 #~ msgid "Favorite tracks, plus tracks from favorite albums and artists"
 #~ msgstr "最愛的曲目，包含最愛專輯與藝人的曲目"
