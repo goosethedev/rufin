@@ -40,6 +40,11 @@ msgstr ""
 "token=..."
 
 msgid ""
+"Albums and artists are grouped again from your files' tags, which can take a "
+"while in a large library."
+msgstr ""
+
+msgid ""
 "Approving gives this device access to your profile and saved source logins."
 msgstr ""
 "Подтверждение предоставляет этому устройству доступ к вашему профилю и "
@@ -3930,7 +3935,17 @@ msgstr "Требовать шифрование SMB"
 msgid "Reset appearance"
 msgstr "Сбросить настройки внешнего вида"
 
+#, fuzzy
+#| msgid "Recently played"
+msgid "Reset lyrics display"
+msgstr "Недавно прослушанные"
+
 msgid "Reset to defaults"
+msgstr "Восстановить настройки по умолчанию"
+
+#, fuzzy
+#| msgid "Reset to defaults"
+msgid "Reset to defaults?"
 msgstr "Восстановить настройки по умолчанию"
 
 msgid "Reset"
@@ -3950,6 +3965,9 @@ msgstr "Восстановить настройки по умолчанию, н�
 
 msgid "Restore player layout"
 msgstr "Восстановить макет плеера"
+
+msgid "Restore readings, karaoke and fonts; storage stays"
+msgstr ""
 
 msgid "Restore"
 msgstr "Восстановить"
@@ -4821,6 +4839,9 @@ msgstr "Комната недоступна"
 msgid "The same Wi-Fi or wired network"
 msgstr "Одна и та же сеть Wi-Fi или проводная сеть"
 
+msgid "The settings in this section go back to their defaults."
+msgstr ""
+
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
 msgstr ""
 "Лист открывается при длительном нажатии. Нажмите на элемент, чтобы показать "
@@ -4869,9 +4890,6 @@ msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 "В этом помещении используется другая версия Rufin. Пожалуйста, обновите "
 "Rufin."
-
-msgid "This room uses no relay"
-msgstr "В этой комнате не используется реле"
 
 msgid "This source cannot edit this field"
 msgstr "Этот источник не может редактировать это поле"
@@ -5114,9 +5132,6 @@ msgstr "Использовать обложку каждого трека, ес�
 
 msgid "Use existing"
 msgstr "Использовать существующий"
-
-msgid "Use for my rooms"
-msgstr "Использовать для моих комнат"
 
 msgid "Use for this output"
 msgstr "Использовать для этого вывода"
@@ -5617,6 +5632,12 @@ msgstr "Параметр автоматического обновления {ap
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Добро пожаловать в программу установки Rufin"
+
+#~ msgid "This room uses no relay"
+#~ msgstr "В этой комнате не используется реле"
+
+#~ msgid "Use for my rooms"
+#~ msgstr "Использовать для моих комнат"
 
 #~ msgid ""
 #~ "{room} shares songs: members who have a song play it for listeners who "

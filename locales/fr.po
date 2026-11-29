@@ -37,6 +37,11 @@ msgstr ""
 "Un relais protégé par un jeton le reçoit à la fin de son adresse : ?token=..."
 
 msgid ""
+"Albums and artists are grouped again from your files' tags, which can take a "
+"while in a large library."
+msgstr ""
+
+msgid ""
 "Approving gives this device access to your profile and saved source logins."
 msgstr ""
 "L'approbation donne à cet appareil l'accès à votre profil et aux "
@@ -3938,7 +3943,17 @@ msgstr "Exiger le chiffrement SMB"
 msgid "Reset appearance"
 msgstr "Réinitialiser l'apparence"
 
+#, fuzzy
+#| msgid "Recently played"
+msgid "Reset lyrics display"
+msgstr "Écoutés récemment"
+
 msgid "Reset to defaults"
+msgstr "Rétablir les valeurs par défaut"
+
+#, fuzzy
+#| msgid "Reset to defaults"
+msgid "Reset to defaults?"
 msgstr "Rétablir les valeurs par défaut"
 
 msgid "Reset"
@@ -3959,6 +3974,9 @@ msgstr ""
 
 msgid "Restore player layout"
 msgstr "Restaurer la disposition du lecteur"
+
+msgid "Restore readings, karaoke and fonts; storage stays"
+msgstr ""
 
 msgid "Restore"
 msgstr "Restaurer"
@@ -4832,6 +4850,9 @@ msgstr "Le salon est injoignable"
 msgid "The same Wi-Fi or wired network"
 msgstr "Le même réseau Wi-Fi ou filaire"
 
+msgid "The settings in this section go back to their defaults."
+msgstr ""
+
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
 msgstr ""
 "Le menu qui s’ouvre lors d’un appui long. Touchez une entrée pour l’afficher "
@@ -4879,9 +4900,6 @@ msgstr "Cette playlist n’accepte que les morceaux de {source}"
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr ""
 "Ce salon utilise une autre version de Rufin. Veuillez mettre à jour Rufin."
-
-msgid "This room uses no relay"
-msgstr "Ce salon n’utilise aucun relais"
 
 msgid "This source cannot edit this field"
 msgstr "Cette source ne peut pas modifier ce champ"
@@ -5122,9 +5140,6 @@ msgstr ""
 
 msgid "Use existing"
 msgstr "Utiliser les éléments existants"
-
-msgid "Use for my rooms"
-msgstr "Utiliser pour mes salons"
 
 msgid "Use for this output"
 msgstr "Utiliser pour cette sortie"
@@ -5612,6 +5627,12 @@ msgstr "L'option de mise à jour automatique de {app_name} est invalide."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenue dans l’installation de Rufin"
+
+#~ msgid "This room uses no relay"
+#~ msgstr "Ce salon n’utilise aucun relais"
+
+#~ msgid "Use for my rooms"
+#~ msgstr "Utiliser pour mes salons"
 
 #~ msgid ""
 #~ "{room} shares songs: members who have a song play it for listeners who "

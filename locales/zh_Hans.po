@@ -33,6 +33,11 @@ msgid ""
 msgstr "使用令牌保护的中继需要在地址末尾附上令牌：?token=…"
 
 msgid ""
+"Albums and artists are grouped again from your files' tags, which can take a "
+"while in a large library."
+msgstr ""
+
+msgid ""
 "Approving gives this device access to your profile and saved source logins."
 msgstr "授权后此设备可访问你的配置文件及登录凭据。"
 
@@ -3798,7 +3803,17 @@ msgstr "强制 SMB 加密"
 msgid "Reset appearance"
 msgstr "重置外观"
 
+#, fuzzy
+#| msgid "Recently played"
+msgid "Reset lyrics display"
+msgstr "最近播放"
+
 msgid "Reset to defaults"
+msgstr "恢复默认设置"
+
+#, fuzzy
+#| msgid "Reset to defaults"
+msgid "Reset to defaults?"
 msgstr "恢复默认设置"
 
 msgid "Reset"
@@ -3818,6 +3833,9 @@ msgstr "恢复默认，并保留已保存的预设"
 
 msgid "Restore player layout"
 msgstr "恢复播放器布局"
+
+msgid "Restore readings, karaoke and fonts; storage stays"
+msgstr ""
 
 msgid "Restore"
 msgstr "恢复"
@@ -4681,6 +4699,9 @@ msgstr "无法连接房间"
 msgid "The same Wi-Fi or wired network"
 msgstr "同一 Wi-Fi 或有线网络"
 
+msgid "The settings in this section go back to their defaults."
+msgstr ""
+
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
 msgstr "长按打开的菜单。点击条目可显示或隐藏。"
 
@@ -4725,9 +4746,6 @@ msgstr "此播放列表仅接受来自 {source} 的曲目"
 
 msgid "This room uses another version of Rufin. Please update Rufin."
 msgstr "此房间的 Rufin 版本不同，请更新 Rufin。"
-
-msgid "This room uses no relay"
-msgstr "房间未使用中继"
 
 msgid "This source cannot edit this field"
 msgstr "无法在数据源中编辑此字段"
@@ -4965,9 +4983,6 @@ msgstr "尽量使用各曲目专属封面"
 
 msgid "Use existing"
 msgstr "使用现有"
-
-msgid "Use for my rooms"
-msgstr "应用于我的房间"
 
 msgid "Use for this output"
 msgstr "应用到此输出"
@@ -5431,6 +5446,12 @@ msgstr "{app_name} 的自动更新选项不可用。"
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "欢迎使用 Rufin 安装程序"
+
+#~ msgid "This room uses no relay"
+#~ msgstr "房间未使用中继"
+
+#~ msgid "Use for my rooms"
+#~ msgstr "应用于我的房间"
 
 #~ msgid ""
 #~ "{room} shares songs: members who have a song play it for listeners who "

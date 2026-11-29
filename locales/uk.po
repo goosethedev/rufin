@@ -33,6 +33,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Albums and artists are grouped again from your files' tags, which can take a "
+"while in a large library."
+msgstr ""
+
+msgid ""
 "Approving gives this device access to your profile and saved source logins."
 msgstr ""
 
@@ -3771,7 +3776,13 @@ msgstr ""
 msgid "Reset appearance"
 msgstr ""
 
+msgid "Reset lyrics display"
+msgstr ""
+
 msgid "Reset to defaults"
+msgstr ""
+
+msgid "Reset to defaults?"
 msgstr ""
 
 msgid "Reset"
@@ -3790,6 +3801,9 @@ msgid "Restore defaults without deleting saved presets"
 msgstr ""
 
 msgid "Restore player layout"
+msgstr ""
+
+msgid "Restore readings, karaoke and fonts; storage stays"
 msgstr ""
 
 msgid "Restore"
@@ -4652,6 +4666,9 @@ msgstr ""
 msgid "The same Wi-Fi or wired network"
 msgstr ""
 
+msgid "The settings in this section go back to their defaults."
+msgstr ""
+
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
 msgstr ""
 
@@ -4695,9 +4712,6 @@ msgid "This playlist only accepts {source} tracks"
 msgstr ""
 
 msgid "This room uses another version of Rufin. Please update Rufin."
-msgstr ""
-
-msgid "This room uses no relay"
 msgstr ""
 
 msgid "This source cannot edit this field"
@@ -4935,9 +4949,6 @@ msgid "Use each track's own cover when available"
 msgstr ""
 
 msgid "Use existing"
-msgstr ""
-
-msgid "Use for my rooms"
 msgstr ""
 
 msgid "Use for this output"

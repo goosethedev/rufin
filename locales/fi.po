@@ -32,6 +32,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Albums and artists are grouped again from your files' tags, which can take a "
+"while in a large library."
+msgstr ""
+
+msgid ""
 "Approving gives this device access to your profile and saved source logins."
 msgstr ""
 
@@ -4175,7 +4180,17 @@ msgstr "Vaadi SMB-salaus"
 msgid "Reset appearance"
 msgstr "Ulkoasu"
 
+#, fuzzy
+#| msgid "Recently played"
+msgid "Reset lyrics display"
+msgstr "Äskettäin toistettu"
+
 msgid "Reset to defaults"
+msgstr "Palauta oletusarvot"
+
+#, fuzzy
+#| msgid "Reset to defaults"
+msgid "Reset to defaults?"
 msgstr "Palauta oletusarvot"
 
 msgid "Reset"
@@ -4195,6 +4210,9 @@ msgstr ""
 
 msgid "Restore player layout"
 msgstr "Palauta soittimen asettelu"
+
+msgid "Restore readings, karaoke and fonts; storage stays"
+msgstr ""
 
 msgid "Restore"
 msgstr ""
@@ -5204,6 +5222,9 @@ msgstr ""
 msgid "The same Wi-Fi or wired network"
 msgstr ""
 
+msgid "The settings in this section go back to their defaults."
+msgstr ""
+
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
 msgstr ""
 
@@ -5251,9 +5272,6 @@ msgid "This playlist only accepts {source} tracks"
 msgstr ""
 
 msgid "This room uses another version of Rufin. Please update Rufin."
-msgstr ""
-
-msgid "This room uses no relay"
 msgstr ""
 
 msgid "This source cannot edit this field"
@@ -5540,9 +5558,6 @@ msgstr ""
 #| msgid "Lyrics settings"
 msgid "Use existing"
 msgstr "Sanoitusten asetukset"
-
-msgid "Use for my rooms"
-msgstr ""
 
 msgid "Use for this output"
 msgstr ""
