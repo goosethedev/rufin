@@ -590,6 +590,9 @@ msgstr "Ulkoasu"
 msgid "Application name"
 msgstr "Sovelluksen nimi"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -1132,6 +1135,9 @@ msgstr "Sarakkeet"
 
 msgid "Combine lyrics and visualizer"
 msgstr "Yhdistä sanoitukset ja visualisointi"
+
+msgid "Comfortable"
+msgstr ""
 
 #, fuzzy
 #| msgid "Custom"
@@ -2279,6 +2285,12 @@ msgstr "Piilotettu"
 
 msgid "Hide sidebar"
 msgstr "Piilota sivupalkki"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr ""

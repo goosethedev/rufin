@@ -665,6 +665,9 @@ msgstr "Muncul di"
 msgid "Application name"
 msgstr "Nama aplikasi"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Berlaku terpisah untuk sidebar dan fullscreen"
 
@@ -1171,6 +1174,9 @@ msgstr "Kolom"
 
 msgid "Combine lyrics and visualizer"
 msgstr "Gabungkan lirik dan visualisasi"
+
+msgid "Comfortable"
+msgstr ""
 
 #, fuzzy
 #| msgid "Custom bands"
@@ -2337,6 +2343,12 @@ msgstr "Tersembunyi"
 
 msgid "Hide sidebar"
 msgstr "Sembunyikan sidebar"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr "Shelf tinggi"

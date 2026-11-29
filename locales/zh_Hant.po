@@ -625,6 +625,9 @@ msgstr "外觀"
 msgid "Application name"
 msgstr "應用程式名稱"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -1230,6 +1233,9 @@ msgstr ""
 #| msgid "No lyrics"
 msgid "Combine lyrics and visualizer"
 msgstr "無歌詞"
+
+msgid "Comfortable"
+msgstr ""
 
 #, fuzzy
 #| msgid "Collection"
@@ -2559,6 +2565,12 @@ msgstr "隱藏"
 
 msgid "Hide sidebar"
 msgstr "隱藏側邊欄"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr ""

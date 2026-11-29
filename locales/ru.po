@@ -652,6 +652,9 @@ msgstr "Появляется в"
 msgid "Application name"
 msgstr "Название приложения"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Применяется отдельно к боковой панели и полноэкранному режиму"
 
@@ -1140,6 +1143,9 @@ msgstr "Столбцы"
 
 msgid "Combine lyrics and visualizer"
 msgstr "Объединить текст песни и визуализатор"
+
+msgid "Comfortable"
+msgstr "Удобный"
 
 msgid "Commands"
 msgstr "Команды"
@@ -2233,6 +2239,12 @@ msgstr "Скрыт"
 
 msgid "Hide sidebar"
 msgstr "Скрыть боковую панель"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr "Высокая полка"
@@ -6455,9 +6467,6 @@ msgstr "Добро пожаловать в программу установки
 #~ msgstr ""
 #~ "Очищает кэшированные данные сервера, при этом сохранённые данные для "
 #~ "входа остаются неизменными"
-
-#~ msgid "Comfortable"
-#~ msgstr "Удобный"
 
 #~ msgid "Configure saved music servers and local playback mappings"
 #~ msgstr ""

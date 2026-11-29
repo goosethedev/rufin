@@ -562,6 +562,9 @@ msgstr "参与作品"
 msgid "Application name"
 msgstr "应用名称"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "侧栏与全屏为独立设置"
 
@@ -1043,6 +1046,9 @@ msgstr "列"
 
 msgid "Combine lyrics and visualizer"
 msgstr "合并歌词与频谱"
+
+msgid "Comfortable"
+msgstr ""
 
 #, fuzzy
 #| msgid "Custom bands"
@@ -2122,6 +2128,12 @@ msgstr "隐藏"
 
 msgid "Hide sidebar"
 msgstr "隐藏侧栏"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr "高频搁架"

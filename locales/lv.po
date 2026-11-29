@@ -667,6 +667,9 @@ msgstr "Parādās ierakstos"
 msgid "Application name"
 msgstr "Lietotnes nosaukums"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -1256,6 +1259,9 @@ msgstr "Kolonnas"
 #| msgid "Expand lyrics and visualizer"
 msgid "Combine lyrics and visualizer"
 msgstr "Atvērt tekstus un vizualizāciju"
+
+msgid "Comfortable"
+msgstr "Ērts"
 
 #, fuzzy
 #| msgid "Custom"
@@ -2556,6 +2562,12 @@ msgstr "Paslēpts"
 
 msgid "Hide sidebar"
 msgstr "Paslēpt sānu paneli"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr ""
@@ -7245,9 +7257,6 @@ msgstr "Laipni lūdzam Rufin instalācijas programmā"
 
 #~ msgid "Clear Cached Library"
 #~ msgstr "Notīrīt kešoto bibliotēku"
-
-#~ msgid "Comfortable"
-#~ msgstr "Ērts"
 
 #~ msgid "Configure saved music servers and local playback mappings."
 #~ msgstr ""

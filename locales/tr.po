@@ -641,6 +641,9 @@ msgstr "Bulunduğu Albümler"
 msgid "Application name"
 msgstr "Uygulama adı"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Kenar çubuğu ve tam ekrana ayrı ayrı uygulanır"
 
@@ -1130,6 +1133,9 @@ msgstr "Sütunlar"
 
 msgid "Combine lyrics and visualizer"
 msgstr "Şarkı sözleri ve görselleştiriciyi birleştir"
+
+msgid "Comfortable"
+msgstr ""
 
 #, fuzzy
 #| msgid "Custom bands"
@@ -2226,6 +2232,12 @@ msgstr "Gizli"
 
 msgid "Hide sidebar"
 msgstr "Kenar çubuğunu gizle"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr "Yüksek raf"

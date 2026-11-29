@@ -640,6 +640,9 @@ msgstr "Objevuje se v"
 msgid "Application name"
 msgstr "Název aplikace"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -1261,6 +1264,9 @@ msgstr "Sloupce"
 #| msgid "This isn't available"
 msgid "Combine lyrics and visualizer"
 msgstr "Toto není dostupné"
+
+msgid "Comfortable"
+msgstr ""
 
 #, fuzzy
 #| msgid "Custom"
@@ -2610,6 +2616,12 @@ msgstr "Skryté"
 
 msgid "Hide sidebar"
 msgstr "Skrýt postranní panel"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr ""

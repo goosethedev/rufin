@@ -631,6 +631,9 @@ msgstr "Esineb"
 msgid "Application name"
 msgstr "Rakenduse nimi"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Käib eraldi külgpaani ja täisekraani kohta"
 
@@ -1125,6 +1128,9 @@ msgstr "Veerud"
 
 msgid "Combine lyrics and visualizer"
 msgstr "Kombineeri laulusõnad visualiseerijaga"
+
+msgid "Comfortable"
+msgstr "Mugav"
 
 #, fuzzy
 #| msgid "Custom bands"
@@ -2236,6 +2242,12 @@ msgstr "Peidetud"
 
 msgid "Hide sidebar"
 msgstr "Peida külgriba"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr "Kõrgsageduste filter"
@@ -6598,9 +6610,6 @@ msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
 
 #~ msgid "Clear Cached Library"
 #~ msgstr "Kustuta meediakogu puhverdatud andmed"
-
-#~ msgid "Comfortable"
-#~ msgstr "Mugav"
 
 #~ msgid "Configure saved music servers and local playback mappings."
 #~ msgstr ""

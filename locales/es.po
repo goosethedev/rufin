@@ -647,6 +647,9 @@ msgstr "Aparece en"
 msgid "Application name"
 msgstr "Nombre de la aplicación"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 "Aplica de forma separada a la barra lateral y al modo de pantalla completa"
@@ -1137,6 +1140,9 @@ msgstr "Columnas"
 
 msgid "Combine lyrics and visualizer"
 msgstr "Combinar letras y el visualizador"
+
+msgid "Comfortable"
+msgstr ""
 
 #, fuzzy
 #| msgid "Custom bands"
@@ -2238,6 +2244,12 @@ msgstr "Oculto"
 
 msgid "Hide sidebar"
 msgstr "Ocultar barra lateral"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr "Nivel alto"

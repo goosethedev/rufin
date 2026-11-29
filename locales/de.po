@@ -656,6 +656,9 @@ msgstr "Erscheint auf"
 msgid "Application name"
 msgstr "Anwendungsname"
 
+msgid "Applies to every page"
+msgstr ""
+
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Gilt separat für Seitenleiste und Vollbild"
 
@@ -1146,6 +1149,9 @@ msgstr "Spalten"
 
 msgid "Combine lyrics and visualizer"
 msgstr "Liedtexte und Visualisierung kombinieren"
+
+msgid "Comfortable"
+msgstr "Komfortabel"
 
 #, fuzzy
 #| msgid "Custom bands"
@@ -2252,6 +2258,12 @@ msgstr "Versteckt"
 
 msgid "Hide sidebar"
 msgstr "Seitenleiste ausblenden"
+
+msgid "High Contrast Dark"
+msgstr ""
+
+msgid "High Contrast Light"
+msgstr ""
 
 msgid "High shelf"
 msgstr "High Shelf"
@@ -6447,9 +6459,6 @@ msgstr "Willkommen beim Rufin-Setup"
 
 #~ msgid "Clear Cached Library"
 #~ msgstr "Mediathek-Cache leeren"
-
-#~ msgid "Comfortable"
-#~ msgstr "Komfortabel"
 
 #~ msgid "Configure saved music servers and local playback mappings."
 #~ msgstr ""
