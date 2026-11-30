@@ -663,9 +663,6 @@ msgstr "Apparaît sur"
 msgid "Application name"
 msgstr "Nom de l'application"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "S'applique séparément à la barre latérale et au plein écran"
 
@@ -1267,6 +1264,11 @@ msgstr "Le test de connexion a échoué"
 msgid "Connection"
 msgstr "Connexion"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "Contenu"
+
 msgid "Contents"
 msgstr "Contenu"
 
@@ -1389,6 +1391,9 @@ msgstr "Pochettes et images d’artistes absentes de votre bibliothèque"
 
 msgid "Covers, artist images, tags"
 msgstr "Illustrations, images d’artistes, balises"
+
+msgid "Covers, rows and text on every page"
+msgstr ""
 
 msgid "Create API keys"
 msgstr "Créer les clés API"

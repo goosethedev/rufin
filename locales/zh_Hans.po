@@ -571,9 +571,6 @@ msgstr "参与作品"
 msgid "Application name"
 msgstr "应用名称"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "侧栏与全屏为独立设置"
 
@@ -1168,6 +1165,11 @@ msgstr "连接测试失败"
 msgid "Connection"
 msgstr "连接"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "内容"
+
 msgid "Contents"
 msgstr "内容"
 
@@ -1289,6 +1291,9 @@ msgstr "媒体库中缺失的封面和艺人图片"
 
 msgid "Covers, artist images, tags"
 msgstr "封面、艺人图片、标签"
+
+msgid "Covers, rows and text on every page"
+msgstr ""
 
 msgid "Create API keys"
 msgstr "创建 API 密钥"

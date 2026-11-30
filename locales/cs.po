@@ -649,9 +649,6 @@ msgstr "Objevuje se v"
 msgid "Application name"
 msgstr "Název aplikace"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -1418,6 +1415,11 @@ msgstr "Spojení"
 
 #, fuzzy
 #| msgid "Context Menus"
+msgid "Content size"
+msgstr "Kontextové menu"
+
+#, fuzzy
+#| msgid "Context Menus"
 msgid "Contents"
 msgstr "Kontextové menu"
 
@@ -1580,6 +1582,9 @@ msgid "Covers and artist images your library doesn't have"
 msgstr ""
 
 msgid "Covers, artist images, tags"
+msgstr ""
+
+msgid "Covers, rows and text on every page"
 msgstr ""
 
 #, fuzzy

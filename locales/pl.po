@@ -604,9 +604,6 @@ msgstr ""
 msgid "Application name"
 msgstr ""
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -1194,6 +1191,9 @@ msgstr ""
 msgid "Connection"
 msgstr ""
 
+msgid "Content size"
+msgstr ""
+
 msgid "Contents"
 msgstr ""
 
@@ -1312,6 +1312,9 @@ msgid "Covers and artist images your library doesn't have"
 msgstr ""
 
 msgid "Covers, artist images, tags"
+msgstr ""
+
+msgid "Covers, rows and text on every page"
 msgstr ""
 
 msgid "Create API keys"

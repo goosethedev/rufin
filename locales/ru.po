@@ -661,9 +661,6 @@ msgstr "Появляется в"
 msgid "Application name"
 msgstr "Название приложения"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Применяется отдельно к боковой панели и полноэкранному режиму"
 
@@ -1263,6 +1260,11 @@ msgstr "Тест соединения не удался"
 msgid "Connection"
 msgstr "Соединение"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "Содержание"
+
 msgid "Contents"
 msgstr "Содержание"
 
@@ -1386,6 +1388,9 @@ msgstr "Обложки и изображения исполнителей, ко�
 
 msgid "Covers, artist images, tags"
 msgstr "Обложки, изображения исполнителей, теги"
+
+msgid "Covers, rows and text on every page"
+msgstr ""
 
 msgid "Create API keys"
 msgstr "Создать ключи API"

@@ -599,9 +599,6 @@ msgstr "Ulkoasu"
 msgid "Application name"
 msgstr "Sovelluksen nimi"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -1263,6 +1260,11 @@ msgstr "Yhteystesti epäonnistui"
 msgid "Connection"
 msgstr "Yhteys"
 
+#, fuzzy
+#| msgid "Font size (px)"
+msgid "Content size"
+msgstr "Fonttikoko (px)"
+
 msgid "Contents"
 msgstr ""
 
@@ -1391,6 +1393,9 @@ msgid "Covers and artist images your library doesn't have"
 msgstr ""
 
 msgid "Covers, artist images, tags"
+msgstr ""
+
+msgid "Covers, rows and text on every page"
 msgstr ""
 
 msgid "Create API keys"

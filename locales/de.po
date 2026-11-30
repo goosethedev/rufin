@@ -665,9 +665,6 @@ msgstr "Erscheint auf"
 msgid "Application name"
 msgstr "Anwendungsname"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Gilt separat für Seitenleiste und Vollbild"
 
@@ -1271,6 +1268,11 @@ msgstr "Verbindungstest fehlgeschlagen"
 msgid "Connection"
 msgstr "Verbindung"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "Inhalte"
+
 msgid "Contents"
 msgstr "Inhalte"
 
@@ -1394,6 +1396,9 @@ msgstr "Cover und Künstlerbilder, die in deiner Bibliothek fehlen"
 
 msgid "Covers, artist images, tags"
 msgstr "Cover, Künstlerbilder und Tags"
+
+msgid "Covers, rows and text on every page"
+msgstr ""
 
 msgid "Create API keys"
 msgstr "API-Schlüssel erstellen"

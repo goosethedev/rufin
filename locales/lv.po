@@ -676,9 +676,6 @@ msgstr "Parādās ierakstos"
 msgid "Application name"
 msgstr "Lietotnes nosaukums"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -1405,6 +1402,11 @@ msgstr "Savienojums neizdevās"
 msgid "Connection"
 msgstr "Savienojums"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "Saturs"
+
 msgid "Contents"
 msgstr "Saturs"
 
@@ -1553,6 +1555,9 @@ msgid "Covers and artist images your library doesn't have"
 msgstr ""
 
 msgid "Covers, artist images, tags"
+msgstr ""
+
+msgid "Covers, rows and text on every page"
 msgstr ""
 
 #, fuzzy

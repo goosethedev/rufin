@@ -650,9 +650,6 @@ msgstr "Bulunduğu Albümler"
 msgid "Application name"
 msgstr "Uygulama adı"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Kenar çubuğu ve tam ekrana ayrı ayrı uygulanır"
 
@@ -1255,6 +1252,11 @@ msgstr "Bağlantı testi başarısız oldu"
 msgid "Connection"
 msgstr "Bağlantı"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "İçerik"
+
 msgid "Contents"
 msgstr "İçerik"
 
@@ -1378,6 +1380,9 @@ msgstr "Kitaplığınızda olmayan kapaklar ve sanatçı görselleri"
 
 msgid "Covers, artist images, tags"
 msgstr "Kapaklar, sanatçı görselleri, etiketler"
+
+msgid "Covers, rows and text on every page"
+msgstr ""
 
 msgid "Create API keys"
 msgstr "API anahtarları oluştur"

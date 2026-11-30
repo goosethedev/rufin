@@ -674,9 +674,6 @@ msgstr "Muncul di"
 msgid "Application name"
 msgstr "Nama aplikasi"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Berlaku terpisah untuk sidebar dan fullscreen"
 
@@ -1298,6 +1295,11 @@ msgstr "Uji koneksi gagal"
 msgid "Connection"
 msgstr "Koneksi"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "Isi"
+
 msgid "Contents"
 msgstr "Isi"
 
@@ -1425,6 +1427,9 @@ msgstr "Sampul dan gambar artis yang belum ada di koleksi Anda"
 
 msgid "Covers, artist images, tags"
 msgstr "Sampul, gambar artis, tag"
+
+msgid "Covers, rows and text on every page"
+msgstr ""
 
 #, fuzzy
 #| msgid "API keys"

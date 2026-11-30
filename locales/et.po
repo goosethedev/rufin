@@ -640,9 +640,6 @@ msgstr "Esineb"
 msgid "Application name"
 msgstr "Rakenduse nimi"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Käib eraldi külgpaani ja täisekraani kohta"
 
@@ -1252,6 +1249,11 @@ msgstr "Ühenduse test andis tulemuseks vea"
 msgid "Connection"
 msgstr "Ühendus"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "Sisu"
+
 msgid "Contents"
 msgstr "Sisu"
 
@@ -1374,6 +1376,9 @@ msgid "Covers and artist images your library doesn't have"
 msgstr ""
 
 msgid "Covers, artist images, tags"
+msgstr ""
+
+msgid "Covers, rows and text on every page"
 msgstr ""
 
 msgid "Create API keys"

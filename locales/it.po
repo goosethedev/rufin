@@ -662,9 +662,6 @@ msgstr "Compare In"
 msgid "Application name"
 msgstr "Nome dell'applicazione"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -1362,6 +1359,11 @@ msgstr "Connessione fallita"
 msgid "Connection"
 msgstr "Connessione"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "Contenuti"
+
 msgid "Contents"
 msgstr "Contenuti"
 
@@ -1510,6 +1512,9 @@ msgid "Covers and artist images your library doesn't have"
 msgstr ""
 
 msgid "Covers, artist images, tags"
+msgstr ""
+
+msgid "Covers, rows and text on every page"
 msgstr ""
 
 #, fuzzy
