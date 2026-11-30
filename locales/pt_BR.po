@@ -1485,17 +1485,25 @@ msgstr "Data de adição"
 msgid "Date"
 msgstr "Data"
 
-msgid "Days after month ends"
-msgstr "Dias após o término do mês"
-
-msgid "Days after year ends"
+#, fuzzy
+#| msgid "Days after year ends"
+msgid "Days after"
 msgstr "Dias após o término do ano"
 
-msgid "Days before month ends"
+#, fuzzy
+#| msgid "Days before month ends"
+msgid "Days before and after the month ends"
 msgstr "Dias antes do término do mês"
 
-msgid "Days before year ends"
+#, fuzzy
+#| msgid "Days before year ends"
+msgid "Days before and after the year ends"
 msgstr "Dias antes do término do ano"
+
+#, fuzzy
+#| msgid "before"
+msgid "Days before"
+msgstr "antes"
 
 msgid "Debug logging"
 msgstr "Registro de depuração"
@@ -3326,6 +3334,11 @@ msgstr "Abrir página de aprovação"
 msgid "Open automatically"
 msgstr "Abrir automaticamente"
 
+#, fuzzy
+#| msgid "Open settings"
+msgid "Open between"
+msgstr "Abrir configurações"
+
 msgid "Open custom themes folder"
 msgstr "Abrir pasta de temas personalizados"
 
@@ -3730,9 +3743,6 @@ msgstr "Roxo"
 
 msgid "Q"
 msgstr "Q"
-
-msgid "Queue a track to begin"
-msgstr "Adicionar uma faixa à fila para começar"
 
 msgid "Queue tracks to show"
 msgstr "Faixas da fila para mostrar"
@@ -5771,6 +5781,12 @@ msgstr "A opção de atualização automática do {app_name} é inválida."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bem-vindo à configuração do Rufin"
+
+#~ msgid "Days after month ends"
+#~ msgstr "Dias após o término do mês"
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "Adicionar uma faixa à fila para começar"
 
 #, fuzzy
 #~| msgid "Share"

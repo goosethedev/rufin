@@ -1669,17 +1669,21 @@ msgstr "Pievienošanas datums"
 msgid "Date"
 msgstr ""
 
-msgid "Days after month ends"
+#, fuzzy
+#| msgid "after"
+msgid "Days after"
+msgstr "pēc"
+
+msgid "Days before and after the month ends"
 msgstr ""
 
-msgid "Days after year ends"
+msgid "Days before and after the year ends"
 msgstr ""
 
-msgid "Days before month ends"
-msgstr ""
-
-msgid "Days before year ends"
-msgstr ""
+#, fuzzy
+#| msgid "before"
+msgid "Days before"
+msgstr "pirms"
 
 msgid "Debug logging"
 msgstr "Atkļūdošanas žurnāls"
@@ -3794,6 +3798,11 @@ msgstr "Atvērt apstiprināšanas lapu"
 msgid "Open automatically"
 msgstr "Atjaunot automātiski"
 
+#, fuzzy
+#| msgid "Open settings"
+msgid "Open between"
+msgstr "Atvērt iestatījumus"
+
 msgid "Open custom themes folder"
 msgstr ""
 
@@ -4243,9 +4252,6 @@ msgstr "Violets"
 
 msgid "Q"
 msgstr ""
-
-msgid "Queue a track to begin"
-msgstr "Pievienojiet dziesmu rindai, lai sāktu"
 
 msgid "Queue tracks to show"
 msgstr "Pievienojiet dziesmas rindai, lai tās tiktu rādītas"
@@ -6632,6 +6638,9 @@ msgstr "Lietotnes {app_name} automātiskās atjaunināšanas opcija ir nederīga
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Laipni lūdzam Rufin instalācijas programmā"
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "Pievienojiet dziesmu rindai, lai sāktu"
 
 #, fuzzy
 #~| msgid "Share"

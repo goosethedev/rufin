@@ -1495,17 +1495,25 @@ msgstr "Hinzugefügt am"
 msgid "Date"
 msgstr "Datum"
 
-msgid "Days after month ends"
-msgstr "Tage nach Monatsende"
-
-msgid "Days after year ends"
+#, fuzzy
+#| msgid "Days after year ends"
+msgid "Days after"
 msgstr "Tage nach Jahresende"
 
-msgid "Days before month ends"
+#, fuzzy
+#| msgid "Days before month ends"
+msgid "Days before and after the month ends"
 msgstr "Tage vor Monatsende"
 
-msgid "Days before year ends"
+#, fuzzy
+#| msgid "Days before year ends"
+msgid "Days before and after the year ends"
 msgstr "Tage vor Jahresende"
+
+#, fuzzy
+#| msgid "before"
+msgid "Days before"
+msgstr "vor"
 
 msgid "Debug logging"
 msgstr "Debug-Protokollierung"
@@ -3347,6 +3355,11 @@ msgstr "Bestätigungsseite öffnen"
 msgid "Open automatically"
 msgstr "Automatisch öffnen"
 
+#, fuzzy
+#| msgid "Open settings"
+msgid "Open between"
+msgstr "Einstellungen öffnen"
+
 msgid "Open custom themes folder"
 msgstr "Benutzerdefinierten Design-Ordner öffnen"
 
@@ -3752,9 +3765,6 @@ msgstr "Lila"
 
 msgid "Q"
 msgstr "Q"
-
-msgid "Queue a track to begin"
-msgstr "Titel einreihen zum Starten"
 
 msgid "Queue tracks to show"
 msgstr "Anzuzeigende Titel in der Warteschlange"
@@ -5800,6 +5810,12 @@ msgstr "Die Option für automatische Updates von {app_name} ist ungültig."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Willkommen beim Rufin-Setup"
+
+#~ msgid "Days after month ends"
+#~ msgstr "Tage nach Monatsende"
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "Titel einreihen zum Starten"
 
 #, fuzzy
 #~| msgid "Share"

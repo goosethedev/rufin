@@ -1491,16 +1491,18 @@ msgstr "Lisäyspäivä"
 msgid "Date"
 msgstr ""
 
-msgid "Days after month ends"
+#, fuzzy
+#| msgid "Play random"
+msgid "Days after"
+msgstr "Toista satunnainen"
+
+msgid "Days before and after the month ends"
 msgstr ""
 
-msgid "Days after year ends"
+msgid "Days before and after the year ends"
 msgstr ""
 
-msgid "Days before month ends"
-msgstr ""
-
-msgid "Days before year ends"
+msgid "Days before"
 msgstr ""
 
 msgid "Debug logging"
@@ -3453,6 +3455,11 @@ msgstr ""
 msgid "Open automatically"
 msgstr "Avaa automaattisesti"
 
+#, fuzzy
+#| msgid "Open settings"
+msgid "Open between"
+msgstr "Avaa asetukset"
+
 msgid "Open custom themes folder"
 msgstr ""
 
@@ -3888,9 +3895,6 @@ msgstr "Violetti"
 
 msgid "Q"
 msgstr ""
-
-msgid "Queue a track to begin"
-msgstr "Aseta kappale jonoon aloittaaksesi"
 
 #, fuzzy
 #| msgid "Queue a track to begin"
@@ -6188,6 +6192,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tervetuloa Rufinin asennukseen"
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "Aseta kappale jonoon aloittaaksesi"
 
 #~ msgid "Music"
 #~ msgstr "Musiikki"

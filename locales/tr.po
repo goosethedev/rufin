@@ -1476,17 +1476,25 @@ msgstr "Değiştirilme tarihi"
 msgid "Date"
 msgstr "Tarih"
 
-msgid "Days after month ends"
-msgstr "Ay bittikten sonraki günler"
-
-msgid "Days after year ends"
+#, fuzzy
+#| msgid "Days after year ends"
+msgid "Days after"
 msgstr "Yıl bittikten sonraki günler"
 
-msgid "Days before month ends"
+#, fuzzy
+#| msgid "Days before month ends"
+msgid "Days before and after the month ends"
 msgstr "Ay bitmeden önceki günler"
 
-msgid "Days before year ends"
+#, fuzzy
+#| msgid "Days before year ends"
+msgid "Days before and after the year ends"
 msgstr "Yıl bitmeden önceki günler"
+
+#, fuzzy
+#| msgid "before"
+msgid "Days before"
+msgstr "önce"
 
 msgid "Debug logging"
 msgstr "Hata ayıklama günlüğü"
@@ -3311,6 +3319,11 @@ msgstr "Onay sayfasını aç"
 msgid "Open automatically"
 msgstr "Otomatik aç"
 
+#, fuzzy
+#| msgid "Open settings"
+msgid "Open between"
+msgstr "Ayarları aç"
+
 msgid "Open custom themes folder"
 msgstr "Özel temalar klasörünü aç"
 
@@ -3717,9 +3730,6 @@ msgstr "Mor"
 
 msgid "Q"
 msgstr "Q"
-
-msgid "Queue a track to begin"
-msgstr "Başlamak için bir parçayı kuyruğa alın"
 
 msgid "Queue tracks to show"
 msgstr "Gösterilecek parçaları kuyruğa al"
@@ -5796,6 +5806,12 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#~ msgid "Days after month ends"
+#~ msgstr "Ay bittikten sonraki günler"
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "Başlamak için bir parçayı kuyruğa alın"
 
 #, fuzzy
 #~| msgid "Share"

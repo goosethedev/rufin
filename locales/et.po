@@ -1474,17 +1474,25 @@ msgstr "Lisamise kuupäev"
 msgid "Date"
 msgstr "Kuupäev"
 
-msgid "Days after month ends"
-msgstr "Päevi peale kuu lõppu"
-
-msgid "Days after year ends"
+#, fuzzy
+#| msgid "Days after year ends"
+msgid "Days after"
 msgstr "Päevi peale aasta lõppu"
 
-msgid "Days before month ends"
+#, fuzzy
+#| msgid "Days before month ends"
+msgid "Days before and after the month ends"
 msgstr "Päevi enne kuu lõppu"
 
-msgid "Days before year ends"
+#, fuzzy
+#| msgid "Days before year ends"
+msgid "Days before and after the year ends"
 msgstr "Päevi enne aasta lõppu"
+
+#, fuzzy
+#| msgid "before"
+msgid "Days before"
+msgstr "enne"
 
 msgid "Debug logging"
 msgstr "Silumislogi"
@@ -3368,6 +3376,11 @@ msgstr "Ava kinnitamise leht"
 msgid "Open automatically"
 msgstr "Ava automaatselt"
 
+#, fuzzy
+#| msgid "Open settings"
+msgid "Open between"
+msgstr "Ava seadistused"
+
 msgid "Open custom themes folder"
 msgstr "Ava sinu loodud kujunduste kaust"
 
@@ -3791,9 +3804,6 @@ msgstr "Purpurpunane"
 
 msgid "Q"
 msgstr "Q"
-
-msgid "Queue a track to begin"
-msgstr "Alustamiseks lisa midagi esitusjärjekorda"
 
 msgid "Queue tracks to show"
 msgstr "Lisa näidatavad lood esitusjärjekorda"
@@ -5971,6 +5981,12 @@ msgstr "Rakenduse automaatse uuenduse seadistus on vigane: {app_name}."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
+
+#~ msgid "Days after month ends"
+#~ msgstr "Päevi peale kuu lõppu"
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "Alustamiseks lisa midagi esitusjärjekorda"
 
 #, fuzzy
 #~| msgid "Share"

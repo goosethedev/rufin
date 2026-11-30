@@ -1483,17 +1483,25 @@ msgstr "Дата изменена"
 msgid "Date"
 msgstr "Дата"
 
-msgid "Days after month ends"
-msgstr "Дни после конца месяца"
-
-msgid "Days after year ends"
+#, fuzzy
+#| msgid "Days after year ends"
+msgid "Days after"
 msgstr "Дни после конца года"
 
-msgid "Days before month ends"
+#, fuzzy
+#| msgid "Days before month ends"
+msgid "Days before and after the month ends"
 msgstr "Дни до конца месяца"
 
-msgid "Days before year ends"
+#, fuzzy
+#| msgid "Days before year ends"
+msgid "Days before and after the year ends"
 msgstr "Дни до конца года"
+
+#, fuzzy
+#| msgid "before"
+msgid "Days before"
+msgstr "до"
 
 msgid "Debug logging"
 msgstr "Отладочное журналирование"
@@ -3297,6 +3305,11 @@ msgstr "Открыть страницу подтверждения"
 msgid "Open automatically"
 msgstr "Открыть автоматически"
 
+#, fuzzy
+#| msgid "Open settings"
+msgid "Open between"
+msgstr "Открыть настройки"
+
 msgid "Open custom themes folder"
 msgstr "Открыть папку настраиваемых тем"
 
@@ -3701,9 +3714,6 @@ msgstr "Фиолетовый"
 
 msgid "Q"
 msgstr "Q"
-
-msgid "Queue a track to begin"
-msgstr "Добавьте трек в очередь, чтобы начать воспроизведение"
 
 msgid "Queue tracks to show"
 msgstr "Отобразить треки в очереди"
@@ -5728,6 +5738,12 @@ msgstr "Параметр автоматического обновления {ap
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Добро пожаловать в программу установки Rufin"
+
+#~ msgid "Days after month ends"
+#~ msgstr "Дни после конца месяца"
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "Добавьте трек в очередь, чтобы начать воспроизведение"
 
 #~ msgid "This room uses no relay"
 #~ msgstr "В этой комнате не используется реле"

@@ -1486,17 +1486,25 @@ msgstr "Date modifiée"
 msgid "Date"
 msgstr "Date"
 
-msgid "Days after month ends"
-msgstr "Jours après la fin du mois"
-
-msgid "Days after year ends"
+#, fuzzy
+#| msgid "Days after year ends"
+msgid "Days after"
 msgstr "Jours après la fin de l’année"
 
-msgid "Days before month ends"
+#, fuzzy
+#| msgid "Days before month ends"
+msgid "Days before and after the month ends"
 msgstr "Jours avant la fin du mois"
 
-msgid "Days before year ends"
+#, fuzzy
+#| msgid "Days before year ends"
+msgid "Days before and after the year ends"
 msgstr "Jours avant la fin de l’année"
+
+#, fuzzy
+#| msgid "before"
+msgid "Days before"
+msgstr "avant"
 
 msgid "Debug logging"
 msgstr "Journal de débogage"
@@ -3307,6 +3315,11 @@ msgstr "Ouvrir la page d’approbation"
 msgid "Open automatically"
 msgstr "Ouvrir automatiquement"
 
+#, fuzzy
+#| msgid "Open settings"
+msgid "Open between"
+msgstr "Ouvrir les paramètres"
+
 msgid "Open custom themes folder"
 msgstr "Ouvrir le dossier des thèmes personnalisés"
 
@@ -3709,9 +3722,6 @@ msgstr "Violet"
 
 msgid "Q"
 msgstr "Q"
-
-msgid "Queue a track to begin"
-msgstr "Ajoutez un morceau à la file d’attente pour commencer"
 
 msgid "Queue tracks to show"
 msgstr "Morceaux de la file d’attente à afficher"
@@ -5723,6 +5733,12 @@ msgstr "L'option de mise à jour automatique de {app_name} est invalide."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenue dans l’installation de Rufin"
+
+#~ msgid "Days after month ends"
+#~ msgstr "Jours après la fin du mois"
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "Ajoutez un morceau à la file d’attente pour commencer"
 
 #~ msgid "This room uses no relay"
 #~ msgstr "Ce salon n’utilise aucun relais"

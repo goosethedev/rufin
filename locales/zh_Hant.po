@@ -1657,17 +1657,21 @@ msgstr "新增日期"
 msgid "Date"
 msgstr ""
 
-msgid "Days after month ends"
+#, fuzzy
+#| msgid "after"
+msgid "Days after"
+msgstr "晚於"
+
+msgid "Days before and after the month ends"
 msgstr ""
 
-msgid "Days after year ends"
+msgid "Days before and after the year ends"
 msgstr ""
 
-msgid "Days before month ends"
-msgstr ""
-
-msgid "Days before year ends"
-msgstr ""
+#, fuzzy
+#| msgid "before"
+msgid "Days before"
+msgstr "早於"
 
 msgid "Debug logging"
 msgstr "除錯記錄"
@@ -3800,6 +3804,11 @@ msgstr ""
 msgid "Open automatically"
 msgstr ""
 
+#, fuzzy
+#| msgid "App settings"
+msgid "Open between"
+msgstr "應用程式設定"
+
 msgid "Open custom themes folder"
 msgstr ""
 
@@ -4273,9 +4282,6 @@ msgstr ""
 
 msgid "Q"
 msgstr ""
-
-msgid "Queue a track to begin"
-msgstr "將曲目加入佇列的開頭"
 
 #, fuzzy
 #| msgid "Queue a track to begin"
@@ -6590,6 +6596,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "將曲目加入佇列的開頭"
 
 #, fuzzy
 #~| msgid "All Music"
