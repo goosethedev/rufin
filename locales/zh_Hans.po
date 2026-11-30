@@ -571,9 +571,6 @@ msgstr "参与作品"
 msgid "Application name"
 msgstr "应用名称"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "侧栏与全屏为独立设置"
 
@@ -1168,6 +1165,11 @@ msgstr "连接测试失败"
 msgid "Connection"
 msgstr "连接"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "内容"
+
 msgid "Contents"
 msgstr "内容"
 
@@ -1290,6 +1292,9 @@ msgstr "媒体库中缺失的封面和艺人图片"
 msgid "Covers, artist images, tags"
 msgstr "封面、艺人图片、标签"
 
+msgid "Covers, rows and text on every page"
+msgstr ""
+
 msgid "Create API keys"
 msgstr "创建 API 密钥"
 
@@ -1377,17 +1382,25 @@ msgstr "修改日期"
 msgid "Date"
 msgstr "日期"
 
-msgid "Days after month ends"
-msgstr "月末后天数"
-
-msgid "Days after year ends"
+#, fuzzy
+#| msgid "Days after year ends"
+msgid "Days after"
 msgstr "年末后天数"
 
-msgid "Days before month ends"
+#, fuzzy
+#| msgid "Days before month ends"
+msgid "Days before and after the month ends"
 msgstr "月末前天数"
 
-msgid "Days before year ends"
+#, fuzzy
+#| msgid "Days before year ends"
+msgid "Days before and after the year ends"
 msgstr "年末前天数"
+
+#, fuzzy
+#| msgid "before"
+msgid "Days before"
+msgstr "早于"
 
 msgid "Debug logging"
 msgstr "调试日志"
@@ -3167,6 +3180,11 @@ msgstr "打开授权页面"
 msgid "Open automatically"
 msgstr "自动打开"
 
+#, fuzzy
+#| msgid "Open settings"
+msgid "Open between"
+msgstr "打开设置"
+
 msgid "Open custom themes folder"
 msgstr "打开自定义主题文件夹"
 
@@ -3564,9 +3582,6 @@ msgstr "紫色"
 
 msgid "Q"
 msgstr "Q"
-
-msgid "Queue a track to begin"
-msgstr "将曲目加入队列以开始播放"
 
 msgid "Queue tracks to show"
 msgstr "显示的队列曲目数"
@@ -5537,6 +5552,12 @@ msgstr "{app_name} 的自动更新选项不可用。"
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "欢迎使用 Rufin 安装程序"
+
+#~ msgid "Days after month ends"
+#~ msgstr "月末后天数"
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "将曲目加入队列以开始播放"
 
 #~ msgid "This room uses no relay"
 #~ msgstr "房间未使用中继"

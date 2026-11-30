@@ -674,9 +674,6 @@ msgstr "Muncul di"
 msgid "Application name"
 msgstr "Nama aplikasi"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr "Berlaku terpisah untuk sidebar dan fullscreen"
 
@@ -1298,6 +1295,11 @@ msgstr "Uji koneksi gagal"
 msgid "Connection"
 msgstr "Koneksi"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "Isi"
+
 msgid "Contents"
 msgstr "Isi"
 
@@ -1426,6 +1428,9 @@ msgstr "Sampul dan gambar artis yang belum ada di koleksi Anda"
 msgid "Covers, artist images, tags"
 msgstr "Sampul, gambar artis, tag"
 
+msgid "Covers, rows and text on every page"
+msgstr ""
+
 #, fuzzy
 #| msgid "API keys"
 msgid "Create API keys"
@@ -1528,16 +1533,24 @@ msgstr "Tanggal ditambahkan"
 msgid "Date"
 msgstr "Tanggal"
 
-msgid "Days after month ends"
-msgstr "Hari setelah bulan berakhir"
-
-msgid "Days after year ends"
+#, fuzzy
+#| msgid "Days after year ends"
+msgid "Days after"
 msgstr "Hari setelah tahun berakhir"
 
-msgid "Days before month ends"
+#, fuzzy
+#| msgid "Days before month ends"
+msgid "Days before and after the month ends"
 msgstr "Hari sebelum bulan berakhir"
 
-msgid "Days before year ends"
+#, fuzzy
+#| msgid "Days before year ends"
+msgid "Days before and after the year ends"
+msgstr "Hari sebelum tahun berakhir"
+
+#, fuzzy
+#| msgid "Days before year ends"
+msgid "Days before"
 msgstr "Hari sebelum tahun berakhir"
 
 msgid "Debug logging"
@@ -3467,6 +3480,11 @@ msgstr "Buka halaman persetujuan"
 msgid "Open automatically"
 msgstr "Buka otomatis"
 
+#, fuzzy
+#| msgid "Open settings"
+msgid "Open between"
+msgstr "Buka pengaturan"
+
 msgid "Open custom themes folder"
 msgstr "Buka folder tema kustom"
 
@@ -3885,9 +3903,6 @@ msgstr "Ungu"
 #, fuzzy
 msgid "Q"
 msgstr "Q"
-
-msgid "Queue a track to begin"
-msgstr "Tambahkan lagu ke antrean untuk mulai"
 
 msgid "Queue tracks to show"
 msgstr "Antrean lagu yang ditampilkan"
@@ -5979,6 +5994,12 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid "Days after month ends"
+#~ msgstr "Hari setelah bulan berakhir"
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "Tambahkan lagu ke antrean untuk mulai"
 
 #~ msgid "Music"
 #~ msgstr "Musik"

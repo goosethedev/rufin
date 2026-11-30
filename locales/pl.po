@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-11-29 10:14+0000\n"
+"PO-Revision-Date: 2026-11-30 01:49+0000\n"
 "Last-Translator: Cyb3rR4bb1t <cyb3rr4bb1t@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/rufin/app/pl/>\n"
 "Language: pl\n"
@@ -92,20 +92,26 @@ msgstr ""
 "Pliki bez tagu artysty albumu tworzą jeden album na folder zamiast jeden na "
 "artystę"
 
+#, fuzzy
 msgid ""
 "GNU FM, Maloja and other Last.fm-style servers. On Maloja, the password is "
 "an API key."
 msgstr ""
+"GNU FM, Maloja i inne serwery typu Last.fm. W serwisie Maloja, hasło jest "
+"kluczem API."
 
 msgid ""
 "If Discord is not installed as a flatpak, you need to give socket access to "
 "Rufin. If it is installed as a flatpak, this is not needed."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "List shared folders on this server using the entered credentials or guest "
 "access"
 msgstr ""
+"Wyświetl współdzielone foldery na tym serwerze przy użyciu podanych "
+"poświadczeń lub jako gość"
 
 msgid ""
 "Listens from Rufin, ListenBrainz or Last.fm, or play counts from other "
@@ -137,44 +143,67 @@ msgid ""
 "not save credentials at all."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "Only downloads from this rule will be deleted. Shared and manual downloads "
 "stay"
 msgstr ""
+"Tylko pobrania zgodne z tą regułą zostaną usunięte. Pozostaną pobrania "
+"udostępnione i dodane ręcznie"
 
+#, fuzzy
 msgid ""
 "Only imports the tracks as a playlist, does not watch the folder for changes."
 msgstr ""
+"Importuje utwory tylko jako playlistę, nie sprawdza folderu pod kątem zmian."
 
+#, fuzzy
 msgid ""
 "Open Rufin Connect on another device, connect via Join button or by copying "
 "invitation code"
 msgstr ""
+"Otwórz Rufin Connect na innym urządzeniu, połącz się za pomocą przycisku "
+"Dołącz lub skopiuj kod zaproszenia"
 
+#, fuzzy
 msgid ""
 "Relative paths start at the music folder or source URL. Local paths can also "
 "be absolute."
 msgstr ""
+"Ścieżki względne zaczynają się od folderu muzyki lub źródłowego adresu URL. "
+"Ścieżki lokalne mogą być również bezwzględne."
 
+#, fuzzy
 msgid ""
 "Remove all Rufin data and settings except saved connections and credentials? "
 "Rufin will restart after clearing the data."
 msgstr ""
+"Usunąć wszystkie dane i ustawienia Rufin, z wyjątkiem zapisanych połączeń i "
+"poświadczeń? Rufin się zrestartuje po wyczyszczeniu danych."
 
+#, fuzzy
 msgid ""
 "Remove all Rufin data, settings and saved logins? Rufin will restart after "
 "clearing the data."
 msgstr ""
+"Usunąć wszystkie dane Rufin, ustawienia i zapisane loginy? Rufin się "
+"zrestartuje po wyczyszczeniu danych."
 
+#, fuzzy
 msgid ""
 "Remove everything Rufin keeps about Local, including its favorites, ratings "
 "and lyrics? Your music files will not be deleted."
 msgstr ""
+"Usunąć wszystko, co Rufin przechowuje lokalnie, w tym polubienia, oceny i "
+"teksty piosenek? Twoje pliki muzyczne nie zostaną usunięte."
 
+#, fuzzy
 msgid ""
 "Remove everything Rufin keeps about {name}, including its favorites, ratings "
 "and lyrics?"
 msgstr ""
+"Usunąć wszystko co Rufin przechowuje o {name}, w tym polubienia, oceny i "
+"teksty piosenek?"
 
 msgid ""
 "Replace the selected contents and remove these configured sources?\n"
@@ -573,9 +602,6 @@ msgid "Appears On"
 msgstr ""
 
 msgid "Application name"
-msgstr ""
-
-msgid "Applies to every page"
 msgstr ""
 
 msgid "Applies to sidebar and fullscreen separately"
@@ -1165,6 +1191,9 @@ msgstr ""
 msgid "Connection"
 msgstr ""
 
+msgid "Content size"
+msgstr ""
+
 msgid "Contents"
 msgstr ""
 
@@ -1285,6 +1314,9 @@ msgstr ""
 msgid "Covers, artist images, tags"
 msgstr ""
 
+msgid "Covers, rows and text on every page"
+msgstr ""
+
 msgid "Create API keys"
 msgstr ""
 
@@ -1370,16 +1402,16 @@ msgstr ""
 msgid "Date"
 msgstr ""
 
-msgid "Days after month ends"
+msgid "Days after"
 msgstr ""
 
-msgid "Days after year ends"
+msgid "Days before and after the month ends"
 msgstr ""
 
-msgid "Days before month ends"
+msgid "Days before and after the year ends"
 msgstr ""
 
-msgid "Days before year ends"
+msgid "Days before"
 msgstr ""
 
 msgid "Debug logging"
@@ -3154,6 +3186,9 @@ msgstr ""
 msgid "Open automatically"
 msgstr ""
 
+msgid "Open between"
+msgstr ""
+
 msgid "Open custom themes folder"
 msgstr ""
 
@@ -3548,9 +3583,6 @@ msgid "Purple"
 msgstr ""
 
 msgid "Q"
-msgstr ""
-
-msgid "Queue a track to begin"
 msgstr ""
 
 msgid "Queue tracks to show"

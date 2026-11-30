@@ -649,9 +649,6 @@ msgstr "Objevuje se v"
 msgid "Application name"
 msgstr "Název aplikace"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 
@@ -1418,6 +1415,11 @@ msgstr "Spojení"
 
 #, fuzzy
 #| msgid "Context Menus"
+msgid "Content size"
+msgstr "Kontextové menu"
+
+#, fuzzy
+#| msgid "Context Menus"
 msgid "Contents"
 msgstr "Kontextové menu"
 
@@ -1582,6 +1584,9 @@ msgstr ""
 msgid "Covers, artist images, tags"
 msgstr ""
 
+msgid "Covers, rows and text on every page"
+msgstr ""
+
 #, fuzzy
 #| msgid "API keys"
 msgid "Create API keys"
@@ -1689,17 +1694,21 @@ msgstr "Datum přidání"
 msgid "Date"
 msgstr ""
 
-msgid "Days after month ends"
+#, fuzzy
+#| msgid "after"
+msgid "Days after"
+msgstr "po"
+
+msgid "Days before and after the month ends"
 msgstr ""
 
-msgid "Days after year ends"
+msgid "Days before and after the year ends"
 msgstr ""
 
-msgid "Days before month ends"
-msgstr ""
-
-msgid "Days before year ends"
-msgstr ""
+#, fuzzy
+#| msgid "before"
+msgid "Days before"
+msgstr "před"
 
 msgid "Debug logging"
 msgstr "Protokol ladění"
@@ -3881,6 +3890,11 @@ msgstr ""
 msgid "Open automatically"
 msgstr "Vyhledávání se spustí automaticky"
 
+#, fuzzy
+#| msgid "App settings"
+msgid "Open between"
+msgstr "Nastavení aplikace"
+
 msgid "Open custom themes folder"
 msgstr ""
 
@@ -4362,9 +4376,6 @@ msgstr "Fialová"
 
 msgid "Q"
 msgstr ""
-
-msgid "Queue a track to begin"
-msgstr "Zařadit skladbu na začátek fronty"
 
 #, fuzzy
 #| msgid "Queue a track to begin"
@@ -6777,6 +6788,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "Zařadit skladbu na začátek fronty"
 
 #, fuzzy
 #~| msgid "All Music"

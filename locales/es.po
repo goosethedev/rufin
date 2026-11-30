@@ -656,9 +656,6 @@ msgstr "Aparece en"
 msgid "Application name"
 msgstr "Nombre de la aplicación"
 
-msgid "Applies to every page"
-msgstr ""
-
 msgid "Applies to sidebar and fullscreen separately"
 msgstr ""
 "Aplica de forma separada a la barra lateral y al modo de pantalla completa"
@@ -1262,6 +1259,11 @@ msgstr "El test de conexión ha fallado"
 msgid "Connection"
 msgstr "Conexión"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content size"
+msgstr "Contenidos"
+
 msgid "Contents"
 msgstr "Contenidos"
 
@@ -1386,6 +1388,9 @@ msgstr "Imágenes de portadas y artistas que tu biblioteca no tiene"
 msgid "Covers, artist images, tags"
 msgstr "Portadas, imágenes de artistas, etiquetas"
 
+msgid "Covers, rows and text on every page"
+msgstr ""
+
 msgid "Create API keys"
 msgstr "Crear claves de API"
 
@@ -1476,17 +1481,25 @@ msgstr "Fecha de modificación"
 msgid "Date"
 msgstr "Fecha"
 
-msgid "Days after month ends"
-msgstr "Días después de que termina el mes"
-
-msgid "Days after year ends"
+#, fuzzy
+#| msgid "Days after year ends"
+msgid "Days after"
 msgstr "Días después de que termina el año"
 
-msgid "Days before month ends"
+#, fuzzy
+#| msgid "Days before month ends"
+msgid "Days before and after the month ends"
 msgstr "Días antes de que termina el mes"
 
-msgid "Days before year ends"
+#, fuzzy
+#| msgid "Days before year ends"
+msgid "Days before and after the year ends"
 msgstr "Días antes de que termina el año"
+
+#, fuzzy
+#| msgid "before"
+msgid "Days before"
+msgstr "antes"
 
 msgid "Debug logging"
 msgstr "Registros de depuración"
@@ -3316,6 +3329,11 @@ msgstr "Abrir página de aprobación"
 msgid "Open automatically"
 msgstr "Abrir automáticamente"
 
+#, fuzzy
+#| msgid "Open settings"
+msgid "Open between"
+msgstr "Abrir ajustes"
+
 msgid "Open custom themes folder"
 msgstr "Abrir la carpeta de temas personalizados"
 
@@ -3720,9 +3738,6 @@ msgstr "Morado"
 
 msgid "Q"
 msgstr "Q"
-
-msgid "Queue a track to begin"
-msgstr "Para empezar añade una pista a la cola"
 
 msgid "Queue tracks to show"
 msgstr "Pistas en la cola que mostrar"
@@ -5770,6 +5785,12 @@ msgstr "La opción de actualización automática de {app_name} no es válida."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenido al instalador de Rufin"
+
+#~ msgid "Days after month ends"
+#~ msgstr "Días después de que termina el mes"
+
+#~ msgid "Queue a track to begin"
+#~ msgstr "Para empezar añade una pista a la cola"
 
 #, fuzzy
 #~| msgid "Share"
