@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-01 11:37+0000\n"
-"Last-Translator: HPCesia <me@hpcesia.com>\n"
+"PO-Revision-Date: 2026-12-02 03:28+0000\n"
+"Last-Translator: Jiahao Li <42709836+TheJiahao@users.noreply.github.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/rufin/app/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 msgid ""
 "A Japanese dictionary is downloaded for furigana and romaji readings. This "
@@ -35,7 +35,7 @@ msgstr "使用令牌保护的中继需要在地址末尾附上令牌：?token=�
 msgid ""
 "Albums and artists are grouped again from your files' tags, which can take a "
 "while in a large library."
-msgstr ""
+msgstr "将根据文件标签重新归类专辑和艺人，大型媒体库可能耗时较长。"
 
 msgid ""
 "Approving gives this device access to your profile and saved source logins."
@@ -271,7 +271,7 @@ msgstr "需要使用新 API 密钥在各客户端重新连接。"
 
 msgid ""
 "{name} at {address} will be able to control Rufin and manage your library."
-msgstr ""
+msgstr "{name} ({address}) 可控制 Rufin 并管理你的媒体库。"
 
 msgid "+1 track"
 msgstr "添加 1 首曲目"
@@ -360,10 +360,8 @@ msgstr "账户"
 msgid "Actions"
 msgstr "操作"
 
-#, fuzzy
-#| msgid "Active"
 msgid "Active {when}"
-msgstr "已启用"
+msgstr "活跃于 {when}"
 
 msgid "Active"
 msgstr "已启用"
@@ -768,7 +766,7 @@ msgid "Behavior"
 msgstr "行为"
 
 msgid "Beside the cover"
-msgstr ""
+msgstr "封面旁边"
 
 msgid "Bit depth"
 msgstr "位深"
@@ -789,12 +787,10 @@ msgid "Bottom bar"
 msgstr "底栏"
 
 msgid "Box opacity"
-msgstr ""
+msgstr "边框不透明度"
 
-#, fuzzy
-#| msgid "Ends around {time}"
 msgid "Boxes around views"
-msgstr "约在 {time} 结束"
+msgstr "显示视图边框"
 
 msgid "Brightness (%)"
 msgstr "亮度 (%)"
@@ -1053,12 +1049,10 @@ msgid "Combine lyrics and visualizer"
 msgstr "合并歌词与频谱"
 
 msgid "Comfortable"
-msgstr ""
+msgstr "宽松"
 
-#, fuzzy
-#| msgid "Custom bands"
 msgid "Commands"
-msgstr "自定义频段"
+msgstr "命令"
 
 msgid "Comment text"
 msgstr "注释文本"
@@ -1159,10 +1153,8 @@ msgstr "连接测试失败"
 msgid "Connection"
 msgstr "连接"
 
-#, fuzzy
-#| msgid "Contents"
 msgid "Content size"
-msgstr "内容"
+msgstr "内容大小"
 
 msgid "Contents"
 msgstr "内容"
@@ -1285,7 +1277,7 @@ msgid "Covers, artist images, tags"
 msgstr "封面、艺人图片、标签"
 
 msgid "Covers, rows and text on every page"
-msgstr ""
+msgstr "所有页面的封面、列表行和文本"
 
 msgid "Create API keys"
 msgstr "创建 API 密钥"
@@ -1372,25 +1364,17 @@ msgstr "修改日期"
 msgid "Date"
 msgstr "日期"
 
-#, fuzzy
-#| msgid "Days after year ends"
 msgid "Days after"
-msgstr "年末后天数"
+msgstr "延后天数"
 
-#, fuzzy
-#| msgid "Days before month ends"
 msgid "Days before and after the month ends"
-msgstr "月末前天数"
+msgstr "月末前后天数"
 
-#, fuzzy
-#| msgid "Days before year ends"
 msgid "Days before and after the year ends"
-msgstr "年末前天数"
+msgstr "年末前后天数"
 
-#, fuzzy
-#| msgid "before"
 msgid "Days before"
-msgstr "早于"
+msgstr "提前天数"
 
 msgid "Debug logging"
 msgstr "调试日志"
@@ -1756,10 +1740,10 @@ msgid "Enter a server address, username, and password"
 msgstr "输入服务器地址、用户名和密码"
 
 msgid "Enter the code shown on the new device."
-msgstr "输入新设备上显示的代码。"
+msgstr "请输入新设备上显示的代码。"
 
 msgid "Enter this code in Rufin on a device that is already signed in."
-msgstr ""
+msgstr "请在已登录 Rufin 的设备上输入此代码。"
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr "输入你的 Nextcloud 服务器地址以通过浏览器登录"
@@ -2178,10 +2162,8 @@ msgstr "历史"
 msgid "Hold and drag to resize"
 msgstr "按住并拖动以调整大小"
 
-#, fuzzy
-#| msgid "(hold to shuffle)"
 msgid "Hold any of these to shuffle"
-msgstr "(长按随机播放)"
+msgstr "按住任意按钮以随机播放"
 
 msgid "Hold to reorder"
 msgstr "按住以重新排序"
@@ -2332,7 +2314,7 @@ msgid "Karaoke mode"
 msgstr "卡拉 OK 模式"
 
 msgid "Keep Rufin running after closing the window"
-msgstr "关闭窗口后使应用在后台运行"
+msgstr "关闭窗口后在后台运行"
 
 msgid "Keep music available offline. Folder changes only affect new downloads"
 msgstr "供离线收听。更改文件夹仅对后续下载生效"
@@ -2579,7 +2561,7 @@ msgid "Low shelf"
 msgstr "低频搁架"
 
 msgid "Lyrics and visualizer under the cover"
-msgstr "在封面下的歌词和频谱"
+msgstr "歌词和频谱显示在封面下方"
 
 msgid "Lyrics and visualizer"
 msgstr "歌词和频谱"
@@ -2884,10 +2866,8 @@ msgstr "新建智能播放列表"
 msgid "New and unplayed"
 msgstr "待听新曲"
 
-#, fuzzy
-#| msgid "Seek to {time}"
 msgid "New code in {time}"
-msgstr "跳转到 {time}"
+msgstr "{time} 后生成新代码"
 
 msgid "New download rule"
 msgstr "新建下载规则"
@@ -3162,10 +3142,8 @@ msgstr "打开授权页面"
 msgid "Open automatically"
 msgstr "自动打开"
 
-#, fuzzy
-#| msgid "Open settings"
 msgid "Open between"
-msgstr "打开设置"
+msgstr "自动打开区间"
 
 msgid "Open custom themes folder"
 msgstr "打开自定义主题文件夹"
@@ -3254,10 +3232,8 @@ msgstr "空心柱形"
 msgid "Output gain"
 msgstr "输出增益"
 
-#, fuzzy
-#| msgid "Output gain"
 msgid "Output"
-msgstr "输出增益"
+msgstr "输出"
 
 msgid "Override server recommendations"
 msgstr "覆盖服务器推荐"
@@ -3574,10 +3550,8 @@ msgstr "队列"
 msgid "Queued"
 msgstr "已排队"
 
-#, fuzzy
-#| msgid "Quick Connect"
 msgid "Quick Connect code"
-msgstr "快速连接"
+msgstr "快速连接码"
 
 msgid "Quick Connect"
 msgstr "快速连接"
@@ -3883,7 +3857,7 @@ msgid "Restore player layout"
 msgstr "恢复播放器布局"
 
 msgid "Restore readings, karaoke and fonts; storage stays"
-msgstr ""
+msgstr "恢复读音、卡拉 OK 和字体，保留数据"
 
 msgid "Restore"
 msgstr "恢复"
@@ -3965,7 +3939,7 @@ msgid "Rule actions"
 msgstr "规则操作"
 
 msgid "Run"
-msgstr ""
+msgstr "运行"
 
 msgid "Running in the background"
 msgstr "后台运行中"
@@ -4070,10 +4044,8 @@ msgstr "搜索歌词"
 msgid "Search MusicBrainz"
 msgstr "搜索 MusicBrainz"
 
-#, fuzzy
-#| msgid "Search stations"
 msgid "Search and commands"
-msgstr "搜索电台"
+msgstr "搜索和命令"
 
 msgid "Search artwork"
 msgstr "搜索封面"
@@ -4449,7 +4421,7 @@ msgid "Size in gigabytes"
 msgstr "缓存大小 (GB)"
 
 msgid "Size"
-msgstr "尺寸"
+msgstr "大小"
 
 msgid "Skip count"
 msgstr "跳过次数"
@@ -4749,7 +4721,7 @@ msgid "The same Wi-Fi or wired network"
 msgstr "同一 Wi-Fi 或有线网络"
 
 msgid "The settings in this section go back to their defaults."
-msgstr ""
+msgstr "这些设置将恢复默认值。"
 
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
 msgstr "长按打开的菜单。点击条目可显示或隐藏。"
@@ -4772,10 +4744,8 @@ msgstr "此浏览器"
 msgid "This can be turned off after pairing if you want"
 msgstr "配对后可禁用"
 
-#, fuzzy
-#| msgid "This song is not on this device"
 msgid "This code is not valid or has expired"
-msgstr "曲目不在此设备上"
+msgstr "代码无效或已过期"
 
 msgid "This device is not signed in"
 msgstr "此设备未登录"
@@ -4964,7 +4934,7 @@ msgid "Unavailable"
 msgstr "不可用"
 
 msgid "Under the cover"
-msgstr "在封面下"
+msgstr "封面下方"
 
 msgid "Undo"
 msgstr "撤销"
@@ -5029,10 +4999,8 @@ msgstr "请输入大于零的数"
 msgid "Use accent color"
 msgstr "使用强调色"
 
-#, fuzzy
-#| msgid "Copy access token"
 msgid "Use access token instead"
-msgstr "复制访问令牌"
+msgstr "改用访问令牌"
 
 msgid "Use an existing connection?"
 msgstr "使用现有连接？"
@@ -5423,7 +5391,7 @@ msgid "{name} played {title}"
 msgstr "{name} 播放了 {title}"
 
 msgid "{name} will need to sign in again."
-msgstr ""
+msgstr "{name} 需要重新登录。"
 
 msgid "{name}'s room"
 msgstr "{name} 的房间"
