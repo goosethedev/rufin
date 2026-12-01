@@ -22,6 +22,13 @@ jobs:
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
+          # GitHub leaves the form's issue type unset for outside authors
+          args=()
+          case "$ISSUE_BODY" in
+            *"### What happened?"*) args+=(--type Bug) ;;
+            *"### What would you like?"*) args+=(--type Feature) ;;
+          esac
+
           # Form field | chosen option | labels
           table='
           Platform|Linux|platform: linux
@@ -75,6 +82,9 @@ jobs:
 
           if ((${#labels[@]})); then
             mapfile -t labels < <(printf '%s\n' "${labels[@]}" | sort -u)
-            IFS=,
-            gh issue edit "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --add-label "${labels[*]}"
+            args+=(--add-label "$(IFS=,; echo "${labels[*]}")")
+          fi
+
+          if ((${#args[@]})); then
+            gh issue edit "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" "${args[@]}"
           fi
