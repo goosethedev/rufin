@@ -2425,6 +2425,14 @@ msgstr "Bantuan"
 msgid "Hidden"
 msgstr "Tersembunyi"
 
+#, fuzzy
+#| msgid "Hide sidebar"
+msgid "Hide after"
+msgstr "Sembunyikan sidebar"
+
+msgid "Hide controls when idle"
+msgstr ""
+
 msgid "Hide sidebar"
 msgstr "Sembunyikan sidebar"
 

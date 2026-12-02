@@ -2695,6 +2695,14 @@ msgstr "Nápověda"
 msgid "Hidden"
 msgstr "Skryté"
 
+#, fuzzy
+#| msgid "after"
+msgid "Hide after"
+msgstr "po"
+
+msgid "Hide controls when idle"
+msgstr ""
+
 msgid "Hide sidebar"
 msgstr "Skrýt postranní panel"
 

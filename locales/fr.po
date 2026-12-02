@@ -2332,6 +2332,14 @@ msgstr "Aide"
 msgid "Hidden"
 msgstr "Masquée"
 
+#, fuzzy
+#| msgid "after"
+msgid "Hide after"
+msgstr "après"
+
+msgid "Hide controls when idle"
+msgstr ""
+
 msgid "Hide sidebar"
 msgstr "Masquer la barre latérale"
 

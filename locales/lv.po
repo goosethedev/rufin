@@ -2645,6 +2645,14 @@ msgstr "Palīdzība"
 msgid "Hidden"
 msgstr "Paslēpts"
 
+#, fuzzy
+#| msgid "after"
+msgid "Hide after"
+msgstr "pēc"
+
+msgid "Hide controls when idle"
+msgstr ""
+
 msgid "Hide sidebar"
 msgstr "Paslēpt sānu paneli"
 

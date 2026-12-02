@@ -2162,6 +2162,12 @@ msgstr ""
 msgid "Hidden"
 msgstr ""
 
+msgid "Hide after"
+msgstr ""
+
+msgid "Hide controls when idle"
+msgstr ""
+
 msgid "Hide sidebar"
 msgstr ""
 

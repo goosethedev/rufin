@@ -2183,6 +2183,14 @@ msgstr "帮助"
 msgid "Hidden"
 msgstr "隐藏"
 
+#, fuzzy
+#| msgid "after"
+msgid "Hide after"
+msgstr "晚于"
+
+msgid "Hide controls when idle"
+msgstr ""
+
 msgid "Hide sidebar"
 msgstr "隐藏侧栏"
 

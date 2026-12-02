@@ -2318,6 +2318,14 @@ msgstr "Yardım"
 msgid "Hidden"
 msgstr "Gizli"
 
+#, fuzzy
+#| msgid "after"
+msgid "Hide after"
+msgstr "sonra"
+
+msgid "Hide controls when idle"
+msgstr ""
+
 msgid "Hide sidebar"
 msgstr "Kenar çubuğunu gizle"
 

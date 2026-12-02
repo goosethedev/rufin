@@ -2344,6 +2344,14 @@ msgstr "Hilfe"
 msgid "Hidden"
 msgstr "Versteckt"
 
+#, fuzzy
+#| msgid "after"
+msgid "Hide after"
+msgstr "nach"
+
+msgid "Hide controls when idle"
+msgstr ""
+
 msgid "Hide sidebar"
 msgstr "Seitenleiste ausblenden"
 

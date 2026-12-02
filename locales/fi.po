@@ -2363,6 +2363,14 @@ msgstr "Ohje"
 msgid "Hidden"
 msgstr "Piilotettu"
 
+#, fuzzy
+#| msgid "Hide sidebar"
+msgid "Hide after"
+msgstr "Piilota sivupalkki"
+
+msgid "Hide controls when idle"
+msgstr ""
+
 msgid "Hide sidebar"
 msgstr "Piilota sivupalkki"
 

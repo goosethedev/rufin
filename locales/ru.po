@@ -2326,6 +2326,14 @@ msgstr "Помощь"
 msgid "Hidden"
 msgstr "Скрыт"
 
+#, fuzzy
+#| msgid "after"
+msgid "Hide after"
+msgstr "после"
+
+msgid "Hide controls when idle"
+msgstr ""
+
 msgid "Hide sidebar"
 msgstr "Скрыть боковую панель"
 

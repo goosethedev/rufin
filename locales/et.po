@@ -2328,6 +2328,14 @@ msgstr "Abiteave"
 msgid "Hidden"
 msgstr "Peidetud"
 
+#, fuzzy
+#| msgid "after"
+msgid "Hide after"
+msgstr "pärast"
+
+msgid "Hide controls when idle"
+msgstr ""
+
 msgid "Hide sidebar"
 msgstr "Peida külgriba"
 
