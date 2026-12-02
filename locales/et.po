@@ -4128,6 +4128,11 @@ msgid "Remove from room"
 msgstr "Eemaldatud asukohast"
 
 #, fuzzy
+#| msgid "Remove from playlist"
+msgid "Remove from {playlist}"
+msgstr "Eemalda esitusloendist"
+
+#, fuzzy
 #| msgid "Remove rule"
 msgid "Remove group"
 msgstr "Eemalda reegel"
@@ -6748,9 +6753,6 @@ msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
 
 #~ msgid "Play smart playlist"
 #~ msgstr "Kuula nutikat esitusloendit"
-
-#~ msgid "Remove from playlist"
-#~ msgstr "Eemalda esitusloendist"
 
 #~ msgid "ALSA"
 #~ msgstr "ALSA"

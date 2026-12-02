@@ -3912,6 +3912,9 @@ msgstr ""
 msgid "Remove from room"
 msgstr ""
 
+msgid "Remove from {playlist}"
+msgstr ""
+
 msgid "Remove group"
 msgstr ""
 

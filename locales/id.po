@@ -4222,6 +4222,11 @@ msgstr "Hapus dari folder"
 msgid "Remove from room"
 msgstr "Dihapus dari"
 
+#, fuzzy
+#| msgid "Remove from Playlist"
+msgid "Remove from {playlist}"
+msgstr "Hapus dari Playlist"
+
 msgid "Remove group"
 msgstr "Hapus grup"
 

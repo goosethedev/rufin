@@ -4045,6 +4045,11 @@ msgstr "Klasörden kaldır"
 msgid "Remove from room"
 msgstr "Şuradan kaldırıldı"
 
+#, fuzzy
+#| msgid "Remove from Playlist"
+msgid "Remove from {playlist}"
+msgstr "Çalma Listesinden Kaldır"
+
 msgid "Remove group"
 msgstr "Grubu kaldır"
 

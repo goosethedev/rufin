@@ -4627,6 +4627,11 @@ msgid "Remove from room"
 msgstr "從釘選中移除"
 
 #, fuzzy
+#| msgid "Remove from playlist"
+msgid "Remove from {playlist}"
+msgstr "從播放清單中移除"
+
+#, fuzzy
 #| msgid "Remove rule"
 msgid "Remove group"
 msgstr "移除規則"
@@ -7170,6 +7175,3 @@ msgstr ""
 
 #~ msgid "Play smart playlist"
 #~ msgstr "播放智慧播放清單"
-
-#~ msgid "Remove from playlist"
-#~ msgstr "從播放清單中移除"

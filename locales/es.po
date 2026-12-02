@@ -3974,6 +3974,11 @@ msgstr "Quitar de la carpeta"
 msgid "Remove from room"
 msgstr "Quitar de la sala"
 
+#, fuzzy
+#| msgid "Remove from Playlist"
+msgid "Remove from {playlist}"
+msgstr "Quitar de la Lista de reproducción"
+
 msgid "Remove group"
 msgstr "Eliminar grupo"
 

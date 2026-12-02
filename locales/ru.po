@@ -4022,6 +4022,11 @@ msgstr "Удалить из папки"
 msgid "Remove from room"
 msgstr "Удалить из комнаты"
 
+#, fuzzy
+#| msgid "Remove from playlist"
+msgid "Remove from {playlist}"
+msgstr "Удалить из плейлиста"
+
 msgid "Remove group"
 msgstr "Удалить группу"
 
@@ -6567,9 +6572,6 @@ msgstr "Добро пожаловать в программу установки
 
 #~ msgid "Play smart playlist"
 #~ msgstr "Воспроизвести умный плейлист"
-
-#~ msgid "Remove from playlist"
-#~ msgstr "Удалить из плейлиста"
 
 #~ msgid "ALSA"
 #~ msgstr "ALSA"

@@ -4029,6 +4029,11 @@ msgstr "Retirer du dossier"
 msgid "Remove from room"
 msgstr "Retirer du salon"
 
+#, fuzzy
+#| msgid "Remove from Playlist"
+msgid "Remove from {playlist}"
+msgstr "Supprimer de la playlist"
+
 msgid "Remove group"
 msgstr "Supprimer le groupe"
 

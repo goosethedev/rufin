@@ -4733,6 +4733,11 @@ msgid "Remove from room"
 msgstr "Odepnout"
 
 #, fuzzy
+#| msgid "Remove from playlist"
+msgid "Remove from {playlist}"
+msgstr "Odebrat z playlistu"
+
+#, fuzzy
 #| msgid "Remove rule"
 msgid "Remove group"
 msgstr "Odebrat pravidlo"
@@ -7491,9 +7496,6 @@ msgstr ""
 
 #~ msgid "Play smart playlist"
 #~ msgstr "Přehrát chytrý playlist"
-
-#~ msgid "Remove from playlist"
-#~ msgstr "Odebrat z playlistu"
 
 #~ msgid "ALSA"
 #~ msgstr "ALSA"

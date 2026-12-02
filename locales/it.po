@@ -4289,6 +4289,11 @@ msgstr "Aggiungi cartella"
 
 #, fuzzy
 #| msgid "Add folder"
+msgid "Remove from {playlist}"
+msgstr "Aggiungi cartella"
+
+#, fuzzy
+#| msgid "Add folder"
 msgid "Remove group"
 msgstr "Aggiungi cartella"
 

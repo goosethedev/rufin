@@ -4241,6 +4241,11 @@ msgid "Remove from room"
 msgstr "Poista paikallinen kansio"
 
 #, fuzzy
+#| msgid "Remove from Playlist"
+msgid "Remove from {playlist}"
+msgstr "Poisto soittolistalta"
+
+#, fuzzy
 #| msgid "Remove rule"
 msgid "Remove group"
 msgstr "Poista sääntö"

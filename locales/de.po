@@ -4074,6 +4074,11 @@ msgstr "Aus Ordner entfernen"
 msgid "Remove from room"
 msgstr "Entfernt aus"
 
+#, fuzzy
+#| msgid "Remove from playlist"
+msgid "Remove from {playlist}"
+msgstr "Aus Playlist entfernen"
+
 msgid "Remove group"
 msgstr "Gruppe entfernen"
 
@@ -6601,9 +6606,6 @@ msgstr "Willkommen beim Rufin-Setup"
 
 #~ msgid "Play smart playlist"
 #~ msgstr "Intelligente Playlist abspielen"
-
-#~ msgid "Remove from playlist"
-#~ msgstr "Aus Playlist entfernen"
 
 #~ msgid "ALSA"
 #~ msgstr "ALSA"

@@ -4051,6 +4051,11 @@ msgstr "Remover da pasta"
 msgid "Remove from room"
 msgstr "Removido de"
 
+#, fuzzy
+#| msgid "Remove from Playlist"
+msgid "Remove from {playlist}"
+msgstr "Remover da playlist"
+
 msgid "Remove group"
 msgstr "Remover regra"
 

@@ -4603,6 +4603,11 @@ msgid "Remove from room"
 msgstr "Noņemts no"
 
 #, fuzzy
+#| msgid "Remove from playlist"
+msgid "Remove from {playlist}"
+msgstr "Noņemt no atskaņošanas saraksta"
+
+#, fuzzy
 #| msgid "Remove rule"
 msgid "Remove group"
 msgstr "Noņemt noteikumu"
@@ -7388,9 +7393,6 @@ msgstr "Laipni lūdzam Rufin instalācijas programmā"
 
 #~ msgid "Play smart playlist"
 #~ msgstr "Atskaņot viedo atskaņošanas sarakstu"
-
-#~ msgid "Remove from playlist"
-#~ msgstr "Noņemt no atskaņošanas saraksta"
 
 #~ msgid "ALSA"
 #~ msgstr "ALSA"
