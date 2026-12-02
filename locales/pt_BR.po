@@ -1088,6 +1088,11 @@ msgstr "Limpar cache de letras"
 msgid "Clear queue"
 msgstr "Limpar fila"
 
+#, fuzzy
+#| msgid "Range selection"
+msgid "Clear selection"
+msgstr "Seleção de intervalo"
+
 msgid "Clear stream cache"
 msgstr "Limpar cache de streaming"
 
@@ -1105,6 +1110,18 @@ msgstr "Limpar"
 
 msgid "Clearing queue also clears the current song"
 msgstr "Limpar a fila também limpa a música atual"
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
+msgstr ""
 
 msgid "Clipping"
 msgstr "Clipping"
@@ -1534,6 +1551,11 @@ msgstr "Excluir \"{name}\"?"
 msgid "Delete folder"
 msgstr "Excluir pasta"
 
+#, fuzzy
+#| msgid "Delete permanently"
+msgid "Delete image"
+msgstr "Excluir permanentemente"
+
 msgid "Delete permanently"
 msgstr "Excluir permanentemente"
 
@@ -1627,6 +1649,11 @@ msgstr "Disco"
 
 msgid "Discard changes?"
 msgstr "Descartar alterações?"
+
+#, fuzzy
+#| msgid "Discord"
+msgid "Discard"
+msgstr "Discord"
 
 msgid "Discography"
 msgstr "Discografia"
@@ -1774,9 +1801,6 @@ msgstr ""
 msgid "Edit Lyrics"
 msgstr "Editar letras"
 
-msgid "Edit Playlist"
-msgstr "Editar playlist"
-
 msgid "Edit Smart Playlist"
 msgstr "Editar playlist inteligente"
 
@@ -1796,6 +1820,11 @@ msgid "Edit theme"
 msgstr "Editar tema"
 
 msgid "Edit"
+msgstr "Editar"
+
+#, fuzzy
+#| msgid "Edit"
+msgid "Editing"
 msgstr "Editar"
 
 msgid "Embed in track"
@@ -2464,6 +2493,9 @@ msgstr "Cor de destaque do karaokê"
 msgid "Karaoke mode"
 msgstr "Modo karaokê"
 
+msgid "Keep Editing"
+msgstr ""
+
 msgid "Keep Rufin running after closing the window"
 msgstr "Manter o Rufin rodando após fechar a janela"
 
@@ -2916,6 +2948,21 @@ msgid "Motion"
 msgstr "Movimento"
 
 msgid "Move down"
+msgstr "Mover para baixo"
+
+#, fuzzy
+#| msgid "Removed from"
+msgid "Move to bottom"
+msgstr "Removido de"
+
+#, fuzzy
+#| msgid "Move up"
+msgid "Move to top"
+msgstr "Mover para cima"
+
+#, fuzzy
+#| msgid "Move down"
+msgid "Move to..."
 msgstr "Mover para baixo"
 
 msgid "Move up"
@@ -3497,6 +3544,9 @@ msgstr "Intérprete"
 msgid "Personal API key"
 msgstr "Usar chave de API"
 
+msgid "Pick"
+msgstr ""
+
 msgid "Pink"
 msgstr "Rosa"
 
@@ -3519,7 +3569,8 @@ msgid "Play Next"
 msgstr "Reproduzir em seguida"
 
 msgid "Play Rufin's picks instead of the server's own"
-msgstr "Reproduzir as seleções do Rufin em vez das seleções do próprio servidor"
+msgstr ""
+"Reproduzir as seleções do Rufin em vez das seleções do próprio servidor"
 
 msgid "Play album"
 msgstr "Reproduzir álbum"
@@ -4087,9 +4138,6 @@ msgstr "Ressincronizar biblioteca"
 
 msgid "Retry"
 msgstr "Tentar novamente"
-
-msgid "Reverse order"
-msgstr "Reordenar"
 
 msgid "Ribbon"
 msgstr "Fita"
@@ -4908,6 +4956,9 @@ msgstr "Sistema"
 msgid "Tags"
 msgstr "Tags"
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr "Loudness alvo"
 
@@ -4928,6 +4979,9 @@ msgstr "O token de API não foi aceito. Conecte-se novamente."
 
 msgid "The anchored track is gone"
 msgstr "A faixa fixada não está mais disponível"
+
+msgid "The changes to this playlist have not been saved."
+msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
 msgstr ""
@@ -5502,6 +5556,12 @@ msgstr "depois"
 msgid "all"
 msgstr "todos"
 
+#, fuzzy
+#| msgid "{count} folder"
+#| msgid_plural "{count} folders"
+msgid "and {count} more"
+msgstr "{count} pasta"
+
 msgid "any"
 msgstr "Qualquer"
 
@@ -5631,6 +5691,12 @@ msgstr[1] "{count} meses atrás"
 msgid "{count} of {members} can play this"
 msgstr ""
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} of {total} selected"
+msgstr "{count} pasta selecionada"
+
 msgid "{count} play"
 msgid_plural "{count} plays"
 msgstr[0] "{count} reprodução"
@@ -5646,8 +5712,12 @@ msgid_plural "{count} results"
 msgstr[0] "{count} resultado"
 msgstr[1] "{count} resultados"
 
+#, fuzzy
+#| msgid "{count} selected"
 msgid "{count} selected"
-msgstr "{count} selecionados"
+msgid_plural "{count} selected"
+msgstr[0] "{count} selecionados"
+msgstr[1] "{count} selecionados"
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -5701,6 +5771,9 @@ msgstr "{stage}: {completed} / {total}"
 msgid "{stage}: {completed}"
 msgstr "{stage}: {completed}"
 
+msgid "{title} and {count} more"
+msgstr ""
+
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
 msgid ""
@@ -5725,9 +5798,9 @@ msgid ""
 msgstr ""
 "O Rufin é um player de música nativo compatível com servidores Jellyfin, "
 "Navidrome/OpenSubsonic, Plex e Emby; pastas locais; WebDAV, incluindo login "
-"direto pelo navegador do Nextcloud; e compartilhamentos Samba e NAS.\\n\\n"
-"Esta instalação instalará o Rufin no seu computador.\\n\\n"
-"Clique em Avançar para continuar."
+"direto pelo navegador do Nextcloud; e compartilhamentos Samba e NAS."
+"\\n\\nEsta instalação instalará o Rufin no seu computador.\\n\\nClique em "
+"Avançar para continuar."
 
 #. Windows installer: CleanupFailed.
 msgctxt "Windows installer"
@@ -5781,6 +5854,12 @@ msgstr "A opção de atualização automática do {app_name} é inválida."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bem-vindo à configuração do Rufin"
+
+#~ msgid "Edit Playlist"
+#~ msgstr "Editar playlist"
+
+#~ msgid "Reverse order"
+#~ msgstr "Reordenar"
 
 #~ msgid "Days after month ends"
 #~ msgstr "Dias após o término do mês"
@@ -5915,9 +5994,6 @@ msgstr "Bem-vindo à configuração do Rufin"
 
 #~ msgid "Default right sidebar"
 #~ msgstr "Barra lateral direita padrão"
-
-#~ msgid "Discord"
-#~ msgstr "Discord"
 
 #~ msgid "Enter API credentials first"
 #~ msgstr "Insira as credenciais de API primeiro"

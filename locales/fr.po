@@ -1096,6 +1096,11 @@ msgstr "Effacer le cache des paroles"
 msgid "Clear queue"
 msgstr "Effacer la file d'attente"
 
+#, fuzzy
+#| msgid "Range selection"
+msgid "Clear selection"
+msgstr "Sélection de plage"
+
 msgid "Clear stream cache"
 msgstr "Vider le cache de streaming"
 
@@ -1113,6 +1118,18 @@ msgstr "Effacer"
 
 msgid "Clearing queue also clears the current song"
 msgstr "Effacer la file d'attente efface également la chanson en cours"
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
+msgstr ""
 
 msgid "Clipping"
 msgstr "Écrêtage"
@@ -1537,6 +1554,11 @@ msgstr "Supprimer \"{name}\" ?"
 msgid "Delete folder"
 msgstr "Supprimer le dossier"
 
+#, fuzzy
+#| msgid "Delete permanently"
+msgid "Delete image"
+msgstr "Supprimer définitivement"
+
 msgid "Delete permanently"
 msgstr "Supprimer définitivement"
 
@@ -1630,6 +1652,11 @@ msgstr "Disque"
 
 msgid "Discard changes?"
 msgstr "Abandonner les changements ?"
+
+#, fuzzy
+#| msgid "Discord"
+msgid "Discard"
+msgstr "Discord"
 
 msgid "Discography"
 msgstr "Discographie"
@@ -1780,9 +1807,6 @@ msgstr "Plus tôt"
 msgid "Edit Lyrics"
 msgstr "Modifier les paroles"
 
-msgid "Edit Playlist"
-msgstr "Modifier la playlist"
-
 msgid "Edit Smart Playlist"
 msgstr "Modifier la playlist intelligente"
 
@@ -1802,6 +1826,11 @@ msgid "Edit theme"
 msgstr "Modifier le thème"
 
 msgid "Edit"
+msgstr "Modifier"
+
+#, fuzzy
+#| msgid "Edit"
+msgid "Editing"
 msgstr "Modifier"
 
 msgid "Embed in track"
@@ -2462,6 +2491,9 @@ msgstr "Couleur de surbrillance du karaoké"
 msgid "Karaoke mode"
 msgstr "Mode karaoké"
 
+msgid "Keep Editing"
+msgstr ""
+
 msgid "Keep Rufin running after closing the window"
 msgstr "Garder Rufin actif après la fermeture de la fenêtre"
 
@@ -2905,6 +2937,21 @@ msgid "Motion"
 msgstr "Mouvement"
 
 msgid "Move down"
+msgstr "Déplacer vers le bas"
+
+#, fuzzy
+#| msgid "Remove from room"
+msgid "Move to bottom"
+msgstr "Retirer du salon"
+
+#, fuzzy
+#| msgid "Move up"
+msgid "Move to top"
+msgstr "Déplacer vers le haut"
+
+#, fuzzy
+#| msgid "Move down"
+msgid "Move to..."
 msgstr "Déplacer vers le bas"
 
 msgid "Move up"
@@ -3480,6 +3527,9 @@ msgstr "Interprète"
 
 msgid "Personal API key"
 msgstr "Clé API personnelle"
+
+msgid "Pick"
+msgstr ""
 
 msgid "Pink"
 msgstr "Rose"
@@ -4067,9 +4117,6 @@ msgstr "Resynchroniser la bibliothèque"
 
 msgid "Retry"
 msgstr "Réessayer"
-
-msgid "Reverse order"
-msgstr "Inverser l’ordre"
 
 msgid "Ribbon"
 msgstr "Ruban"
@@ -4881,6 +4928,9 @@ msgstr "Système"
 msgid "Tags"
 msgstr "Balises"
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr "Volume sonore cible"
 
@@ -4901,6 +4951,9 @@ msgstr "Le jeton d'API n'a pas été accepté. Veuillez vous connecter à nouvea
 
 msgid "The anchored track is gone"
 msgstr "Le morceau ancré a disparu"
+
+msgid "The changes to this playlist have not been saved."
+msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
 msgstr ""
@@ -5454,6 +5507,12 @@ msgstr "après"
 msgid "all"
 msgstr "toutes"
 
+#, fuzzy
+#| msgid "{count} folder"
+#| msgid_plural "{count} folders"
+msgid "and {count} more"
+msgstr "{count} dossier"
+
 msgid "any"
 msgstr "n’importe laquelle"
 
@@ -5581,6 +5640,12 @@ msgstr[1] "il y a {count} mois"
 msgid "{count} of {members} can play this"
 msgstr "{count} sur {members} peuvent lire ce morceau"
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} of {total} selected"
+msgstr "{count} dossier sélectionné"
+
 msgid "{count} play"
 msgid_plural "{count} plays"
 msgstr[0] "{count} lecture"
@@ -5596,8 +5661,12 @@ msgid_plural "{count} results"
 msgstr[0] "{count} résultat"
 msgstr[1] "{count} résultats"
 
+#, fuzzy
+#| msgid "{count} selected"
 msgid "{count} selected"
-msgstr "{count} sélectionné"
+msgid_plural "{count} selected"
+msgstr[0] "{count} sélectionné"
+msgstr[1] "{count} sélectionné"
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -5648,6 +5717,11 @@ msgstr "{stage} : {completed} / {total}"
 
 msgid "{stage}: {completed}"
 msgstr "{stage} : {completed}"
+
+#, fuzzy
+#| msgid "{name} added {count} songs"
+msgid "{title} and {count} more"
+msgstr "{name} a ajouté {count} morceaux"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
@@ -5733,6 +5807,12 @@ msgstr "L'option de mise à jour automatique de {app_name} est invalide."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenue dans l’installation de Rufin"
+
+#~ msgid "Edit Playlist"
+#~ msgstr "Modifier la playlist"
+
+#~ msgid "Reverse order"
+#~ msgstr "Inverser l’ordre"
 
 #~ msgid "Days after month ends"
 #~ msgstr "Jours après la fin du mois"
@@ -5890,9 +5970,6 @@ msgstr "Bienvenue dans l’installation de Rufin"
 
 #~ msgid "Default right sidebar"
 #~ msgstr "Barre latérale droite par défaut"
-
-#~ msgid "Discord"
-#~ msgstr "Discord"
 
 #~ msgid "Enter API credentials first"
 #~ msgstr "Entrez d'abord les identifiants API"

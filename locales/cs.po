@@ -1194,6 +1194,11 @@ msgid "Clear queue"
 msgstr "Vymazat frontu"
 
 #, fuzzy
+#| msgid "Selection"
+msgid "Clear selection"
+msgstr "Výběr"
+
+#, fuzzy
 #| msgid "Search lyrics"
 msgid "Clear stream cache"
 msgstr "Hledat texty"
@@ -1219,6 +1224,19 @@ msgid "Clear"
 msgstr "Vymazat frontu"
 
 msgid "Clearing queue also clears the current song"
+msgstr ""
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
 msgstr ""
 
 #, fuzzy
@@ -1753,6 +1771,11 @@ msgstr "Vybrat složku s hudbou"
 
 #, fuzzy
 #| msgid "Preset"
+msgid "Delete image"
+msgstr "Předvolba"
+
+#, fuzzy
+#| msgid "Preset"
 msgid "Delete permanently"
 msgstr "Předvolba"
 
@@ -1867,6 +1890,11 @@ msgstr "Disk"
 
 msgid "Discard changes?"
 msgstr ""
+
+#, fuzzy
+#| msgid "Discord"
+msgid "Discard"
+msgstr "Discord"
 
 msgid "Discography"
 msgstr "Diskografie"
@@ -2045,11 +2073,6 @@ msgstr "Text skladby"
 
 #, fuzzy
 #| msgid "Smart Playlist"
-msgid "Edit Playlist"
-msgstr "Chytrý Playlist"
-
-#, fuzzy
-#| msgid "Smart Playlist"
 msgid "Edit Smart Playlist"
 msgstr "Chytrý Playlist"
 
@@ -2077,6 +2100,11 @@ msgid "Edit theme"
 msgstr "Upravit metadata"
 
 msgid "Edit"
+msgstr "Upravit"
+
+#, fuzzy
+#| msgid "Edit"
+msgid "Editing"
 msgstr "Upravit"
 
 #, fuzzy
@@ -2867,6 +2895,9 @@ msgstr ""
 msgid "Karaoke mode"
 msgstr "Režim Karaoke"
 
+msgid "Keep Editing"
+msgstr ""
+
 msgid "Keep Rufin running after closing the window"
 msgstr "Po zavření okna ponechat Rufin spuštěný"
 
@@ -3386,6 +3417,21 @@ msgid "Motion"
 msgstr "Pozice"
 
 msgid "Move down"
+msgstr "Posunout dolů"
+
+#, fuzzy
+#| msgid "Remove from Pins"
+msgid "Move to bottom"
+msgstr "Odepnout"
+
+#, fuzzy
+#| msgid "Move up"
+msgid "Move to top"
+msgstr "Posunout nahoru"
+
+#, fuzzy
+#| msgid "Move down"
+msgid "Move to..."
 msgstr "Posunout dolů"
 
 msgid "Move up"
@@ -4078,6 +4124,9 @@ msgstr ""
 #| msgid "Use API key"
 msgid "Personal API key"
 msgstr "Použít API klíč"
+
+msgid "Pick"
+msgstr ""
 
 msgid "Pink"
 msgstr "Růžová"
@@ -4801,9 +4850,6 @@ msgid "Resync Library"
 msgstr "Znovu synchronizovat knihovnu"
 
 msgid "Retry"
-msgstr ""
-
-msgid "Reverse order"
 msgstr ""
 
 msgid "Ribbon"
@@ -5818,6 +5864,9 @@ msgstr "Systém"
 msgid "Tags"
 msgstr ""
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr ""
 
@@ -5839,6 +5888,9 @@ msgid "The API token was not accepted. Please connect again."
 msgstr ""
 
 msgid "The anchored track is gone"
+msgstr ""
+
+msgid "The changes to this playlist have not been saved."
 msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
@@ -6486,6 +6538,12 @@ msgstr "po"
 msgid "all"
 msgstr ""
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "and {count} more"
+msgstr "{count} složka vybrána"
+
 msgid "any"
 msgstr ""
 
@@ -6634,6 +6692,12 @@ msgid "{count} of {members} can play this"
 msgstr ""
 
 #, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} of {total} selected"
+msgstr "{count} složka vybrána"
+
+#, fuzzy
 #| msgid "{count} day ago"
 #| msgid_plural "{count} days ago"
 msgid "{count} play"
@@ -6658,7 +6722,10 @@ msgstr[2] "{count} výsledků"
 #| msgid "{count} folder selected"
 #| msgid_plural "{count} folders selected"
 msgid "{count} selected"
-msgstr "{count} složka vybrána"
+msgid_plural "{count} selected"
+msgstr[0] "{count} složka vybrána"
+msgstr[1] "{count} složka vybrána"
+msgstr[2] "{count} složka vybrána"
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -6714,6 +6781,9 @@ msgid "{stage}: {completed} / {total}"
 msgstr ""
 
 msgid "{stage}: {completed}"
+msgstr ""
+
+msgid "{title} and {count} more"
 msgstr ""
 
 #. Windows installer: FinishText.
@@ -6788,6 +6858,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Smart Playlist"
+#~ msgid "Edit Playlist"
+#~ msgstr "Chytrý Playlist"
 
 #~ msgid "Queue a track to begin"
 #~ msgstr "Zařadit skladbu na začátek fronty"
@@ -6881,9 +6956,6 @@ msgstr ""
 
 #~ msgid "Default right sidebar"
 #~ msgstr "Výchozí pravý postranní panel"
-
-#~ msgid "Discord"
-#~ msgstr "Discord"
 
 #~ msgid "Enter API credentials first"
 #~ msgstr "Nejprve zadejte přihlašovací údaje k API"

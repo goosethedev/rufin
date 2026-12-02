@@ -985,6 +985,11 @@ msgstr "清除歌词缓存"
 msgid "Clear queue"
 msgstr "清空播放队列"
 
+#, fuzzy
+#| msgid "Range selection"
+msgid "Clear selection"
+msgstr "范围选择"
+
 msgid "Clear stream cache"
 msgstr "清除串流缓存"
 
@@ -1002,6 +1007,17 @@ msgstr "清除"
 
 msgid "Clearing queue also clears the current song"
 msgstr "清空队列时移除当前曲目"
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
+msgstr ""
 
 msgid "Clipping"
 msgstr "削波"
@@ -1407,6 +1423,11 @@ msgstr "是否删除 “{name}”?"
 msgid "Delete folder"
 msgstr "删除文件夹"
 
+#, fuzzy
+#| msgid "Delete permanently"
+msgid "Delete image"
+msgstr "永久删除"
+
 msgid "Delete permanently"
 msgstr "永久删除"
 
@@ -1497,6 +1518,11 @@ msgstr "碟片"
 
 msgid "Discard changes?"
 msgstr "放弃更改？"
+
+#, fuzzy
+#| msgid "Disc"
+msgid "Discard"
+msgstr "碟片"
 
 msgid "Discography"
 msgstr "作品"
@@ -1643,9 +1669,6 @@ msgstr "提前"
 msgid "Edit Lyrics"
 msgstr "编辑歌词"
 
-msgid "Edit Playlist"
-msgstr "编辑播放列表"
-
 msgid "Edit Smart Playlist"
 msgstr "编辑智能播放列表"
 
@@ -1665,6 +1688,11 @@ msgid "Edit theme"
 msgstr "编辑主题"
 
 msgid "Edit"
+msgstr "编辑"
+
+#, fuzzy
+#| msgid "Edit"
+msgid "Editing"
 msgstr "编辑"
 
 msgid "Embed in track"
@@ -2313,6 +2341,9 @@ msgstr "卡拉 OK 高亮色"
 msgid "Karaoke mode"
 msgstr "卡拉 OK 模式"
 
+msgid "Keep Editing"
+msgstr ""
+
 msgid "Keep Rufin running after closing the window"
 msgstr "关闭窗口后在后台运行"
 
@@ -2738,6 +2769,21 @@ msgid "Motion"
 msgstr "动效"
 
 msgid "Move down"
+msgstr "下移"
+
+#, fuzzy
+#| msgid "Remove from room"
+msgid "Move to bottom"
+msgstr "从房间中移除"
+
+#, fuzzy
+#| msgid "Move up"
+msgid "Move to top"
+msgstr "上移"
+
+#, fuzzy
+#| msgid "Move down"
+msgid "Move to..."
 msgstr "下移"
 
 msgid "Move up"
@@ -3300,6 +3346,9 @@ msgstr "表演者"
 
 msgid "Personal API key"
 msgstr "个人 API 密钥"
+
+msgid "Pick"
+msgstr ""
 
 msgid "Pink"
 msgstr "粉色"
@@ -3876,9 +3925,6 @@ msgstr "重新同步媒体库"
 
 msgid "Retry"
 msgstr "重试"
-
-msgid "Reverse order"
-msgstr "倒序"
 
 msgid "Ribbon"
 msgstr "丝带频谱"
@@ -4678,6 +4724,9 @@ msgstr "系统"
 msgid "Tags"
 msgstr "标签"
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr "目标响度"
 
@@ -4698,6 +4747,9 @@ msgstr "API 令牌无效。请重新连接。"
 
 msgid "The anchored track is gone"
 msgstr "定位曲目已不存在"
+
+msgid "The changes to this playlist have not been saved."
+msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
 msgstr "最佳匹配优先，相同则按顺序。"
@@ -5230,6 +5282,12 @@ msgstr "晚于"
 msgid "all"
 msgstr "全部"
 
+#, fuzzy
+#| msgid "{count} folder"
+#| msgid_plural "{count} folders"
+msgid "and {count} more"
+msgstr "{count} 个文件夹"
+
 msgid "any"
 msgstr "任何"
 
@@ -5347,6 +5405,12 @@ msgstr[0] "{count} 月前"
 msgid "{count} of {members} can play this"
 msgstr "{members} 人中有 {count} 人可播放"
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} of {total} selected"
+msgstr "已选中 {count} 个文件夹"
+
 msgid "{count} play"
 msgid_plural "{count} plays"
 msgstr[0] "{count} 次播放"
@@ -5359,8 +5423,11 @@ msgid "{count} result"
 msgid_plural "{count} results"
 msgstr[0] "{count} 个结果"
 
+#, fuzzy
+#| msgid "{count} selected"
 msgid "{count} selected"
-msgstr "已选中 {count} 项"
+msgid_plural "{count} selected"
+msgstr[0] "已选中 {count} 项"
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -5407,6 +5474,11 @@ msgstr "{stage}：{completed} / {total}"
 
 msgid "{stage}: {completed}"
 msgstr "{stage}：{completed}"
+
+#, fuzzy
+#| msgid "{name} added {count} songs"
+msgid "{title} and {count} more"
+msgstr "{name} 添加了 {count} 首曲目"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
@@ -5488,6 +5560,12 @@ msgstr "{app_name} 的自动更新选项不可用。"
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "欢迎使用 Rufin 安装程序"
+
+#~ msgid "Edit Playlist"
+#~ msgstr "编辑播放列表"
+
+#~ msgid "Reverse order"
+#~ msgstr "倒序"
 
 #~ msgid "Days after month ends"
 #~ msgstr "月末后天数"

@@ -1193,6 +1193,11 @@ msgid "Clear queue"
 msgstr "Notīrīt rindu"
 
 #, fuzzy
+#| msgid "Range selection"
+msgid "Clear selection"
+msgstr "Diapazona atlase"
+
+#, fuzzy
 #| msgid "Clear Cache"
 msgid "Clear stream cache"
 msgstr "Notīrīt kešatmiņu"
@@ -1217,6 +1222,19 @@ msgstr "Notīrīt rindu"
 
 msgid "Clearing queue also clears the current song"
 msgstr "Rindas notīrīšana arī notīra pašreizējo dziesmu"
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
+msgstr ""
 
 #, fuzzy
 #| msgid "Clear Mapping"
@@ -1726,6 +1744,11 @@ msgstr "Atlasītās mapes"
 
 #, fuzzy
 #| msgid "Paste preset"
+msgid "Delete image"
+msgstr "Ielīmēt iepriekš iestatīto"
+
+#, fuzzy
+#| msgid "Paste preset"
 msgid "Delete permanently"
 msgstr "Ielīmēt iepriekš iestatīto"
 
@@ -1838,6 +1861,11 @@ msgstr "Disks"
 #| msgid "Unsaved changes."
 msgid "Discard changes?"
 msgstr "Nesaglabātas izmaiņas."
+
+#, fuzzy
+#| msgid "Discord"
+msgid "Discard"
+msgstr "Discord"
 
 msgid "Discography"
 msgstr "Diskogrāfija"
@@ -2010,9 +2038,6 @@ msgstr ""
 msgid "Edit Lyrics"
 msgstr "Rediģēt tekstus"
 
-msgid "Edit Playlist"
-msgstr "Rediģēt atskaņošanas sarakstu"
-
 msgid "Edit Smart Playlist"
 msgstr "Rediģēt viedo atskaņošanas sarakstu"
 
@@ -2036,6 +2061,11 @@ msgid "Edit theme"
 msgstr "Rediģēt metadatus"
 
 msgid "Edit"
+msgstr "Rediģēt"
+
+#, fuzzy
+#| msgid "Edit"
+msgid "Editing"
 msgstr "Rediģēt"
 
 msgid "Embed in track"
@@ -2809,6 +2839,9 @@ msgstr "Karaoke teksta izcelšanas krāsa"
 msgid "Karaoke mode"
 msgstr "Karaoke režīms"
 
+msgid "Keep Editing"
+msgstr ""
+
 msgid "Keep Rufin running after closing the window"
 msgstr "Turpināt Rufin darbību pēc loga aizvēršanas"
 
@@ -3322,6 +3355,21 @@ msgid "Motion"
 msgstr "Kustība"
 
 msgid "Move down"
+msgstr "Pārvietot lejup"
+
+#, fuzzy
+#| msgid "Removed from"
+msgid "Move to bottom"
+msgstr "Noņemts no"
+
+#, fuzzy
+#| msgid "Move up"
+msgid "Move to top"
+msgstr "Pārvietot augšup"
+
+#, fuzzy
+#| msgid "Move down"
+msgid "Move to..."
 msgstr "Pārvietot lejup"
 
 msgid "Move up"
@@ -3976,6 +4024,9 @@ msgstr ""
 #| msgid "Use API key"
 msgid "Personal API key"
 msgstr "Izmantot API atslēgu"
+
+msgid "Pick"
+msgstr ""
 
 msgid "Pink"
 msgstr "Rozā"
@@ -4660,9 +4711,6 @@ msgstr "Pārsinhronizēt bibliotēku"
 
 msgid "Retry"
 msgstr "Mēģināt vēlreiz"
-
-msgid "Reverse order"
-msgstr ""
 
 msgid "Ribbon"
 msgstr ""
@@ -5640,6 +5688,9 @@ msgstr "Sistēma"
 msgid "Tags"
 msgstr ""
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr "Vēlamais skaļums"
 
@@ -5661,6 +5712,9 @@ msgid "The API token was not accepted. Please connect again."
 msgstr "API atslēga netika pieņemta. Lūdzu, vēlreiz izveidojiet savienojumu."
 
 msgid "The anchored track is gone"
+msgstr ""
+
+msgid "The changes to this playlist have not been saved."
 msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
@@ -6315,6 +6369,12 @@ msgid "all"
 msgstr "Visi"
 
 #, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "and {count} more"
+msgstr "izvēlētas {count} mapes"
+
+#, fuzzy
 #| msgid "Any"
 msgid "any"
 msgstr "Jebkurš"
@@ -6466,6 +6526,12 @@ msgid "{count} of {members} can play this"
 msgstr ""
 
 #, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} of {total} selected"
+msgstr "izvēlētas {count} mapes"
+
+#, fuzzy
 #| msgid "{count} day ago"
 #| msgid_plural "{count} days ago"
 msgid "{count} play"
@@ -6490,7 +6556,10 @@ msgstr[2] "{count} rezultāti"
 #| msgid "{count} folder selected"
 #| msgid_plural "{count} folders selected"
 msgid "{count} selected"
-msgstr "izvēlētas {count} mapes"
+msgid_plural "{count} selected"
+msgstr[0] "izvēlētas {count} mapes"
+msgstr[1] "izvēlētas {count} mapes"
+msgstr[2] "izvēlētas {count} mapes"
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -6555,6 +6624,9 @@ msgstr "{statuss} · {posms} {pabeigts}{kopā}"
 #| msgid "{status} · {stage} {completed}{total}"
 msgid "{stage}: {completed}"
 msgstr "{statuss} · {posms} {pabeigts}{kopā}"
+
+msgid "{title} and {count} more"
+msgstr ""
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
@@ -6638,6 +6710,9 @@ msgstr "Lietotnes {app_name} automātiskās atjaunināšanas opcija ir nederīga
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Laipni lūdzam Rufin instalācijas programmā"
+
+#~ msgid "Edit Playlist"
+#~ msgstr "Rediģēt atskaņošanas sarakstu"
 
 #~ msgid "Queue a track to begin"
 #~ msgstr "Pievienojiet dziesmu rindai, lai sāktu"
@@ -6758,9 +6833,6 @@ msgstr "Laipni lūdzam Rufin instalācijas programmā"
 
 #~ msgid "Default right sidebar"
 #~ msgstr "Noklusējuma labais sānu panelis"
-
-#~ msgid "Discord"
-#~ msgstr "Discord"
 
 #~ msgid "Enter API credentials first"
 #~ msgstr "Vispirms ievadiet API autentifikācijas datus"

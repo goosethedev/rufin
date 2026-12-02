@@ -974,6 +974,9 @@ msgstr ""
 msgid "Clear queue"
 msgstr ""
 
+msgid "Clear selection"
+msgstr ""
+
 msgid "Clear stream cache"
 msgstr ""
 
@@ -990,6 +993,19 @@ msgid "Clear"
 msgstr ""
 
 msgid "Clearing queue also clears the current song"
+msgstr ""
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
 msgstr ""
 
 msgid "Clipping"
@@ -1396,6 +1412,9 @@ msgstr ""
 msgid "Delete folder"
 msgstr ""
 
+msgid "Delete image"
+msgstr ""
+
 msgid "Delete permanently"
 msgstr ""
 
@@ -1486,6 +1505,9 @@ msgid "Disc"
 msgstr ""
 
 msgid "Discard changes?"
+msgstr ""
+
+msgid "Discard"
 msgstr ""
 
 msgid "Discography"
@@ -1634,9 +1656,6 @@ msgstr ""
 msgid "Edit Lyrics"
 msgstr ""
 
-msgid "Edit Playlist"
-msgstr ""
-
 msgid "Edit Smart Playlist"
 msgstr ""
 
@@ -1656,6 +1675,9 @@ msgid "Edit theme"
 msgstr ""
 
 msgid "Edit"
+msgstr ""
+
+msgid "Editing"
 msgstr ""
 
 msgid "Embed in track"
@@ -2305,6 +2327,9 @@ msgstr ""
 msgid "Karaoke mode"
 msgstr ""
 
+msgid "Keep Editing"
+msgstr ""
+
 msgid "Keep Rufin running after closing the window"
 msgstr ""
 
@@ -2731,6 +2756,15 @@ msgid "Motion"
 msgstr ""
 
 msgid "Move down"
+msgstr ""
+
+msgid "Move to bottom"
+msgstr ""
+
+msgid "Move to top"
+msgstr ""
+
+msgid "Move to..."
 msgstr ""
 
 msgid "Move up"
@@ -3292,6 +3326,9 @@ msgid "Performer"
 msgstr ""
 
 msgid "Personal API key"
+msgstr ""
+
+msgid "Pick"
 msgstr ""
 
 msgid "Pink"
@@ -3868,9 +3905,6 @@ msgid "Resync Library"
 msgstr ""
 
 msgid "Retry"
-msgstr ""
-
-msgid "Reverse order"
 msgstr ""
 
 msgid "Ribbon"
@@ -4673,6 +4707,9 @@ msgstr ""
 msgid "Tags"
 msgstr ""
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr ""
 
@@ -4692,6 +4729,9 @@ msgid "The API token was not accepted. Please connect again."
 msgstr ""
 
 msgid "The anchored track is gone"
+msgstr ""
+
+msgid "The changes to this playlist have not been saved."
 msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
@@ -5225,6 +5265,9 @@ msgstr ""
 msgid "all"
 msgstr ""
 
+msgid "and {count} more"
+msgstr ""
+
 msgid "any"
 msgstr ""
 
@@ -5351,6 +5394,9 @@ msgstr[1] ""
 msgid "{count} of {members} can play this"
 msgstr ""
 
+msgid "{count} of {total} selected"
+msgstr ""
+
 msgid "{count} play"
 msgid_plural "{count} plays"
 msgstr[0] ""
@@ -5367,7 +5413,10 @@ msgstr[0] ""
 msgstr[1] ""
 
 msgid "{count} selected"
-msgstr ""
+msgid_plural "{count} selected"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -5417,6 +5466,9 @@ msgid "{stage}: {completed} / {total}"
 msgstr ""
 
 msgid "{stage}: {completed}"
+msgstr ""
+
+msgid "{title} and {count} more"
 msgstr ""
 
 #. Windows installer: FinishText.

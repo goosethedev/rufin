@@ -1156,6 +1156,11 @@ msgid "Clear queue"
 msgstr "Rimuovi coda"
 
 #, fuzzy
+#| msgid "Collection"
+msgid "Clear selection"
+msgstr "Collezione"
+
+#, fuzzy
 #| msgid "Clear artist"
 msgid "Clear stream cache"
 msgstr "Rimuovi artista"
@@ -1180,6 +1185,18 @@ msgstr "Rimuovi coda"
 
 msgid "Clearing queue also clears the current song"
 msgstr "Rimuovere la coda rimuove anche la canzone corrente"
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
+msgstr ""
 
 msgid "Clipping"
 msgstr ""
@@ -1677,6 +1694,11 @@ msgstr "Aggiungi cartella"
 
 #, fuzzy
 #| msgid "Delete Playlist"
+msgid "Delete image"
+msgstr "Cancella Playlist"
+
+#, fuzzy
+#| msgid "Delete Playlist"
 msgid "Delete permanently"
 msgstr "Cancella Playlist"
 
@@ -1782,6 +1804,11 @@ msgstr "Disco"
 
 msgid "Discard changes?"
 msgstr ""
+
+#, fuzzy
+#| msgid "Discord"
+msgid "Discard"
+msgstr "Discord"
 
 msgid "Discography"
 msgstr "Discografia"
@@ -1947,11 +1974,6 @@ msgstr ""
 msgid "Edit Lyrics"
 msgstr ""
 
-#, fuzzy
-#| msgid "Add to Playlist"
-msgid "Edit Playlist"
-msgstr "Aggiungi alla Playlist"
-
 msgid "Edit Smart Playlist"
 msgstr ""
 
@@ -1972,6 +1994,11 @@ msgstr ""
 
 msgid "Edit"
 msgstr ""
+
+#, fuzzy
+#| msgid "Connection"
+msgid "Editing"
+msgstr "Connessione"
 
 msgid "Embed in track"
 msgstr ""
@@ -2684,6 +2711,9 @@ msgstr ""
 msgid "Karaoke mode"
 msgstr ""
 
+msgid "Keep Editing"
+msgstr ""
+
 msgid "Keep Rufin running after closing the window"
 msgstr ""
 
@@ -3140,6 +3170,17 @@ msgid "Motion"
 msgstr "Collezione"
 
 msgid "Move down"
+msgstr ""
+
+#, fuzzy
+#| msgid "Add folder"
+msgid "Move to bottom"
+msgstr "Aggiungi cartella"
+
+msgid "Move to top"
+msgstr ""
+
+msgid "Move to..."
 msgstr ""
 
 msgid "Move up"
@@ -3730,6 +3771,9 @@ msgstr ""
 #| msgid "API key"
 msgid "Personal API key"
 msgstr "Chiave API"
+
+msgid "Pick"
+msgstr ""
 
 msgid "Pink"
 msgstr ""
@@ -4351,9 +4395,6 @@ msgid "Resync Library"
 msgstr ""
 
 msgid "Retry"
-msgstr ""
-
-msgid "Reverse order"
 msgstr ""
 
 msgid "Ribbon"
@@ -5226,6 +5267,9 @@ msgstr ""
 msgid "Tags"
 msgstr ""
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr ""
 
@@ -5247,6 +5291,9 @@ msgid "The API token was not accepted. Please connect again."
 msgstr ""
 
 msgid "The anchored track is gone"
+msgstr ""
+
+msgid "The changes to this playlist have not been saved."
 msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
@@ -5831,6 +5878,11 @@ msgid "all"
 msgstr "Tutto"
 
 #, fuzzy
+#| msgid "Connection failed"
+msgid "and {count} more"
+msgstr "Connessione fallita"
+
+#, fuzzy
 #| msgid "Any"
 msgid "any"
 msgstr "Qualunque"
@@ -5962,6 +6014,11 @@ msgstr[1] ""
 msgid "{count} of {members} can play this"
 msgstr ""
 
+#, fuzzy
+#| msgid "Artwork"
+msgid "{count} of {total} selected"
+msgstr "Copertina"
+
 msgid "{count} play"
 msgid_plural "{count} plays"
 msgstr[0] ""
@@ -5980,7 +6037,9 @@ msgstr[1] ""
 #, fuzzy
 #| msgid "Artwork"
 msgid "{count} selected"
-msgstr "Copertina"
+msgid_plural "{count} selected"
+msgstr[0] "Copertina"
+msgstr[1] "Copertina"
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -6030,6 +6089,9 @@ msgid "{stage}: {completed} / {total}"
 msgstr ""
 
 msgid "{stage}: {completed}"
+msgstr ""
+
+msgid "{title} and {count} more"
 msgstr ""
 
 #. Windows installer: FinishText.
@@ -6104,6 +6166,11 @@ msgid "Welcome to Rufin Setup"
 msgstr ""
 
 #, fuzzy
+#~| msgid "Add to Playlist"
+#~ msgid "Edit Playlist"
+#~ msgstr "Aggiungi alla Playlist"
+
+#, fuzzy
 #~| msgid "All Music"
 #~ msgid "Music"
 #~ msgstr "Tutta la Musica"
@@ -6134,9 +6201,6 @@ msgstr ""
 #~ msgid ". You only need to fill email and an application name parts"
 #~ msgstr ""
 #~ ". Avrai bisogno di compilare email e parti del nome dell'applicazione"
-
-#~ msgid "Discord"
-#~ msgstr "Discord"
 
 #, fuzzy
 #~| msgid "Allow remote connections"
