@@ -1167,6 +1167,11 @@ msgid "Clear queue"
 msgstr "清除播放佇列"
 
 #, fuzzy
+#| msgid "Selection"
+msgid "Clear selection"
+msgstr "選擇"
+
+#, fuzzy
 #| msgid "Search lyrics"
 msgid "Clear stream cache"
 msgstr "搜尋歌詞"
@@ -1192,6 +1197,17 @@ msgid "Clear"
 msgstr "清除播放佇列"
 
 msgid "Clearing queue also clears the current song"
+msgstr ""
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
 msgstr ""
 
 msgid "Clipping"
@@ -1716,6 +1732,11 @@ msgstr "選擇音樂資料夾"
 
 #, fuzzy
 #| msgid "Preset"
+msgid "Delete image"
+msgstr "預設集"
+
+#, fuzzy
+#| msgid "Preset"
 msgid "Delete permanently"
 msgstr "預設集"
 
@@ -1826,6 +1847,11 @@ msgstr "光碟"
 
 msgid "Discard changes?"
 msgstr ""
+
+#, fuzzy
+#| msgid "Discord"
+msgid "Discard"
+msgstr "Discord"
 
 msgid "Discography"
 msgstr ""
@@ -1998,11 +2024,6 @@ msgstr "歌詞"
 
 #, fuzzy
 #| msgid "Smart Playlist"
-msgid "Edit Playlist"
-msgstr "智慧播放清單"
-
-#, fuzzy
-#| msgid "Smart Playlist"
 msgid "Edit Smart Playlist"
 msgstr "智慧播放清單"
 
@@ -2030,6 +2051,11 @@ msgid "Edit theme"
 msgstr "編輯元資料"
 
 msgid "Edit"
+msgstr "編輯"
+
+#, fuzzy
+#| msgid "Edit"
+msgid "Editing"
 msgstr "編輯"
 
 #, fuzzy
@@ -2804,6 +2830,9 @@ msgstr ""
 msgid "Karaoke mode"
 msgstr ""
 
+msgid "Keep Editing"
+msgstr ""
+
 msgid "Keep Rufin running after closing the window"
 msgstr "讓 Rufin 在視窗關閉後仍然保持運行"
 
@@ -3309,6 +3338,21 @@ msgid "Motion"
 msgstr "位置"
 
 msgid "Move down"
+msgstr "下移"
+
+#, fuzzy
+#| msgid "Remove from Pins"
+msgid "Move to bottom"
+msgstr "從釘選中移除"
+
+#, fuzzy
+#| msgid "Move up"
+msgid "Move to top"
+msgstr "上移"
+
+#, fuzzy
+#| msgid "Move down"
+msgid "Move to..."
 msgstr "下移"
 
 msgid "Move up"
@@ -3986,6 +4030,9 @@ msgstr ""
 #| msgid "Use API key"
 msgid "Personal API key"
 msgstr "使用 API 金鑰"
+
+msgid "Pick"
+msgstr ""
 
 msgid "Pink"
 msgstr "粉紅色"
@@ -4697,9 +4744,6 @@ msgid "Resync Library"
 msgstr ""
 
 msgid "Retry"
-msgstr ""
-
-msgid "Reverse order"
 msgstr ""
 
 msgid "Ribbon"
@@ -5684,6 +5728,9 @@ msgstr "系統"
 msgid "Tags"
 msgstr ""
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr ""
 
@@ -5705,6 +5752,9 @@ msgid "The API token was not accepted. Please connect again."
 msgstr ""
 
 msgid "The anchored track is gone"
+msgstr ""
+
+msgid "The changes to this playlist have not been saved."
 msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
@@ -6326,6 +6376,12 @@ msgstr "晚於"
 msgid "all"
 msgstr ""
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "and {count} more"
+msgstr "已選擇 {count} 個資料夾"
+
 msgid "any"
 msgstr ""
 
@@ -6456,6 +6512,12 @@ msgid "{count} of {members} can play this"
 msgstr ""
 
 #, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} of {total} selected"
+msgstr "已選擇 {count} 個資料夾"
+
+#, fuzzy
 #| msgid "{count} day ago"
 #| msgid_plural "{count} days ago"
 msgid "{count} play"
@@ -6474,7 +6536,8 @@ msgstr[0] "{count} 個結果"
 #| msgid "{count} folder selected"
 #| msgid_plural "{count} folders selected"
 msgid "{count} selected"
-msgstr "已選擇 {count} 個資料夾"
+msgid_plural "{count} selected"
+msgstr[0] "已選擇 {count} 個資料夾"
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -6522,6 +6585,9 @@ msgid "{stage}: {completed} / {total}"
 msgstr ""
 
 msgid "{stage}: {completed}"
+msgstr ""
+
+msgid "{title} and {count} more"
 msgstr ""
 
 #. Windows installer: FinishText.
@@ -6596,6 +6662,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Smart Playlist"
+#~ msgid "Edit Playlist"
+#~ msgstr "智慧播放清單"
 
 #~ msgid "Queue a track to begin"
 #~ msgstr "將曲目加入佇列的開頭"
@@ -6675,9 +6746,6 @@ msgstr ""
 
 #~ msgid "Default right sidebar"
 #~ msgstr "預設右側邊欄"
-
-#~ msgid "Discord"
-#~ msgstr "Discord"
 
 #~ msgid "Enter API credentials first"
 #~ msgstr "先輸入 API 憑證"

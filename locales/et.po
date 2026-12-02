@@ -1076,6 +1076,11 @@ msgid "Clear queue"
 msgstr "Tühjenda esitusjärjekord"
 
 #, fuzzy
+#| msgid "Range selection"
+msgid "Clear selection"
+msgstr "Vahemiku valik"
+
+#, fuzzy
 #| msgid "Clear all cache"
 msgid "Clear stream cache"
 msgstr "Kustuta kõik vahemälud"
@@ -1094,6 +1099,18 @@ msgstr "Tühjenda"
 
 msgid "Clearing queue also clears the current song"
 msgstr "Esitusjärjekorra tühjendamine eemaldab ka hetkel esitamisel oleva loo"
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
+msgstr ""
 
 msgid "Clipping"
 msgstr "Ülemoonutus"
@@ -1525,6 +1542,11 @@ msgstr "Kas kustutad: „{name}“?"
 msgid "Delete folder"
 msgstr "Kustuta kaust"
 
+#, fuzzy
+#| msgid "Delete permanently"
+msgid "Delete image"
+msgstr "Kustuta lõplikult"
+
 msgid "Delete permanently"
 msgstr "Kustuta lõplikult"
 
@@ -1620,6 +1642,11 @@ msgstr "Plaat"
 
 msgid "Discard changes?"
 msgstr "Kas loobud muudatustest?"
+
+#, fuzzy
+#| msgid "Discord"
+msgid "Discard"
+msgstr "Discord"
 
 msgid "Discography"
 msgstr "Diskograafia"
@@ -1767,9 +1794,6 @@ msgstr ""
 msgid "Edit Lyrics"
 msgstr "Muuda laulusõnu"
 
-msgid "Edit Playlist"
-msgstr "Muuda esitusloendit"
-
 msgid "Edit Smart Playlist"
 msgstr "Muuda nutikat esitusloendit"
 
@@ -1789,6 +1813,11 @@ msgid "Edit theme"
 msgstr "Muuda kujundust"
 
 msgid "Edit"
+msgstr "Muuda"
+
+#, fuzzy
+#| msgid "Edit"
+msgid "Editing"
 msgstr "Muuda"
 
 msgid "Embed in track"
@@ -2471,6 +2500,9 @@ msgstr "Esiletõstmise värv karaoke-režiimis"
 msgid "Karaoke mode"
 msgstr "Karaoke-režiim"
 
+msgid "Keep Editing"
+msgstr ""
+
 msgid "Keep Rufin running after closing the window"
 msgstr "Jäta Rufin peale akna sulgemist tööle"
 
@@ -2940,6 +2972,21 @@ msgid "Motion"
 msgstr "Liikumine"
 
 msgid "Move down"
+msgstr "Liiguta allapoole"
+
+#, fuzzy
+#| msgid "Removed from"
+msgid "Move to bottom"
+msgstr "Eemaldatud asukohast"
+
+#, fuzzy
+#| msgid "Move up"
+msgid "Move to top"
+msgstr "Liiguta ülespoole"
+
+#, fuzzy
+#| msgid "Move down"
+msgid "Move to..."
 msgstr "Liiguta allapoole"
 
 msgid "Move up"
@@ -3548,6 +3595,9 @@ msgstr "Esineja"
 #| msgid "Use API key"
 msgid "Personal API key"
 msgstr "Kasuta API-võtit"
+
+msgid "Pick"
+msgstr ""
 
 msgid "Pink"
 msgstr "Roosa"
@@ -4170,11 +4220,6 @@ msgstr "Sünkrooni meediumikogu uuesti"
 
 msgid "Retry"
 msgstr "Proovi uuesti"
-
-#, fuzzy
-#| msgid "Reorder"
-msgid "Reverse order"
-msgstr "Muuda järjestust"
 
 msgid "Ribbon"
 msgstr "Riba"
@@ -5062,6 +5107,9 @@ msgstr "Süsteem"
 msgid "Tags"
 msgstr "Sildid"
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr "Sihtvaljus"
 
@@ -5081,6 +5129,9 @@ msgid "The API token was not accepted. Please connect again."
 msgstr "API tunnusluba polnud õige. Palun ühenda uuesti."
 
 msgid "The anchored track is gone"
+msgstr ""
+
+msgid "The changes to this playlist have not been saved."
 msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
@@ -5693,6 +5744,12 @@ msgid "all"
 msgstr "Väike"
 
 #, fuzzy
+#| msgid "{count} folder"
+#| msgid_plural "{count} folders"
+msgid "and {count} more"
+msgstr "{count} kaust"
+
+#, fuzzy
 #| msgid "Any"
 msgid "any"
 msgstr "Ükspuha milline"
@@ -5825,6 +5882,12 @@ msgstr[1] "{count} kuud tagasi"
 msgid "{count} of {members} can play this"
 msgstr ""
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} of {total} selected"
+msgstr "Oled valinud {count} kausta"
+
 msgid "{count} play"
 msgid_plural "{count} plays"
 msgstr[0] "{count} esitamine"
@@ -5844,7 +5907,9 @@ msgstr[1] "{count} tulemust"
 #| msgid "{count} folder selected"
 #| msgid_plural "{count} folders selected"
 msgid "{count} selected"
-msgstr "Oled valinud {count} kausta"
+msgid_plural "{count} selected"
+msgstr[0] "Oled valinud {count} kausta"
+msgstr[1] "Oled valinud {count} kausta"
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -5897,6 +5962,9 @@ msgstr "{stage}: {completed} / {total}"
 
 msgid "{stage}: {completed}"
 msgstr "{stage}: {completed}"
+
+msgid "{title} and {count} more"
+msgstr ""
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
@@ -5981,6 +6049,14 @@ msgstr "Rakenduse automaatse uuenduse seadistus on vigane: {app_name}."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
+
+#~ msgid "Edit Playlist"
+#~ msgstr "Muuda esitusloendit"
+
+#, fuzzy
+#~| msgid "Reorder"
+#~ msgid "Reverse order"
+#~ msgstr "Muuda järjestust"
 
 #~ msgid "Days after month ends"
 #~ msgstr "Päevi peale kuu lõppu"
@@ -6106,9 +6182,6 @@ msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
 
 #~ msgid "Default right sidebar"
 #~ msgstr "Vaikimisi parem külgpaan"
-
-#~ msgid "Discord"
-#~ msgstr "Discord"
 
 #~ msgid "Enter API credentials first"
 #~ msgstr "Esmalt sisesta API tuvastusandmed"

@@ -1122,6 +1122,11 @@ msgid "Clear queue"
 msgstr "Kosongkan antrean"
 
 #, fuzzy
+#| msgid "Range selection"
+msgid "Clear selection"
+msgstr "Pilihan rentang"
+
+#, fuzzy
 #| msgid "Clear all cache"
 msgid "Clear stream cache"
 msgstr "Hapus semua cache"
@@ -1140,6 +1145,17 @@ msgstr "Hapus"
 
 msgid "Clearing queue also clears the current song"
 msgstr "Mengosongkan antrean juga menghapus lagu yang sedang diputar"
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
+msgstr ""
 
 msgid "Clipping"
 msgstr ""
@@ -1591,6 +1607,11 @@ msgstr "Hapus folder"
 
 #, fuzzy
 #| msgid "Delete preset"
+msgid "Delete image"
+msgstr "Hapus preset"
+
+#, fuzzy
+#| msgid "Delete preset"
 msgid "Delete permanently"
 msgstr "Hapus preset"
 
@@ -1688,6 +1709,10 @@ msgstr "Disc"
 
 msgid "Discard changes?"
 msgstr "Buang perubahan?"
+
+#, fuzzy
+msgid "Discard"
+msgstr "Discord"
 
 msgid "Discography"
 msgstr "Diskografi"
@@ -1840,10 +1865,6 @@ msgstr ""
 msgid "Edit Lyrics"
 msgstr "Edit Lirik"
 
-#, fuzzy
-msgid "Edit Playlist"
-msgstr "Edit Playlist"
-
 msgid "Edit Smart Playlist"
 msgstr "Edit Playlist Pintar"
 
@@ -1866,6 +1887,10 @@ msgstr "Edit tema"
 
 #, fuzzy
 msgid "Edit"
+msgstr "Edit"
+
+#, fuzzy
+msgid "Editing"
 msgstr "Edit"
 
 msgid "Embed in track"
@@ -2579,6 +2604,9 @@ msgstr "Warna sorotan karaoke"
 msgid "Karaoke mode"
 msgstr "Mode Karaoke"
 
+msgid "Keep Editing"
+msgstr ""
+
 msgid "Keep Rufin running after closing the window"
 msgstr "Biarkan Rufin berjalan setelah jendela ditutup"
 
@@ -3050,6 +3078,21 @@ msgid "Motion"
 msgstr "Gerakan"
 
 msgid "Move down"
+msgstr "Pindahkan ke bawah"
+
+#, fuzzy
+#| msgid "Removed from"
+msgid "Move to bottom"
+msgstr "Dihapus dari"
+
+#, fuzzy
+#| msgid "Move up"
+msgid "Move to top"
+msgstr "Pindahkan ke atas"
+
+#, fuzzy
+#| msgid "Move down"
+msgid "Move to..."
 msgstr "Pindahkan ke bawah"
 
 msgid "Move up"
@@ -3648,6 +3691,9 @@ msgstr "Penampil"
 #| msgid "API key"
 msgid "Personal API key"
 msgstr "Kunci API"
+
+msgid "Pick"
+msgstr ""
 
 #, fuzzy
 msgid "Pink"
@@ -4269,9 +4315,6 @@ msgstr "Sinkronkan Ulang Pustaka"
 
 msgid "Retry"
 msgstr "Coba lagi"
-
-msgid "Reverse order"
-msgstr "Urutan terbalik"
 
 #, fuzzy
 msgid "Ribbon"
@@ -5129,6 +5172,9 @@ msgstr ""
 msgid "Tags"
 msgstr ""
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr ""
 
@@ -5148,6 +5194,9 @@ msgid "The API token was not accepted. Please connect again."
 msgstr ""
 
 msgid "The anchored track is gone"
+msgstr ""
+
+msgid "The changes to this playlist have not been saved."
 msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
@@ -5714,6 +5763,11 @@ msgid "all"
 msgstr "Semua"
 
 #, fuzzy
+#| msgid "Excluded folders"
+msgid "and {count} more"
+msgstr "Folder yang dikecualikan"
+
+#, fuzzy
 #| msgid "Any"
 msgid "any"
 msgstr "Semua"
@@ -5848,6 +5902,11 @@ msgstr[1] ""
 msgid "{count} of {members} can play this"
 msgstr ""
 
+#, fuzzy
+#| msgid "No folders selected"
+msgid "{count} of {total} selected"
+msgstr "Tidak ada folder dipilih"
+
 msgid "{count} play"
 msgid_plural "{count} plays"
 msgstr[0] ""
@@ -5863,7 +5922,8 @@ msgstr[0] ""
 msgstr[1] ""
 
 msgid "{count} selected"
-msgstr ""
+msgid_plural "{count} selected"
+msgstr[0] ""
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -5915,6 +5975,9 @@ msgid "{stage}: {completed} / {total}"
 msgstr ""
 
 msgid "{stage}: {completed}"
+msgstr ""
+
+msgid "{title} and {count} more"
 msgstr ""
 
 #. Windows installer: FinishText.
@@ -5994,6 +6057,13 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~ msgid "Edit Playlist"
+#~ msgstr "Edit Playlist"
+
+#~ msgid "Reverse order"
+#~ msgstr "Urutan terbalik"
 
 #~ msgid "Days after month ends"
 #~ msgstr "Hari setelah bulan berakhir"
@@ -6076,10 +6146,6 @@ msgstr ""
 
 #~ msgid "Default right sidebar"
 #~ msgstr "Sidebar sisi kanan bawaan"
-
-#, fuzzy
-#~ msgid "Discord"
-#~ msgstr "Discord"
 
 #~ msgid "Enter API credentials first"
 #~ msgstr "Masukan kredensial API terlebih dahulu"

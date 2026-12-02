@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-01 11:37+0000\n"
+"PO-Revision-Date: 2026-12-02 03:29+0000\n"
 "Last-Translator: Cyb3rR4bb1t <cyb3rr4bb1t@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/rufin/app/pl/>\n"
 "Language: pl\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 msgid ""
 "A Japanese dictionary is downloaded for furigana and romaji readings. This "
@@ -29,15 +29,20 @@ msgid ""
 "A relay helps your devices and rooms reach each other when they cannot "
 "connect directly."
 msgstr ""
+"Przekaźnik pomaga twoim urządzeniom i pokojom nawiązać kontakt ze sobą, gdy "
+"nie mogą połączyć się bezpośrednio."
 
 msgid ""
 "A relay locked with a token takes it at the end of its address: ?token=..."
 msgstr ""
+"Przekaźnik chroniony tokenem oczekuje go na końcu swojego adresu: ?token=..."
 
 msgid ""
 "Albums and artists are grouped again from your files' tags, which can take a "
 "while in a large library."
 msgstr ""
+"Albumy i artyści są ponownie grupowani na podstawie tagów w twoich plikach, "
+"co może zająć więcej czasu w przypadku dużej biblioteki."
 
 msgid ""
 "Approving gives this device access to your profile and saved source logins."
@@ -84,7 +89,6 @@ msgid ""
 msgstr ""
 "Pobrane pliki z tego źródła zostaną usunięte, a reguły automatyczne wyłączone"
 
-#, fuzzy
 msgid ""
 "Files without an album artist tag form one album per folder instead of one "
 "per artist"
@@ -102,8 +106,10 @@ msgid ""
 "If Discord is not installed as a flatpak, you need to give socket access to "
 "Rufin. If it is installed as a flatpak, this is not needed."
 msgstr ""
+"Jeśli Discord nie jest zainstalowany jako Flatpak, musisz przyznać Rufin "
+"dostęp do gniazda. Jeśli jest zainstalowany jako Flatpak, nie jest to "
+"wymagane."
 
-#, fuzzy
 msgid ""
 "List shared folders on this server using the entered credentials or guest "
 "access"
@@ -115,15 +121,21 @@ msgid ""
 "Listens from Rufin, ListenBrainz or Last.fm, or play counts from other "
 "players"
 msgstr ""
+"Odsłuchania z Rufin, ListenBrainz lub Last.fm, lub liczba odtworzeń z innych "
+"odtwarzaczy"
 
 msgid ""
 "Logs have secrets and absolute folder paths redacted, but you may still want "
 "to review the logs before sharing them"
 msgstr ""
+"Logi mają usunięte poufne dane i ścieżki bezwzględne folderów, ale warto je "
+"przejrzeć przed udostępnieniem"
 
 msgid ""
 "Music never passes through a public relay. A relay of your own may carry it."
 msgstr ""
+"Muzyka nigdy nie przechodzi przez publiczny przekaźnik. Może ją przesłać "
+"tylko twój własny przekaźnik."
 
 msgid "No results ¯\\_(°╭╮°)_/¯"
 msgstr "Brak wyników ¯\\_(°╭╮°)_/¯"
@@ -132,6 +144,8 @@ msgid ""
 "No secret service found. Rufin will use a file to store its credentials. "
 "Cancelling will not save credentials at all."
 msgstr ""
+"Nie znaleziono usługi Secret Service. Rufin przechowa poświadczenia w pliku. "
+"Anulowanie nie zapisze żadnych poświadczeń."
 
 #, python-brace-format
 msgid ""
@@ -140,8 +154,11 @@ msgid ""
 "otherwise Rufin will use a file to store its credentials. Cancelling will "
 "not save credentials at all."
 msgstr ""
+"Nie znaleziono usługi Secret Service. Możesz mieć taką usługę, ale portal "
+"może nie działać. Sprawdź, czy {link_start}to zgłoszenie{link_end} "
+"rozwiązuje problem. Jeśli nie to Rufin użyje pliku do przechowywania "
+"poświadczeń. Anulowanie nie zapisze żadnych poświadczeń."
 
-#, fuzzy
 msgid ""
 "Only downloads from this rule will be deleted. Shared and manual downloads "
 "stay"
@@ -149,13 +166,11 @@ msgstr ""
 "Tylko pobrania zgodne z tą regułą zostaną usunięte. Pozostaną pobrania "
 "udostępnione i dodane ręcznie"
 
-#, fuzzy
 msgid ""
 "Only imports the tracks as a playlist, does not watch the folder for changes."
 msgstr ""
 "Importuje utwory tylko jako playlistę, nie sprawdza folderu pod kątem zmian."
 
-#, fuzzy
 msgid ""
 "Open Rufin Connect on another device, connect via Join button or by copying "
 "invitation code"
@@ -163,7 +178,6 @@ msgstr ""
 "Otwórz Rufin Connect na innym urządzeniu, połącz się za pomocą przycisku "
 "Dołącz lub skopiuj kod zaproszenia"
 
-#, fuzzy
 msgid ""
 "Relative paths start at the music folder or source URL. Local paths can also "
 "be absolute."
@@ -171,7 +185,6 @@ msgstr ""
 "Ścieżki względne zaczynają się od folderu muzyki lub źródłowego adresu URL. "
 "Ścieżki lokalne mogą być również bezwzględne."
 
-#, fuzzy
 msgid ""
 "Remove all Rufin data and settings except saved connections and credentials? "
 "Rufin will restart after clearing the data."
@@ -179,7 +192,6 @@ msgstr ""
 "Usunąć wszystkie dane i ustawienia Rufin, z wyjątkiem zapisanych połączeń i "
 "poświadczeń? Rufin się zrestartuje po wyczyszczeniu danych."
 
-#, fuzzy
 msgid ""
 "Remove all Rufin data, settings and saved logins? Rufin will restart after "
 "clearing the data."
@@ -187,7 +199,6 @@ msgstr ""
 "Usunąć wszystkie dane Rufin, ustawienia i zapisane loginy? Rufin się "
 "zrestartuje po wyczyszczeniu danych."
 
-#, fuzzy
 msgid ""
 "Remove everything Rufin keeps about Local, including its favorites, ratings "
 "and lyrics? Your music files will not be deleted."
@@ -195,7 +206,6 @@ msgstr ""
 "Usunąć wszystko, co Rufin przechowuje lokalnie, w tym polubienia, oceny i "
 "teksty piosenek? Twoje pliki muzyczne nie zostaną usunięte."
 
-#, fuzzy
 msgid ""
 "Remove everything Rufin keeps about {name}, including its favorites, ratings "
 "and lyrics?"
@@ -208,106 +218,151 @@ msgid ""
 "{sources}\n"
 "Their retained user state and saved logins will remain unless selected."
 msgstr ""
+"Zastąpić wybrane treści i usunąć te skonfigurowane źródła?\n"
+"{sources}\n"
+"Ich zachowany stan użytkownika i zapisane loginy pozostaną, chyba że zostaną "
+"wybrane."
 
 msgid ""
 "Replace the selected contents with this backup? Local folder permissions may "
 "need to be selected again."
 msgstr ""
+"Zastąpić zaznaczone elementy tą kopią zapasową? Może być konieczne ponowne "
+"wybranie uprawnień do folderu lokalnego."
 
 msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr ""
+"Przekieruj media przez to urządzenie zamiast udostępniać adresy URL dostawcy "
+"do renderera"
 
 msgid ""
 "Rufin asks these services about the music you play. All of this can be "
 "changed later in Preferences."
 msgstr ""
+"Rufin pyta te serwisy o muzykę, której słuchasz. Wszystko to można zmienić "
+"później w preferencjach."
 
 msgid ""
 "Rufin asks these services about the music you play. All of this can be "
 "changed later in Settings."
 msgstr ""
+"Rufin pyta te serwisy o muzykę, której słuchasz. Wszystko to można zmienić "
+"później w ustawieniach."
 
 msgid ""
 "Rufin will calculate the missing EBU R128 metadata for the whole library. "
 "This can use significant CPU, battery, and network bandwidth for a long time."
 msgstr ""
+"Rufin obliczy brakujące metadane EBU R128 dla całej biblioteki. Może to "
+"wymagać znacznej mocy obliczeniowej procesora, zużycia baterii i "
+"przepustowości sieci przez długi czas."
 
 msgid ""
 "Run by the Iroh project. They see who connects to whom, never what is sent."
 msgstr ""
+"Obsługiwane przez projekt Iroh. Oni widzą, kto łączy się z kim, ale nigdy co "
+"jest wysyłane."
 
 msgid ""
 "Some changes were saved. Close this editor and reopen it to review the "
 "result."
 msgstr ""
+"Pewne zmiany zostały zapisane. Zamknij ten edytor i otwórz go ponownie, aby "
+"zobaczyć wynik."
 
 msgid ""
 "Temporary library storage is in use. Changes may be lost when Rufin closes."
 msgstr ""
+"Biblioteka jest przechowywana tymczasowo. Zmiany mogą zostać utracone po "
+"zamknięciu Rufina."
 
 msgid ""
 "Thank you for trying out Rufin! If you have problems or suggestions, please "
 "open an issue in Github."
 msgstr ""
+"Dziękujemy za wypróbowanie Rufina! Jeśli masz problemy lub sugestie, prosimy "
+"o zgłoszenie ich na Githubie."
 
 msgid ""
 "This is a fallback artwork Rufin uses, do you want to set this as the item "
 "artwork?"
 msgstr ""
+"To jest domyślna grafika używana przez Rufina, czy chcesz ustawić ją jako "
+"grafikę elementu?"
 
 msgid ""
 "This is not supported natively by this source, but Rufin can show partial "
 "stars and then round them up for the source"
 msgstr ""
+"Ta funkcja nie jest natywnie obsługiwana przez to źródło, ale Rufin może "
+"wyświetlać częściowe gwiazdki i zaokrąglać je w górę dla tego źródła"
 
 msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
+"To jest własność Rufina. Może zawierać wpisy ze wszystkich skonfigurowanych "
+"źródeł, ale nie jest synchronizowane z urządzeniami zdalnymi."
 
 msgid ""
 "This will log you out and clear your secrets including API ones. Your app "
 "cache is not touched."
 msgstr ""
+"To spowoduje wylogowanie i wyczyszczenie wszystkich poufnych danych, w tym "
+"dane API. Pamięć podręczna aplikacji pozostanie nienaruszona."
 
 msgid ""
 "This will overwrite your lyrics file with what Rufin fetched, it may be a "
 "better experience to use a dedicated program or plugin to fetch lyrics "
 "instead."
 msgstr ""
+"To nadpisze Twój plik z tekstami piosenek tym, co pobrał Rufin. Lepszym "
+"doświadczeniem może być użycie dedykowanego programu lub wtyczki do "
+"pobierania tekstów zamiast tego."
 
 msgid ""
 "This will write the stored ratings to your files, and also modify them every "
 "time you change a rating."
 msgstr ""
+"To zapisze przechowywane oceny do twoich plików i będzie je modyfikować za "
+"każdym razem, gdy zmienisz ocenę."
 
 msgid ""
 "Through public relays, which help devices find each other. They see who "
 "connects to whom, never what is sent."
 msgstr ""
+"Przez publiczne przekaźniki, które pomagają urządzeniom się odnaleźć. Widzą, "
+"kto łączy się z kim, nigdy co jest wysyłane."
 
 msgid ""
 "Track evens out every song, while Album preserves the intended differences "
 "within each album"
 msgstr ""
+"Tryb Utwór wyrównuje głośność każdego utworu, natomiast tryb Album zachowuje "
+"zamierzone różnice w obrębie każdego albumu"
 
 msgid ""
 "You have set Rufin to automatically download your entire library. This can "
 "use a lot of data. Do you confirm?"
 msgstr ""
+"Ustawiłeś Rufina do automatycznego pobierania całej biblioteki. Może to "
+"zużyć dużo danych. Czy potwierdzasz?"
 
 msgid ""
 "You will need to reconnect through the clients you use with the new API key."
 msgstr ""
+"Będziesz musiał ponownie połączyć się swoimi klientami z nowym kluczem API."
 
 msgid ""
 "{name} at {address} will be able to control Rufin and manage your library."
 msgstr ""
+"{name} pod adresem {address} będzie mógł sterować Rufinem i zarządzać twoją "
+"biblioteką."
 
 msgid "+1 track"
-msgstr ""
+msgstr "+1 utwór"
 
 msgid "+5 min"
 msgstr "+5 min"
@@ -328,37 +383,37 @@ msgid "1 year"
 msgstr "1 rok"
 
 msgid "10 bands"
-msgstr ""
+msgstr "10 pasm"
 
 msgid "12 hours"
-msgstr ""
+msgstr "12 godzin"
 
 msgid "18 bands"
-msgstr ""
+msgstr "18 pasm"
 
 msgid "24 hours"
-msgstr ""
+msgstr "24 godziny"
 
 msgid "31 bands"
-msgstr ""
+msgstr "31 pasm"
 
 msgid "5 Latest Albums"
-msgstr ""
+msgstr "5 Ostatnich albumów"
 
 msgid "6 hours"
-msgstr ""
+msgstr "6 godzin"
 
 msgid "A device on another network needs a relay and an invitation"
-msgstr ""
+msgstr "Urządzenie w innej sieci wymaga przekaźnika i zaproszenia"
 
 msgid "A new update is available, restart to apply"
-msgstr ""
+msgstr "Dostępna jest nowa aktualizacja, uruchom ponownie aby ją zastosować"
 
 msgid "A server reached at its local address is not cached"
-msgstr ""
+msgstr "Serwer osiągnięty pod lokalnym adresem nie jest buforowany"
 
 msgid "A"
-msgstr ""
+msgstr "A"
 
 msgid "API key (Subsonic)"
 msgstr "Klucz API (Subsonic)"
@@ -367,28 +422,26 @@ msgid "API key"
 msgstr "Klucz API"
 
 msgid "About Rufin"
-msgstr ""
+msgstr "O Rufinie"
 
 msgid "About the public relays"
-msgstr ""
+msgstr "O publicznych przekaźnikach"
 
 msgid "Absolute"
-msgstr ""
+msgstr "Absolutny"
 
 msgid "Accent color"
-msgstr ""
+msgstr "Kolor akcentu"
 
 msgid "Access denied"
 msgstr "Odmowa dostępu"
 
-#, fuzzy
 msgid "Access token"
 msgstr "Token dostępu"
 
 msgid "Accessibility"
 msgstr "Dostępność"
 
-#, fuzzy
 msgid "Account"
 msgstr "Konto"
 
@@ -396,256 +449,256 @@ msgid "Actions"
 msgstr "Akcje"
 
 msgid "Active {when}"
-msgstr ""
+msgstr "Aktywny {when}"
 
 msgid "Active"
-msgstr ""
+msgstr "Aktywne"
 
 msgid "Activity"
-msgstr ""
+msgstr "Aktywność"
 
 msgid "Add Manually"
-msgstr ""
+msgstr "Dodaj ręcznie"
 
 msgid "Add SMB folder"
-msgstr ""
+msgstr "Dodaj folder SMB"
 
 msgid "Add Source"
-msgstr ""
+msgstr "Dodaj źródło"
 
 msgid "Add Station"
-msgstr ""
+msgstr "Dodaj stację"
 
 msgid "Add WebDAV folder"
-msgstr ""
+msgstr "Dodaj folder WebDAV"
 
 msgid "Add a matching server prefix"
-msgstr ""
+msgstr "Dodaj pasujący prefiks serwera"
 
 msgid "Add a music folder"
-msgstr ""
+msgstr "Dodaj folder z muzyką"
 
 msgid "Add a music source to start listening."
-msgstr ""
+msgstr "Dodaj źródło muzyki, aby rozpocząć słuchanie."
 
 msgid "Add a new source"
-msgstr ""
+msgstr "Dodaj nowe źródło"
 
 msgid "Add a source to configure downloads."
-msgstr ""
+msgstr "Dodaj źródło, aby skonfigurować pobieranie."
 
 msgid "Add a title"
-msgstr ""
+msgstr "Dodaj tytuł"
 
 msgid "Add band"
-msgstr ""
+msgstr "Dodaj pasmo"
 
 msgid "Add current"
-msgstr ""
+msgstr "Dodaj bieżący"
 
 msgid "Add folder"
-msgstr ""
+msgstr "Dodaj folder"
 
 msgid "Add group"
-msgstr ""
+msgstr "Dodaj grupę"
 
 msgid "Add image"
-msgstr ""
+msgstr "Dodaj obraz"
 
 msgid "Add music"
-msgstr ""
+msgstr "Dodaj muzykę"
 
 msgid "Add rule"
-msgstr ""
+msgstr "Dodaj regułę"
 
 msgid "Add server"
-msgstr ""
+msgstr "Dodaj serwer"
 
 msgid "Add to Favorites"
-msgstr ""
+msgstr "Dodaj do Ulubione"
 
 msgid "Add to Playlist"
-msgstr ""
+msgstr "Dodaj do playlisty"
 
 msgid "Add to Saved"
-msgstr ""
+msgstr "Dodaj do Zapisane"
 
 msgid "Add to folder"
-msgstr ""
+msgstr "Dodaj do folderu"
 
 msgid "Add to library"
-msgstr ""
+msgstr "Dodaj do biblioteki"
 
 msgid "Add to {saved_on}"
-msgstr ""
+msgstr "Dodaj do {saved_on}"
 
 msgid "Add tracks when fewer than this many remain"
-msgstr ""
+msgstr "Dodaj utwory, gdy pozostało mniej niż"
 
 msgid "Add"
-msgstr ""
+msgstr "Dodaj"
 
 msgid "Added by {name}"
-msgstr ""
+msgstr "Dodane przez {name}"
 
 msgid "Added to"
-msgstr ""
+msgstr "Dodano do"
 
 msgid "Added"
-msgstr ""
+msgstr "Dodano"
 
 msgid "Album Artists"
-msgstr ""
+msgstr "Artyści Albumu"
 
 msgid "Album artist sort"
-msgstr ""
+msgstr "Sortowanie artysty albumu"
 
 msgid "Album artist"
-msgstr ""
+msgstr "Artysta albumu"
 
 msgid "Album artists"
-msgstr ""
+msgstr "Artyści albumu"
 
 msgid "Album covers"
-msgstr ""
+msgstr "Okładki albumów"
 
 msgid "Album details"
-msgstr ""
+msgstr "Szczegóły albumu"
 
 msgid "Album gain"
-msgstr ""
+msgstr "Wzmocnienie albumu"
 
 msgid "Album peak"
-msgstr ""
+msgstr "Szczytowa wartość albumu"
 
 msgid "Album radio"
-msgstr ""
+msgstr "Radio albumu"
 
 msgid "Album sort"
-msgstr ""
+msgstr "Sortowanie albumu"
 
 msgid "Album title"
-msgstr ""
+msgstr "Tytuł albumu"
 
 msgid "Album tracks"
-msgstr ""
+msgstr "Utwory albumu"
 
 msgid "Album unavailable"
-msgstr ""
+msgstr "Album niedostępny"
 
 msgid "Album"
-msgstr ""
+msgstr "Album"
 
 msgid "Albums"
-msgstr ""
+msgstr "Albumy"
 
 msgid "All Music"
-msgstr ""
+msgstr "Cała Muzyka"
 
 msgid "All Playlists"
-msgstr ""
+msgstr "Wszystkie Playlisty"
 
 msgid "All time"
-msgstr ""
+msgstr "Cały czas"
 
 msgid "All"
-msgstr ""
+msgstr "Wszystkie"
 
 msgid "Allow downloading"
-msgstr ""
+msgstr "Zezwól na pobieranie"
 
 msgid "Allow permanently deleting tracks"
-msgstr ""
+msgstr "Zezwól na trwałe usuwanie utworów"
 
 msgid "Allow remote connections"
-msgstr ""
+msgstr "Zezwalaj na połączenia zdalne"
 
 msgid "Already in your library"
-msgstr ""
+msgstr "Już w twojej bibliotece"
 
 msgid "Also album types and tag suggestions"
-msgstr ""
+msgstr "Również typy albumów i sugestie tagów"
 
 msgid "Alternate addresses"
-msgstr ""
+msgstr "Alternatywne adresy"
 
 msgid "Alternate row colors"
-msgstr ""
+msgstr "Zmienne kolory wierszy"
 
 msgid "Anonymous (WebDAV / SMB)"
-msgstr ""
+msgstr "Anonimowy (WebDAV / SMB)"
 
 msgid "Anonymous"
-msgstr ""
+msgstr "Anonimowy"
 
 msgid "Any"
-msgstr ""
+msgstr "Dowolny"
 
 msgid "Anywhere"
-msgstr ""
+msgstr "Wszędzie"
 
 msgid "Anywhere, through your own relay"
-msgstr ""
+msgstr "Wszędzie, przez własny przekaźnik"
 
 msgid "App icon"
-msgstr ""
+msgstr "Ikona aplikacji"
 
 msgid "App settings"
-msgstr ""
+msgstr "Ustawienia aplikacji"
 
 msgid "Appearance"
-msgstr ""
+msgstr "Wygląd"
 
 msgid "Appears On"
-msgstr ""
+msgstr "Występuje w"
 
 msgid "Application name"
-msgstr ""
+msgstr "Nazwa aplikacji"
 
 msgid "Applies to sidebar and fullscreen separately"
-msgstr ""
+msgstr "Stosowane osobno do paska bocznego i trybu pełnoekranowego"
 
 msgid "Apply"
-msgstr ""
+msgstr "Zastosuj"
 
 msgid "Approve sign-in in your browser"
-msgstr ""
+msgstr "Zatwierdź logowanie w przeglądarce"
 
 msgid "Approve this device?"
-msgstr ""
+msgstr "Zatwierdzić to urządzenie?"
 
 msgid "Approve"
-msgstr ""
+msgstr "Zatwierdź"
 
 msgid "April {year}"
-msgstr ""
+msgstr "Kwiecień {year}"
 
 msgid "Artist albums"
-msgstr ""
+msgstr "Albumy artysty"
 
 msgid "Artist details"
-msgstr ""
+msgstr "Szczegóły artysty"
 
 msgid "Artist images"
-msgstr ""
+msgstr "Zdjęcia artystów"
 
 msgid "Artist name"
-msgstr ""
+msgstr "Nazwa artysty"
 
 msgid "Artist pictures, covers and tags from MusicBrainz, Last.fm and Wikidata"
-msgstr ""
+msgstr "Obrazy artystów, okładki oraz tagi z MusicBrainz, Last.fm i Wikidata"
 
 msgid "Artist radio"
-msgstr ""
+msgstr "Radio artysty"
 
 msgid "Artist sort"
-msgstr ""
+msgstr "Sortowanie artysty"
 
 msgid "Artist tracks"
-msgstr ""
+msgstr "Utwory artysty"
 
 msgid "Artist unavailable"
-msgstr ""
+msgstr "Artysta niedostępny"
 
 msgid "Artist"
 msgstr ""
@@ -1021,6 +1074,9 @@ msgstr ""
 msgid "Clear queue"
 msgstr ""
 
+msgid "Clear selection"
+msgstr ""
+
 msgid "Clear stream cache"
 msgstr ""
 
@@ -1037,6 +1093,19 @@ msgid "Clear"
 msgstr ""
 
 msgid "Clearing queue also clears the current song"
+msgstr ""
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
 msgstr ""
 
 msgid "Clipping"
@@ -1443,6 +1512,9 @@ msgstr ""
 msgid "Delete folder"
 msgstr ""
 
+msgid "Delete image"
+msgstr ""
+
 msgid "Delete permanently"
 msgstr ""
 
@@ -1533,6 +1605,9 @@ msgid "Disc"
 msgstr ""
 
 msgid "Discard changes?"
+msgstr ""
+
+msgid "Discard"
 msgstr ""
 
 msgid "Discography"
@@ -1681,9 +1756,6 @@ msgstr ""
 msgid "Edit Lyrics"
 msgstr ""
 
-msgid "Edit Playlist"
-msgstr ""
-
 msgid "Edit Smart Playlist"
 msgstr ""
 
@@ -1703,6 +1775,9 @@ msgid "Edit theme"
 msgstr ""
 
 msgid "Edit"
+msgstr ""
+
+msgid "Editing"
 msgstr ""
 
 msgid "Embed in track"
@@ -2200,7 +2275,6 @@ msgstr ""
 msgid "Hold and drag to resize"
 msgstr ""
 
-#, fuzzy
 msgid "Hold any of these to shuffle"
 msgstr "(przytrzymaj aby wymieszać)"
 
@@ -2352,6 +2426,9 @@ msgid "Karaoke highlight color"
 msgstr ""
 
 msgid "Karaoke mode"
+msgstr ""
+
+msgid "Keep Editing"
 msgstr ""
 
 msgid "Keep Rufin running after closing the window"
@@ -2780,6 +2857,15 @@ msgid "Motion"
 msgstr ""
 
 msgid "Move down"
+msgstr ""
+
+msgid "Move to bottom"
+msgstr ""
+
+msgid "Move to top"
+msgstr ""
+
+msgid "Move to..."
 msgstr ""
 
 msgid "Move up"
@@ -3341,6 +3427,9 @@ msgid "Performer"
 msgstr ""
 
 msgid "Personal API key"
+msgstr ""
+
+msgid "Pick"
 msgstr ""
 
 msgid "Pink"
@@ -3917,9 +4006,6 @@ msgid "Resync Library"
 msgstr ""
 
 msgid "Retry"
-msgstr ""
-
-msgid "Reverse order"
 msgstr ""
 
 msgid "Ribbon"
@@ -4723,6 +4809,9 @@ msgstr ""
 msgid "Tags"
 msgstr ""
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr ""
 
@@ -4742,6 +4831,9 @@ msgid "The API token was not accepted. Please connect again."
 msgstr ""
 
 msgid "The anchored track is gone"
+msgstr ""
+
+msgid "The changes to this playlist have not been saved."
 msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
@@ -5044,7 +5136,6 @@ msgstr ""
 msgid "Use accent color"
 msgstr ""
 
-#, fuzzy
 msgid "Use access token instead"
 msgstr "Token dostępu"
 
@@ -5276,6 +5367,9 @@ msgstr ""
 msgid "all"
 msgstr ""
 
+msgid "and {count} more"
+msgstr ""
+
 msgid "any"
 msgstr ""
 
@@ -5406,6 +5500,9 @@ msgstr[1] ""
 msgid "{count} of {members} can play this"
 msgstr ""
 
+msgid "{count} of {total} selected"
+msgstr ""
+
 msgid "{count} play"
 msgid_plural "{count} plays"
 msgstr[0] ""
@@ -5423,7 +5520,10 @@ msgstr[0] ""
 msgstr[1] ""
 
 msgid "{count} selected"
-msgstr ""
+msgid_plural "{count} selected"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -5473,6 +5573,9 @@ msgid "{stage}: {completed} / {total}"
 msgstr ""
 
 msgid "{stage}: {completed}"
+msgstr ""
+
+msgid "{title} and {count} more"
 msgstr ""
 
 #. Windows installer: FinishText.

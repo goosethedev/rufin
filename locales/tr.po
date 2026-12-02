@@ -1082,6 +1082,11 @@ msgstr "Şarkı sözü önbelleğini temizle"
 msgid "Clear queue"
 msgstr "Kuyruğu temizle"
 
+#, fuzzy
+#| msgid "Range selection"
+msgid "Clear selection"
+msgstr "Aralık seçimi"
+
 msgid "Clear stream cache"
 msgstr "Akış önbelleğini temizle"
 
@@ -1099,6 +1104,18 @@ msgstr "Temizle"
 
 msgid "Clearing queue also clears the current song"
 msgstr "Kuyruğu temizlemek mevcut şarkıyı da temizler"
+
+msgid "Click above or below a track to move the picked track there."
+msgid_plural ""
+"Click above or below a track to move the {count} picked tracks there."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Click above or below a track to move the {count} picked tracks there."
+msgstr ""
+
+msgid "Click where they go"
+msgstr ""
 
 msgid "Clipping"
 msgstr "Kırpılma"
@@ -1527,6 +1544,11 @@ msgstr "\"{name}\" silinsin mi?"
 msgid "Delete folder"
 msgstr "Klasörü sil"
 
+#, fuzzy
+#| msgid "Delete permanently"
+msgid "Delete image"
+msgstr "Kalıcı olarak sil"
+
 msgid "Delete permanently"
 msgstr "Kalıcı olarak sil"
 
@@ -1620,6 +1642,11 @@ msgstr "Disk"
 
 msgid "Discard changes?"
 msgstr "Değişiklikler atılsın mı?"
+
+#, fuzzy
+#| msgid "Disc"
+msgid "Discard"
+msgstr "Disk"
 
 msgid "Discography"
 msgstr "Diskografi"
@@ -1769,9 +1796,6 @@ msgstr "Önceden"
 msgid "Edit Lyrics"
 msgstr "Şarkı Sözlerini Düzenle"
 
-msgid "Edit Playlist"
-msgstr "Çalma Listesini Düzenle"
-
 msgid "Edit Smart Playlist"
 msgstr "Akıllı Çalma Listesini Düzenle"
 
@@ -1791,6 +1815,11 @@ msgid "Edit theme"
 msgstr "Temayı düzenle"
 
 msgid "Edit"
+msgstr "Düzenle"
+
+#, fuzzy
+#| msgid "Edit"
+msgid "Editing"
 msgstr "Düzenle"
 
 msgid "Embed in track"
@@ -2456,6 +2485,9 @@ msgstr "Karaoke vurgu rengi"
 msgid "Karaoke mode"
 msgstr "Karaoke modu"
 
+msgid "Keep Editing"
+msgstr ""
+
 msgid "Keep Rufin running after closing the window"
 msgstr "Pencereyi kapattıktan sonra Rufin'i çalışır durumda tut"
 
@@ -2898,6 +2930,21 @@ msgid "Motion"
 msgstr "Hareket"
 
 msgid "Move down"
+msgstr "Aşağı taşı"
+
+#, fuzzy
+#| msgid "Removed from"
+msgid "Move to bottom"
+msgstr "Şuradan kaldırıldı"
+
+#, fuzzy
+#| msgid "Move up"
+msgid "Move to top"
+msgstr "Yukarı taşı"
+
+#, fuzzy
+#| msgid "Move down"
+msgid "Move to..."
 msgstr "Aşağı taşı"
 
 msgid "Move up"
@@ -3484,6 +3531,9 @@ msgstr "İcracı"
 
 msgid "Personal API key"
 msgstr "Kişisel API anahtarı"
+
+msgid "Pick"
+msgstr ""
 
 msgid "Pink"
 msgstr "Pembe"
@@ -4082,9 +4132,6 @@ msgstr "Kitaplığı Yeniden Eşitle"
 
 msgid "Retry"
 msgstr "Yeniden dene"
-
-msgid "Reverse order"
-msgstr "Sırayı tersine çevir"
 
 msgid "Ribbon"
 msgstr "Şerit"
@@ -4921,6 +4968,9 @@ msgstr "Sistem"
 msgid "Tags"
 msgstr "Etiketler"
 
+msgid "Tap where they go"
+msgstr ""
+
 msgid "Target loudness"
 msgstr "Hedef ses yüksekliği"
 
@@ -4941,6 +4991,9 @@ msgstr "API token'ı kabul edilmedi. Lütfen yeniden bağlanın."
 
 msgid "The anchored track is gone"
 msgstr "Sabitlenen parça gitti"
+
+msgid "The changes to this playlist have not been saved."
+msgstr ""
 
 msgid "The closest match wins; on a tie, the higher one."
 msgstr "En yakın eşleşme kazanır; eşitlik durumunda daha yüksek olan."
@@ -5526,6 +5579,12 @@ msgstr "sonra"
 msgid "all"
 msgstr "tümü"
 
+#, fuzzy
+#| msgid "{count} folder"
+#| msgid_plural "{count} folders"
+msgid "and {count} more"
+msgstr "{count} klasör"
+
 msgid "any"
 msgstr "herhangi biri"
 
@@ -5655,6 +5714,12 @@ msgstr[1] "{count} aylar önce"
 msgid "{count} of {members} can play this"
 msgstr ""
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} of {total} selected"
+msgstr "{count} klasör seçildi"
+
 msgid "{count} play"
 msgid_plural "{count} plays"
 msgstr[0] "{count} çalma"
@@ -5670,8 +5735,12 @@ msgid_plural "{count} results"
 msgstr[0] "{count} sonuç"
 msgstr[1] "{count} sonuçlar"
 
+#, fuzzy
+#| msgid "{count} selected"
 msgid "{count} selected"
-msgstr "{count} seçildi"
+msgid_plural "{count} selected"
+msgstr[0] "{count} seçildi"
+msgstr[1] "{count} seçildi"
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
@@ -5724,6 +5793,9 @@ msgstr "{stage}: {completed} / {total}"
 
 msgid "{stage}: {completed}"
 msgstr "{stage}: {completed}"
+
+msgid "{title} and {count} more"
+msgstr ""
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
@@ -5806,6 +5878,12 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#~ msgid "Edit Playlist"
+#~ msgstr "Çalma Listesini Düzenle"
+
+#~ msgid "Reverse order"
+#~ msgstr "Sırayı tersine çevir"
 
 #~ msgid "Days after month ends"
 #~ msgstr "Ay bittikten sonraki günler"
