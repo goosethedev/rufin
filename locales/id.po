@@ -225,6 +225,11 @@ msgstr ""
 "dipilih ulang."
 
 msgid ""
+"Required. Last.fm answers only keys whose owner has a Last.fm Pro "
+"subscription."
+msgstr ""
+
+msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr ""
@@ -3614,9 +3619,6 @@ msgstr "Membuka otorisasi Libre.fm..."
 msgid "Optional. New images show up sooner with your own key."
 msgstr "Opsional. Gambar baru muncul lebih cepat dengan kunci Anda sendiri."
 
-msgid "Optional. Rufin has its own."
-msgstr ""
-
 msgid "Options"
 msgstr "Opsi"
 
@@ -5764,6 +5766,11 @@ msgstr "Tambahkan sumber untuk mengatur unduhan."
 msgid "You"
 msgstr ""
 
+#, fuzzy
+#| msgid "API key"
+msgid "Your API key"
+msgstr "Kunci API"
+
 msgid "Your library is ready"
 msgstr "Pustaka anda siap"
 
@@ -5777,11 +5784,6 @@ msgstr ""
 #| msgid "Folder name"
 msgid "Your name"
 msgstr "Nama folder"
-
-#, fuzzy
-#| msgid "API key"
-msgid "Your own API key"
-msgstr "Kunci API"
 
 #, fuzzy
 #| msgid "API key"

@@ -224,6 +224,11 @@ msgstr ""
 "yeniden seçilmesi gerekebilir."
 
 msgid ""
+"Required. Last.fm answers only keys whose owner has a Last.fm Pro "
+"subscription."
+msgstr ""
+
+msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr ""
@@ -3456,9 +3461,6 @@ msgstr "Libre.fm yetkilendirmesi açılıyor..."
 msgid "Optional. New images show up sooner with your own key."
 msgstr "İsteğe bağlı. Kendi anahtarınızla yeni görseller daha erken görünür."
 
-msgid "Optional. Rufin has its own."
-msgstr "İsteğe bağlı. Rufin'in kendi anahtarı var."
-
 msgid "Options"
 msgstr "Seçenekler"
 
@@ -5583,6 +5585,11 @@ msgstr "İndirmeleri yapılandırmak için bir kaynak ekleyin."
 msgid "You"
 msgstr ""
 
+#, fuzzy
+#| msgid "Your own API key"
+msgid "Your API key"
+msgstr "Kendi API anahtarınız"
+
 msgid "Your library is ready"
 msgstr "Kitaplığınız hazır"
 
@@ -5598,9 +5605,6 @@ msgstr "Müziğiniz buraya ait"
 #| msgid "Sort name"
 msgid "Your name"
 msgstr "Sıralama adı"
-
-msgid "Your own API key"
-msgstr "Kendi API anahtarınız"
 
 #, fuzzy
 #| msgid "Your own API key"
@@ -5924,6 +5928,9 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#~ msgid "Optional. Rufin has its own."
+#~ msgstr "İsteğe bağlı. Rufin'in kendi anahtarı var."
 
 #~ msgid "Prefer translations"
 #~ msgstr "Çevirileri tercih et"

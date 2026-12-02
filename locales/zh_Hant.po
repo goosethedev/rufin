@@ -175,6 +175,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Required. Last.fm answers only keys whose owner has a Last.fm Pro "
+"subscription."
+msgstr ""
+
+msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr "透過此裝置路由伺服器媒體，而非將來源網址提供給渲染器"
@@ -3942,9 +3947,6 @@ msgstr ""
 msgid "Optional. New images show up sooner with your own key."
 msgstr ""
 
-msgid "Optional. Rufin has its own."
-msgstr ""
-
 #, fuzzy
 #| msgid "Collections"
 msgid "Options"
@@ -6374,6 +6376,11 @@ msgstr "未設置來源"
 msgid "You"
 msgstr ""
 
+#, fuzzy
+#| msgid "API key"
+msgid "Your API key"
+msgstr "API 金鑰"
+
 msgid "Your library is ready"
 msgstr ""
 
@@ -6387,11 +6394,6 @@ msgstr ""
 #| msgid "Artist name"
 msgid "Your name"
 msgstr "藝人名稱"
-
-#, fuzzy
-#| msgid "API key"
-msgid "Your own API key"
-msgstr "API 金鑰"
 
 #, fuzzy
 #| msgid "API key"

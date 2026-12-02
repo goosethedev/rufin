@@ -233,6 +233,11 @@ msgstr ""
 "повторно выбрать разрешения для локальной папки."
 
 msgid ""
+"Required. Last.fm answers only keys whose owner has a Last.fm Pro "
+"subscription."
+msgstr ""
+
+msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr ""
@@ -3445,9 +3450,6 @@ msgstr ""
 "Необязательно. Новые изображения будут отображаться быстрее, если вы "
 "используете свой ключ."
 
-msgid "Optional. Rufin has its own."
-msgstr "Необязательно. У Rufin есть свой."
-
 msgid "Options"
 msgstr "Параметры"
 
@@ -5509,6 +5511,11 @@ msgstr "Необходимо настроить локальный адрес"
 msgid "You"
 msgstr "Вы"
 
+#, fuzzy
+#| msgid "Your own API key"
+msgid "Your API key"
+msgstr "Ваш собственный ключ API"
+
 msgid "Your library is ready"
 msgstr "Ваша библиотека готова"
 
@@ -5520,9 +5527,6 @@ msgstr "Ваша музыка продолжает воспроизводить�
 
 msgid "Your name"
 msgstr "Ваше имя"
-
-msgid "Your own API key"
-msgstr "Ваш собственный ключ API"
 
 msgid "Your own relay"
 msgstr "Ваш собственный ретранслятор"
@@ -5860,6 +5864,9 @@ msgstr "Параметр автоматического обновления {ap
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Добро пожаловать в программу установки Rufin"
+
+#~ msgid "Optional. Rufin has its own."
+#~ msgstr "Необязательно. У Rufin есть свой."
 
 #~ msgid "Prefer translations"
 #~ msgstr "Предпочитать переводы"

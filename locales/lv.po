@@ -205,6 +205,11 @@ msgstr ""
 "iestatīt lokālās mapes atļaujas."
 
 msgid ""
+"Required. Last.fm answers only keys whose owner has a Last.fm Pro "
+"subscription."
+msgstr ""
+
+msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr ""
@@ -3938,9 +3943,6 @@ msgstr "Atver Libre.fm autorizāciju…"
 msgid "Optional. New images show up sooner with your own key."
 msgstr ""
 
-msgid "Optional. Rufin has its own."
-msgstr ""
-
 #, fuzzy
 #| msgid "Actions"
 msgid "Options"
@@ -6367,6 +6369,11 @@ msgid "You"
 msgstr ""
 
 #, fuzzy
+#| msgid "API key"
+msgid "Your API key"
+msgstr "API atslēga"
+
+#, fuzzy
 #| msgid "Cached library ready"
 msgid "Your library is ready"
 msgstr "Kešotā bibliotēka ir gatava"
@@ -6383,11 +6390,6 @@ msgstr "Šeit ir paredzēts jūsu mūzikas atskaņošanai"
 #| msgid "Artist name"
 msgid "Your name"
 msgstr "Izpildītāja nosaukums"
-
-#, fuzzy
-#| msgid "API key"
-msgid "Your own API key"
-msgstr "API atslēga"
 
 #, fuzzy
 #| msgid "API key"

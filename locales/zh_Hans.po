@@ -180,6 +180,11 @@ msgid ""
 msgstr "是否用此备份替换选中内容？可能需要重新授予本地文件夹权限。"
 
 msgid ""
+"Required. Last.fm answers only keys whose owner has a Last.fm Pro "
+"subscription."
+msgstr ""
+
+msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr "媒体经本设备中转，不提供源地址"
@@ -3274,9 +3279,6 @@ msgstr "Libre.fm 授权中…"
 msgid "Optional. New images show up sooner with your own key."
 msgstr "可选。使用个人密钥获取图片更快。"
 
-msgid "Optional. Rufin has its own."
-msgstr "可选。Rufin 已内置。"
-
 msgid "Options"
 msgstr "选项"
 
@@ -5292,6 +5294,11 @@ msgstr "需要配置本地地址"
 msgid "You"
 msgstr "你"
 
+#, fuzzy
+#| msgid "Your own API key"
+msgid "Your API key"
+msgstr "你的 API 密钥"
+
 msgid "Your library is ready"
 msgstr "媒体库已就绪"
 
@@ -5303,9 +5310,6 @@ msgstr "你的音乐会继续播放"
 
 msgid "Your name"
 msgstr "你的名称"
-
-msgid "Your own API key"
-msgstr "你的 API 密钥"
 
 msgid "Your own relay"
 msgstr "自建中继"
@@ -5606,6 +5610,9 @@ msgstr "{app_name} 的自动更新选项不可用。"
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "欢迎使用 Rufin 安装程序"
+
+#~ msgid "Optional. Rufin has its own."
+#~ msgstr "可选。Rufin 已内置。"
 
 #~ msgid "Prefer translations"
 #~ msgstr "优先使用翻译"

@@ -229,6 +229,11 @@ msgstr ""
 "Los permisos de la carpeta local quizá necesiten ser seleccionados de nuevo."
 
 msgid ""
+"Required. Last.fm answers only keys whose owner has a Last.fm Pro "
+"subscription."
+msgstr ""
+
+msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr ""
@@ -3406,9 +3411,6 @@ msgid "Optional. New images show up sooner with your own key."
 msgstr ""
 "Opcional. Las imágenes nuevas se mostrarán más rápido con tu propia llave."
 
-msgid "Optional. Rufin has its own."
-msgstr "Opciona. Rufin ya tiene la suya."
-
 msgid "Options"
 msgstr "Opciones"
 
@@ -5450,6 +5452,11 @@ msgstr "Necesitas configurar una ubicación local"
 msgid "You"
 msgstr "Tú"
 
+#, fuzzy
+#| msgid "Your own API key"
+msgid "Your API key"
+msgstr "Tu propia clave de API"
+
 msgid "Your library is ready"
 msgstr "Tu biblioteca está lista"
 
@@ -5461,9 +5468,6 @@ msgstr "Tu música sigue reproduciéndose"
 
 msgid "Your name"
 msgstr "Tu nombre"
-
-msgid "Your own API key"
-msgstr "Tu propia clave de API"
 
 msgid "Your own relay"
 msgstr "Tu propio relay"
@@ -5786,6 +5790,9 @@ msgstr "La opción de actualización automática de {app_name} no es válida."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenido al instalador de Rufin"
+
+#~ msgid "Optional. Rufin has its own."
+#~ msgstr "Opciona. Rufin ya tiene la suya."
 
 #~ msgid "Prefer translations"
 #~ msgstr "Preferir traducciones"

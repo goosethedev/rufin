@@ -181,6 +181,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Required. Last.fm answers only keys whose owner has a Last.fm Pro "
+"subscription."
+msgstr ""
+
+msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr ""
@@ -3588,9 +3593,6 @@ msgstr "Avataan Libre.fm-valtuutusta..."
 msgid "Optional. New images show up sooner with your own key."
 msgstr ""
 
-msgid "Optional. Rufin has its own."
-msgstr "Valinnainen. Rufin sisältää oman API-avaimen."
-
 #, fuzzy
 #| msgid "Server Actions"
 msgid "Options"
@@ -5947,6 +5949,11 @@ msgstr "Lähteitä ei ole määritetty"
 msgid "You"
 msgstr ""
 
+#, fuzzy
+#| msgid "Your own API key"
+msgid "Your API key"
+msgstr "Sinun oma API-avain"
+
 msgid "Your library is ready"
 msgstr ""
 
@@ -5960,9 +5967,6 @@ msgstr "Musiikkisi kuuluu tänne"
 
 msgid "Your name"
 msgstr "Nimesi"
-
-msgid "Your own API key"
-msgstr "Sinun oma API-avain"
 
 #, fuzzy
 #| msgid "API key"
@@ -6304,6 +6308,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tervetuloa Rufinin asennukseen"
+
+#~ msgid "Optional. Rufin has its own."
+#~ msgstr "Valinnainen. Rufin sisältää oman API-avaimen."
 
 #~ msgid "Prefer translations"
 #~ msgstr "Suosi käännöksiä"

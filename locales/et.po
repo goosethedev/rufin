@@ -222,6 +222,11 @@ msgstr ""
 "õigused võivad vajada uuesti valimist."
 
 msgid ""
+"Required. Last.fm answers only keys whose owner has a Last.fm Pro "
+"subscription."
+msgstr ""
+
+msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr ""
@@ -3515,9 +3520,6 @@ msgstr "Avan Libre.fm-i autentimisvaadet…"
 msgid "Optional. New images show up sooner with your own key."
 msgstr ""
 
-msgid "Optional. Rufin has its own."
-msgstr ""
-
 msgid "Options"
 msgstr "Valikud"
 
@@ -5742,6 +5744,11 @@ msgid "You"
 msgstr ""
 
 #, fuzzy
+#| msgid "API key"
+msgid "Your API key"
+msgstr "API võti"
+
+#, fuzzy
 #| msgid "Cached library ready"
 msgid "Your library is ready"
 msgstr "Puhverdatud meediakogu on valmis"
@@ -5758,11 +5765,6 @@ msgstr "Sinu muusika kuulub siia"
 #| msgid "Sort name"
 msgid "Your name"
 msgstr "Järjesta nime"
-
-#, fuzzy
-#| msgid "API key"
-msgid "Your own API key"
-msgstr "API võti"
 
 #, fuzzy
 #| msgid "API key"

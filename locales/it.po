@@ -203,6 +203,11 @@ msgstr ""
 "cartella Local potrebbero dover essere selezionati nuovamente."
 
 msgid ""
+"Required. Last.fm answers only keys whose owner has a Last.fm Pro "
+"subscription."
+msgstr ""
+
+msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr ""
@@ -3689,9 +3694,6 @@ msgstr ""
 msgid "Optional. New images show up sooner with your own key."
 msgstr ""
 
-msgid "Optional. Rufin has its own."
-msgstr ""
-
 #, fuzzy
 #| msgid "Actions"
 msgid "Options"
@@ -5869,6 +5871,11 @@ msgstr ""
 msgid "You"
 msgstr ""
 
+#, fuzzy
+#| msgid "API key"
+msgid "Your API key"
+msgstr "Chiave API"
+
 msgid "Your library is ready"
 msgstr ""
 
@@ -5882,11 +5889,6 @@ msgstr ""
 #| msgid "Artist name"
 msgid "Your name"
 msgstr "Nome dell'artista"
-
-#, fuzzy
-#| msgid "API key"
-msgid "Your own API key"
-msgstr "Chiave API"
 
 #, fuzzy
 #| msgid "API key"

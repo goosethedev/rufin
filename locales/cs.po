@@ -180,6 +180,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Required. Last.fm answers only keys whose owner has a Last.fm Pro "
+"subscription."
+msgstr ""
+
+msgid ""
 "Route server media through this device instead of sharing provider URLs with "
 "the renderer"
 msgstr ""
@@ -4030,9 +4035,6 @@ msgstr "Zahájení autorizace na Libre.fm..."
 msgid "Optional. New images show up sooner with your own key."
 msgstr ""
 
-msgid "Optional. Rufin has its own."
-msgstr ""
-
 #, fuzzy
 #| msgid "Server Actions"
 msgid "Options"
@@ -6536,6 +6538,11 @@ msgstr "Nejsou nakonfigurovány žádné zdroje"
 msgid "You"
 msgstr ""
 
+#, fuzzy
+#| msgid "API key"
+msgid "Your API key"
+msgstr "API klíč"
+
 msgid "Your library is ready"
 msgstr ""
 
@@ -6549,11 +6556,6 @@ msgstr ""
 #| msgid "Artist name"
 msgid "Your name"
 msgstr "Jméno interpreta"
-
-#, fuzzy
-#| msgid "API key"
-msgid "Your own API key"
-msgstr "API klíč"
 
 #, fuzzy
 #| msgid "API key"
