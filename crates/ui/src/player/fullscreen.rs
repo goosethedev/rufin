@@ -118,7 +118,7 @@ pub struct FullscreenPlayerParts {
     idle: RefCell<Option<glib::SourceId>>,
     pointer: Cell<(f64, f64)>,
     experience: gtk::Overlay,
-    cover_button: gtk::Button,
+    cover_host: gtk::Box,
     collapsed: Cell<bool>,
     pub pane_button: gtk::Button,
     customize_button: gtk::Button,
@@ -387,8 +387,8 @@ impl FullscreenPlayerParts {
         } else {
             gtk::Align::Center
         });
-        self.cover_button.set_halign(cover);
-        self.cover_button.set_valign(gtk::Align::Center);
+        self.cover_host.set_halign(cover);
+        self.cover_host.set_valign(gtk::Align::Center);
         self.details.set_halign(gtk::Align::Fill);
         self.details.set_valign(gtk::Align::Center);
         self.details_scroll.set_vexpand(beside);
@@ -441,7 +441,7 @@ pub fn build_fullscreen_player(
         focus_expand_label: gtk::Label,
         focus_restore_label: gtk::Label,
         body: gtk::Box,
-        cover_button: gtk::Button,
+        cover_host: gtk::Box,
         pane_button: gtk::Button,
         customize_button: gtk::Button,
         experience: gtk::Overlay,
@@ -484,7 +484,7 @@ pub fn build_fullscreen_player(
     let cover = ArtworkTile::new(FULLSCREEN_PLAYER_DEFAULT_COVER_SIZE);
     cover.area.add_css_class("fullscreen-player-cover");
     cover.widget().set_valign(gtk::Align::Start);
-    cover_button.set_child(Some(&cover.widget()));
+    cover_host.append(&cover.widget());
     let strip_cover = ArtworkTile::new(FULLSCREEN_PLAYER_STRIP_COVER_SIZE);
     strip_cover_host.append(&strip_cover.widget());
     let lyrics_enabled = Rc::new(Cell::new(true));
@@ -549,7 +549,7 @@ pub fn build_fullscreen_player(
         lyrics_enabled,
         visualizer_enabled,
         experience,
-        cover_button,
+        cover_host,
         collapsed: Cell::new(false),
         pane_button,
         customize_button,
@@ -1093,19 +1093,6 @@ pub fn connect_fullscreen_player_controls(shell: &Rc<crate::player::PlayerUi>) {
         });
         window.add_controller(motion);
     }
-    let weak = Rc::downgrade(shell);
-    shell
-        .views
-        .fullscreen_player
-        .cover_button
-        .connect_clicked(move |_| {
-            if let Some(shell) = weak.upgrade() {
-                let presentation =
-                    NowPlayingPresentation::new(shell.selected_playback().as_deref(), false);
-                shell.present_full_artwork(presentation.artwork);
-            }
-        });
-
     let key_shell = Rc::downgrade(shell);
     let key = gtk::EventControllerKey::new();
     key.connect_key_pressed(move |_, key, _, _| {
@@ -1718,15 +1705,21 @@ impl crate::player::PlayerUi {
         let lone_view = view_pane && !cover_pane;
         parts.topbar.set_visible(!mini && parts.visible.get());
         parts.details_scroll.set_visible(!tall);
-        parts.cover_button.set_can_target(!mini);
+        parts.cover_host.set_can_target(!mini);
         parts.pane_button.set_icon_name(layout.icon_name());
         parts.left_pane.set_visible(cover_pane);
         parts.right_pane.set_visible(view_pane);
-        parts.right_pane.set_maximum_size(if lone_view {
-            FULLSCREEN_PLAYER_LONE_VIEW_WIDTH
-        } else {
-            FULLSCREEN_PLAYER_VIEW_WIDTH
-        });
+        // Lyrics take the whole pane and sit in it as their alignment says; the other views
+        // keep a width that reads well.
+        parts
+            .right_pane
+            .set_maximum_size(if parts.shown_view() == Some(FullscreenView::Lyrics) {
+                i32::MAX
+            } else if lone_view {
+                FULLSCREEN_PLAYER_LONE_VIEW_WIDTH
+            } else {
+                FULLSCREEN_PLAYER_VIEW_WIDTH
+            });
         parts.hero.set_visible(hero);
         parts.under_cover.set_visible(under_shown);
         // A lone view keeps the track named: in a strip above it, or in the header when the
@@ -1770,7 +1763,7 @@ impl crate::player::PlayerUi {
             parts.hero.set_vexpand(true);
             let max_w = (pane_width.saturating_sub(48) * 40) / 100;
             let max_h = pane_height.saturating_sub(32);
-            parts.cover.set_square_size(max_w.min(max_h).clamp(48, 340));
+            parts.cover.set_square_size(max_w.min(max_h).max(48));
         } else {
             parts.hero.set_vexpand(!under_shown);
             // Leave room for the details under the cover, which the mini player shows in the
@@ -1785,19 +1778,20 @@ impl crate::player::PlayerUi {
             let from_height =
                 height.saturating_sub(BOTTOM_PLAYER_HEIGHT + details_height + under_height);
             let from_width = pane_width.saturating_sub(48);
-            // The cover keeps its share of the window, so it does not grow when the view leaves.
+            // The cover keeps its share of the window, so it does not grow when the view leaves,
+            // and grows with the window as far as its height lets it.
             let share = if mini {
                 i32::MAX
             } else if collapsed {
                 width.saturating_sub(136).clamp(216, 300)
             } else {
-                (width * 27 / 100).clamp(216, 380)
+                (width * 35 / 100).max(216)
             };
             let cover_size = from_height
                 .min(from_width)
                 .min((height * height_share) / 100)
                 .min(share)
-                .clamp(smallest, 480);
+                .max(smallest);
             parts.cover.set_square_size(cover_size);
         }
         if changed {
