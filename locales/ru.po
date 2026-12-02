@@ -598,6 +598,9 @@ msgstr "Альбом"
 msgid "Albums"
 msgstr "Альбомы"
 
+msgid "Alignment"
+msgstr ""
+
 msgid "All Music"
 msgstr "Вся Музыка"
 
@@ -864,6 +867,9 @@ msgstr "Токен-носитель"
 msgid "Behavior"
 msgstr "Поведение"
 
+msgid "Below each line"
+msgstr ""
+
 msgid "Beside the cover"
 msgstr "Рядом с обложкой"
 
@@ -949,6 +955,11 @@ msgstr "Сеть для трансляции"
 
 msgid "Casting"
 msgstr "Трансляция"
+
+#, fuzzy
+#| msgid "Centered bars"
+msgid "Center"
+msgstr "Центрированные полосы"
 
 msgid "Centered bars"
 msgstr "Центрированные полосы"
@@ -1887,6 +1898,11 @@ msgstr "Завершить сеанс"
 msgid "End the room?"
 msgstr "Завершить сеанс?"
 
+#, fuzzy
+#| msgid "Enabled"
+msgid "End"
+msgstr "Включено"
+
 msgid "Ends around {time}"
 msgstr "Заканчивается около {time}"
 
@@ -2403,6 +2419,11 @@ msgid "Imports files into the library, and watches added folders for changes."
 msgstr ""
 "Импортирует файлы в библиотеку и отслеживает изменения в добавленных папках."
 
+#, fuzzy
+#| msgid "Remote lyrics"
+msgid "In place of the lyrics"
+msgstr "Удалённые тексты песен"
+
 msgid "In playlist"
 msgstr "В плейлисте"
 
@@ -2599,6 +2620,11 @@ msgstr "Светлый"
 
 msgid "Limit"
 msgstr "Ограничение"
+
+#, fuzzy
+#| msgid "Bar spacing (px)"
+msgid "Line spacing (px)"
+msgstr "Интервал между панелями (в пикселях)"
 
 msgid "Linear"
 msgstr "Линейная"
@@ -3435,6 +3461,14 @@ msgstr "Оригинал"
 msgid "Original: {value}"
 msgstr "Оригинал: {value}"
 
+#, fuzzy
+#| msgid "Opacity (%)"
+msgid "Other lines opacity (%)"
+msgstr "Прозрачность (%)"
+
+msgid "Other lines size (%)"
+msgstr ""
+
 msgid "Other releases"
 msgstr "Другие выпуски"
 
@@ -3668,9 +3702,6 @@ msgstr "Предпочитать отдельные обложки для тре
 msgid "Prefer server lyrics"
 msgstr "Предпочитать тексты песен с сервера"
 
-msgid "Prefer translations"
-msgstr "Предпочитать переводы"
-
 msgid "Preferences"
 msgstr "Настройки"
 
@@ -3741,9 +3772,6 @@ msgstr "PIN-код профиля"
 
 msgid "Profile up to date"
 msgstr "Профиль обновлен"
-
-msgid "Pronunciation"
-msgstr "Произношение"
 
 msgid "Protocol"
 msgstr "Протокол"
@@ -4089,7 +4117,7 @@ msgstr "Восстановить настройки по умолчанию, н�
 msgid "Restore player layout"
 msgstr "Восстановить макет плеера"
 
-msgid "Restore readings, karaoke and fonts; storage stays"
+msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
 msgid "Restore"
@@ -5144,6 +5172,11 @@ msgstr "Перевести"
 msgid "Translation language"
 msgstr "Язык перевода"
 
+#, fuzzy
+#| msgid "Translators"
+msgid "Translations"
+msgstr "Переводчики"
+
 msgid "Translators"
 msgstr "Переводчики"
 
@@ -5814,6 +5847,12 @@ msgstr "Параметр автоматического обновления {ap
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Добро пожаловать в программу установки Rufin"
+
+#~ msgid "Prefer translations"
+#~ msgstr "Предпочитать переводы"
+
+#~ msgid "Pronunciation"
+#~ msgstr "Произношение"
 
 #~ msgid "Edit Playlist"
 #~ msgstr "Редактировать плейлист"

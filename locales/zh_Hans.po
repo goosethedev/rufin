@@ -504,6 +504,9 @@ msgstr "专辑"
 msgid "Albums"
 msgstr "专辑"
 
+msgid "Alignment"
+msgstr ""
+
 msgid "All Music"
 msgstr "全部音乐"
 
@@ -765,6 +768,9 @@ msgstr "Bearer 令牌"
 msgid "Behavior"
 msgstr "行为"
 
+msgid "Below each line"
+msgstr ""
+
 msgid "Beside the cover"
 msgstr "封面旁边"
 
@@ -848,6 +854,11 @@ msgstr "投放网络"
 
 msgid "Casting"
 msgstr "投放"
+
+#, fuzzy
+#| msgid "Centered bars"
+msgid "Center"
+msgstr "居中条形"
 
 msgid "Centered bars"
 msgstr "居中条形"
@@ -1750,6 +1761,11 @@ msgstr "结束房间"
 msgid "End the room?"
 msgstr "结束房间？"
 
+#, fuzzy
+#| msgid "Enabled"
+msgid "End"
+msgstr "已启用"
+
 msgid "Ends around {time}"
 msgstr "约在 {time} 结束"
 
@@ -2255,6 +2271,11 @@ msgstr[0] "已导入 {count} 条播放记录。"
 msgid "Imports files into the library, and watches added folders for changes."
 msgstr "将文件导入媒体库，并监视文件夹变更。"
 
+#, fuzzy
+#| msgid "Remote lyrics"
+msgid "In place of the lyrics"
+msgstr "远程歌词"
+
 msgid "In playlist"
 msgstr "播放列表"
 
@@ -2449,6 +2470,11 @@ msgstr "浅色"
 
 msgid "Limit"
 msgstr "限制"
+
+#, fuzzy
+#| msgid "Bar spacing (px)"
+msgid "Line spacing (px)"
+msgstr "柱形间距 (px)"
 
 msgid "Linear"
 msgstr "线性"
@@ -3264,6 +3290,14 @@ msgstr "原始"
 msgid "Original: {value}"
 msgstr "原始：{value}"
 
+#, fuzzy
+#| msgid "Opacity (%)"
+msgid "Other lines opacity (%)"
+msgstr "不透明度 (%)"
+
+msgid "Other lines size (%)"
+msgstr ""
+
 msgid "Other releases"
 msgstr "其他版本"
 
@@ -3492,9 +3526,6 @@ msgstr "优先使用各曲目独立封面"
 msgid "Prefer server lyrics"
 msgstr "优先使用服务器歌词"
 
-msgid "Prefer translations"
-msgstr "优先使用翻译"
-
 msgid "Preferences"
 msgstr "首选项"
 
@@ -3563,9 +3594,6 @@ msgstr "配置文件 PIN 码"
 
 msgid "Profile up to date"
 msgstr "配置文件已最新"
-
-msgid "Pronunciation"
-msgstr "发音"
 
 msgid "Protocol"
 msgstr "协议"
@@ -3903,7 +3931,9 @@ msgstr "恢复默认，并保留已保存的预设"
 msgid "Restore player layout"
 msgstr "恢复播放器布局"
 
-msgid "Restore readings, karaoke and fonts; storage stays"
+#, fuzzy
+#| msgid "Restore readings, karaoke and fonts; storage stays"
+msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr "恢复读音、卡拉 OK 和字体，保留数据"
 
 msgid "Restore"
@@ -4935,6 +4965,11 @@ msgstr "翻译"
 msgid "Translation language"
 msgstr "翻译语言"
 
+#, fuzzy
+#| msgid "Translators"
+msgid "Translations"
+msgstr "译者"
+
 msgid "Translators"
 msgstr "译者"
 
@@ -5558,6 +5593,12 @@ msgstr "{app_name} 的自动更新选项不可用。"
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "欢迎使用 Rufin 安装程序"
+
+#~ msgid "Prefer translations"
+#~ msgstr "优先使用翻译"
+
+#~ msgid "Pronunciation"
+#~ msgstr "发音"
 
 #~ msgid "Edit Playlist"
 #~ msgstr "编辑播放列表"

@@ -585,6 +585,9 @@ msgstr "Albüm"
 msgid "Albums"
 msgstr "Albümler"
 
+msgid "Alignment"
+msgstr ""
+
 msgid "All Music"
 msgstr "Tüm Müzik"
 
@@ -853,6 +856,9 @@ msgstr "Bearer token"
 msgid "Behavior"
 msgstr "Davranış"
 
+msgid "Below each line"
+msgstr ""
+
 msgid "Beside the cover"
 msgstr ""
 
@@ -938,6 +944,11 @@ msgstr "Yayınlama ağı"
 
 msgid "Casting"
 msgstr "Yayınlama"
+
+#, fuzzy
+#| msgid "Centered bars"
+msgid "Center"
+msgstr "Ortalanmış çubuklar"
 
 msgid "Centered bars"
 msgstr "Ortalanmış çubuklar"
@@ -1881,6 +1892,11 @@ msgstr ""
 msgid "End the room?"
 msgstr "Temayı düzenle"
 
+#, fuzzy
+#| msgid "Enabled"
+msgid "End"
+msgstr "Etkin"
+
 msgid "Ends around {time}"
 msgstr "Yaklaşık {time} civarında biter"
 
@@ -2395,6 +2411,11 @@ msgstr ""
 "Dosyaları kitaplığa içe aktarır ve eklenen klasörleri değişiklikler için "
 "izler."
 
+#, fuzzy
+#| msgid "Remote lyrics"
+msgid "In place of the lyrics"
+msgstr "Uzak şarkı sözleri"
+
 msgid "In playlist"
 msgstr "Çalma listesinde"
 
@@ -2597,6 +2618,11 @@ msgstr "Açık"
 
 msgid "Limit"
 msgstr "Sınır"
+
+#, fuzzy
+#| msgid "Bar spacing (px)"
+msgid "Line spacing (px)"
+msgstr "Çubuk aralığı (px)"
 
 msgid "Linear"
 msgstr "Doğrusal"
@@ -3446,6 +3472,14 @@ msgstr "Özgün"
 msgid "Original: {value}"
 msgstr "Özgün: {value}"
 
+#, fuzzy
+#| msgid "Opacity (%)"
+msgid "Other lines opacity (%)"
+msgstr "Opaklık (%)"
+
+msgid "Other lines size (%)"
+msgstr ""
+
 msgid "Other releases"
 msgstr "Diğer sürümler"
 
@@ -3681,9 +3715,6 @@ msgstr "Farklı parça kapaklarını tercih et"
 msgid "Prefer server lyrics"
 msgstr "Sunucu şarkı sözlerini tercih et"
 
-msgid "Prefer translations"
-msgstr "Çevirileri tercih et"
-
 msgid "Preferences"
 msgstr "Tercihler"
 
@@ -3754,9 +3785,6 @@ msgstr "Profil PIN'i"
 
 msgid "Profile up to date"
 msgstr "Profil güncel"
-
-msgid "Pronunciation"
-msgstr "Telaffuz"
 
 msgid "Protocol"
 msgstr "Protokol"
@@ -4112,7 +4140,7 @@ msgstr "Kaydedilmiş ön ayarları silmeden varsayılanları geri yükle"
 msgid "Restore player layout"
 msgstr "Oynatıcı düzenini geri yükle"
 
-msgid "Restore readings, karaoke and fonts; storage stays"
+msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
 msgid "Restore"
@@ -5206,6 +5234,11 @@ msgstr "Çeviri dili"
 
 #, fuzzy
 #| msgid "Prefer translations"
+msgid "Translations"
+msgstr "Çevirileri tercih et"
+
+#, fuzzy
+#| msgid "Prefer translations"
 msgid "Translators"
 msgstr "Çevirileri tercih et"
 
@@ -5878,6 +5911,12 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#~ msgid "Prefer translations"
+#~ msgstr "Çevirileri tercih et"
+
+#~ msgid "Pronunciation"
+#~ msgstr "Telaffuz"
 
 #~ msgid "Edit Playlist"
 #~ msgstr "Çalma Listesini Düzenle"

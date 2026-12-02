@@ -574,6 +574,9 @@ msgstr "Album"
 msgid "Albums"
 msgstr "Alba"
 
+msgid "Alignment"
+msgstr ""
+
 msgid "All Music"
 msgstr "Všechna hudba"
 
@@ -901,6 +904,9 @@ msgstr "Uživatelský token"
 msgid "Behavior"
 msgstr ""
 
+msgid "Below each line"
+msgstr ""
+
 msgid "Beside the cover"
 msgstr ""
 
@@ -1003,6 +1009,11 @@ msgstr "Přenos"
 
 msgid "Casting"
 msgstr "Přenos"
+
+#, fuzzy
+#| msgid "Select Music Folder"
+msgid "Center"
+msgstr "Vybrat složku s hudbou"
 
 #, fuzzy
 #| msgid "Select Music Folder"
@@ -2180,6 +2191,9 @@ msgstr ""
 msgid "End the room?"
 msgstr "Upravit metadata"
 
+msgid "End"
+msgstr ""
+
 msgid "Ends around {time}"
 msgstr ""
 
@@ -2796,6 +2810,11 @@ msgid "Imports files into the library, and watches added folders for changes."
 msgstr ""
 
 #, fuzzy
+#| msgid "Remote lyrics"
+msgid "In place of the lyrics"
+msgstr "Vzdálené texty skladeb"
+
+#, fuzzy
 #| msgid "New Playlist"
 msgid "In playlist"
 msgstr "Nový playlist"
@@ -3027,6 +3046,9 @@ msgstr "Světlé"
 
 msgid "Limit"
 msgstr "Omezení"
+
+msgid "Line spacing (px)"
+msgstr ""
 
 msgid "Linear"
 msgstr "Lineární"
@@ -4032,6 +4054,12 @@ msgstr "Originál"
 msgid "Original: {value}"
 msgstr "Originál"
 
+msgid "Other lines opacity (%)"
+msgstr ""
+
+msgid "Other lines size (%)"
+msgstr ""
+
 #, fuzzy
 #| msgid "Open release notes"
 msgid "Other releases"
@@ -4308,9 +4336,6 @@ msgstr ""
 msgid "Prefer server lyrics"
 msgstr "Upřednostnit texty skladeb ze serveru"
 
-msgid "Prefer translations"
-msgstr "Upřednostnit překlady"
-
 msgid "Preferences"
 msgstr "Nastavení"
 
@@ -4399,9 +4424,6 @@ msgstr ""
 
 msgid "Profile up to date"
 msgstr ""
-
-msgid "Pronunciation"
-msgstr "Výslovnost"
 
 msgid "Protocol"
 msgstr ""
@@ -4829,7 +4851,7 @@ msgstr ""
 msgid "Restore player layout"
 msgstr ""
 
-msgid "Restore readings, karaoke and fonts; storage stays"
+msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
 msgid "Restore"
@@ -6121,6 +6143,11 @@ msgstr "Jazyk překladu"
 
 #, fuzzy
 #| msgid "Prefer translations"
+msgid "Translations"
+msgstr "Upřednostnit překlady"
+
+#, fuzzy
+#| msgid "Prefer translations"
 msgid "Translators"
 msgstr "Upřednostnit překlady"
 
@@ -6858,6 +6885,12 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid "Prefer translations"
+#~ msgstr "Upřednostnit překlady"
+
+#~ msgid "Pronunciation"
+#~ msgstr "Výslovnost"
 
 #, fuzzy
 #~| msgid "Smart Playlist"

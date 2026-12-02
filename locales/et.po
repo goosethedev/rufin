@@ -573,6 +573,9 @@ msgstr "Album"
 msgid "Albums"
 msgstr "Albumid"
 
+msgid "Alignment"
+msgstr ""
+
 msgid "All Music"
 msgstr "Kogu muusika"
 
@@ -846,6 +849,9 @@ msgstr "Esitaja tunnusluba (Bearer token)"
 msgid "Behavior"
 msgstr ""
 
+msgid "Below each line"
+msgstr ""
+
 msgid "Beside the cover"
 msgstr ""
 
@@ -933,6 +939,11 @@ msgstr "Meediumilevivõrk"
 
 msgid "Casting"
 msgstr "Meediumilevi"
+
+#, fuzzy
+#| msgid "Centered bars"
+msgid "Center"
+msgstr "Keskele joondatud ribad"
 
 msgid "Centered bars"
 msgstr "Keskele joondatud ribad"
@@ -1879,6 +1890,11 @@ msgstr ""
 msgid "End the room?"
 msgstr "Muuda kujundust"
 
+#, fuzzy
+#| msgid "Enabled"
+msgid "End"
+msgstr "Kasutusel"
+
 msgid "Ends around {time}"
 msgstr "Lõppeb umbes {time}"
 
@@ -2406,6 +2422,11 @@ msgid "Imports files into the library, and watches added folders for changes."
 msgstr ""
 "Impordib failid meediumikogusse ja jälgib kaustades tekkivaid muudatusi."
 
+#, fuzzy
+#| msgid "Remote lyrics"
+msgid "In place of the lyrics"
+msgstr "Laulusõnad kaugserverist"
+
 msgid "In playlist"
 msgstr "Esitusloendis"
 
@@ -2622,6 +2643,11 @@ msgstr "Hele kujundus"
 
 msgid "Limit"
 msgstr "Piirang"
+
+#, fuzzy
+#| msgid "Bar spacing (px)"
+msgid "Line spacing (px)"
+msgstr "Ruum riba ümber (pikslites)"
 
 msgid "Linear"
 msgstr "Lineaarne"
@@ -3505,6 +3531,14 @@ msgstr "Algne"
 msgid "Original: {value}"
 msgstr "Algne: {value}"
 
+#, fuzzy
+#| msgid "Opacity (%)"
+msgid "Other lines opacity (%)"
+msgstr "Läbipaistmatus (%)"
+
+msgid "Other lines size (%)"
+msgstr ""
+
 msgid "Other releases"
 msgstr "Muud versioonid"
 
@@ -3749,9 +3783,6 @@ msgstr "Eelista lugude eraldi kaanepilte"
 msgid "Prefer server lyrics"
 msgstr "Eelista laulusõnu serverist"
 
-msgid "Prefer translations"
-msgstr "Eelista tõlkeid"
-
 msgid "Preferences"
 msgstr "Eelistused"
 
@@ -3826,9 +3857,6 @@ msgstr "Profiili PIN-kood"
 
 msgid "Profile up to date"
 msgstr "Profiil on ajakohane"
-
-msgid "Pronunciation"
-msgstr "Hääldus"
 
 msgid "Protocol"
 msgstr ""
@@ -4200,7 +4228,7 @@ msgstr "Lähtesta vaikimisi väärtused ilma eelseadistusi kustutamata"
 msgid "Restore player layout"
 msgstr "Taasta pleieri paigutus"
 
-msgid "Restore readings, karaoke and fonts; storage stays"
+msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
 msgid "Restore"
@@ -5351,6 +5379,11 @@ msgstr "Tõlke keel"
 
 #, fuzzy
 #| msgid "Prefer translations"
+msgid "Translations"
+msgstr "Eelista tõlkeid"
+
+#, fuzzy
+#| msgid "Prefer translations"
 msgid "Translators"
 msgstr "Eelista tõlkeid"
 
@@ -6049,6 +6082,12 @@ msgstr "Rakenduse automaatse uuenduse seadistus on vigane: {app_name}."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
+
+#~ msgid "Prefer translations"
+#~ msgstr "Eelista tõlkeid"
+
+#~ msgid "Pronunciation"
+#~ msgstr "Hääldus"
 
 #~ msgid "Edit Playlist"
 #~ msgstr "Muuda esitusloendit"

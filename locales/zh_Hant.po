@@ -561,6 +561,9 @@ msgstr "專輯"
 msgid "Albums"
 msgstr "專輯"
 
+msgid "Alignment"
+msgstr ""
+
 msgid "All Music"
 msgstr "所有音樂"
 
@@ -880,6 +883,9 @@ msgstr "取得登入授權"
 msgid "Behavior"
 msgstr ""
 
+msgid "Below each line"
+msgstr ""
+
 msgid "Beside the cover"
 msgstr ""
 
@@ -980,6 +986,11 @@ msgstr ""
 
 msgid "Casting"
 msgstr ""
+
+#, fuzzy
+#| msgid "Select Music Folder"
+msgid "Center"
+msgstr "選擇音樂資料夾"
 
 #, fuzzy
 #| msgid "Select Music Folder"
@@ -2131,6 +2142,9 @@ msgstr ""
 msgid "End the room?"
 msgstr "編輯元資料"
 
+msgid "End"
+msgstr ""
+
 msgid "Ends around {time}"
 msgstr ""
 
@@ -2735,6 +2749,11 @@ msgid "Imports files into the library, and watches added folders for changes."
 msgstr ""
 
 #, fuzzy
+#| msgid "Remote lyrics"
+msgid "In place of the lyrics"
+msgstr "遠端歌詞"
+
+#, fuzzy
 #| msgid "New Playlist"
 msgid "In playlist"
 msgstr "新增播放清單"
@@ -2956,6 +2975,9 @@ msgstr "淺色"
 
 msgid "Limit"
 msgstr "限制"
+
+msgid "Line spacing (px)"
+msgstr ""
 
 msgid "Linear"
 msgstr "線性"
@@ -3942,6 +3964,12 @@ msgstr ""
 msgid "Original: {value}"
 msgstr ""
 
+msgid "Other lines opacity (%)"
+msgstr ""
+
+msgid "Other lines size (%)"
+msgstr ""
+
 #, fuzzy
 #| msgid "Open release notes"
 msgid "Other releases"
@@ -4214,9 +4242,6 @@ msgstr ""
 msgid "Prefer server lyrics"
 msgstr "偏好伺服器歌詞"
 
-msgid "Prefer translations"
-msgstr "偏好翻譯"
-
 msgid "Preferences"
 msgstr "偏好設定"
 
@@ -4302,9 +4327,6 @@ msgid "Profile PIN"
 msgstr ""
 
 msgid "Profile up to date"
-msgstr ""
-
-msgid "Pronunciation"
 msgstr ""
 
 msgid "Protocol"
@@ -4723,7 +4745,7 @@ msgstr ""
 msgid "Restore player layout"
 msgstr ""
 
-msgid "Restore readings, karaoke and fonts; storage stays"
+msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
 msgid "Restore"
@@ -5979,6 +6001,11 @@ msgstr "翻譯語言"
 
 #, fuzzy
 #| msgid "Prefer translations"
+msgid "Translations"
+msgstr "偏好翻譯"
+
+#, fuzzy
+#| msgid "Prefer translations"
 msgid "Translators"
 msgstr "偏好翻譯"
 
@@ -6662,6 +6689,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid "Prefer translations"
+#~ msgstr "偏好翻譯"
 
 #, fuzzy
 #~| msgid "Smart Playlist"

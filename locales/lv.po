@@ -603,6 +603,9 @@ msgstr "Albums"
 msgid "Albums"
 msgstr "Albumi"
 
+msgid "Alignment"
+msgstr ""
+
 msgid "All Music"
 msgstr "Visa mūzika"
 
@@ -910,6 +913,9 @@ msgstr "Nesēja žetons"
 msgid "Behavior"
 msgstr ""
 
+msgid "Below each line"
+msgstr ""
+
 msgid "Beside the cover"
 msgstr ""
 
@@ -1014,6 +1020,11 @@ msgstr "Pārraides tīkls"
 
 msgid "Casting"
 msgstr "Pārraide"
+
+#, fuzzy
+#| msgid "Segmented bars"
+msgid "Center"
+msgstr "Segmentētas joslas"
 
 #, fuzzy
 #| msgid "Segmented bars"
@@ -2138,6 +2149,11 @@ msgid "End the room?"
 msgstr "Rediģēt metadatus"
 
 #, fuzzy
+#| msgid "Enable"
+msgid "End"
+msgstr "Ieslēgt"
+
+#, fuzzy
 #| msgid "Enable background image"
 msgid "Ends around {time}"
 msgstr "Ieslēgt fona attēlu"
@@ -2740,6 +2756,11 @@ msgid "Imports files into the library, and watches added folders for changes."
 msgstr ""
 
 #, fuzzy
+#| msgid "Remote lyrics"
+msgid "In place of the lyrics"
+msgstr "Attālināti teksti"
+
+#, fuzzy
 #| msgid "New Playlist"
 msgid "In playlist"
 msgstr "Jauns atskaņošanas saraksts"
@@ -2974,6 +2995,11 @@ msgstr "Gaišs"
 
 msgid "Limit"
 msgstr "Ierobežojums"
+
+#, fuzzy
+#| msgid "Bar spacing (px)"
+msgid "Line spacing (px)"
+msgstr "Joslu atstarpe (pikseļos)"
 
 msgid "Linear"
 msgstr "Lineārs"
@@ -3936,6 +3962,14 @@ msgstr "Oriģināls"
 msgid "Original: {value}"
 msgstr "Oriģināls"
 
+#, fuzzy
+#| msgid "Opacity (%)"
+msgid "Other lines opacity (%)"
+msgstr "Caurspīdīgums (%)"
+
+msgid "Other lines size (%)"
+msgstr ""
+
 msgid "Other releases"
 msgstr "Citi izdevumi"
 
@@ -4190,9 +4224,6 @@ msgstr "Izmantot atšķirīgus dziesmu vākus"
 msgid "Prefer server lyrics"
 msgstr "Dot priekšroku servera tekstiem"
 
-msgid "Prefer translations"
-msgstr "Izmantot tulkojumus"
-
 msgid "Preferences"
 msgstr "Iestatījumi"
 
@@ -4277,9 +4308,6 @@ msgstr "Profila PIN kods"
 
 msgid "Profile up to date"
 msgstr ""
-
-msgid "Pronunciation"
-msgstr "Izruna"
 
 msgid "Protocol"
 msgstr ""
@@ -4689,7 +4717,7 @@ msgstr ""
 msgid "Restore player layout"
 msgstr "Atjaunot atskaņotāja izkārtojumu"
 
-msgid "Restore readings, karaoke and fonts; storage stays"
+msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
 msgid "Restore"
@@ -5952,6 +5980,11 @@ msgstr "Tulkošanas valoda"
 
 #, fuzzy
 #| msgid "Prefer translations"
+msgid "Translations"
+msgstr "Izmantot tulkojumus"
+
+#, fuzzy
+#| msgid "Prefer translations"
 msgid "Translators"
 msgstr "Izmantot tulkojumus"
 
@@ -6710,6 +6743,12 @@ msgstr "Lietotnes {app_name} automātiskās atjaunināšanas opcija ir nederīga
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Laipni lūdzam Rufin instalācijas programmā"
+
+#~ msgid "Prefer translations"
+#~ msgstr "Izmantot tulkojumus"
+
+#~ msgid "Pronunciation"
+#~ msgstr "Izruna"
 
 #~ msgid "Edit Playlist"
 #~ msgstr "Rediģēt atskaņošanas sarakstu"

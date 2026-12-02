@@ -530,6 +530,9 @@ msgstr "Albumi"
 msgid "Albums"
 msgstr "Albumit"
 
+msgid "Alignment"
+msgstr ""
+
 msgid "All Music"
 msgstr "Kaikki musiikki"
 
@@ -823,6 +826,9 @@ msgstr "Bearer-poletti"
 msgid "Behavior"
 msgstr "Toiminta"
 
+msgid "Below each line"
+msgstr ""
+
 msgid "Beside the cover"
 msgstr ""
 
@@ -915,6 +921,9 @@ msgid "Casting network"
 msgstr ""
 
 msgid "Casting"
+msgstr ""
+
+msgid "Center"
 msgstr ""
 
 msgid "Centered bars"
@@ -1911,6 +1920,11 @@ msgid "End the room?"
 msgstr "Muokkaa teemaa"
 
 #, fuzzy
+#| msgid "Enable"
+msgid "End"
+msgstr "Käytä"
+
+#, fuzzy
 #| msgid "Enable background image"
 msgid "Ends around {time}"
 msgstr "Käytä taustakuvaa"
@@ -2459,6 +2473,11 @@ msgid "Imports files into the library, and watches added folders for changes."
 msgstr ""
 
 #, fuzzy
+#| msgid "Remote lyrics"
+msgid "In place of the lyrics"
+msgstr "Etäsanoitukset"
+
+#, fuzzy
 #| msgid "New Playlist"
 msgid "In playlist"
 msgstr "Uusi soittolista"
@@ -2680,6 +2699,9 @@ msgstr "Vaalea"
 
 msgid "Limit"
 msgstr "Raja"
+
+msgid "Line spacing (px)"
+msgstr ""
 
 msgid "Linear"
 msgstr "Lineaarinen"
@@ -3588,6 +3610,12 @@ msgstr "Alkuperäinen"
 msgid "Original: {value}"
 msgstr "Alkuperäinen: {value}"
 
+msgid "Other lines opacity (%)"
+msgstr ""
+
+msgid "Other lines size (%)"
+msgstr ""
+
 msgid "Other releases"
 msgstr "Muut julkaisut"
 
@@ -3838,9 +3866,6 @@ msgstr ""
 msgid "Prefer server lyrics"
 msgstr "Suosi palvelimen sanoituksia"
 
-msgid "Prefer translations"
-msgstr "Suosi käännöksiä"
-
 msgid "Preferences"
 msgstr "Asetukset"
 
@@ -3917,9 +3942,6 @@ msgstr ""
 
 msgid "Profile up to date"
 msgstr "Profiili ajan tasalla"
-
-msgid "Pronunciation"
-msgstr ""
 
 msgid "Protocol"
 msgstr ""
@@ -4327,7 +4349,7 @@ msgstr ""
 msgid "Restore player layout"
 msgstr "Palauta soittimen asettelu"
 
-msgid "Restore readings, karaoke and fonts; storage stays"
+msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
 msgid "Restore"
@@ -5541,6 +5563,11 @@ msgstr "Käännöskieli"
 
 #, fuzzy
 #| msgid "Prefer translations"
+msgid "Translations"
+msgstr "Suosi käännöksiä"
+
+#, fuzzy
+#| msgid "Prefer translations"
 msgid "Translators"
 msgstr "Suosi käännöksiä"
 
@@ -6264,6 +6291,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tervetuloa Rufinin asennukseen"
+
+#~ msgid "Prefer translations"
+#~ msgstr "Suosi käännöksiä"
 
 #~ msgid "Edit Playlist"
 #~ msgstr "Muokkaa soittolistaa"

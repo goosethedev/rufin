@@ -598,6 +598,9 @@ msgstr "Album"
 msgid "Albums"
 msgstr "Albums"
 
+msgid "Alignment"
+msgstr ""
+
 msgid "All Music"
 msgstr "Toute la musique"
 
@@ -867,6 +870,9 @@ msgstr "Jeton Bearer"
 msgid "Behavior"
 msgstr "Comportement"
 
+msgid "Below each line"
+msgstr ""
+
 msgid "Beside the cover"
 msgstr "À côté de la pochette"
 
@@ -952,6 +958,11 @@ msgstr "Réseau de diffusion"
 
 msgid "Casting"
 msgstr "Diffusion"
+
+#, fuzzy
+#| msgid "Centered bars"
+msgid "Center"
+msgstr "Barres centrées"
 
 msgid "Centered bars"
 msgstr "Barres centrées"
@@ -1890,6 +1901,11 @@ msgstr "Terminer le salon"
 msgid "End the room?"
 msgstr "Terminer le salon ?"
 
+#, fuzzy
+#| msgid "Enabled"
+msgid "End"
+msgstr "Activé"
+
 msgid "Ends around {time}"
 msgstr "Se termine vers {time}"
 
@@ -2407,6 +2423,11 @@ msgstr ""
 "Importe des fichiers dans la bibliothèque et surveille les modifications des "
 "dossiers ajoutés."
 
+#, fuzzy
+#| msgid "Remote lyrics"
+msgid "In place of the lyrics"
+msgstr "Paroles à distance"
+
 msgid "In playlist"
 msgstr "Dans la playlist"
 
@@ -2604,6 +2625,11 @@ msgstr "Clair"
 
 msgid "Limit"
 msgstr "Limite"
+
+#, fuzzy
+#| msgid "Bar spacing (px)"
+msgid "Line spacing (px)"
+msgstr "Espacement des barres (px)"
 
 msgid "Linear"
 msgstr "Linéaire"
@@ -3444,6 +3470,14 @@ msgstr "Original"
 msgid "Original: {value}"
 msgstr "Original : {value}"
 
+#, fuzzy
+#| msgid "Opacity (%)"
+msgid "Other lines opacity (%)"
+msgstr "Opacité (%)"
+
+msgid "Other lines size (%)"
+msgstr ""
+
 msgid "Other releases"
 msgstr "Autres parutions"
 
@@ -3675,9 +3709,6 @@ msgstr "Privilégier des pochettes distinctes pour les morceaux"
 msgid "Prefer server lyrics"
 msgstr "Préférer les paroles du serveur"
 
-msgid "Prefer translations"
-msgstr "Préférer les traductions"
-
 msgid "Preferences"
 msgstr "Préférences"
 
@@ -3748,9 +3779,6 @@ msgstr "PIN du profil"
 
 msgid "Profile up to date"
 msgstr "Profil à jour"
-
-msgid "Pronunciation"
-msgstr "Prononciation"
 
 msgid "Protocol"
 msgstr "Protocole"
@@ -4097,7 +4125,7 @@ msgstr ""
 msgid "Restore player layout"
 msgstr "Restaurer la disposition du lecteur"
 
-msgid "Restore readings, karaoke and fonts; storage stays"
+msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
 msgid "Restore"
@@ -5152,6 +5180,11 @@ msgstr "Traduire"
 msgid "Translation language"
 msgstr "Langue de traduction"
 
+#, fuzzy
+#| msgid "Translators"
+msgid "Translations"
+msgstr "Traducteurs"
+
 msgid "Translators"
 msgstr "Traducteurs"
 
@@ -5807,6 +5840,12 @@ msgstr "L'option de mise à jour automatique de {app_name} est invalide."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenue dans l’installation de Rufin"
+
+#~ msgid "Prefer translations"
+#~ msgstr "Préférer les traductions"
+
+#~ msgid "Pronunciation"
+#~ msgstr "Prononciation"
 
 #~ msgid "Edit Playlist"
 #~ msgstr "Modifier la playlist"
