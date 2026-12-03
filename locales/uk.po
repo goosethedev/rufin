@@ -690,9 +690,6 @@ msgstr ""
 msgid "Auto DJ"
 msgstr ""
 
-msgid "Auto"
-msgstr ""
-
 msgid "AutoEQ / APO"
 msgstr ""
 
@@ -757,12 +754,6 @@ msgid "Band layout"
 msgstr ""
 
 msgid "Band"
-msgstr ""
-
-msgid "Bands"
-msgstr ""
-
-msgid "Bandwidth"
 msgstr ""
 
 msgid "Bar count"
@@ -1234,9 +1225,6 @@ msgid "Copy invite"
 msgstr ""
 
 msgid "Copy link"
-msgstr ""
-
-msgid "Copy of {name}"
 msgstr ""
 
 msgid "Copy"
@@ -1750,9 +1738,6 @@ msgid "Enable private mode"
 msgstr ""
 
 msgid "Enable"
-msgstr ""
-
-msgid "Enabled"
 msgstr ""
 
 msgid "Encoding peak"
@@ -3544,9 +3529,6 @@ msgstr ""
 msgid "Preserve pitch"
 msgstr ""
 
-msgid "Preset name"
-msgstr ""
-
 msgid "Preset text"
 msgstr ""
 
@@ -4893,9 +4875,6 @@ msgstr ""
 msgid "Toggle Fullscreen"
 msgstr ""
 
-msgid "Tone and channels"
-msgstr ""
-
 msgid "Tools"
 msgstr ""
 
@@ -5047,9 +5026,6 @@ msgid "Unmuted"
 msgstr ""
 
 msgid "Unplayed"
-msgstr ""
-
-msgid "Unsaved"
 msgstr ""
 
 msgid "Untitled"

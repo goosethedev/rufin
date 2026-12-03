@@ -777,9 +777,6 @@ msgstr "Порог автоматического пополнения плей�
 msgid "Auto DJ"
 msgstr "Авто-DJ"
 
-msgid "Auto"
-msgstr "Авто"
-
 msgid "AutoEQ / APO"
 msgstr "AutoEQ / APO"
 
@@ -847,12 +844,6 @@ msgstr "Компоновка диапазона"
 
 msgid "Band"
 msgstr "Диапазон"
-
-msgid "Bands"
-msgstr "Диапазоны"
-
-msgid "Bandwidth"
-msgstr "Полоса пропускания"
 
 msgid "Bar count"
 msgstr "Количество баров"
@@ -1341,9 +1332,6 @@ msgstr "Скопировать приглашение"
 
 msgid "Copy link"
 msgstr "Копировать ссылку"
-
-msgid "Copy of {name}"
-msgstr "Копия {name}"
 
 msgid "Copy"
 msgstr "Копировать"
@@ -1881,9 +1869,6 @@ msgstr "Включить приватный режим"
 
 msgid "Enable"
 msgstr "Активировать"
-
-msgid "Enabled"
-msgstr "Включено"
 
 msgid "Encoding peak"
 msgstr "Пик кодирования"
@@ -3727,9 +3712,6 @@ msgstr "Сохранить каналы"
 msgid "Preserve pitch"
 msgstr "Сохранить высоту звука"
 
-msgid "Preset name"
-msgstr "Имя пресета"
-
 msgid "Preset text"
 msgstr "Пресет текста"
 
@@ -5108,9 +5090,6 @@ msgstr "Название"
 msgid "Toggle Fullscreen"
 msgstr "Полноэкранный режим"
 
-msgid "Tone and channels"
-msgstr "Тон и каналы"
-
 msgid "Tools"
 msgstr "Инструменты"
 
@@ -5270,9 +5249,6 @@ msgstr "Звук включен"
 
 msgid "Unplayed"
 msgstr "Не прослушано"
-
-msgid "Unsaved"
-msgstr "Несохраненный"
 
 msgid "Untitled"
 msgstr "Без названия"
@@ -5864,6 +5840,30 @@ msgstr "Параметр автоматического обновления {ap
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Добро пожаловать в программу установки Rufin"
+
+#~ msgid "Auto"
+#~ msgstr "Авто"
+
+#~ msgid "Bands"
+#~ msgstr "Диапазоны"
+
+#~ msgid "Bandwidth"
+#~ msgstr "Полоса пропускания"
+
+#~ msgid "Copy of {name}"
+#~ msgstr "Копия {name}"
+
+#~ msgid "Enabled"
+#~ msgstr "Включено"
+
+#~ msgid "Preset name"
+#~ msgstr "Имя пресета"
+
+#~ msgid "Tone and channels"
+#~ msgstr "Тон и каналы"
+
+#~ msgid "Unsaved"
+#~ msgstr "Несохраненный"
 
 #~ msgid "Optional. Rufin has its own."
 #~ msgstr "Необязательно. У Rufin есть свой."

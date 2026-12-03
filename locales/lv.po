@@ -809,11 +809,6 @@ msgstr "Automātiskā DJ papildināšanas slieksnis"
 msgid "Auto DJ"
 msgstr "Automātiskais DJ"
 
-#, fuzzy
-#| msgid "Auto DJ"
-msgid "Auto"
-msgstr "Automātiskais DJ"
-
 msgid "AutoEQ / APO"
 msgstr ""
 
@@ -888,12 +883,6 @@ msgid "Band layout"
 msgstr ""
 
 msgid "Band"
-msgstr ""
-
-msgid "Bands"
-msgstr ""
-
-msgid "Bandwidth"
 msgstr ""
 
 #, fuzzy
@@ -1485,9 +1474,6 @@ msgstr "Kopēt saiti"
 
 msgid "Copy link"
 msgstr "Kopēt saiti"
-
-msgid "Copy of {name}"
-msgstr ""
 
 msgid "Copy"
 msgstr "Kopēt"
@@ -2122,11 +2108,6 @@ msgid "Enable private mode"
 msgstr "Ieslēgt privāto režīmu"
 
 msgid "Enable"
-msgstr "Ieslēgt"
-
-#, fuzzy
-#| msgid "Enable"
-msgid "Enabled"
 msgstr "Ieslēgt"
 
 msgid "Encoding peak"
@@ -4254,11 +4235,6 @@ msgid "Preserve pitch"
 msgstr "Saglabāt toni"
 
 #, fuzzy
-#| msgid "Preset saved"
-msgid "Preset name"
-msgstr "Iepriekš iestatīts profils saglabāts"
-
-#, fuzzy
 #| msgid "Preset 1"
 msgid "Preset text"
 msgstr "Iepriekš iestatīts 1"
@@ -5887,9 +5863,6 @@ msgstr "Nosaukums"
 msgid "Toggle Fullscreen"
 msgstr "Pārslēgt pilnekrāna režīmu"
 
-msgid "Tone and channels"
-msgstr ""
-
 msgid "Tools"
 msgstr ""
 
@@ -6086,11 +6059,6 @@ msgstr "Skaņa atjaunota"
 #| msgid "Never Played"
 msgid "Unplayed"
 msgstr "Nekad neatskaņotie"
-
-#, fuzzy
-#| msgid "Saved"
-msgid "Unsaved"
-msgstr "Saglabāts"
 
 msgid "Untitled"
 msgstr "Bez nosaukuma"
@@ -6758,6 +6726,26 @@ msgstr "Lietotnes {app_name} automātiskās atjaunināšanas opcija ir nederīga
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Laipni lūdzam Rufin instalācijas programmā"
+
+#, fuzzy
+#~| msgid "Auto DJ"
+#~ msgid "Auto"
+#~ msgstr "Automātiskais DJ"
+
+#, fuzzy
+#~| msgid "Enable"
+#~ msgid "Enabled"
+#~ msgstr "Ieslēgt"
+
+#, fuzzy
+#~| msgid "Preset saved"
+#~ msgid "Preset name"
+#~ msgstr "Iepriekš iestatīts profils saglabāts"
+
+#, fuzzy
+#~| msgid "Saved"
+#~ msgid "Unsaved"
+#~ msgstr "Saglabāts"
 
 #~ msgid "Prefer translations"
 #~ msgstr "Izmantot tulkojumus"

@@ -778,9 +778,6 @@ msgstr "Seuil de remplissage Auto DJ"
 msgid "Auto DJ"
 msgstr "Auto DJ"
 
-msgid "Auto"
-msgstr "Auto"
-
 msgid "AutoEQ / APO"
 msgstr "AutoEQ / APO"
 
@@ -848,12 +845,6 @@ msgstr "Disposition des bandes"
 
 msgid "Band"
 msgstr "Bande"
-
-msgid "Bands"
-msgstr "Bandes"
-
-msgid "Bandwidth"
-msgstr "Bande passante"
 
 msgid "Bar count"
 msgstr "Nombre de barres"
@@ -1341,9 +1332,6 @@ msgstr "Copier l’invitation"
 
 msgid "Copy link"
 msgstr "Copier le lien"
-
-msgid "Copy of {name}"
-msgstr "Copie de {name}"
 
 msgid "Copy"
 msgstr "Copier"
@@ -1882,9 +1870,6 @@ msgstr "Activer le mode privé"
 
 msgid "Enable"
 msgstr "Activer"
-
-msgid "Enabled"
-msgstr "Activé"
 
 msgid "Encoding peak"
 msgstr "Pic d'encodage"
@@ -3730,9 +3715,6 @@ msgstr "Préserver les canaux"
 msgid "Preserve pitch"
 msgstr "Préserver la hauteur tonale"
 
-msgid "Preset name"
-msgstr "Nom du préréglage"
-
 msgid "Preset text"
 msgstr "Texte du préréglage"
 
@@ -5109,9 +5091,6 @@ msgstr "Titre"
 msgid "Toggle Fullscreen"
 msgstr "Basculer en plein écran"
 
-msgid "Tone and channels"
-msgstr "Ton et canaux"
-
 msgid "Tools"
 msgstr "Outils"
 
@@ -5270,9 +5249,6 @@ msgstr "Son rétabli"
 
 msgid "Unplayed"
 msgstr "Non écouté"
-
-msgid "Unsaved"
-msgstr "Non enregistré"
 
 msgid "Untitled"
 msgstr "Sans titre"
@@ -5849,6 +5825,30 @@ msgstr "L'option de mise à jour automatique de {app_name} est invalide."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenue dans l’installation de Rufin"
+
+#~ msgid "Auto"
+#~ msgstr "Auto"
+
+#~ msgid "Bands"
+#~ msgstr "Bandes"
+
+#~ msgid "Bandwidth"
+#~ msgstr "Bande passante"
+
+#~ msgid "Copy of {name}"
+#~ msgstr "Copie de {name}"
+
+#~ msgid "Enabled"
+#~ msgstr "Activé"
+
+#~ msgid "Preset name"
+#~ msgstr "Nom du préréglage"
+
+#~ msgid "Tone and channels"
+#~ msgstr "Ton et canaux"
+
+#~ msgid "Unsaved"
+#~ msgstr "Non enregistré"
 
 #~ msgid "Optional. Rufin has its own."
 #~ msgstr "Facultatif. Rufin a la sienne."

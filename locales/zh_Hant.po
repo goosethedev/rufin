@@ -769,11 +769,6 @@ msgstr "自動 DJ 補歌閾值"
 msgid "Auto DJ"
 msgstr "自動 DJ"
 
-#, fuzzy
-#| msgid "Auto DJ"
-msgid "Auto"
-msgstr "自動 DJ"
-
 msgid "AutoEQ / APO"
 msgstr ""
 
@@ -856,12 +851,6 @@ msgid "Band layout"
 msgstr ""
 
 msgid "Band"
-msgstr ""
-
-msgid "Bands"
-msgstr ""
-
-msgid "Bandwidth"
 msgstr ""
 
 #, fuzzy
@@ -1465,9 +1454,6 @@ msgstr "複製"
 #| msgid "Copy"
 msgid "Copy link"
 msgstr "複製"
-
-msgid "Copy of {name}"
-msgstr ""
 
 msgid "Copy"
 msgstr "複製"
@@ -2118,9 +2104,6 @@ msgid "Enable private mode"
 msgstr "啟用無痕模式"
 
 msgid "Enable"
-msgstr ""
-
-msgid "Enabled"
 msgstr ""
 
 msgid "Encoding peak"
@@ -4273,11 +4256,6 @@ msgstr "維持音調"
 
 #, fuzzy
 #| msgid "Preset"
-msgid "Preset name"
-msgstr "預設集"
-
-#, fuzzy
-#| msgid "Preset"
 msgid "Preset text"
 msgstr "預設集"
 
@@ -5910,9 +5888,6 @@ msgstr "標題"
 msgid "Toggle Fullscreen"
 msgstr "切換全螢幕"
 
-msgid "Tone and channels"
-msgstr ""
-
 msgid "Tools"
 msgstr ""
 
@@ -6103,11 +6078,6 @@ msgstr ""
 #| msgid "Never Played"
 msgid "Unplayed"
 msgstr "從未播放"
-
-#, fuzzy
-#| msgid "Saved"
-msgid "Unsaved"
-msgstr "已儲存"
 
 #, fuzzy
 #| msgid "Song title"
@@ -6704,6 +6674,21 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Auto DJ"
+#~ msgid "Auto"
+#~ msgstr "自動 DJ"
+
+#, fuzzy
+#~| msgid "Preset"
+#~ msgid "Preset name"
+#~ msgstr "預設集"
+
+#, fuzzy
+#~| msgid "Saved"
+#~ msgid "Unsaved"
+#~ msgstr "已儲存"
 
 #~ msgid "Prefer translations"
 #~ msgstr "偏好翻譯"

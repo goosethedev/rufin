@@ -726,11 +726,6 @@ msgstr ""
 msgid "Auto DJ"
 msgstr "Automaattinen DJ"
 
-#, fuzzy
-#| msgid "Auto DJ"
-msgid "Auto"
-msgstr "Automaattinen DJ"
-
 msgid "AutoEQ / APO"
 msgstr ""
 
@@ -803,12 +798,6 @@ msgid "Band layout"
 msgstr ""
 
 msgid "Band"
-msgstr ""
-
-msgid "Bands"
-msgstr ""
-
-msgid "Bandwidth"
 msgstr ""
 
 #, fuzzy
@@ -1338,9 +1327,6 @@ msgstr "Kopioi kutsu"
 
 msgid "Copy link"
 msgstr "Kopioi linkki"
-
-msgid "Copy of {name}"
-msgstr ""
 
 msgid "Copy"
 msgstr "Kopioi"
@@ -1893,11 +1879,6 @@ msgid "Enable private mode"
 msgstr "Käytä yksityistä tilaa"
 
 msgid "Enable"
-msgstr "Käytä"
-
-#, fuzzy
-#| msgid "Enable"
-msgid "Enabled"
 msgstr "Käytä"
 
 msgid "Encoding peak"
@@ -3895,9 +3876,6 @@ msgstr "Säilytä sävelkorkeus"
 msgid "Preserve pitch"
 msgstr "Säilytä sävelkorkeus"
 
-msgid "Preset name"
-msgstr "Esiasetuksen nimi"
-
 #, fuzzy
 #| msgid "Preset 1"
 msgid "Preset text"
@@ -5478,9 +5456,6 @@ msgstr "Nimi"
 msgid "Toggle Fullscreen"
 msgstr "Koko näyttö päällä/pois"
 
-msgid "Tone and channels"
-msgstr ""
-
 msgid "Tools"
 msgstr "Työkalut"
 
@@ -5671,11 +5646,6 @@ msgstr "Ääni palautettu"
 #| msgid "Never Played"
 msgid "Unplayed"
 msgstr "Ei koskaan toistettu"
-
-#, fuzzy
-#| msgid "Saved"
-msgid "Unsaved"
-msgstr "Tallennettu"
 
 msgid "Untitled"
 msgstr "Nimetön"
@@ -6308,6 +6278,24 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tervetuloa Rufinin asennukseen"
+
+#, fuzzy
+#~| msgid "Auto DJ"
+#~ msgid "Auto"
+#~ msgstr "Automaattinen DJ"
+
+#, fuzzy
+#~| msgid "Enable"
+#~ msgid "Enabled"
+#~ msgstr "Käytä"
+
+#~ msgid "Preset name"
+#~ msgstr "Esiasetuksen nimi"
+
+#, fuzzy
+#~| msgid "Saved"
+#~ msgid "Unsaved"
+#~ msgstr "Tallennettu"
 
 #~ msgid "Optional. Rufin has its own."
 #~ msgstr "Valinnainen. Rufin sisältää oman API-avaimen."

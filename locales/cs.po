@@ -784,11 +784,6 @@ msgstr "Práh doplňování Auto DJ"
 msgid "Auto DJ"
 msgstr "Auto DJ"
 
-#, fuzzy
-#| msgid "Auto DJ"
-msgid "Auto"
-msgstr "Auto DJ"
-
 msgid "AutoEQ / APO"
 msgstr ""
 
@@ -875,12 +870,6 @@ msgid "Band layout"
 msgstr ""
 
 msgid "Band"
-msgstr ""
-
-msgid "Bands"
-msgstr ""
-
-msgid "Bandwidth"
 msgstr ""
 
 #, fuzzy
@@ -1502,9 +1491,6 @@ msgstr "Kopírovat"
 #| msgid "Copy"
 msgid "Copy link"
 msgstr "Kopírovat"
-
-msgid "Copy of {name}"
-msgstr ""
 
 msgid "Copy"
 msgstr "Kopírovat"
@@ -2167,9 +2153,6 @@ msgid "Enable private mode"
 msgstr "Zapnout soukromý režim"
 
 msgid "Enable"
-msgstr ""
-
-msgid "Enabled"
 msgstr ""
 
 msgid "Encoding peak"
@@ -4367,11 +4350,6 @@ msgstr "Zachovat výšku tónu"
 
 #, fuzzy
 #| msgid "Preset"
-msgid "Preset name"
-msgstr "Předvolba"
-
-#, fuzzy
-#| msgid "Preset"
 msgid "Preset text"
 msgstr "Předvolba"
 
@@ -6050,9 +6028,6 @@ msgstr "Název"
 msgid "Toggle Fullscreen"
 msgstr "Přepnout do režimu celé obrazovky"
 
-msgid "Tone and channels"
-msgstr ""
-
 msgid "Tools"
 msgstr ""
 
@@ -6253,11 +6228,6 @@ msgstr "Zrušeno ztlumení"
 #| msgid "Never Played"
 msgid "Unplayed"
 msgstr "Nikdy nepřehráno"
-
-#, fuzzy
-#| msgid "Saved"
-msgid "Unsaved"
-msgstr "Uloženo"
 
 #, fuzzy
 #| msgid "Song title"
@@ -6900,6 +6870,21 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Auto DJ"
+#~ msgid "Auto"
+#~ msgstr "Auto DJ"
+
+#, fuzzy
+#~| msgid "Preset"
+#~ msgid "Preset name"
+#~ msgstr "Předvolba"
+
+#, fuzzy
+#~| msgid "Saved"
+#~ msgid "Unsaved"
+#~ msgstr "Uloženo"
 
 #~ msgid "Prefer translations"
 #~ msgstr "Upřednostnit překlady"

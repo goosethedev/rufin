@@ -680,9 +680,6 @@ msgstr "自动 DJ 补充阈值"
 msgid "Auto DJ"
 msgstr "自动 DJ"
 
-msgid "Auto"
-msgstr "自动"
-
 msgid "AutoEQ / APO"
 msgstr "AutoEQ / APO"
 
@@ -748,12 +745,6 @@ msgstr "频段布局"
 
 msgid "Band"
 msgstr "频段"
-
-msgid "Bands"
-msgstr "频段"
-
-msgid "Bandwidth"
-msgstr "带宽"
 
 msgid "Bar count"
 msgstr "柱数"
@@ -1224,9 +1215,6 @@ msgstr "复制邀请"
 
 msgid "Copy link"
 msgstr "复制链接"
-
-msgid "Copy of {name}"
-msgstr "{name} 副本"
 
 msgid "Copy"
 msgstr "复制"
@@ -1744,9 +1732,6 @@ msgstr "启用无痕模式"
 
 msgid "Enable"
 msgstr "启用"
-
-msgid "Enabled"
-msgstr "已启用"
 
 msgid "Encoding peak"
 msgstr "编码峰值"
@@ -3551,9 +3536,6 @@ msgstr "保留原声道"
 msgid "Preserve pitch"
 msgstr "保持音高"
 
-msgid "Preset name"
-msgstr "预设名称"
-
 msgid "Preset text"
 msgstr "预设文本"
 
@@ -4902,9 +4884,6 @@ msgstr "标题"
 msgid "Toggle Fullscreen"
 msgstr "切换全屏"
 
-msgid "Tone and channels"
-msgstr "音调与声道"
-
 msgid "Tools"
 msgstr "工具"
 
@@ -5059,9 +5038,6 @@ msgstr "已取消静音"
 
 msgid "Unplayed"
 msgstr "未播放"
-
-msgid "Unsaved"
-msgstr "未保存"
 
 msgid "Untitled"
 msgstr "无标题"
@@ -5610,6 +5586,30 @@ msgstr "{app_name} 的自动更新选项不可用。"
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "欢迎使用 Rufin 安装程序"
+
+#~ msgid "Auto"
+#~ msgstr "自动"
+
+#~ msgid "Bands"
+#~ msgstr "频段"
+
+#~ msgid "Bandwidth"
+#~ msgstr "带宽"
+
+#~ msgid "Copy of {name}"
+#~ msgstr "{name} 副本"
+
+#~ msgid "Enabled"
+#~ msgstr "已启用"
+
+#~ msgid "Preset name"
+#~ msgstr "预设名称"
+
+#~ msgid "Tone and channels"
+#~ msgstr "音调与声道"
+
+#~ msgid "Unsaved"
+#~ msgstr "未保存"
 
 #~ msgid "Optional. Rufin has its own."
 #~ msgstr "可选。Rufin 已内置。"

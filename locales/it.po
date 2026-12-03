@@ -791,11 +791,6 @@ msgstr "Soglia di riempimento Auto DJ"
 msgid "Auto DJ"
 msgstr "Auto DJ"
 
-#, fuzzy
-#| msgid "Auto DJ"
-msgid "Auto"
-msgstr "Auto DJ"
-
 msgid "AutoEQ / APO"
 msgstr ""
 
@@ -870,12 +865,6 @@ msgid "Band layout"
 msgstr ""
 
 msgid "Band"
-msgstr ""
-
-msgid "Bands"
-msgstr ""
-
-msgid "Bandwidth"
 msgstr ""
 
 msgid "Bar count"
@@ -1439,9 +1428,6 @@ msgstr "Copia link"
 
 msgid "Copy link"
 msgstr "Copia link"
-
-msgid "Copy of {name}"
-msgstr ""
 
 msgid "Copy"
 msgstr "Copia"
@@ -2051,11 +2037,6 @@ msgstr ""
 
 msgid "Enable"
 msgstr ""
-
-#, fuzzy
-#| msgid "Disabled"
-msgid "Enabled"
-msgstr "Disabilitato"
 
 msgid "Encoding peak"
 msgstr ""
@@ -3971,11 +3952,6 @@ msgid "Preserve pitch"
 msgstr ""
 
 #, fuzzy
-#| msgid "Artist name"
-msgid "Preset name"
-msgstr "Nome dell'artista"
-
-#, fuzzy
 #| msgid "Comment text"
 msgid "Preset text"
 msgstr "Commento"
@@ -5443,9 +5419,6 @@ msgstr ""
 msgid "Toggle Fullscreen"
 msgstr ""
 
-msgid "Tone and channels"
-msgstr ""
-
 msgid "Tools"
 msgstr ""
 
@@ -5619,9 +5592,6 @@ msgid "Unmuted"
 msgstr ""
 
 msgid "Unplayed"
-msgstr ""
-
-msgid "Unsaved"
 msgstr ""
 
 msgid "Untitled"
@@ -6202,6 +6172,21 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Auto DJ"
+#~ msgid "Auto"
+#~ msgstr "Auto DJ"
+
+#, fuzzy
+#~| msgid "Disabled"
+#~ msgid "Enabled"
+#~ msgstr "Disabilitato"
+
+#, fuzzy
+#~| msgid "Artist name"
+#~ msgid "Preset name"
+#~ msgstr "Nome dell'artista"
 
 #, fuzzy
 #~| msgid "Add to Playlist"

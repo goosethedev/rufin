@@ -795,9 +795,6 @@ msgstr "Batas antrean DJ Otomatis"
 msgid "Auto DJ"
 msgstr "DJ Otomatis"
 
-msgid "Auto"
-msgstr "Otomatis"
-
 #, fuzzy
 msgid "AutoEQ / APO"
 msgstr "AutoEQ / APO"
@@ -869,12 +866,6 @@ msgstr "Tata letak pita"
 
 msgid "Band"
 msgstr "Pita"
-
-msgid "Bands"
-msgstr "Pita"
-
-msgid "Bandwidth"
-msgstr "Lebar pita"
 
 msgid "Bar count"
 msgstr "Jumlah bar"
@@ -1374,9 +1365,6 @@ msgstr "Salin undangan"
 
 msgid "Copy link"
 msgstr "Salin tautan"
-
-msgid "Copy of {name}"
-msgstr "Salinan {name}"
 
 msgid "Copy"
 msgstr "Salin"
@@ -1946,9 +1934,6 @@ msgstr "Aktifkan mode privat"
 
 msgid "Enable"
 msgstr "Aktifkan"
-
-msgid "Enabled"
-msgstr "Aktif"
 
 msgid "Encoding peak"
 msgstr "Puncak encoding"
@@ -3905,9 +3890,6 @@ msgstr "Pertahankan kanal"
 msgid "Preserve pitch"
 msgstr "Pertahankan nada"
 
-msgid "Preset name"
-msgstr "Nama preset"
-
 msgid "Preset text"
 msgstr "Teks preset"
 
@@ -5360,9 +5342,6 @@ msgstr ""
 msgid "Toggle Fullscreen"
 msgstr ""
 
-msgid "Tone and channels"
-msgstr ""
-
 msgid "Tools"
 msgstr ""
 
@@ -5525,9 +5504,6 @@ msgstr ""
 #| msgid "Ever played"
 msgid "Unplayed"
 msgstr "Pernah diputar"
-
-msgid "Unsaved"
-msgstr ""
 
 msgid "Untitled"
 msgstr ""
@@ -6105,6 +6081,24 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid "Auto"
+#~ msgstr "Otomatis"
+
+#~ msgid "Bands"
+#~ msgstr "Pita"
+
+#~ msgid "Bandwidth"
+#~ msgstr "Lebar pita"
+
+#~ msgid "Copy of {name}"
+#~ msgstr "Salinan {name}"
+
+#~ msgid "Enabled"
+#~ msgstr "Aktif"
+
+#~ msgid "Preset name"
+#~ msgstr "Nama preset"
 
 #~ msgid "Prefer translations"
 #~ msgstr "Utamakan terjemahan"

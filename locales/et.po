@@ -757,9 +757,6 @@ msgstr "Automaatse diskori muusika täiendamise lävend"
 msgid "Auto DJ"
 msgstr "Automaatne diskor"
 
-msgid "Auto"
-msgstr "Automaatne"
-
 msgid "AutoEQ / APO"
 msgstr "AutoEQ / APO"
 
@@ -829,12 +826,6 @@ msgstr "Sagedusribade paigutus"
 
 msgid "Band"
 msgstr "Sagedusriba"
-
-msgid "Bands"
-msgstr "Sagedusribad"
-
-msgid "Bandwidth"
-msgstr "Ribalaius"
 
 msgid "Bar count"
 msgstr "Ribade arv"
@@ -1329,9 +1320,6 @@ msgstr "Kopeeri kutse"
 
 msgid "Copy link"
 msgstr "Kopeeri link"
-
-msgid "Copy of {name}"
-msgstr "Koopia: {name}"
 
 msgid "Copy"
 msgstr "Kopeeri"
@@ -1871,9 +1859,6 @@ msgstr "Lülita privaatne režiim sisse"
 
 msgid "Enable"
 msgstr "Lülita sisse"
-
-msgid "Enabled"
-msgstr "Kasutusel"
 
 msgid "Encoding peak"
 msgstr "Kodeerimise tipp"
@@ -3810,9 +3795,6 @@ msgstr "Säilita kanalid"
 msgid "Preserve pitch"
 msgstr "Säilita helikõrgus"
 
-msgid "Preset name"
-msgstr "Eelseadistuse nimi"
-
 msgid "Preset text"
 msgstr "Eelseadistuse tekst"
 
@@ -5306,9 +5288,6 @@ msgstr "Pealkiri"
 msgid "Toggle Fullscreen"
 msgstr "Lülita täisekraanivaade sisse/välja"
 
-msgid "Tone and channels"
-msgstr "Toon ja kanalid"
-
 msgid "Tools"
 msgstr "Tarvikud"
 
@@ -5481,9 +5460,6 @@ msgstr "Summutamine on lõpetatud"
 #| msgid "Ever played"
 msgid "Unplayed"
 msgstr "Esitatud"
-
-msgid "Unsaved"
-msgstr "Salvestamata"
 
 msgid "Untitled"
 msgstr "Ilma pealkirjata"
@@ -6097,6 +6073,30 @@ msgstr "Rakenduse automaatse uuenduse seadistus on vigane: {app_name}."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
+
+#~ msgid "Auto"
+#~ msgstr "Automaatne"
+
+#~ msgid "Bands"
+#~ msgstr "Sagedusribad"
+
+#~ msgid "Bandwidth"
+#~ msgstr "Ribalaius"
+
+#~ msgid "Copy of {name}"
+#~ msgstr "Koopia: {name}"
+
+#~ msgid "Enabled"
+#~ msgstr "Kasutusel"
+
+#~ msgid "Preset name"
+#~ msgstr "Eelseadistuse nimi"
+
+#~ msgid "Tone and channels"
+#~ msgstr "Toon ja kanalid"
+
+#~ msgid "Unsaved"
+#~ msgstr "Salvestamata"
 
 #~ msgid "Prefer translations"
 #~ msgstr "Eelista tõlkeid"

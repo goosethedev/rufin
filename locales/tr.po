@@ -766,9 +766,6 @@ msgstr "Otomatik DJ yeniden doldurma eşiği"
 msgid "Auto DJ"
 msgstr "Otomatik DJ"
 
-msgid "Auto"
-msgstr "Otomatik"
-
 msgid "AutoEQ / APO"
 msgstr "AutoEQ / APO"
 
@@ -836,12 +833,6 @@ msgstr "Bant düzeni"
 
 msgid "Band"
 msgstr "Bant"
-
-msgid "Bands"
-msgstr "Bantlar"
-
-msgid "Bandwidth"
-msgstr "Bant genişliği"
 
 msgid "Bar count"
 msgstr "Çubuk sayısı"
@@ -1332,9 +1323,6 @@ msgstr "Daveti kopyala"
 
 msgid "Copy link"
 msgstr "Bağlantıyı kopyala"
-
-msgid "Copy of {name}"
-msgstr "{name} kopyası"
 
 msgid "Copy"
 msgstr "Kopyala"
@@ -1873,9 +1861,6 @@ msgstr "Gizli modu etkinleştir"
 
 msgid "Enable"
 msgstr "Etkinleştir"
-
-msgid "Enabled"
-msgstr "Etkin"
 
 msgid "Encoding peak"
 msgstr "Kodlama tepe değeri"
@@ -3740,9 +3725,6 @@ msgstr "Kanalları koru"
 msgid "Preserve pitch"
 msgstr "Perdeyi koru"
 
-msgid "Preset name"
-msgstr "Ön ayar adı"
-
 msgid "Preset text"
 msgstr "Ön ayar metni"
 
@@ -5163,9 +5145,6 @@ msgstr "Başlık"
 msgid "Toggle Fullscreen"
 msgstr "Tam Ekranı Aç/Kapat"
 
-msgid "Tone and channels"
-msgstr "Ton ve kanallar"
-
 msgid "Tools"
 msgstr "Araçlar"
 
@@ -5334,9 +5313,6 @@ msgstr "Ses açık"
 
 msgid "Unplayed"
 msgstr "Çalınmadı"
-
-msgid "Unsaved"
-msgstr "Kaydedilmedi"
 
 msgid "Untitled"
 msgstr "Başlıksız"
@@ -5928,6 +5904,30 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#~ msgid "Auto"
+#~ msgstr "Otomatik"
+
+#~ msgid "Bands"
+#~ msgstr "Bantlar"
+
+#~ msgid "Bandwidth"
+#~ msgstr "Bant genişliği"
+
+#~ msgid "Copy of {name}"
+#~ msgstr "{name} kopyası"
+
+#~ msgid "Enabled"
+#~ msgstr "Etkin"
+
+#~ msgid "Preset name"
+#~ msgstr "Ön ayar adı"
+
+#~ msgid "Tone and channels"
+#~ msgstr "Ton ve kanallar"
+
+#~ msgid "Unsaved"
+#~ msgstr "Kaydedilmedi"
 
 #~ msgid "Optional. Rufin has its own."
 #~ msgstr "İsteğe bağlı. Rufin'in kendi anahtarı var."
