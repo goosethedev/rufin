@@ -443,6 +443,11 @@ msgid "Actions"
 msgstr "Eylemler"
 
 #, fuzzy
+#| msgid "Activity"
+msgid "Active filters"
+msgstr "Etkinlik"
+
+#, fuzzy
 #| msgid "Active"
 msgid "Active {when}"
 msgstr "Etkin"
@@ -633,6 +638,11 @@ msgstr "Anonim (WebDAV / SMB)"
 
 msgid "Anonymous"
 msgstr "Anonim"
+
+#, fuzzy
+#| msgid "All time"
+msgid "Any time"
+msgstr "Tüm zamanlar"
 
 msgid "Any"
 msgstr "Herhangi"
@@ -1820,6 +1830,9 @@ msgstr "Şarkı sözlerini düzenle"
 msgid "Edit metadata"
 msgstr "Meta verileri düzenle"
 
+msgid "Edit saved filter"
+msgstr ""
+
 msgid "Edit theme"
 msgstr "Temayı düzenle"
 
@@ -2105,6 +2118,11 @@ msgstr "Dolgulu spektrum"
 msgid "Filter type"
 msgstr "Filtre türü"
 
+#, fuzzy
+#| msgid "Filter type"
+msgid "Filter"
+msgstr "Filtre türü"
+
 msgid "Find in {name}"
 msgstr "{name} içinde bul"
 
@@ -2198,6 +2216,11 @@ msgstr "Frekans"
 
 msgid "Friday"
 msgstr "Cuma"
+
+#, fuzzy
+#| msgid "April {year}"
+msgid "From {year}"
+msgstr "Nisan {year}"
 
 msgid "Full Bass & Treble"
 msgstr "Tam Bas ve Tiz"
@@ -2309,6 +2332,9 @@ msgstr "Yükseklik (%)"
 
 msgid "Help"
 msgstr "Yardım"
+
+msgid "Hi-res"
+msgstr ""
 
 msgid "Hidden"
 msgstr "Gizli"
@@ -2556,6 +2582,11 @@ msgstr "Dizüstü/Kulaklık"
 msgid "Large"
 msgstr "Büyük"
 
+#, fuzzy
+#| msgid "Last 30 days"
+msgid "Last 3 months"
+msgstr "Son 30 gün"
+
 msgid "Last 30 days"
 msgstr "Son 30 gün"
 
@@ -2567,6 +2598,19 @@ msgstr "Son 7 gün"
 
 msgid "Last played"
 msgstr "Son çalınan"
+
+#, fuzzy
+#| msgid "Last played"
+msgid "Last year"
+msgstr "Son çalınan"
+
+#, fuzzy
+#| msgid "{count} play"
+#| msgid_plural "{count} plays"
+msgid "Last {count} day"
+msgid_plural "Last {count} days"
+msgstr[0] "{count} çalma"
+msgstr[1] "{count} çalmalar"
 
 msgid "Last.fm"
 msgstr "Last.fm"
@@ -2762,6 +2806,9 @@ msgstr "Arama"
 
 msgid "Lookups"
 msgstr "Aramalar"
+
+msgid "Lossless"
+msgstr ""
 
 #, fuzzy
 #| msgid "Connection lost. Reconnecting..."
@@ -3806,6 +3853,9 @@ msgstr "Mor"
 msgid "Q"
 msgstr "Q"
 
+msgid "Quality"
+msgstr ""
+
 msgid "Queue tracks to show"
 msgstr "Gösterilecek parçaları kuyruğa al"
 
@@ -4267,6 +4317,11 @@ msgstr "Sunucu Ayarlarını Kaydet"
 
 msgid "Save changes automatically"
 msgstr "Değişiklikleri otomatik kaydet"
+
+#, fuzzy
+#| msgid "Save in folder"
+msgid "Save filter"
+msgstr "Klasöre kaydet"
 
 msgid "Save in folder"
 msgstr "Klasöre kaydet"
@@ -4811,6 +4866,11 @@ msgstr "Sıralama ölçütü"
 msgid "Sort name"
 msgstr "Sıralama adı"
 
+#, fuzzy
+#| msgid "Change sort order"
+msgid "Sort order"
+msgstr "Sıralama düzenini değiştir"
+
 msgid "Sort title"
 msgstr "Sıralama başlığı"
 
@@ -5328,6 +5388,11 @@ msgstr "Ses açık"
 msgid "Unplayed"
 msgstr "Çalınmadı"
 
+#, fuzzy
+#| msgid "April {year}"
+msgid "Until {year}"
+msgstr "Nisan {year}"
+
 msgid "Untitled"
 msgstr "Başlıksız"
 
@@ -5610,6 +5675,9 @@ msgstr "Rufin'deki {period} döneminiz"
 msgid "Your {period}"
 msgstr "{period} döneminiz"
 
+msgid "above {rating}"
+msgstr ""
+
 msgid "above"
 msgstr "üstünde"
 
@@ -5630,6 +5698,9 @@ msgstr "herhangi biri"
 
 msgid "before"
 msgstr "önce"
+
+msgid "below {rating}"
+msgstr ""
 
 msgid "below"
 msgstr "altında"
@@ -5720,6 +5791,14 @@ msgid_plural "{count} entries"
 msgstr[0] "{count} giriş"
 msgstr[1] "{count} girişler"
 
+#, fuzzy
+#| msgid "{count} folder"
+#| msgid_plural "{count} folders"
+msgid "{count} filter"
+msgid_plural "{count} filters"
+msgstr[0] "{count} klasör"
+msgstr[1] "{count} klasörler"
+
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
 msgstr[0] "{count} klasör seçildi"
@@ -5802,6 +5881,11 @@ msgid_plural "{field} · Different across {count} tracks"
 msgstr[0] "{field} · parça {count} boyunca farklılık gösteriyor"
 msgstr[1] "{field} · parça {count} boyunca farklılıklar gösteriyor"
 
+#, fuzzy
+#| msgid "Original: {value}"
+msgid "{filter}: {value}"
+msgstr "Özgün: {value}"
+
 msgid "{minutes} min"
 msgstr "{minutes} dk"
 
@@ -5836,6 +5920,11 @@ msgstr "{stage}: {completed}"
 
 msgid "{title} and {count} more"
 msgstr ""
+
+#, fuzzy
+#| msgid "May {year}"
+msgid "{year}s"
+msgstr "Mayıs {year}"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"

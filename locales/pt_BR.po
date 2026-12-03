@@ -446,6 +446,11 @@ msgid "Actions"
 msgstr "Ações"
 
 #, fuzzy
+#| msgid "Activity"
+msgid "Active filters"
+msgstr "Atividade"
+
+#, fuzzy
 #| msgid "Active"
 msgid "Active {when}"
 msgstr "Ativo"
@@ -636,6 +641,11 @@ msgstr "Anônimo (WebDAV / SMB)"
 
 msgid "Anonymous"
 msgstr "Anônimo"
+
+#, fuzzy
+#| msgid "All time"
+msgid "Any time"
+msgstr "Todo o tempo"
 
 msgid "Any"
 msgstr "Qualquer"
@@ -1825,6 +1835,9 @@ msgstr "Editar letras"
 msgid "Edit metadata"
 msgstr "Editar metadados"
 
+msgid "Edit saved filter"
+msgstr ""
+
 msgid "Edit theme"
 msgstr "Editar tema"
 
@@ -2111,6 +2124,11 @@ msgstr "Espectro preenchido"
 msgid "Filter type"
 msgstr "Tipo de filtro"
 
+#, fuzzy
+#| msgid "Filter type"
+msgid "Filter"
+msgstr "Tipo de filtro"
+
 msgid "Find in {name}"
 msgstr "Buscar em {name}"
 
@@ -2206,6 +2224,11 @@ msgstr "Frequência"
 
 msgid "Friday"
 msgstr "Sexta-feira"
+
+#, fuzzy
+#| msgid "April {year}"
+msgid "From {year}"
+msgstr "Abril de {year}"
 
 msgid "Full Bass & Treble"
 msgstr "Graves e agudos completos"
@@ -2317,6 +2340,9 @@ msgstr "Altura (%)"
 
 msgid "Help"
 msgstr "Ajuda"
+
+msgid "Hi-res"
+msgstr ""
 
 msgid "Hidden"
 msgstr "Oculto"
@@ -2566,6 +2592,11 @@ msgstr "Laptop/Fones de ouvido"
 msgid "Large"
 msgstr "Grande"
 
+#, fuzzy
+#| msgid "Last 30 days"
+msgid "Last 3 months"
+msgstr "Últimos 30 dias"
+
 msgid "Last 30 days"
 msgstr "Últimos 30 dias"
 
@@ -2577,6 +2608,19 @@ msgstr "Últimos 7 dias"
 
 msgid "Last played"
 msgstr "Reproduzido pela última vez"
+
+#, fuzzy
+#| msgid "Last played"
+msgid "Last year"
+msgstr "Reproduzido pela última vez"
+
+#, fuzzy
+#| msgid "{count} play"
+#| msgid_plural "{count} plays"
+msgid "Last {count} day"
+msgid_plural "Last {count} days"
+msgstr[0] "{count} reprodução"
+msgstr[1] "{count} reproduções"
 
 msgid "Last.fm"
 msgstr "Last.fm"
@@ -2779,6 +2823,9 @@ msgstr "Busca"
 
 msgid "Lookups"
 msgstr "Busca"
+
+msgid "Lossless"
+msgstr ""
 
 #, fuzzy
 #| msgid "Connection lost. Reconnecting..."
@@ -3818,6 +3865,9 @@ msgstr "Roxo"
 msgid "Q"
 msgstr "Q"
 
+msgid "Quality"
+msgstr ""
+
 msgid "Queue tracks to show"
 msgstr "Faixas da fila para mostrar"
 
@@ -4273,6 +4323,11 @@ msgstr "Salvar configurações do servidor"
 
 msgid "Save changes automatically"
 msgstr "Salvar alterações automaticamente"
+
+#, fuzzy
+#| msgid "Play filter"
+msgid "Save filter"
+msgstr "Filtro de reprodução"
 
 msgid "Save in folder"
 msgstr "Salvar na pasta"
@@ -4809,6 +4864,11 @@ msgstr "Ordenar por"
 msgid "Sort name"
 msgstr "Nome de ordenação"
 
+#, fuzzy
+#| msgid "Change sort order"
+msgid "Sort order"
+msgstr "Alterar ordem de ordenação"
+
 msgid "Sort title"
 msgstr "Título de ordenação"
 
@@ -5314,6 +5374,11 @@ msgstr "Com som ativado"
 msgid "Unplayed"
 msgstr "Não reproduzido"
 
+#, fuzzy
+#| msgid "April {year}"
+msgid "Until {year}"
+msgstr "Abril de {year}"
+
 msgid "Untitled"
 msgstr "Sem título"
 
@@ -5587,6 +5652,9 @@ msgstr "Seu {period} no Rufin"
 msgid "Your {period}"
 msgstr "Seu {period}"
 
+msgid "above {rating}"
+msgstr ""
+
 msgid "above"
 msgstr "acima"
 
@@ -5607,6 +5675,9 @@ msgstr "Qualquer"
 
 msgid "before"
 msgstr "antes"
+
+msgid "below {rating}"
+msgstr ""
 
 msgid "below"
 msgstr "abaixo"
@@ -5697,6 +5768,14 @@ msgid_plural "{count} entries"
 msgstr[0] "{count} entrada"
 msgstr[1] "{count} entradas"
 
+#, fuzzy
+#| msgid "{count} folder"
+#| msgid_plural "{count} folders"
+msgid "{count} filter"
+msgid_plural "{count} filters"
+msgstr[0] "{count} pasta"
+msgstr[1] "{count} pastas"
+
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
 msgstr[0] "{count} pasta selecionada"
@@ -5779,6 +5858,11 @@ msgid_plural "{field} · Different across {count} tracks"
 msgstr[0] "{field} · Diferente em {count} faixa"
 msgstr[1] "{field} · Diferente em {count} faixas"
 
+#, fuzzy
+#| msgid "Original: {value}"
+msgid "{filter}: {value}"
+msgstr "Original: {value}"
+
 msgid "{minutes} min"
 msgstr "{minutes} min"
 
@@ -5813,6 +5897,11 @@ msgstr "{stage}: {completed}"
 
 msgid "{title} and {count} more"
 msgstr ""
+
+#, fuzzy
+#| msgid "May {year}"
+msgid "{year}s"
+msgstr "Maio de {year}"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
@@ -6042,9 +6131,6 @@ msgstr "Bem-vindo à configuração do Rufin"
 
 #~ msgid "Only unplayed tracks"
 #~ msgstr "Apenas faixas não reproduzidas"
-
-#~ msgid "Play filter"
-#~ msgstr "Filtro de reprodução"
 
 #~ msgid "Play random"
 #~ msgstr "Reproduzir aleatório"

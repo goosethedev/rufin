@@ -365,6 +365,11 @@ msgstr "账户"
 msgid "Actions"
 msgstr "操作"
 
+#, fuzzy
+#| msgid "Activity"
+msgid "Active filters"
+msgstr "播放记录"
+
 msgid "Active {when}"
 msgstr "活跃于 {when}"
 
@@ -550,6 +555,11 @@ msgstr "匿名 (WebDAV / SMB)"
 
 msgid "Anonymous"
 msgstr "匿名"
+
+#, fuzzy
+#| msgid "All time"
+msgid "Any time"
+msgstr "不限"
 
 msgid "Any"
 msgstr "任何"
@@ -1691,6 +1701,9 @@ msgstr "编辑歌词"
 msgid "Edit metadata"
 msgstr "编辑元数据"
 
+msgid "Edit saved filter"
+msgstr ""
+
 msgid "Edit theme"
 msgstr "编辑主题"
 
@@ -1971,6 +1984,11 @@ msgstr "填充频谱"
 msgid "Filter type"
 msgstr "滤波器类型"
 
+#, fuzzy
+#| msgid "Filter type"
+msgid "Filter"
+msgstr "滤波器类型"
+
 msgid "Find in {name}"
 msgstr "在 {name} 中查找"
 
@@ -2063,6 +2081,11 @@ msgstr "频率"
 
 msgid "Friday"
 msgstr "周五"
+
+#, fuzzy
+#| msgid "April {year}"
+msgid "From {year}"
+msgstr "{year} 年 4 月"
 
 msgid "Full Bass & Treble"
 msgstr "高低音增强"
@@ -2174,6 +2197,9 @@ msgstr "高度 (%)"
 
 msgid "Help"
 msgstr "帮助"
+
+msgid "Hi-res"
+msgstr ""
 
 msgid "Hidden"
 msgstr "隐藏"
@@ -2408,6 +2434,11 @@ msgstr "笔记本电脑/耳机"
 msgid "Large"
 msgstr "较大"
 
+#, fuzzy
+#| msgid "Last 30 days"
+msgid "Last 3 months"
+msgstr "最近 30 天"
+
 msgid "Last 30 days"
 msgstr "最近 30 天"
 
@@ -2419,6 +2450,18 @@ msgstr "最近 7 天"
 
 msgid "Last played"
 msgstr "上次播放"
+
+#, fuzzy
+#| msgid "Last played"
+msgid "Last year"
+msgstr "上次播放"
+
+#, fuzzy
+#| msgid "{count} play"
+#| msgid_plural "{count} plays"
+msgid "Last {count} day"
+msgid_plural "Last {count} days"
+msgstr[0] "{count} 次播放"
 
 msgid "Last.fm"
 msgstr "Last.fm"
@@ -2608,6 +2651,9 @@ msgstr "查询"
 
 msgid "Lookups"
 msgstr "查询"
+
+msgid "Lossless"
+msgstr ""
 
 msgid "Lost the room. Reconnecting..."
 msgstr "房间连接中断。正在重新连接…"
@@ -3613,6 +3659,9 @@ msgstr "紫色"
 msgid "Q"
 msgstr "Q"
 
+msgid "Quality"
+msgstr ""
+
 msgid "Queue tracks to show"
 msgstr "显示的队列曲目数"
 
@@ -4058,6 +4107,11 @@ msgstr "保存服务器设置"
 
 msgid "Save changes automatically"
 msgstr "自动保存变更"
+
+#, fuzzy
+#| msgid "Save in folder"
+msgid "Save filter"
+msgstr "保存到文件夹"
 
 msgid "Save in folder"
 msgstr "保存到文件夹"
@@ -4577,6 +4631,11 @@ msgstr "排序依据"
 msgid "Sort name"
 msgstr "名称 (排序)"
 
+#, fuzzy
+#| msgid "Change sort order"
+msgid "Sort order"
+msgstr "更改顺序"
+
 msgid "Sort title"
 msgstr "标题 (排序)"
 
@@ -5053,6 +5112,11 @@ msgstr "已取消静音"
 msgid "Unplayed"
 msgstr "未播放"
 
+#, fuzzy
+#| msgid "April {year}"
+msgid "Until {year}"
+msgstr "{year} 年 4 月"
+
 msgid "Untitled"
 msgstr "无标题"
 
@@ -5313,6 +5377,9 @@ msgstr "你在 Rufin 的 {period}"
 msgid "Your {period}"
 msgstr "你的 {period}"
 
+msgid "above {rating}"
+msgstr ""
+
 msgid "above"
 msgstr "大于"
 
@@ -5333,6 +5400,9 @@ msgstr "任何"
 
 msgid "before"
 msgstr "早于"
+
+msgid "below {rating}"
+msgstr ""
 
 msgid "below"
 msgstr "小于"
@@ -5419,6 +5489,13 @@ msgid "{count} entry"
 msgid_plural "{count} entries"
 msgstr[0] "{count} 项"
 
+#, fuzzy
+#| msgid "{count} folder"
+#| msgid_plural "{count} folders"
+msgid "{count} filter"
+msgid_plural "{count} filters"
+msgstr[0] "{count} 个文件夹"
+
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
 msgstr[0] "已选中 {count} 个文件夹"
@@ -5485,6 +5562,11 @@ msgid "{field} · Different across {count} track"
 msgid_plural "{field} · Different across {count} tracks"
 msgstr[0] "{field} · {count} 首曲目不一致"
 
+#, fuzzy
+#| msgid "Original: {value}"
+msgid "{filter}: {value}"
+msgstr "原始：{value}"
+
 msgid "{minutes} min"
 msgstr "{minutes} 分钟"
 
@@ -5519,6 +5601,11 @@ msgstr "{stage}：{completed}"
 #| msgid "{name} added {count} songs"
 msgid "{title} and {count} more"
 msgstr "{name} 添加了 {count} 首曲目"
+
+#, fuzzy
+#| msgid "May {year}"
+msgid "{year}s"
+msgstr "{year} 年 5 月"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"

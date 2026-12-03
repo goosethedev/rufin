@@ -453,6 +453,11 @@ msgstr "Konto"
 msgid "Actions"
 msgstr "Akcje"
 
+#, fuzzy
+#| msgid "Activity"
+msgid "Active filters"
+msgstr "Aktywność"
+
 msgid "Active {when}"
 msgstr "Aktywny {when}"
 
@@ -638,6 +643,11 @@ msgstr "Anonimowy (WebDAV / SMB)"
 
 msgid "Anonymous"
 msgstr "Anonimowy"
+
+#, fuzzy
+#| msgid "All time"
+msgid "Any time"
+msgstr "Cały czas"
 
 msgid "Any"
 msgstr "Dowolny"
@@ -1776,6 +1786,9 @@ msgstr ""
 msgid "Edit metadata"
 msgstr ""
 
+msgid "Edit saved filter"
+msgstr ""
+
 msgid "Edit theme"
 msgstr ""
 
@@ -2052,6 +2065,9 @@ msgstr ""
 msgid "Filter type"
 msgstr ""
 
+msgid "Filter"
+msgstr ""
+
 msgid "Find in {name}"
 msgstr ""
 
@@ -2144,6 +2160,11 @@ msgstr ""
 
 msgid "Friday"
 msgstr ""
+
+#, fuzzy
+#| msgid "April {year}"
+msgid "From {year}"
+msgstr "Kwiecień {year}"
 
 msgid "Full Bass & Treble"
 msgstr ""
@@ -2254,6 +2275,9 @@ msgid "Height (%)"
 msgstr ""
 
 msgid "Help"
+msgstr ""
+
+msgid "Hi-res"
 msgstr ""
 
 msgid "Hidden"
@@ -2487,6 +2511,11 @@ msgstr ""
 msgid "Large"
 msgstr ""
 
+#, fuzzy
+#| msgid "1 month"
+msgid "Last 3 months"
+msgstr "1 miesiąc"
+
 msgid "Last 30 days"
 msgstr ""
 
@@ -2498,6 +2527,17 @@ msgstr ""
 
 msgid "Last played"
 msgstr ""
+
+#, fuzzy
+#| msgid "1 year"
+msgid "Last year"
+msgstr "1 rok"
+
+msgid "Last {count} day"
+msgid_plural "Last {count} days"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Last.fm"
 msgstr ""
@@ -2685,6 +2725,9 @@ msgid "Lookup"
 msgstr ""
 
 msgid "Lookups"
+msgstr ""
+
+msgid "Lossless"
 msgstr ""
 
 msgid "Lost the room. Reconnecting..."
@@ -3683,6 +3726,9 @@ msgstr ""
 msgid "Q"
 msgstr ""
 
+msgid "Quality"
+msgstr ""
+
 msgid "Queue tracks to show"
 msgstr ""
 
@@ -4123,6 +4169,9 @@ msgid "Save Server Settings"
 msgstr ""
 
 msgid "Save changes automatically"
+msgstr ""
+
+msgid "Save filter"
 msgstr ""
 
 msgid "Save in folder"
@@ -4646,6 +4695,9 @@ msgstr ""
 msgid "Sort name"
 msgstr ""
 
+msgid "Sort order"
+msgstr ""
+
 msgid "Sort title"
 msgstr ""
 
@@ -5120,6 +5172,11 @@ msgstr ""
 msgid "Unplayed"
 msgstr ""
 
+#, fuzzy
+#| msgid "April {year}"
+msgid "Until {year}"
+msgstr "Kwiecień {year}"
+
 msgid "Untitled"
 msgstr ""
 
@@ -5380,6 +5437,9 @@ msgstr ""
 msgid "Your {period}"
 msgstr ""
 
+msgid "above {rating}"
+msgstr ""
+
 msgid "above"
 msgstr ""
 
@@ -5396,6 +5456,9 @@ msgid "any"
 msgstr ""
 
 msgid "before"
+msgstr ""
+
+msgid "below {rating}"
 msgstr ""
 
 msgid "below"
@@ -5488,6 +5551,12 @@ msgid_plural "{count} entries"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{count} filter"
+msgid_plural "{count} filters"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
 msgstr[0] ""
@@ -5567,6 +5636,9 @@ msgid_plural "{field} · Different across {count} tracks"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{filter}: {value}"
+msgstr ""
+
 msgid "{minutes} min"
 msgstr ""
 
@@ -5599,6 +5671,11 @@ msgstr ""
 
 msgid "{title} and {count} more"
 msgstr ""
+
+#, fuzzy
+#| msgid "April {year}"
+msgid "{year}s"
+msgstr "Kwiecień {year}"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"

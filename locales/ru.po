@@ -457,6 +457,11 @@ msgid "Actions"
 msgstr "Действия"
 
 #, fuzzy
+#| msgid "Activity"
+msgid "Active filters"
+msgstr "Активность"
+
+#, fuzzy
 #| msgid "Active"
 msgid "Active {when}"
 msgstr "Активен"
@@ -644,6 +649,11 @@ msgstr "Анонимный (WebDAV / SMB)"
 
 msgid "Anonymous"
 msgstr "Анонимный"
+
+#, fuzzy
+#| msgid "All time"
+msgid "Any time"
+msgstr "Всё время"
 
 msgid "Any"
 msgstr "Любой"
@@ -1828,6 +1838,9 @@ msgstr "Редактировать текст песни"
 msgid "Edit metadata"
 msgstr "Редактировать метаданные"
 
+msgid "Edit saved filter"
+msgstr ""
+
 msgid "Edit theme"
 msgstr "Редактировать тему"
 
@@ -2112,6 +2125,11 @@ msgstr "Заполненный спектр"
 msgid "Filter type"
 msgstr "Тип фильтра"
 
+#, fuzzy
+#| msgid "Filter type"
+msgid "Filter"
+msgstr "Тип фильтра"
+
 msgid "Find in {name}"
 msgstr "Найти в {name}"
 
@@ -2206,6 +2224,11 @@ msgstr "Частота"
 
 msgid "Friday"
 msgstr "Пятница"
+
+#, fuzzy
+#| msgid "April {year}"
+msgid "From {year}"
+msgstr "Апрель {year}"
 
 msgid "Full Bass & Treble"
 msgstr "Максимальные басы и высокие частоты"
@@ -2317,6 +2340,9 @@ msgstr "Высота (%)"
 
 msgid "Help"
 msgstr "Помощь"
+
+msgid "Hi-res"
+msgstr ""
 
 msgid "Hidden"
 msgstr "Скрыт"
@@ -2558,6 +2584,11 @@ msgstr "Ноутбук/Наушники"
 msgid "Large"
 msgstr "Большой"
 
+#, fuzzy
+#| msgid "Last 30 days"
+msgid "Last 3 months"
+msgstr "Последние 30 дней"
+
 msgid "Last 30 days"
 msgstr "Последние 30 дней"
 
@@ -2569,6 +2600,20 @@ msgstr "Последние 7 дней"
 
 msgid "Last played"
 msgstr "Посл. прослушано"
+
+#, fuzzy
+#| msgid "Last played"
+msgid "Last year"
+msgstr "Посл. прослушано"
+
+#, fuzzy
+#| msgid "{count} play"
+#| msgid_plural "{count} plays"
+msgid "Last {count} day"
+msgid_plural "Last {count} days"
+msgstr[0] "{count} воспроизведение"
+msgstr[1] "{count} воспроизведения"
+msgstr[2] "{count} воспроизведений"
 
 msgid "Last.fm"
 msgstr "Last.fm"
@@ -2766,6 +2811,9 @@ msgstr "Поиск"
 
 msgid "Lookups"
 msgstr "Поиск"
+
+msgid "Lossless"
+msgstr ""
 
 msgid "Lost the room. Reconnecting..."
 msgstr "Соединение с комнатой потеряно. Повторное подключение..."
@@ -3791,6 +3839,9 @@ msgstr "Фиолетовый"
 msgid "Q"
 msgstr "Q"
 
+msgid "Quality"
+msgstr ""
+
 msgid "Queue tracks to show"
 msgstr "Отобразить треки в очереди"
 
@@ -4243,6 +4294,11 @@ msgstr "Сохранить Настройки Сервера"
 
 msgid "Save changes automatically"
 msgstr "Автоматически сохранять изменения"
+
+#, fuzzy
+#| msgid "Play filter"
+msgid "Save filter"
+msgstr "Воспроизвести фильтр"
 
 msgid "Save in folder"
 msgstr "Сохранить в папке"
@@ -4771,6 +4827,11 @@ msgstr "Сортировать по"
 msgid "Sort name"
 msgstr "Сортировать по имени"
 
+#, fuzzy
+#| msgid "Change sort order"
+msgid "Sort order"
+msgstr "Изменить порядок сортировки"
+
 msgid "Sort title"
 msgstr "Сортировать по названию"
 
@@ -5264,6 +5325,11 @@ msgstr "Звук включен"
 msgid "Unplayed"
 msgstr "Не прослушано"
 
+#, fuzzy
+#| msgid "April {year}"
+msgid "Until {year}"
+msgstr "Апрель {year}"
+
 msgid "Untitled"
 msgstr "Без названия"
 
@@ -5530,6 +5596,9 @@ msgstr "Ваш {period} в Rufin"
 msgid "Your {period}"
 msgstr "Ваш {period}"
 
+msgid "above {rating}"
+msgstr ""
+
 msgid "above"
 msgstr "выше"
 
@@ -5550,6 +5619,9 @@ msgstr "любой"
 
 msgid "before"
 msgstr "до"
+
+msgid "below {rating}"
+msgstr ""
 
 msgid "below"
 msgstr "ниже"
@@ -5644,6 +5716,15 @@ msgstr[0] "{count} запись"
 msgstr[1] "{count} записи"
 msgstr[2] "{count} записей"
 
+#, fuzzy
+#| msgid "{count} folder"
+#| msgid_plural "{count} folders"
+msgid "{count} filter"
+msgid_plural "{count} filters"
+msgstr[0] "{count} папка"
+msgstr[1] "{count} папки"
+msgstr[2] "{count} папок"
+
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
 msgstr[0] "{count} папка выбрана"
@@ -5736,6 +5817,11 @@ msgstr[0] "{field} · Различается для {count} трека"
 msgstr[1] "{field} · Различается для {count} треков"
 msgstr[2] "{field} · Различается для {count} треков"
 
+#, fuzzy
+#| msgid "Original: {value}"
+msgid "{filter}: {value}"
+msgstr "Оригинал: {value}"
+
 msgid "{minutes} min"
 msgstr "{minutes} мин"
 
@@ -5770,6 +5856,11 @@ msgstr "{stage}: {completed}"
 #| msgid "{name} added {count} songs"
 msgid "{title} and {count} more"
 msgstr "{name} добавил(-а) {count} песен"
+
+#, fuzzy
+#| msgid "May {year}"
+msgid "{year}s"
+msgstr "Май {year}"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
@@ -6025,9 +6116,6 @@ msgstr "Добро пожаловать в программу установки
 
 #~ msgid "Only unplayed tracks"
 #~ msgstr "Только непрослушанные треки"
-
-#~ msgid "Play filter"
-#~ msgstr "Воспроизвести фильтр"
 
 #~ msgid "Play random (play next)"
 #~ msgstr "Воспроизвести в случайном порядке (следующим)"
