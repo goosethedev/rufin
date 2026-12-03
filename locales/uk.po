@@ -375,6 +375,9 @@ msgstr ""
 msgid "Actions"
 msgstr ""
 
+msgid "Active filters"
+msgstr ""
+
 msgid "Active {when}"
 msgstr ""
 
@@ -559,6 +562,9 @@ msgid "Anonymous (WebDAV / SMB)"
 msgstr ""
 
 msgid "Anonymous"
+msgstr ""
+
+msgid "Any time"
 msgstr ""
 
 msgid "Any"
@@ -1698,6 +1704,9 @@ msgstr ""
 msgid "Edit metadata"
 msgstr ""
 
+msgid "Edit saved filter"
+msgstr ""
+
 msgid "Edit theme"
 msgstr ""
 
@@ -1974,6 +1983,9 @@ msgstr ""
 msgid "Filter type"
 msgstr ""
 
+msgid "Filter"
+msgstr ""
+
 msgid "Find in {name}"
 msgstr ""
 
@@ -2065,6 +2077,9 @@ msgid "Frequency"
 msgstr ""
 
 msgid "Friday"
+msgstr ""
+
+msgid "From {year}"
 msgstr ""
 
 msgid "Full Bass & Treble"
@@ -2176,6 +2191,9 @@ msgid "Height (%)"
 msgstr ""
 
 msgid "Help"
+msgstr ""
+
+msgid "Hi-res"
 msgstr ""
 
 msgid "Hidden"
@@ -2408,6 +2426,9 @@ msgstr ""
 msgid "Large"
 msgstr ""
 
+msgid "Last 3 months"
+msgstr ""
+
 msgid "Last 30 days"
 msgstr ""
 
@@ -2419,6 +2440,15 @@ msgstr ""
 
 msgid "Last played"
 msgstr ""
+
+msgid "Last year"
+msgstr ""
+
+msgid "Last {count} day"
+msgid_plural "Last {count} days"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Last.fm"
 msgstr ""
@@ -2606,6 +2636,9 @@ msgid "Lookup"
 msgstr ""
 
 msgid "Lookups"
+msgstr ""
+
+msgid "Lossless"
 msgstr ""
 
 msgid "Lost the room. Reconnecting..."
@@ -3604,6 +3637,9 @@ msgstr ""
 msgid "Q"
 msgstr ""
 
+msgid "Quality"
+msgstr ""
+
 msgid "Queue tracks to show"
 msgstr ""
 
@@ -4044,6 +4080,9 @@ msgid "Save Server Settings"
 msgstr ""
 
 msgid "Save changes automatically"
+msgstr ""
+
+msgid "Save filter"
 msgstr ""
 
 msgid "Save in folder"
@@ -4566,6 +4605,9 @@ msgstr ""
 msgid "Sort name"
 msgstr ""
 
+msgid "Sort order"
+msgstr ""
+
 msgid "Sort title"
 msgstr ""
 
@@ -5040,6 +5082,9 @@ msgstr ""
 msgid "Unplayed"
 msgstr ""
 
+msgid "Until {year}"
+msgstr ""
+
 msgid "Untitled"
 msgstr ""
 
@@ -5298,6 +5343,9 @@ msgstr ""
 msgid "Your {period}"
 msgstr ""
 
+msgid "above {rating}"
+msgstr ""
+
 msgid "above"
 msgstr ""
 
@@ -5314,6 +5362,9 @@ msgid "any"
 msgstr ""
 
 msgid "before"
+msgstr ""
+
+msgid "below {rating}"
 msgstr ""
 
 msgid "below"
@@ -5405,6 +5456,12 @@ msgid_plural "{count} entries"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{count} filter"
+msgid_plural "{count} filters"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
 msgstr[0] ""
@@ -5480,6 +5537,9 @@ msgid_plural "{field} · Different across {count} tracks"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{filter}: {value}"
+msgstr ""
+
 msgid "{minutes} min"
 msgstr ""
 
@@ -5511,6 +5571,9 @@ msgid "{stage}: {completed}"
 msgstr ""
 
 msgid "{title} and {count} more"
+msgstr ""
+
+msgid "{year}s"
 msgstr ""
 
 #. Windows installer: FinishText.

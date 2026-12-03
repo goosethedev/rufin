@@ -387,6 +387,11 @@ msgstr "Akce serveru"
 
 #, fuzzy
 #| msgid "Server Actions"
+msgid "Active filters"
+msgstr "Akce serveru"
+
+#, fuzzy
+#| msgid "Server Actions"
 msgid "Active {when}"
 msgstr "Akce serveru"
 
@@ -627,6 +632,9 @@ msgid "Anonymous (WebDAV / SMB)"
 msgstr ""
 
 msgid "Anonymous"
+msgstr ""
+
+msgid "Any time"
 msgstr ""
 
 msgid "Any"
@@ -2101,6 +2109,9 @@ msgstr "Skrýt text skladby"
 msgid "Edit metadata"
 msgstr "Upravit metadata"
 
+msgid "Edit saved filter"
+msgstr ""
+
 #, fuzzy
 #| msgid "Edit metadata"
 msgid "Edit theme"
@@ -2453,6 +2464,9 @@ msgstr ""
 msgid "Filter type"
 msgstr ""
 
+msgid "Filter"
+msgstr ""
+
 msgid "Find in {name}"
 msgstr ""
 
@@ -2561,6 +2575,11 @@ msgstr ""
 
 msgid "Friday"
 msgstr ""
+
+#, fuzzy
+#| msgid "Maximum year"
+msgid "From {year}"
+msgstr "Maximální rok"
 
 #, fuzzy
 #| msgid "Full Treble"
@@ -2684,6 +2703,9 @@ msgstr ""
 
 msgid "Help"
 msgstr "Nápověda"
+
+msgid "Hi-res"
+msgstr ""
 
 msgid "Hidden"
 msgstr "Skryté"
@@ -2968,6 +2990,11 @@ msgstr ""
 
 #, fuzzy
 #| msgid "Last played"
+msgid "Last 3 months"
+msgstr "Naposledy hrálo"
+
+#, fuzzy
+#| msgid "Last played"
 msgid "Last 30 days"
 msgstr "Naposledy hrálo"
 
@@ -2981,6 +3008,20 @@ msgstr "Naposledy hrálo"
 
 msgid "Last played"
 msgstr "Naposledy hrálo"
+
+#, fuzzy
+#| msgid "Last played"
+msgid "Last year"
+msgstr "Naposledy hrálo"
+
+#, fuzzy
+#| msgid "{count} day ago"
+#| msgid_plural "{count} days ago"
+msgid "Last {count} day"
+msgid_plural "Last {count} days"
+msgstr[0] "{count} dnem"
+msgstr[1] "{count} dny"
+msgstr[2] "{count} dny"
 
 msgid "Last.fm"
 msgstr "Last.fm"
@@ -3211,6 +3252,9 @@ msgid "Lookup"
 msgstr ""
 
 msgid "Lookups"
+msgstr ""
+
+msgid "Lossless"
 msgstr ""
 
 #, fuzzy
@@ -4441,6 +4485,9 @@ msgstr "Fialová"
 msgid "Q"
 msgstr ""
 
+msgid "Quality"
+msgstr ""
+
 #, fuzzy
 #| msgid "Queue a track to begin"
 msgid "Queue tracks to show"
@@ -4986,6 +5033,11 @@ msgstr "Uložit nastavení serveru"
 #| msgid "Searching will start automatically"
 msgid "Save changes automatically"
 msgstr "Vyhledávání se spustí automaticky"
+
+#, fuzzy
+#| msgid "Play filter"
+msgid "Save filter"
+msgstr "Filtr přehrání"
 
 #, fuzzy
 #| msgid "Remove folder"
@@ -5646,6 +5698,11 @@ msgstr "Seřadit"
 msgid "Sort name"
 msgstr "Jméno interpreta"
 
+#, fuzzy
+#| msgid "Change Secret Storage"
+msgid "Sort order"
+msgstr "Změnit tajné úložiště"
+
 msgid "Sort title"
 msgstr "Seřadit podle názvu"
 
@@ -6244,6 +6301,11 @@ msgid "Unplayed"
 msgstr "Nikdy nepřehráno"
 
 #, fuzzy
+#| msgid "Maximum year"
+msgid "Until {year}"
+msgstr "Maximální rok"
+
+#, fuzzy
 #| msgid "Song title"
 msgid "Untitled"
 msgstr "Název skladby"
@@ -6555,6 +6617,9 @@ msgstr ""
 msgid "Your {period}"
 msgstr ""
 
+msgid "above {rating}"
+msgstr ""
+
 msgid "above"
 msgstr "výše"
 
@@ -6575,6 +6640,9 @@ msgstr ""
 
 msgid "before"
 msgstr "před"
+
+msgid "below {rating}"
+msgstr ""
 
 msgid "below"
 msgstr "pod"
@@ -6675,6 +6743,15 @@ msgid_plural "{count} entries"
 msgstr[0] "{count} skladba"
 msgstr[1] "{count} skladby"
 msgstr[2] "{count} skladeb"
+
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} filter"
+msgid_plural "{count} filters"
+msgstr[0] "{count} složka vybrána"
+msgstr[1] "{count} složky vybrány"
+msgstr[2] "{count} složek vybráno"
 
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
@@ -6777,6 +6854,11 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+#, fuzzy
+#| msgid "Original"
+msgid "{filter}: {value}"
+msgstr "Originál"
+
 msgid "{minutes} min"
 msgstr ""
 
@@ -6811,6 +6893,11 @@ msgstr ""
 
 msgid "{title} and {count} more"
 msgstr ""
+
+#, fuzzy
+#| msgid "Maximum year"
+msgid "{year}s"
+msgstr "Maximální rok"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
@@ -6978,9 +7065,6 @@ msgstr ""
 
 #~ msgid "Only unplayed tracks"
 #~ msgstr "Pouze nepřehrané skladby"
-
-#~ msgid "Play filter"
-#~ msgstr "Filtr přehrání"
 
 #~ msgid "Play random"
 #~ msgstr "Přehrát náhodně"

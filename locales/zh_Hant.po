@@ -374,6 +374,11 @@ msgstr "收藏"
 
 #, fuzzy
 #| msgid "Collections"
+msgid "Active filters"
+msgstr "收藏"
+
+#, fuzzy
+#| msgid "Collections"
 msgid "Active {when}"
 msgstr "收藏"
 
@@ -612,6 +617,9 @@ msgid "Anonymous (WebDAV / SMB)"
 msgstr ""
 
 msgid "Anonymous"
+msgstr ""
+
+msgid "Any time"
 msgstr ""
 
 msgid "Any"
@@ -2052,6 +2060,9 @@ msgstr "無歌詞"
 msgid "Edit metadata"
 msgstr "編輯元資料"
 
+msgid "Edit saved filter"
+msgstr ""
+
 #, fuzzy
 #| msgid "Edit metadata"
 msgid "Edit theme"
@@ -2400,6 +2411,9 @@ msgstr ""
 msgid "Filter type"
 msgstr ""
 
+msgid "Filter"
+msgstr ""
+
 msgid "Find in {name}"
 msgstr ""
 
@@ -2508,6 +2522,11 @@ msgstr ""
 
 msgid "Friday"
 msgstr ""
+
+#, fuzzy
+#| msgid "Maximum year"
+msgid "From {year}"
+msgstr "最大年份"
 
 msgid "Full Bass & Treble"
 msgstr ""
@@ -2629,6 +2648,9 @@ msgstr ""
 
 msgid "Help"
 msgstr "幫助"
+
+msgid "Hi-res"
+msgstr ""
 
 msgid "Hidden"
 msgstr "隱藏"
@@ -2901,6 +2923,11 @@ msgstr ""
 
 #, fuzzy
 #| msgid "Last played"
+msgid "Last 3 months"
+msgstr "最後播放"
+
+#, fuzzy
+#| msgid "Last played"
 msgid "Last 30 days"
 msgstr "最後播放"
 
@@ -2914,6 +2941,18 @@ msgstr "最後播放"
 
 msgid "Last played"
 msgstr "最後播放"
+
+#, fuzzy
+#| msgid "Last played"
+msgid "Last year"
+msgstr "最後播放"
+
+#, fuzzy
+#| msgid "{count} day ago"
+#| msgid_plural "{count} days ago"
+msgid "Last {count} day"
+msgid_plural "Last {count} days"
+msgstr[0] "{count} 天之前"
 
 msgid "Last.fm"
 msgstr "Last.fm"
@@ -3132,6 +3171,9 @@ msgid "Lookup"
 msgstr ""
 
 msgid "Lookups"
+msgstr ""
+
+msgid "Lossless"
 msgstr ""
 
 #, fuzzy
@@ -4345,6 +4387,9 @@ msgstr ""
 msgid "Q"
 msgstr ""
 
+msgid "Quality"
+msgstr ""
+
 #, fuzzy
 #| msgid "Queue a track to begin"
 msgid "Queue tracks to show"
@@ -4874,6 +4919,11 @@ msgstr "儲存伺服器設定"
 
 msgid "Save changes automatically"
 msgstr ""
+
+#, fuzzy
+#| msgid "Play filter"
+msgid "Save filter"
+msgstr "播放篩選內容"
 
 #, fuzzy
 #| msgid "Remove folder"
@@ -5512,6 +5562,11 @@ msgstr "排序"
 msgid "Sort name"
 msgstr "藝人名稱"
 
+#, fuzzy
+#| msgid "Change Secret Storage"
+msgid "Sort order"
+msgstr "變更敏感存儲空間"
+
 msgid "Sort title"
 msgstr ""
 
@@ -6094,6 +6149,11 @@ msgid "Unplayed"
 msgstr "從未播放"
 
 #, fuzzy
+#| msgid "Maximum year"
+msgid "Until {year}"
+msgstr "最大年份"
+
+#, fuzzy
 #| msgid "Song title"
 msgid "Untitled"
 msgstr "曲名"
@@ -6393,6 +6453,9 @@ msgstr ""
 msgid "Your {period}"
 msgstr ""
 
+msgid "above {rating}"
+msgstr ""
+
 msgid "above"
 msgstr ""
 
@@ -6413,6 +6476,9 @@ msgstr ""
 
 msgid "before"
 msgstr "早於"
+
+msgid "below {rating}"
+msgstr ""
 
 msgid "below"
 msgstr "低於"
@@ -6506,6 +6572,13 @@ msgid "{count} entry"
 msgid_plural "{count} entries"
 msgstr[0] "{count} 首曲目"
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} filter"
+msgid_plural "{count} filters"
+msgstr[0] "已選擇 {count} 個資料夾"
+
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
 msgstr[0] "已選擇 {count} 個資料夾"
@@ -6581,6 +6654,9 @@ msgid "{field} · Different across {count} track"
 msgid_plural "{field} · Different across {count} tracks"
 msgstr[0] ""
 
+msgid "{filter}: {value}"
+msgstr ""
+
 msgid "{minutes} min"
 msgstr ""
 
@@ -6615,6 +6691,11 @@ msgstr ""
 
 msgid "{title} and {count} more"
 msgstr ""
+
+#, fuzzy
+#| msgid "Maximum year"
+msgid "{year}s"
+msgstr "最大年份"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
@@ -6768,9 +6849,6 @@ msgstr ""
 
 #~ msgid "Only unplayed tracks"
 #~ msgstr "僅未播放過的曲目"
-
-#~ msgid "Play filter"
-#~ msgstr "播放篩選內容"
 
 #~ msgid "Play random"
 #~ msgstr "任意播放"

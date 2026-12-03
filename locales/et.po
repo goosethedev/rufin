@@ -433,6 +433,11 @@ msgid "Actions"
 msgstr "Tegevused"
 
 #, fuzzy
+#| msgid "Activity"
+msgid "Active filters"
+msgstr "Tegevus"
+
+#, fuzzy
 #| msgid "Active"
 msgid "Active {when}"
 msgstr "Aktiivne"
@@ -621,6 +626,11 @@ msgstr "Anonüümne (WebDAV / SMB)"
 
 msgid "Anonymous"
 msgstr "Anonüümne"
+
+#, fuzzy
+#| msgid "All time"
+msgid "Any time"
+msgstr "Läbi aegade"
 
 msgid "Any"
 msgstr "Ükspuha milline"
@@ -1818,6 +1828,9 @@ msgstr "Muuda laulusõnu"
 msgid "Edit metadata"
 msgstr "Muuda metateavet"
 
+msgid "Edit saved filter"
+msgstr ""
+
 msgid "Edit theme"
 msgstr "Muuda kujundust"
 
@@ -2112,6 +2125,11 @@ msgstr "Täidetud spekter"
 msgid "Filter type"
 msgstr "Filtri tüüp"
 
+#, fuzzy
+#| msgid "Filter type"
+msgid "Filter"
+msgstr "Filtri tüüp"
+
 msgid "Find in {name}"
 msgstr ""
 
@@ -2206,6 +2224,11 @@ msgstr "Sagedus"
 
 msgid "Friday"
 msgstr "Reede"
+
+#, fuzzy
+#| msgid "April {year}"
+msgid "From {year}"
+msgstr "Aprill {year}"
 
 msgid "Full Bass & Treble"
 msgstr "Täisbass ja -kõrged"
@@ -2319,6 +2342,9 @@ msgstr "Kõrgus (%)"
 
 msgid "Help"
 msgstr "Abiteave"
+
+msgid "Hi-res"
+msgstr ""
 
 msgid "Hidden"
 msgstr "Peidetud"
@@ -2573,6 +2599,11 @@ msgstr "Sülearvuti/kõrvaklapid"
 msgid "Large"
 msgstr "Suur"
 
+#, fuzzy
+#| msgid "Last 30 days"
+msgid "Last 3 months"
+msgstr "Viimase 30 päeva jooksul"
+
 msgid "Last 30 days"
 msgstr "Viimase 30 päeva jooksul"
 
@@ -2584,6 +2615,19 @@ msgstr "Viimase 7 päeva jooksul"
 
 msgid "Last played"
 msgstr "Viimati esitatud"
+
+#, fuzzy
+#| msgid "Last played"
+msgid "Last year"
+msgstr "Viimati esitatud"
+
+#, fuzzy
+#| msgid "{count} play"
+#| msgid_plural "{count} plays"
+msgid "Last {count} day"
+msgid_plural "Last {count} days"
+msgstr[0] "{count} esitamine"
+msgstr[1] "{count} esitamist"
 
 msgid "Last.fm"
 msgstr "Last.fm"
@@ -2796,6 +2840,9 @@ msgstr "Tuvastus"
 #| msgid "Lookup"
 msgid "Lookups"
 msgstr "Tuvastus"
+
+msgid "Lossless"
+msgstr ""
 
 #, fuzzy
 #| msgid "Connection lost. Reconnecting..."
@@ -3880,6 +3927,9 @@ msgstr "Purpurpunane"
 msgid "Q"
 msgstr "Q"
 
+msgid "Quality"
+msgstr ""
+
 msgid "Queue tracks to show"
 msgstr "Lisa näidatavad lood esitusjärjekorda"
 
@@ -4361,6 +4411,11 @@ msgstr "Salvesta serveri seadistused"
 
 msgid "Save changes automatically"
 msgstr "Salvesta muudatused automaatselt"
+
+#, fuzzy
+#| msgid "Play filter"
+msgid "Save filter"
+msgstr "Esituste filter"
 
 msgid "Save in folder"
 msgstr "Salvesta kausta"
@@ -4930,6 +4985,11 @@ msgstr "Järjestus"
 msgid "Sort name"
 msgstr "Järjesta nime"
 
+#, fuzzy
+#| msgid "Change sort order"
+msgid "Sort order"
+msgstr "Muuda järjestust"
+
 msgid "Sort title"
 msgstr "Järjesta pealkirja alusel"
 
@@ -5475,6 +5535,11 @@ msgstr "Summutamine on lõpetatud"
 msgid "Unplayed"
 msgstr "Esitatud"
 
+#, fuzzy
+#| msgid "April {year}"
+msgid "Until {year}"
+msgstr "Aprill {year}"
+
 msgid "Untitled"
 msgstr "Ilma pealkirjata"
 
@@ -5770,6 +5835,9 @@ msgstr "Sinu {period} Rufinis"
 msgid "Your {period}"
 msgstr "Sinu {period}"
 
+msgid "above {rating}"
+msgstr ""
+
 msgid "above"
 msgstr "suurem, kui"
 
@@ -5794,6 +5862,9 @@ msgstr "Ükspuha milline"
 
 msgid "before"
 msgstr "enne"
+
+msgid "below {rating}"
+msgstr ""
 
 msgid "below"
 msgstr "väiksem, kui"
@@ -5886,6 +5957,14 @@ msgid_plural "{count} entries"
 msgstr[0] "{count} kirje"
 msgstr[1] "{count} kirjet"
 
+#, fuzzy
+#| msgid "{count} folder"
+#| msgid_plural "{count} folders"
+msgid "{count} filter"
+msgid_plural "{count} filters"
+msgstr[0] "{count} kaust"
+msgstr[1] "{count} kausta"
+
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
 msgstr[0] "Oled valinud {count} kausta"
@@ -5969,6 +6048,11 @@ msgid_plural "{field} · Different across {count} tracks"
 msgstr[0] "{field} · {count} loo puhul erinev"
 msgstr[1] "{field} · {count} loo puhul erinev"
 
+#, fuzzy
+#| msgid "Original: {value}"
+msgid "{filter}: {value}"
+msgstr "Algne: {value}"
+
 msgid "{minutes} min"
 msgstr ""
 
@@ -6003,6 +6087,11 @@ msgstr "{stage}: {completed}"
 
 msgid "{title} and {count} more"
 msgstr ""
+
+#, fuzzy
+#| msgid "May {year}"
+msgid "{year}s"
+msgstr "Mai {year}"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
@@ -6223,9 +6312,6 @@ msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
 
 #~ msgid "Only unplayed tracks"
 #~ msgstr "Vaid esitamata lood"
-
-#~ msgid "Play filter"
-#~ msgstr "Esituste filter"
 
 #~ msgid "Play random (play next)"
 #~ msgstr "Esita (kohe) juhuslikult"
