@@ -1275,6 +1275,11 @@ msgstr "Ühendus"
 
 #, fuzzy
 #| msgid "Contents"
+msgid "Content only"
+msgstr "Sisu"
+
+#, fuzzy
+#| msgid "Contents"
 msgid "Content size"
 msgstr "Sisu"
 
@@ -3903,6 +3908,15 @@ msgstr "Välju"
 
 msgid "Radio"
 msgstr "Raadio"
+
+msgid "Raised panes in Dark"
+msgstr ""
+
+msgid "Raised panes in Light"
+msgstr ""
+
+msgid "Raised panes"
+msgstr ""
 
 msgid "Random"
 msgstr ""

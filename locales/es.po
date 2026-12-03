@@ -1267,6 +1267,11 @@ msgstr "El test de conexión ha fallado"
 msgid "Connection"
 msgstr "Conexión"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content only"
+msgstr "Contenidos"
+
 msgid "Content size"
 msgstr "Tamaño del contenido"
 
@@ -3768,6 +3773,15 @@ msgstr "Cerrar"
 
 msgid "Radio"
 msgstr "Radio"
+
+msgid "Raised panes in Dark"
+msgstr ""
+
+msgid "Raised panes in Light"
+msgstr ""
+
+msgid "Raised panes"
+msgstr ""
 
 msgid "Random"
 msgstr "Aleatorio"

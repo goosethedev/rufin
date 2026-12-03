@@ -1159,6 +1159,9 @@ msgstr ""
 msgid "Connection"
 msgstr ""
 
+msgid "Content only"
+msgstr ""
+
 msgid "Content size"
 msgstr ""
 
@@ -3599,6 +3602,15 @@ msgid "Quit"
 msgstr ""
 
 msgid "Radio"
+msgstr ""
+
+msgid "Raised panes in Dark"
+msgstr ""
+
+msgid "Raised panes in Light"
+msgstr ""
+
+msgid "Raised panes"
 msgstr ""
 
 msgid "Random"

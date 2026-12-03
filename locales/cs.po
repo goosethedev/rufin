@@ -1438,6 +1438,11 @@ msgstr "Spojení"
 
 #, fuzzy
 #| msgid "Context Menus"
+msgid "Content only"
+msgstr "Kontextové menu"
+
+#, fuzzy
+#| msgid "Context Menus"
 msgid "Content size"
 msgstr "Kontextové menu"
 
@@ -4467,6 +4472,15 @@ msgid "Quit"
 msgstr "Ukončit"
 
 msgid "Radio"
+msgstr ""
+
+msgid "Raised panes in Dark"
+msgstr ""
+
+msgid "Raised panes in Light"
+msgstr ""
+
+msgid "Raised panes"
 msgstr ""
 
 msgid "Random"

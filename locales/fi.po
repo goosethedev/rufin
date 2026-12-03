@@ -1282,6 +1282,11 @@ msgstr "Yhteys"
 
 #, fuzzy
 #| msgid "Font size (px)"
+msgid "Content only"
+msgstr "Fonttikoko (px)"
+
+#, fuzzy
+#| msgid "Font size (px)"
 msgid "Content size"
 msgstr "Fonttikoko (px)"
 
@@ -3987,6 +3992,15 @@ msgid "Quit"
 msgstr "Lopeta"
 
 msgid "Radio"
+msgstr ""
+
+msgid "Raised panes in Dark"
+msgstr ""
+
+msgid "Raised panes in Light"
+msgstr ""
+
+msgid "Raised panes"
 msgstr ""
 
 msgid "Random"

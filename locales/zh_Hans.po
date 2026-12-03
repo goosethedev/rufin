@@ -1174,6 +1174,11 @@ msgstr "连接测试失败"
 msgid "Connection"
 msgstr "连接"
 
+#, fuzzy
+#| msgid "Contents"
+msgid "Content only"
+msgstr "内容"
+
 msgid "Content size"
 msgstr "内容大小"
 
@@ -3634,6 +3639,15 @@ msgstr "退出"
 
 msgid "Radio"
 msgstr "电台"
+
+msgid "Raised panes in Dark"
+msgstr ""
+
+msgid "Raised panes in Light"
+msgstr ""
+
+msgid "Raised panes"
+msgstr ""
 
 msgid "Random"
 msgstr "随机"

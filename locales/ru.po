@@ -1287,6 +1287,11 @@ msgstr "Соединение"
 
 #, fuzzy
 #| msgid "Contents"
+msgid "Content only"
+msgstr "Содержание"
+
+#, fuzzy
+#| msgid "Contents"
 msgid "Content size"
 msgstr "Содержание"
 
@@ -3814,6 +3819,15 @@ msgstr "Выход"
 
 msgid "Radio"
 msgstr "Радио"
+
+msgid "Raised panes in Dark"
+msgstr ""
+
+msgid "Raised panes in Light"
+msgstr ""
+
+msgid "Raised panes"
+msgstr ""
 
 msgid "Random"
 msgstr "Перемешать"

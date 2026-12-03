@@ -1320,6 +1320,11 @@ msgstr "Koneksi"
 
 #, fuzzy
 #| msgid "Contents"
+msgid "Content only"
+msgstr "Isi"
+
+#, fuzzy
+#| msgid "Contents"
 msgid "Content size"
 msgstr "Isi"
 
@@ -3999,6 +4004,15 @@ msgstr "Keluar"
 #, fuzzy
 msgid "Radio"
 msgstr "Radio"
+
+msgid "Raised panes in Dark"
+msgstr ""
+
+msgid "Raised panes in Light"
+msgstr ""
+
+msgid "Raised panes"
+msgstr ""
 
 #, fuzzy
 msgid "Random"
