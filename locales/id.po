@@ -446,6 +446,11 @@ msgstr "Tindakan"
 
 #, fuzzy
 #| msgid "Activity"
+msgid "Active filters"
+msgstr "Aktivitas"
+
+#, fuzzy
+#| msgid "Activity"
 msgid "Active {when}"
 msgstr "Aktivitas"
 
@@ -655,6 +660,11 @@ msgstr "Anonim (WebDAV / SMB)"
 
 msgid "Anonymous"
 msgstr "Anonim"
+
+#, fuzzy
+#| msgid "All time"
+msgid "Any time"
+msgstr "Sepanjang waktu"
 
 msgid "Any"
 msgstr "Semua"
@@ -1891,6 +1901,9 @@ msgstr "Edit lirik"
 msgid "Edit metadata"
 msgstr "Edit metadata"
 
+msgid "Edit saved filter"
+msgstr ""
+
 msgid "Edit theme"
 msgstr "Edit tema"
 
@@ -2193,6 +2206,11 @@ msgstr "Spektrum terisi"
 msgid "Filter type"
 msgstr "Jenis filter"
 
+#, fuzzy
+#| msgid "Filter type"
+msgid "Filter"
+msgstr "Jenis filter"
+
 msgid "Find in {name}"
 msgstr "Cari di {name}"
 
@@ -2292,6 +2310,11 @@ msgstr "Frekuensi"
 
 msgid "Friday"
 msgstr "Jumat"
+
+#, fuzzy
+#| msgid "April {year}"
+msgid "From {year}"
+msgstr "April {year}"
 
 #, fuzzy
 msgid "Full Bass & Treble"
@@ -2416,6 +2439,9 @@ msgstr "Tinggi (%)"
 
 msgid "Help"
 msgstr "Bantuan"
+
+msgid "Hi-res"
+msgstr ""
 
 msgid "Hidden"
 msgstr "Tersembunyi"
@@ -2682,6 +2708,11 @@ msgstr "Laptop/Headphones"
 msgid "Large"
 msgstr "Besar"
 
+#, fuzzy
+#| msgid "Last 30 days"
+msgid "Last 3 months"
+msgstr "30 Hari terakhir"
+
 msgid "Last 30 days"
 msgstr "30 Hari terakhir"
 
@@ -2693,6 +2724,17 @@ msgstr "7 Hari terakhir"
 
 msgid "Last played"
 msgstr "Terakhir diputar"
+
+#, fuzzy
+#| msgid "Last played"
+msgid "Last year"
+msgstr "Terakhir diputar"
+
+#, fuzzy
+#| msgid "Last 7 days"
+msgid "Last {count} day"
+msgid_plural "Last {count} days"
+msgstr[0] "7 Hari terakhir"
 
 #, fuzzy
 msgid "Last.fm"
@@ -2901,6 +2943,9 @@ msgstr "Pencarian"
 #| msgid "Lookup"
 msgid "Lookups"
 msgstr "Pencarian"
+
+msgid "Lossless"
+msgstr ""
 
 #, fuzzy
 #| msgid "Connection lost. Reconnecting..."
@@ -3975,6 +4020,9 @@ msgstr "Ungu"
 msgid "Q"
 msgstr "Q"
 
+msgid "Quality"
+msgstr ""
+
 msgid "Queue tracks to show"
 msgstr "Antrean lagu yang ditampilkan"
 
@@ -4461,6 +4509,11 @@ msgstr "Simpan Pengaturan Server"
 
 msgid "Save changes automatically"
 msgstr "Simpan perubahan otomatis"
+
+#, fuzzy
+#| msgid "Save in folder"
+msgid "Save filter"
+msgstr "Simpan di folder"
 
 msgid "Save in folder"
 msgstr "Simpan di folder"
@@ -5011,6 +5064,11 @@ msgstr ""
 msgid "Sort name"
 msgstr ""
 
+#, fuzzy
+#| msgid "Change sort order"
+msgid "Sort order"
+msgstr "Ubah urutan"
+
 msgid "Sort title"
 msgstr ""
 
@@ -5519,6 +5577,11 @@ msgstr ""
 msgid "Unplayed"
 msgstr "Pernah diputar"
 
+#, fuzzy
+#| msgid "April {year}"
+msgid "Until {year}"
+msgstr "April {year}"
+
 msgid "Untitled"
 msgstr ""
 
@@ -5789,6 +5852,9 @@ msgstr ""
 msgid "Your {period}"
 msgstr ""
 
+msgid "above {rating}"
+msgstr ""
+
 msgid "above"
 msgstr ""
 
@@ -5811,6 +5877,9 @@ msgid "any"
 msgstr "Semua"
 
 msgid "before"
+msgstr ""
+
+msgid "below {rating}"
 msgstr ""
 
 msgid "below"
@@ -5907,6 +5976,12 @@ msgid_plural "{count} entries"
 msgstr[0] ""
 msgstr[1] ""
 
+#, fuzzy
+#| msgid "Excluded folders"
+msgid "{count} filter"
+msgid_plural "{count} filters"
+msgstr[0] "Folder yang dikecualikan"
+
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
 msgstr[0] ""
@@ -5983,6 +6058,11 @@ msgid_plural "{field} · Different across {count} tracks"
 msgstr[0] ""
 msgstr[1] ""
 
+#, fuzzy
+#| msgid "Original: {value}"
+msgid "{filter}: {value}"
+msgstr "Asli: {value}"
+
 msgid "{minutes} min"
 msgstr ""
 
@@ -6017,6 +6097,11 @@ msgstr ""
 
 msgid "{title} and {count} more"
 msgstr ""
+
+#, fuzzy
+#| msgid "May {year}"
+msgid "{year}s"
+msgstr "Mei {year}"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"

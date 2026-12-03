@@ -369,6 +369,11 @@ msgstr "Toiminnot"
 
 #, fuzzy
 #| msgid "Activity"
+msgid "Active filters"
+msgstr "Aktiviteetti"
+
+#, fuzzy
+#| msgid "Activity"
 msgid "Active {when}"
 msgstr "Aktiviteetti"
 
@@ -580,6 +585,9 @@ msgstr "Anonyymi (WebDAV / SMB)"
 
 msgid "Anonymous"
 msgstr "Anonyymi"
+
+msgid "Any time"
+msgstr ""
 
 msgid "Any"
 msgstr "Mikä tahansa"
@@ -1833,6 +1841,9 @@ msgstr "Muokkaa sanoituksia"
 msgid "Edit metadata"
 msgstr "Muokkaa metatietoja"
 
+msgid "Edit saved filter"
+msgstr ""
+
 msgid "Edit theme"
 msgstr "Muokkaa teemaa"
 
@@ -2139,6 +2150,9 @@ msgstr ""
 msgid "Filter type"
 msgstr ""
 
+msgid "Filter"
+msgstr ""
+
 msgid "Find in {name}"
 msgstr ""
 
@@ -2237,6 +2251,11 @@ msgstr ""
 
 msgid "Friday"
 msgstr "Perjantai"
+
+#, fuzzy
+#| msgid "April {year}"
+msgid "From {year}"
+msgstr "huhtikuu {year}"
 
 msgid "Full Bass & Treble"
 msgstr ""
@@ -2350,6 +2369,9 @@ msgstr ""
 
 msgid "Help"
 msgstr "Ohje"
+
+msgid "Hi-res"
+msgstr ""
 
 msgid "Hidden"
 msgstr "Piilotettu"
@@ -2625,6 +2647,11 @@ msgstr ""
 
 #, fuzzy
 #| msgid "Last played"
+msgid "Last 3 months"
+msgstr "Viimeksi toistettu"
+
+#, fuzzy
+#| msgid "Last played"
 msgid "Last 30 days"
 msgstr "Viimeksi toistettu"
 
@@ -2638,6 +2665,19 @@ msgstr "Viimeksi toistettu"
 
 msgid "Last played"
 msgstr "Viimeksi toistettu"
+
+#, fuzzy
+#| msgid "Last played"
+msgid "Last year"
+msgstr "Viimeksi toistettu"
+
+#, fuzzy
+#| msgid "{count} day ago"
+#| msgid_plural "{count} days ago"
+msgid "Last {count} day"
+msgid_plural "Last {count} days"
+msgstr[0] "{count} päivä sitten"
+msgstr[1] "{count} päivää sitten"
 
 msgid "Last.fm"
 msgstr "Last.fm"
@@ -2847,6 +2887,9 @@ msgid "Lookup"
 msgstr ""
 
 msgid "Lookups"
+msgstr ""
+
+msgid "Lossless"
 msgstr ""
 
 #, fuzzy
@@ -3961,6 +4004,9 @@ msgstr "Violetti"
 msgid "Q"
 msgstr ""
 
+msgid "Quality"
+msgstr ""
+
 #, fuzzy
 #| msgid "Queue a track to begin"
 msgid "Queue tracks to show"
@@ -4482,6 +4528,11 @@ msgstr "Tallenna palvelinasetukset"
 #| msgid "Save lyrics automatically"
 msgid "Save changes automatically"
 msgstr "Tallenna sanoitukset automaattisesti"
+
+#, fuzzy
+#| msgid "Add folder"
+msgid "Save filter"
+msgstr "Lisää kansio"
 
 #, fuzzy
 #| msgid "Add folder"
@@ -5098,6 +5149,11 @@ msgstr "Lajittelu"
 msgid "Sort name"
 msgstr "Esittäjän nimi"
 
+#, fuzzy
+#| msgid "Change sort order"
+msgid "Sort order"
+msgstr "Vaihda lajittelujärjestystä"
+
 msgid "Sort title"
 msgstr ""
 
@@ -5661,6 +5717,11 @@ msgstr "Ääni palautettu"
 msgid "Unplayed"
 msgstr "Ei koskaan toistettu"
 
+#, fuzzy
+#| msgid "April {year}"
+msgid "Until {year}"
+msgstr "huhtikuu {year}"
+
 msgid "Untitled"
 msgstr "Nimetön"
 
@@ -5966,6 +6027,9 @@ msgstr "Sinun {period} Rufinissa"
 msgid "Your {period}"
 msgstr ""
 
+msgid "above {rating}"
+msgstr ""
+
 msgid "above"
 msgstr ""
 
@@ -5989,6 +6053,9 @@ msgid "any"
 msgstr "Mikä tahansa"
 
 msgid "before"
+msgstr ""
+
+msgid "below {rating}"
 msgstr ""
 
 msgid "below"
@@ -6085,6 +6152,14 @@ msgid_plural "{count} entries"
 msgstr[0] "{count} kappale"
 msgstr[1] "{count} kappaletta"
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} filter"
+msgid_plural "{count} filters"
+msgstr[0] "{count} kansio valittu"
+msgstr[1] "{count} kansiota valittu"
+
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
 msgstr[0] "{count} kansio valittu"
@@ -6173,6 +6248,11 @@ msgid_plural "{field} · Different across {count} tracks"
 msgstr[0] ""
 msgstr[1] ""
 
+#, fuzzy
+#| msgid "Original: {value}"
+msgid "{filter}: {value}"
+msgstr "Alkuperäinen: {value}"
+
 msgid "{minutes} min"
 msgstr ""
 
@@ -6207,6 +6287,11 @@ msgstr ""
 #| msgid "{name} added {count} songs"
 msgid "{title} and {count} more"
 msgstr "{name} lisäsi {count} kappaletta"
+
+#, fuzzy
+#| msgid "May {year}"
+msgid "{year}s"
+msgstr "toukokuu {year}"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
