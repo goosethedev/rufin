@@ -34,8 +34,13 @@ msgstr ""
 msgid ""
 "A relay locked with a token takes it at the end of its address: ?token=..."
 msgstr ""
-"Belirteçle kilitlenmiş bir aktarıcı, belirteci adresinin sonunda alır: "
-"?token=..."
+"Belirteçle kilitlenmiş bir aktarıcı, belirteci adresinin sonunda alır: ?"
+"token=..."
+
+msgid ""
+"A video plays its subtitles in this language, as its file names it: en, eng, "
+"ja"
+msgstr ""
 
 msgid ""
 "Albums and artists are grouped again from your files' tags, which can take a "
@@ -420,6 +425,9 @@ msgstr "Yeni bir güncelleme mevcut, uygulamak için yeniden başlatın"
 
 msgid "A server reached at its local address is not cached"
 msgstr "Yerel adresi üzerinden erişilen bir sunucu önbelleğe alınmaz"
+
+msgid "A track's synced lyrics show as the subtitle on its video"
+msgstr ""
 
 msgid "A"
 msgstr "A"
@@ -896,6 +904,11 @@ msgstr "Görünümlerin etrafında kutular"
 msgid "Brightness (%)"
 msgstr "Parlaklık (%)"
 
+#, fuzzy
+#| msgid "Brightness (%)"
+msgid "Brightness {}"
+msgstr "Parlaklık (%)"
+
 msgid "By Lyrics"
 msgstr "Şarkı Sözlerine Göre"
 
@@ -1107,6 +1120,9 @@ msgstr "Bu önbellek temizlensin mi?"
 
 msgid "Clear title"
 msgstr "Başlığı temizle"
+
+msgid "Clear video previews"
+msgstr ""
 
 msgid "Clear waveform cache"
 msgstr "Dalga biçimi önbelleğini temizle"
@@ -2568,6 +2584,11 @@ msgstr "Düzen"
 msgid "Leave empty for an unencrypted archive."
 msgstr "Şifrelenmemiş arşiv için boş bırakın."
 
+#, fuzzy
+#| msgid "Fullscreen"
+msgid "Leave fullscreen"
+msgstr "Tam ekran"
+
 msgid "Leave out tracks rated two stars or lower"
 msgstr "İki yıldız veya daha düşük puan alan parçaları hariç tutun"
 
@@ -2579,6 +2600,9 @@ msgstr "Kaydedilmiş kimlik bilgisini korumak için parolayı boş bırakın"
 
 msgid "Leave this room first"
 msgstr "Önce bu odadan ayrılın"
+
+msgid "Leaving the app during a video keeps its picture in a small window"
+msgstr ""
 
 msgid "Left sidebar"
 msgstr "Sol kenar çubuğu"
@@ -2777,6 +2801,9 @@ msgstr "Şarkı sözleri yüklendi"
 
 msgid "Lyrics offset (ms)"
 msgstr "Şarkı sözü kayması (ms)"
+
+msgid "Lyrics on the picture"
+msgstr ""
 
 msgid "Lyrics storage"
 msgstr "Şarkı sözü depolaması"
@@ -3220,6 +3247,16 @@ msgstr "Yapılandırılmış kaynak yok"
 msgid "No tracks here yet"
 msgstr "Burada henüz parça yok"
 
+#, fuzzy
+#| msgid "Top tracks"
+msgid "No tracks"
+msgstr "En iyi parçalar"
+
+#, fuzzy
+#| msgid "Providers"
+msgid "No videos"
+msgstr "Sağlayıcılar"
+
 msgid "No"
 msgstr "Hayır"
 
@@ -3297,6 +3334,9 @@ msgstr "Ekim {year}"
 
 msgid "Off only for a server you control"
 msgstr "Yalnızca kontrol ettiğiniz bir sunucu için kapalı"
+
+msgid "Off plays videos as audio and hides the pairing entries"
+msgstr ""
 
 msgid "Off"
 msgstr "Kapalı"
@@ -3461,6 +3501,16 @@ msgstr "Özet"
 msgid "Page links"
 msgstr "Sayfa bağlantıları"
 
+#, fuzzy
+#| msgid "Finish the last track"
+msgid "Pair with a track"
+msgstr "Son parçayı bitir"
+
+#, fuzzy
+#| msgid "Sign in with a code"
+msgid "Pair with a video"
+msgstr "Kodla oturum aç"
+
 msgid "Parametric"
 msgstr "Parametrik"
 
@@ -3521,6 +3571,9 @@ msgstr "Kişisel API anahtarı"
 
 msgid "Pick"
 msgstr "Seç"
+
+msgid "Picture-in-picture"
+msgstr ""
 
 msgid "Pink"
 msgstr "Pembe"
@@ -3657,6 +3710,11 @@ msgstr "Pop"
 msgid "Port"
 msgstr "Bağlantı noktası"
 
+#, fuzzy
+#| msgid "Motion"
+msgid "Position"
+msgstr "Hareket"
+
 msgid "Preamp"
 msgstr "Ön yükseltici"
 
@@ -3668,6 +3726,9 @@ msgstr "Sunucu şarkı sözlerini tercih et"
 
 msgid "Preferences"
 msgstr "Tercihler"
+
+msgid "Preferred subtitle language"
+msgstr ""
 
 msgid "Preparing library..."
 msgstr "Kitaplık hazırlanıyor..."
@@ -4002,6 +4063,11 @@ msgstr "Sunucuyu kaldır"
 msgid "Remove unavailable tracks"
 msgstr "Kullanılamayan parçaları kaldır"
 
+#, fuzzy
+#| msgid "Remove device"
+msgid "Remove video"
+msgstr "Cihazı kaldır"
+
 msgid "Remove"
 msgstr "Kaldır"
 
@@ -4037,6 +4103,11 @@ msgstr "Dosya içeriğini değiştir"
 
 msgid "Replace saved custom headers"
 msgstr "Kaydedilmiş özel başlıkları değiştir"
+
+#, fuzzy
+#| msgid "Lyrics and visualizer"
+msgid "Replaces the visualizer"
+msgstr "Şarkı sözleri ve görselleştirici"
 
 msgid "ReplayGain tags"
 msgstr "ReplayGain etiketleri"
@@ -4531,6 +4602,11 @@ msgstr "Harici site bağlantılarını göster"
 msgid "Show header"
 msgstr "Başlığı göster"
 
+#, fuzzy
+#| msgid "Show/hide right sidebar"
+msgid "Show in right sidebar"
+msgstr "Sağ kenar çubuğunu göster/gizle"
+
 msgid "Show lyrics in the right panel"
 msgstr "Şarkı sözlerini sağ panelde göster"
 
@@ -4557,6 +4633,16 @@ msgstr "Yıldız puanlarını göster"
 
 msgid "Show tray icon"
 msgstr "Sistem tepsisi simgesini göster"
+
+#, fuzzy
+#| msgid "Show/hide right sidebar"
+msgid "Show video in sidebar"
+msgstr "Sağ kenar çubuğunu göster/gizle"
+
+#, fuzzy
+#| msgid "Show sidebar"
+msgid "Show video"
+msgstr "Kenar çubuğunu göster"
 
 msgid "Show visualizer and lyrics in the right panel"
 msgstr "Görselleştiriciyi ve şarkı sözlerini sağ panelde göster"
@@ -4857,6 +4943,14 @@ msgstr "Stüdyolar"
 msgid "Style"
 msgstr "Stil"
 
+msgid "Subtitles and audio"
+msgstr ""
+
+#, fuzzy
+#| msgid "Disc subtitle"
+msgid "Subtitles"
+msgstr "Disk alt başlığı"
+
 msgid "Suggested stations"
 msgstr "Önerilen istasyonlar"
 
@@ -5096,6 +5190,11 @@ msgstr "Parça radyosu"
 msgid "Track unavailable"
 msgstr "Parça kullanılamıyor"
 
+#, fuzzy
+#| msgid "Track number"
+msgid "Track {number}"
+msgstr "Parça numarası"
+
 msgid "Track"
 msgstr "Parça"
 
@@ -5319,6 +5418,22 @@ msgstr "Sürüm Geçmişi"
 msgid "Via relay"
 msgstr "Aktarma yoluyla"
 
+#, fuzzy
+#| msgid "Inactive at this sample rate"
+msgid "Video at this place"
+msgstr "Bu örnekleme hızında etkin değil"
+
+#, fuzzy
+#| msgid "Needs review"
+msgid "Video previews"
+msgstr "İnceleme gerekiyor"
+
+msgid "Video"
+msgstr ""
+
+msgid "Videos"
+msgstr ""
+
 msgid "View all"
 msgstr "Tümünü görüntüle"
 
@@ -5342,6 +5457,11 @@ msgstr "Ses ölçeği"
 
 msgid "Volume step"
 msgstr "Ses adımı"
+
+#, fuzzy
+#| msgid "Volume"
+msgid "Volume {}"
+msgstr "Ses düzeyi"
 
 msgid "Volume"
 msgstr "Ses düzeyi"
