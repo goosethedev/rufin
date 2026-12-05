@@ -42,7 +42,7 @@ body:
     id: source
     attributes:
       label: Source
-      description: If it's about a specific source
+      description: If it's related to a source, such as library behavior
       multiple: true
       options:
         - Local files
