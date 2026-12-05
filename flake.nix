@@ -47,6 +47,7 @@
                 ./cmake
                 ./crates
                 ./vendor
+                ./resources/avatars
                 ./resources/icons/hicolor
                 ./resources/app.rufin.rufin.desktop
                 ./resources/app.rufin.rufin.metainfo.xml
@@ -216,15 +217,6 @@
         in
         {
           default = defaultShell;
-          checks = pkgs.mkShell {
-            packages = with pkgs; [
-              cargo
-              rustc
-              rustfmt
-              ast-grep
-              just
-            ];
-          };
           packaging = pkgs.mkShell {
             inputsFrom = [ defaultShell ];
             inherit (defaultShell)

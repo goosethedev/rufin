@@ -65,15 +65,18 @@ The cache for `master` and release tags is available through Cachix:
 nix-shell -p cachix --run "cachix use rufin"
 ```
 
-If you do not want to install Linux dependencies on your host or do not have
-Nix available, Rufin also provides a minimal Fedora container that enters the
-same Nix development shell. It can run checks and build the Linux app, Arch
-package, Flatpak, and RPMs, but it cannot start Rufin or build the native macOS
-and Windows packages.
+If you do not want to install Linux dependencies on your host, Rufin also provides
+a Fedora development container, the same environment CI uses. It can run checks
+and build the Linux app, Arch package, Flatpak, and RPMs, but it cannot start
+Rufin or build the native macOS and Windows packages.
 
 ```bash
 just container setup
 ```
+
+A binary built in the container runs only on a host at least as new as its
+Fedora base, with GTK, libadwaita and the GStreamer plugins installed. To run
+Rufin without installing them, build the Flatpak with `just build flatpak`.
 
 ### Android
 

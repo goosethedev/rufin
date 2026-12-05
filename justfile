@@ -8,21 +8,20 @@ build target="" architecture="":
     @if [[ -z "{{ target }}" && -z "{{ architecture }}" ]]; then \
         case "$(uname -s)" in \
             Darwin|CYGWIN*|MINGW*|MSYS*) just _build-native-package ;; \
-            *) scripts/container run default none just _build ;; \
+            *) scripts/container run none just _build ;; \
         esac; \
     elif [[ "{{ target }}" == "apk" ]]; then \
         cargo run -p xtask -- android build stable {{ architecture }}; \
     elif [[ "{{ target }}" == "apk-dev" ]]; then \
         cargo run -p xtask -- android build development {{ architecture }}; \
     elif [[ "{{ target }}" == "headless" && -z "{{ architecture }}" ]]; then \
-        scripts/container run default none just _build rufin-controller; \
+        scripts/container run none just _build rufin-controller; \
     elif [[ "{{ target }}" == "arch" && -z "{{ architecture }}" ]]; then \
-        scripts/container run default none just _build-arch; \
+        scripts/container run none just _build-arch; \
     elif [[ "{{ target }}" == "rpm" ]]; then \
-        scripts/container run packaging engine \
-            just _build-rpm "{{ architecture }}"; \
+        scripts/container run engine just _build-rpm "{{ architecture }}"; \
     elif [[ "{{ target }}" == "flatpak" && -z "{{ architecture }}" ]]; then \
-        scripts/container run packaging sandbox env FLATPAK_BWRAP=/usr/bin/bwrap \
+        scripts/container run sandbox env FLATPAK_BWRAP=/usr/bin/bwrap \
             just _build-flatpak; \
     else \
         echo "usage: just build [headless|apk [abi]|apk-dev [abi]|arch|flatpak|rpm [arm]]" >&2; \
@@ -262,7 +261,7 @@ clean:
 
 # The full check suite: dependency policy, generated files, formatting, ast-grep, workspace Clippy and every test.
 ci:
-    @scripts/container run default none just _ci
+    @scripts/container run none just _ci
 
 _ci:
     @cargo deny --locked check
@@ -408,11 +407,11 @@ debug *args:
     fi
 
 fmt:
-    @scripts/container run default none cargo fmt --all
+    @scripts/container run none cargo fmt --all
 
 # Rewrite formatting and every generated file from its sources; publishing runs it before committing.
 generate:
-    @scripts/container run default none just _generate
+    @scripts/container run none just _generate
 
 _generate:
     @cargo fmt --all
@@ -421,11 +420,11 @@ _generate:
 
 # Check the commits since BASE: whitespace, dependency policy, formatting, the translation template, and Clippy and unused dependencies for the crates they touch.
 lint base="origin/master":
-    @scripts/container run default none cargo run --locked -p xtask -- lint {{ base }}
+    @scripts/container run none cargo run --locked -p xtask -- lint {{ base }}
 
 # Regenerate the shared desktop and web translation template, or pass --check.
 i18n *args:
-    @scripts/container run default none cargo run -p xtask -- generate i18n-template {{ args }}
+    @scripts/container run none cargo run -p xtask -- generate i18n-template {{ args }}
 
 # Merge the template into every catalog, for a translation-sync PR.
 i18n-merge:
@@ -436,7 +435,7 @@ test *args:
         android/gradlew -p android -PandroidAbis=arm64-v8a testDevelopmentDebugUnitTest lintDevelopmentDebug; \
         cargo run --locked -p xtask -- android clippy; \
     else \
-        scripts/container run default none just _test "$@"; \
+        scripts/container run none just _test "$@"; \
     fi
 
 _test *args:
