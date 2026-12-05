@@ -1,5 +1,6 @@
 import { api } from "./connection.js";
 import { tr, notice, openPopup, setIcon } from "./ui.js";
+import { setSensitive } from "./preferences.js";
 const $ = (id) => document.getElementById(`eq-${id}`);
 let view, stream, sending, response, deferredView, clipTimer, nameAction, responseSending, signature = "", latestProfile = "", selected = 0;
 const pending = new Map();
@@ -62,7 +63,11 @@ export async function showOutputs() {
     select.value = JSON.stringify(selected); select.title = select.selectedOptions[0]?.textContent ?? "";
     select.disabled = !!casting;
   }
-  document.querySelector("#playback-settings-main select.audio-output").parentElement.hidden = !choice;
+  const output = document.querySelector("#playback-settings-main select.audio-output").parentElement;
+  output.hidden = !choice;
+  setSensitive(output, !casting);
+  setSensitive(document.getElementById("playback-processing"), !casting);
+  document.getElementById("playback-casting").hidden = !casting;
   $("output").hidden = !!casting || !choice; $("output-name").hidden = !casting; $("output-name").textContent = casting ?? "";
 }
 // Custom first, then the presets, as GTK's Saved preset row; a changed preset's name ends in " *".
