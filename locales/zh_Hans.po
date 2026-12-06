@@ -949,6 +949,11 @@ msgstr "更改顺序"
 msgid "Change"
 msgstr "更改"
 
+#, fuzzy
+#| msgid "Change Source"
+msgid "Changes Found Hourly"
+msgstr "更换数据源"
+
 msgid "Changes apply to {count} track"
 msgid_plural "Changes apply to {count} tracks"
 msgstr[0] "应用变更到 {count} 首曲目"
@@ -5188,6 +5193,9 @@ msgstr "这些设置将恢复默认值。"
 
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
 msgstr "长按打开的菜单。点击条目可显示或隐藏。"
+
+msgid "The system's limit on watched folders is reached"
+msgstr ""
 
 msgid "TheAudioDB album ID"
 msgstr "TheAudioDB 专辑 ID"

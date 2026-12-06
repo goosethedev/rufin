@@ -1052,6 +1052,11 @@ msgstr "Sortierreihenfolge ändern"
 msgid "Change"
 msgstr "Ändern"
 
+#, fuzzy
+#| msgid "Change Source"
+msgid "Changes Found Hourly"
+msgstr "Quelle ändern"
+
 msgid "Changes apply to {count} track"
 msgid_plural "Changes apply to {count} tracks"
 msgstr[0] "Änderungen werden auf {count} Titel angewendet"
@@ -5447,6 +5452,9 @@ msgid "The sheet a long press opens. Tap an entry to show or hide it."
 msgstr ""
 "Das Menü, das durch langes Drücken geöffnet wird. Tippe auf einen Eintrag, "
 "um ihn ein- oder auszublenden."
+
+msgid "The system's limit on watched folders is reached"
+msgstr ""
 
 msgid "TheAudioDB album ID"
 msgstr "TheAudioDB-Album-ID"

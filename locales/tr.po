@@ -1034,6 +1034,11 @@ msgstr "Sıralama düzenini değiştir"
 msgid "Change"
 msgstr "Değiştir"
 
+#, fuzzy
+#| msgid "Change Source"
+msgid "Changes Found Hourly"
+msgstr "Kaynağı Değiştir"
+
 msgid "Changes apply to {count} track"
 msgid_plural "Changes apply to {count} tracks"
 msgstr[0] "Değişiklikler {count} parçaya uygulanır"
@@ -5282,6 +5287,9 @@ msgstr "Bu bölümdeki ayarlar varsayılan değerlerine döner."
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
 msgstr ""
 "Uzun basmanın açtığı sayfa. Göstermek veya gizlemek için bir girişe dokunun."
+
+msgid "The system's limit on watched folders is reached"
+msgstr ""
 
 msgid "TheAudioDB album ID"
 msgstr "TheAudioDB albüm kimliği"

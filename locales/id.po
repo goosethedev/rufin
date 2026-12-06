@@ -1076,6 +1076,11 @@ msgstr "Ubah urutan"
 msgid "Change"
 msgstr "Ubah"
 
+#, fuzzy
+#| msgid "Change Source"
+msgid "Changes Found Hourly"
+msgstr "Ganti Sumber"
+
 msgid "Changes apply to {count} track"
 msgid_plural "Changes apply to {count} tracks"
 msgstr[0] "Perubahan untuk {count} lagu"
@@ -5622,6 +5627,9 @@ msgid "The settings in this section go back to their defaults."
 msgstr ""
 
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
+msgstr ""
+
+msgid "The system's limit on watched folders is reached"
 msgstr ""
 
 msgid "TheAudioDB album ID"
