@@ -653,6 +653,9 @@ msgstr "Přidat do playlistu"
 msgid "Also album types and tag suggestions"
 msgstr ""
 
+msgid "Altered"
+msgstr ""
+
 #, fuzzy
 #| msgid "Server Address"
 msgid "Alternate addresses"
@@ -963,6 +966,9 @@ msgid "Beside the cover"
 msgstr ""
 
 msgid "Bit depth"
+msgstr ""
+
+msgid "Bit-perfect"
 msgstr ""
 
 msgid "Bitrate"
@@ -2360,6 +2366,9 @@ msgstr "Vše, včetně nových skladeb"
 msgid "Excluded folders"
 msgstr "Přidat složku"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr ""
 
@@ -3591,6 +3600,9 @@ msgid "Mix (play next)"
 msgstr "Přehrát náhodně (příště)"
 
 msgid "Mix"
+msgstr ""
+
+msgid "Mixed from {from} to {to} channels"
 msgstr ""
 
 msgid "Mixes"
@@ -5108,6 +5120,9 @@ msgstr ""
 msgid "Require SMB encryption"
 msgstr ""
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 #, fuzzy
 #| msgid "Appearance"
 msgid "Reset appearance"
@@ -5682,6 +5697,9 @@ msgstr "Sdílený tajný klíč"
 #| msgid "Search queue"
 msgid "Shares your queue"
 msgstr "Fronta vyhledávání"
+
+msgid "Shortened from {from} to {to} bits"
+msgstr ""
 
 #, fuzzy
 #| msgid "Show Rufin"

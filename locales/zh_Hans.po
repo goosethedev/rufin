@@ -579,6 +579,11 @@ msgstr "已在你的媒体库中"
 msgid "Also album types and tag suggestions"
 msgstr "同时获取专辑类型和标签建议"
 
+#, fuzzy
+#| msgid "Filter type"
+msgid "Altered"
+msgstr "滤波器类型"
+
 msgid "Alternate addresses"
 msgstr "备用地址"
 
@@ -836,6 +841,9 @@ msgstr "封面旁边"
 
 msgid "Bit depth"
 msgstr "位深"
+
+msgid "Bit-perfect"
+msgstr ""
 
 msgid "Bitrate"
 msgstr "码率"
@@ -1938,6 +1946,9 @@ msgstr "所有内容，包括新增曲目"
 msgid "Excluded folders"
 msgstr "排除的文件夹"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr "展开歌词和频谱"
 
@@ -2968,6 +2979,9 @@ msgstr "混合播放 (下一首播放)"
 
 msgid "Mix"
 msgstr "混合播放"
+
+msgid "Mixed from {from} to {to} channels"
+msgstr ""
 
 msgid "Mixes"
 msgstr "动态合集"
@@ -4218,6 +4232,9 @@ msgstr "请求失败 ({status})"
 msgid "Require SMB encryption"
 msgstr "强制 SMB 加密"
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 msgid "Reset appearance"
 msgstr "重置外观"
 
@@ -4675,6 +4692,9 @@ msgstr "共享密钥"
 
 msgid "Shares your queue"
 msgstr "共享播放队列"
+
+msgid "Shortened from {from} to {to} bits"
+msgstr ""
 
 msgid "Show Rufin in headline"
 msgstr "在标题中显示 Rufin"

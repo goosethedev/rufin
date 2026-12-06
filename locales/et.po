@@ -648,6 +648,11 @@ msgstr "Lisa meediumikogusse"
 msgid "Also album types and tag suggestions"
 msgstr "Samuti albumite tüübid ja siltide soovitused"
 
+#, fuzzy
+#| msgid "Filter type"
+msgid "Altered"
+msgstr "Filtri tüüp"
+
 msgid "Alternate addresses"
 msgstr "Alternatiivsed aadressid"
 
@@ -915,6 +920,9 @@ msgstr ""
 
 msgid "Bit depth"
 msgstr "Bitisügavus"
+
+msgid "Bit-perfect"
+msgstr ""
 
 msgid "Bitrate"
 msgstr "Bitikiirus"
@@ -2069,6 +2077,9 @@ msgstr "Kõik, sealhulgas uued lood"
 msgid "Excluded folders"
 msgstr "Välistatud kaustad"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr "Laienda laulusõnu ja visualiseerijat"
 
@@ -3173,6 +3184,9 @@ msgid "Mix (play next)"
 msgstr "Esita järgmisena"
 
 msgid "Mix"
+msgstr ""
+
+msgid "Mixed from {from} to {to} channels"
 msgstr ""
 
 msgid "Mixes"
@@ -4510,6 +4524,9 @@ msgstr "Päring ei õnnestunud ({status})"
 msgid "Require SMB encryption"
 msgstr "Eelda SMB puhul krüptimist"
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 msgid "Reset appearance"
 msgstr "Lähtesta välimus"
 
@@ -5009,6 +5026,9 @@ msgstr "Jagatud saladus"
 #| msgid "Search queue"
 msgid "Shares your queue"
 msgstr "Otsi esitusjärjekorrast"
+
+msgid "Shortened from {from} to {to} bits"
+msgstr ""
 
 msgid "Show Rufin in headline"
 msgstr "Näita kokkuvõttes/päises Rufinit"

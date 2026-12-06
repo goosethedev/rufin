@@ -666,6 +666,9 @@ msgstr "Aggiungi alla Playlist"
 msgid "Also album types and tag suggestions"
 msgstr ""
 
+msgid "Altered"
+msgstr ""
+
 msgid "Alternate addresses"
 msgstr "Indirizzi alternativi"
 
@@ -948,6 +951,9 @@ msgid "Beside the cover"
 msgstr ""
 
 msgid "Bit depth"
+msgstr ""
+
+msgid "Bit-perfect"
 msgstr ""
 
 msgid "Bitrate"
@@ -2232,6 +2238,9 @@ msgstr ""
 msgid "Excluded folders"
 msgstr "Aggiungi cartella"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr ""
 
@@ -3319,6 +3328,9 @@ msgid "Mix (play next)"
 msgstr ""
 
 msgid "Mix"
+msgstr ""
+
+msgid "Mixed from {from} to {to} channels"
 msgstr ""
 
 msgid "Mixes"
@@ -4622,6 +4634,9 @@ msgstr ""
 msgid "Require SMB encryption"
 msgstr ""
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 #, fuzzy
 #| msgid "Appearance"
 msgid "Reset appearance"
@@ -5102,6 +5117,9 @@ msgid "Shared secret"
 msgstr ""
 
 msgid "Shares your queue"
+msgstr ""
+
+msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
 msgid "Show Rufin in headline"

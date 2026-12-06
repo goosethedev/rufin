@@ -680,6 +680,9 @@ msgstr "Pievienot mūzikas bibliotēku"
 msgid "Also album types and tag suggestions"
 msgstr ""
 
+msgid "Altered"
+msgstr ""
+
 msgid "Alternate addresses"
 msgstr "Alternatīvas adreses"
 
@@ -972,6 +975,9 @@ msgid "Beside the cover"
 msgstr ""
 
 msgid "Bit depth"
+msgstr ""
+
+msgid "Bit-perfect"
 msgstr ""
 
 msgid "Bitrate"
@@ -2323,6 +2329,9 @@ msgstr "Viss, ieskaitot jaunās dziesmas"
 msgid "Excluded folders"
 msgstr "Pievienot mapi"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr "Atvērt tekstus un vizualizāciju"
 
@@ -3535,6 +3544,9 @@ msgid "Mix (play next)"
 msgstr "Atskaņot nākamo"
 
 msgid "Mix"
+msgstr ""
+
+msgid "Mixed from {from} to {to} channels"
 msgstr ""
 
 msgid "Mixes"
@@ -4976,6 +4988,9 @@ msgstr "Pieprasījums neizdevās ({status})"
 msgid "Require SMB encryption"
 msgstr "Prasīt SMB šifrēšanu"
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 msgid "Reset appearance"
 msgstr "Atiestatīt izskatu"
 
@@ -5516,6 +5531,9 @@ msgstr "Slepenā atslēga"
 #| msgid "Search queue"
 msgid "Shares your queue"
 msgstr "Meklēt rindā"
+
+msgid "Shortened from {from} to {to} bits"
+msgstr ""
 
 #, fuzzy
 #| msgid "Show Rufin"

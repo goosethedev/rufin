@@ -667,6 +667,11 @@ msgstr "Zaten kitaplığınızda"
 msgid "Also album types and tag suggestions"
 msgstr "Ayrıca albüm türleri ve etiket önerileri"
 
+#, fuzzy
+#| msgid "Filter"
+msgid "Altered"
+msgstr "Filtre"
+
 msgid "Alternate addresses"
 msgstr "Alternatif adresler"
 
@@ -923,6 +928,9 @@ msgstr "Kapağın yanında"
 
 msgid "Bit depth"
 msgstr "Bit derinliği"
+
+msgid "Bit-perfect"
+msgstr ""
 
 msgid "Bitrate"
 msgstr "Bit hızı"
@@ -2035,6 +2043,9 @@ msgstr "Yeni parçalar dahil her şey"
 msgid "Excluded folders"
 msgstr "Hariç tutulan klasörler"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr "Şarkı sözlerini ve görselleştiriciyi genişlet"
 
@@ -3064,6 +3075,9 @@ msgstr "Karışım (sıradaki çal)"
 
 msgid "Mix"
 msgstr "Karışım"
+
+msgid "Mixed from {from} to {to} channels"
+msgstr ""
 
 msgid "Mixes"
 msgstr "Karışımlar"
@@ -4308,6 +4322,9 @@ msgstr "İstek başarısız ({status})"
 msgid "Require SMB encryption"
 msgstr "SMB şifrelemesi gerektir"
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 msgid "Reset appearance"
 msgstr "Görünümü sıfırla"
 
@@ -4768,6 +4785,9 @@ msgstr "Paylaşılan gizli anahtar"
 
 msgid "Shares your queue"
 msgstr "Kuyruğunuzu paylaşır"
+
+msgid "Shortened from {from} to {to} bits"
+msgstr ""
 
 msgid "Show Rufin in headline"
 msgstr "Başlıkta Rufin'i göster"

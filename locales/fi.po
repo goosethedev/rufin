@@ -605,6 +605,9 @@ msgstr "Ei kirjastossasi"
 msgid "Also album types and tag suggestions"
 msgstr ""
 
+msgid "Altered"
+msgstr ""
+
 msgid "Alternate addresses"
 msgstr "Vaihtoehtoiset osoitteet"
 
@@ -885,6 +888,9 @@ msgid "Beside the cover"
 msgstr ""
 
 msgid "Bit depth"
+msgstr ""
+
+msgid "Bit-perfect"
 msgstr ""
 
 msgid "Bitrate"
@@ -2092,6 +2098,9 @@ msgstr "Kaikki, mukaan lukien uudet kappaleet"
 msgid "Excluded folders"
 msgstr "Sivuutetut kansiot"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr "Laajenna sanoitukset ja visualisointi"
 
@@ -3224,6 +3233,9 @@ msgid "Mix (play next)"
 msgstr "Toista satunnainen (toista seuraavaksi)"
 
 msgid "Mix"
+msgstr ""
+
+msgid "Mixed from {from} to {to} channels"
 msgstr ""
 
 msgid "Mixes"
@@ -4615,6 +4627,9 @@ msgstr "Pyyntö epäonnistui ({status})"
 msgid "Require SMB encryption"
 msgstr "Vaadi SMB-salaus"
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 #, fuzzy
 #| msgid "Appearance"
 msgid "Reset appearance"
@@ -5148,6 +5163,9 @@ msgid "Shared secret"
 msgstr "Jaettu salaisuus"
 
 msgid "Shares your queue"
+msgstr ""
+
+msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
 #, fuzzy

@@ -679,6 +679,11 @@ msgstr "Memuat pustaka anda"
 msgid "Also album types and tag suggestions"
 msgstr "Termasuk jenis album dan saran tag"
 
+#, fuzzy
+#| msgid "Filter type"
+msgid "Altered"
+msgstr "Jenis filter"
+
 msgid "Alternate addresses"
 msgstr "Alamat alternatif"
 
@@ -955,6 +960,9 @@ msgstr ""
 #, fuzzy
 msgid "Bit depth"
 msgstr "Bit depth"
+
+msgid "Bit-perfect"
+msgstr ""
 
 #, fuzzy
 msgid "Bitrate"
@@ -2140,6 +2148,9 @@ msgstr "Semuanya, termasuk lagu baru"
 msgid "Excluded folders"
 msgstr "Folder yang dikecualikan"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr "Perluas lirik dan visualisasi"
 
@@ -3264,6 +3275,9 @@ msgstr "Campurkan (putar selanjutnya)"
 
 msgid "Mix"
 msgstr "Campur"
+
+msgid "Mixed from {from} to {to} channels"
+msgstr ""
 
 #, fuzzy
 #| msgid "Remixes"
@@ -4593,6 +4607,9 @@ msgstr "Permintaan gagal ({status})"
 msgid "Require SMB encryption"
 msgstr "Memerlukan enkripsi SMB"
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 msgid "Reset appearance"
 msgstr "Reset tampilan"
 
@@ -5084,6 +5101,9 @@ msgstr ""
 #| msgid "Search queue"
 msgid "Shares your queue"
 msgstr "Cari antrean"
+
+msgid "Shortened from {from} to {to} bits"
+msgstr ""
 
 msgid "Show Rufin in headline"
 msgstr ""

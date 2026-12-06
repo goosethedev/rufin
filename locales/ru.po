@@ -670,6 +670,11 @@ msgstr "Уже в вашей библиотеке"
 msgid "Also album types and tag suggestions"
 msgstr "Также типы альбомов и рекомендации по тегам"
 
+#, fuzzy
+#| msgid "Filter type"
+msgid "Altered"
+msgstr "Тип фильтра"
+
 msgid "Alternate addresses"
 msgstr "Альтернативные адреса"
 
@@ -932,6 +937,9 @@ msgstr "Рядом с обложкой"
 
 msgid "Bit depth"
 msgstr "Битовая глубина"
+
+msgid "Bit-perfect"
+msgstr ""
 
 msgid "Bitrate"
 msgstr "Битрейт"
@@ -2072,6 +2080,9 @@ msgstr "Всё, включая новые треки"
 msgid "Excluded folders"
 msgstr "Исключенные папки"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr "Развернуть текст песни и визуализатор"
 
@@ -3130,6 +3141,9 @@ msgstr "Перемешать (воспроизвести следующим)"
 
 msgid "Mix"
 msgstr "Микс"
+
+msgid "Mixed from {from} to {to} channels"
+msgstr ""
 
 msgid "Mixes"
 msgstr "Миксы"
@@ -4399,6 +4413,9 @@ msgstr "Запрос не удался ({status})"
 msgid "Require SMB encryption"
 msgstr "Требовать шифрование SMB"
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 msgid "Reset appearance"
 msgstr "Сбросить настройки внешнего вида"
 
@@ -4866,6 +4883,9 @@ msgstr "Общий секретный ключ"
 
 msgid "Shares your queue"
 msgstr "Делится вашей очередью"
+
+msgid "Shortened from {from} to {to} bits"
+msgstr ""
 
 msgid "Show Rufin in headline"
 msgstr "Показать Rufin в заголовке"

@@ -663,6 +663,11 @@ msgstr "Carregando biblioteca"
 msgid "Also album types and tag suggestions"
 msgstr "Também tipos de álbum e sugestões de tags"
 
+#, fuzzy
+#| msgid "Filter type"
+msgid "Altered"
+msgstr "Tipo de filtro"
+
 msgid "Alternate addresses"
 msgstr "Endereços alternativos"
 
@@ -928,6 +933,9 @@ msgstr ""
 
 msgid "Bit depth"
 msgstr "Profundidade de bits"
+
+msgid "Bit-perfect"
+msgstr ""
 
 msgid "Bitrate"
 msgstr "Taxa de bits"
@@ -2072,6 +2080,9 @@ msgstr "Tudo, incluindo novas faixas"
 msgid "Excluded folders"
 msgstr "Pastas excluídas"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr "Expandir letras e visualizador"
 
@@ -3150,6 +3161,9 @@ msgstr "Reproduzir aleatório (reproduzir em seguida)"
 
 msgid "Mix"
 msgstr "Mix"
+
+msgid "Mixed from {from} to {to} channels"
+msgstr ""
 
 msgid "Mixes"
 msgstr "Mixes"
@@ -4428,6 +4442,9 @@ msgstr "Falha na solicitação ({status})"
 msgid "Require SMB encryption"
 msgstr "Exigir criptografia SMB"
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 msgid "Reset appearance"
 msgstr "Redefinir aparência"
 
@@ -4902,6 +4919,9 @@ msgstr "Segredo compartilhado"
 #| msgid "Search queue"
 msgid "Shares your queue"
 msgstr "Pesquisar na fila"
+
+msgid "Shortened from {from} to {to} bits"
+msgstr ""
 
 msgid "Show Rufin in headline"
 msgstr "Mostrar Rufin no título"

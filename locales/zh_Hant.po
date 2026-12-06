@@ -640,6 +640,9 @@ msgstr "加入播放清單"
 msgid "Also album types and tag suggestions"
 msgstr ""
 
+msgid "Altered"
+msgstr ""
+
 msgid "Alternate addresses"
 msgstr ""
 
@@ -942,6 +945,9 @@ msgid "Beside the cover"
 msgstr ""
 
 msgid "Bit depth"
+msgstr ""
+
+msgid "Bit-perfect"
 msgstr ""
 
 msgid "Bitrate"
@@ -2311,6 +2317,9 @@ msgstr "所有內容，包含新曲目"
 msgid "Excluded folders"
 msgstr "新增資料夾"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr ""
 
@@ -3508,6 +3517,9 @@ msgid "Mix (play next)"
 msgstr "任意播放（接續播放）"
 
 msgid "Mix"
+msgstr ""
+
+msgid "Mixed from {from} to {to} channels"
 msgstr ""
 
 msgid "Mixes"
@@ -4998,6 +5010,9 @@ msgstr ""
 msgid "Require SMB encryption"
 msgstr ""
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 #, fuzzy
 #| msgid "Appearance"
 msgid "Reset appearance"
@@ -5544,6 +5559,9 @@ msgstr ""
 #| msgid "Search queue"
 msgid "Shares your queue"
 msgstr "搜尋佇列"
+
+msgid "Shortened from {from} to {to} bits"
+msgstr ""
 
 #, fuzzy
 #| msgid "Show Rufin"
