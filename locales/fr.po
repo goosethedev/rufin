@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-05 20:36+0000\n"
+"PO-Revision-Date: 2026-12-06 10:58+0000\n"
 "Last-Translator: Arnaud Constantin <ahc@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/rufin/app/fr/>\n"
 "Language: fr\n"
@@ -595,10 +595,8 @@ msgstr "Ajouté à"
 msgid "Added"
 msgstr "Ajouté"
 
-#, fuzzy
-#| msgid "Dance"
 msgid "Advanced"
-msgstr "Dance"
+msgstr "Avancé"
 
 msgid "Album Artists"
 msgstr "Artistes de l’album"
@@ -1043,10 +1041,8 @@ msgstr "Changer l'ordre de tri"
 msgid "Change"
 msgstr "Changer"
 
-#, fuzzy
-#| msgid "Change Source"
 msgid "Changes Found Hourly"
-msgstr "Changer de source"
+msgstr "Modifications détectées toutes les heures"
 
 msgid "Changes apply to {count} track"
 msgid_plural "Changes apply to {count} tracks"
@@ -2182,10 +2178,8 @@ msgstr ""
 "Les fichiers nécessitent des balises Mood/BPM intégrées. Non pris en charge "
 "pour Jellyfin"
 
-#, fuzzy
-#| msgid "File size"
 msgid "Files"
-msgstr "Taille du fichier"
+msgstr "Fichiers"
 
 msgid "Filled spectrum"
 msgstr "Spectre rempli"
@@ -4033,10 +4027,8 @@ msgstr "Sélection de plage"
 msgid "Rating"
 msgstr "Note"
 
-#, fuzzy
-#| msgid "Rating"
 msgid "Ratings"
-msgstr "Note"
+msgstr "Évaluations"
 
 msgid "Reading tags..."
 msgstr "Lecture des balises..."
@@ -4600,10 +4592,8 @@ msgstr "Types de publication secondaires"
 msgid "Secret storage"
 msgstr "Stockage des identifiants"
 
-#, fuzzy
-#| msgid "Privacy & Security"
 msgid "Security"
-msgstr "Confidentialité et sécurité"
+msgstr "Sécurité"
 
 msgid "Seek Backward"
 msgstr "Reculer dans la lecture"
@@ -5022,6 +5012,8 @@ msgstr "Source"
 
 msgid "Sources that keep only whole stars get the rating rounded up"
 msgstr ""
+"Les sources qui ne conservent que des étoiles entières arrondissent la note "
+"à l'étoile supérieure"
 
 msgid "Sources"
 msgstr "Sources"
@@ -5098,11 +5090,9 @@ msgstr "Arrêter"
 msgid "Storage"
 msgstr "Stockage"
 
-#, fuzzy
-#| msgid "Store calculated loudness in supported Local music files"
 msgid "Store calculated loudness in supported music files"
 msgstr ""
-"Stocker le volume sonore calculé dans les fichiers de musique Local pris en "
+"Enregistrer le volume sonore calculé dans les fichiers de musique pris en "
 "charge"
 
 msgid "Stream address"
@@ -5268,7 +5258,7 @@ msgstr ""
 "ou la masquer."
 
 msgid "The system's limit on watched folders is reached"
-msgstr ""
+msgstr "Le système a atteint sa limite de dossiers surveillés"
 
 msgid "TheAudioDB album ID"
 msgstr "ID d’album TheAudioDB"
@@ -6025,13 +6015,10 @@ msgid_plural "{count} tracks"
 msgstr[0] "{count} morceau"
 msgstr[1] "{count} morceaux"
 
-#, fuzzy
-#| msgid "{count} filter"
-#| msgid_plural "{count} filters"
 msgid "{count} video"
 msgid_plural "{count} videos"
-msgstr[0] "{count} filtre"
-msgstr[1] "{count} filtres"
+msgstr[0] "{count} vidéo"
+msgstr[1] "{count} vidéos"
 
 msgid "{count} week ago"
 msgid_plural "{count} weeks ago"
