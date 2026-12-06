@@ -1822,14 +1822,8 @@ msgstr "İndirildi"
 msgid "Downloading Japanese dictionary..."
 msgstr "Japonca sözlük indiriliyor..."
 
-msgid "Downloading artwork"
-msgstr "Kapak görseli indiriliyor"
-
 msgid "Downloading artwork... {count} checked"
 msgstr "Kapak görseli indiriliyor... {count} kontrol edildi"
-
-msgid "Downloading lyrics"
-msgstr "Şarkı sözleri indiriliyor"
 
 msgid "Downloading lyrics... {count} checked"
 msgstr "Şarkı sözleri indiriliyor... {count} kontrol edildi"
@@ -6244,6 +6238,12 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#~ msgid "Downloading artwork"
+#~ msgstr "Kapak görseli indiriliyor"
+
+#~ msgid "Downloading lyrics"
+#~ msgstr "Şarkı sözleri indiriliyor"
 
 #~ msgid ""
 #~ "This is not supported natively by this source, but Rufin can show partial "

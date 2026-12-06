@@ -2006,18 +2006,8 @@ msgstr "Scaricato"
 msgid "Downloading Japanese dictionary..."
 msgstr "Scaricando il dizionario giapponese..."
 
-#, fuzzy
-#| msgid "Download started"
-msgid "Downloading artwork"
-msgstr "Download iniziato"
-
 msgid "Downloading artwork... {count} checked"
 msgstr ""
-
-#, fuzzy
-#| msgid "Downloads"
-msgid "Downloading lyrics"
-msgstr "Scaricamenti"
 
 msgid "Downloading lyrics... {count} checked"
 msgstr ""
@@ -6650,6 +6640,16 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Download started"
+#~ msgid "Downloading artwork"
+#~ msgstr "Download iniziato"
+
+#, fuzzy
+#~| msgid "Downloads"
+#~ msgid "Downloading lyrics"
+#~ msgstr "Scaricamenti"
 
 #~ msgid ""
 #~ "This is not supported natively by this source, but Rufin can show partial "

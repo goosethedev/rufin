@@ -1856,14 +1856,8 @@ msgstr "Baixado"
 msgid "Downloading Japanese dictionary..."
 msgstr "Baixando dicionário japonês..."
 
-msgid "Downloading artwork"
-msgstr "Baixando capa"
-
 msgid "Downloading artwork... {count} checked"
 msgstr "Baixando capa... {count} verificadas"
-
-msgid "Downloading lyrics"
-msgstr "Baixando letras"
 
 msgid "Downloading lyrics... {count} checked"
 msgstr "Baixando letras... {count} verificadas"
@@ -6435,6 +6429,12 @@ msgstr "A opção de atualização automática do {app_name} é inválida."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bem-vindo à configuração do Rufin"
+
+#~ msgid "Downloading artwork"
+#~ msgstr "Baixando capa"
+
+#~ msgid "Downloading lyrics"
+#~ msgstr "Baixando letras"
 
 #~ msgid ""
 #~ "This is not supported natively by this source, but Rufin can show partial "

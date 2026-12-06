@@ -1858,14 +1858,8 @@ msgstr "Загружено"
 msgid "Downloading Japanese dictionary..."
 msgstr "Загрузка японского словаря..."
 
-msgid "Downloading artwork"
-msgstr "Загрузка обложки"
-
 msgid "Downloading artwork... {count} checked"
 msgstr "Загрузка обложки... {count} проверено"
-
-msgid "Downloading lyrics"
-msgstr "Загрузка текстов песен"
 
 msgid "Downloading lyrics... {count} checked"
 msgstr "Загрузка текстов... {count} проверено"
@@ -6407,6 +6401,12 @@ msgstr "Параметр автоматического обновления {ap
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Добро пожаловать в программу установки Rufin"
+
+#~ msgid "Downloading artwork"
+#~ msgstr "Загрузка обложки"
+
+#~ msgid "Downloading lyrics"
+#~ msgstr "Загрузка текстов песен"
 
 #~ msgid ""
 #~ "This is not supported natively by this source, but Rufin can show partial "

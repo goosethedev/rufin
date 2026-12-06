@@ -2073,18 +2073,8 @@ msgstr "Lejupielādēts"
 msgid "Downloading Japanese dictionary..."
 msgstr "Lejupielādē japāņu vārdnīcu..."
 
-#, fuzzy
-#| msgid "Show artwork"
-msgid "Downloading artwork"
-msgstr "Rādīt albuma vāciņu"
-
 msgid "Downloading artwork... {count} checked"
 msgstr ""
-
-#, fuzzy
-#| msgid "Downloads"
-msgid "Downloading lyrics"
-msgstr "Lejupielādes"
 
 msgid "Downloading lyrics... {count} checked"
 msgstr ""
@@ -7268,6 +7258,16 @@ msgstr "Lietotnes {app_name} automātiskās atjaunināšanas opcija ir nederīga
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Laipni lūdzam Rufin instalācijas programmā"
+
+#, fuzzy
+#~| msgid "Show artwork"
+#~ msgid "Downloading artwork"
+#~ msgstr "Rādīt albuma vāciņu"
+
+#, fuzzy
+#~| msgid "Downloads"
+#~ msgid "Downloading lyrics"
+#~ msgstr "Lejupielādes"
 
 #~ msgid ""
 #~ "This is not supported natively by this source, but Rufin can show partial "

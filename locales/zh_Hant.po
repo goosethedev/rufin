@@ -2057,18 +2057,8 @@ msgstr "已下載"
 msgid "Downloading Japanese dictionary..."
 msgstr ""
 
-#, fuzzy
-#| msgid "Download started"
-msgid "Downloading artwork"
-msgstr "已開始下載"
-
 msgid "Downloading artwork... {count} checked"
 msgstr ""
-
-#, fuzzy
-#| msgid "Downloads"
-msgid "Downloading lyrics"
-msgstr "下載"
 
 msgid "Downloading lyrics... {count} checked"
 msgstr ""
@@ -7194,6 +7184,16 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Download started"
+#~ msgid "Downloading artwork"
+#~ msgstr "已開始下載"
+
+#, fuzzy
+#~| msgid "Downloads"
+#~ msgid "Downloading lyrics"
+#~ msgstr "下載"
 
 #, fuzzy
 #~| msgid "App settings"

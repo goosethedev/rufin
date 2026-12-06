@@ -1852,14 +1852,8 @@ msgstr "Ladattu"
 msgid "Downloading Japanese dictionary..."
 msgstr "Ladataan japaninkielistä sanastoa..."
 
-msgid "Downloading artwork"
-msgstr "Ladataan kuvitusta"
-
 msgid "Downloading artwork... {count} checked"
 msgstr ""
-
-msgid "Downloading lyrics"
-msgstr "Ladataan sanoituksia"
 
 msgid "Downloading lyrics... {count} checked"
 msgstr ""
@@ -6819,6 +6813,12 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tervetuloa Rufinin asennukseen"
+
+#~ msgid "Downloading artwork"
+#~ msgstr "Ladataan kuvitusta"
+
+#~ msgid "Downloading lyrics"
+#~ msgstr "Ladataan sanoituksia"
 
 #~ msgid "Local storage"
 #~ msgstr "Paikallinen tallennustila"

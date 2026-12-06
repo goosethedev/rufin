@@ -2104,18 +2104,8 @@ msgstr "Staženo"
 msgid "Downloading Japanese dictionary..."
 msgstr ""
 
-#, fuzzy
-#| msgid "Download started"
-msgid "Downloading artwork"
-msgstr "Stahování začalo"
-
 msgid "Downloading artwork... {count} checked"
 msgstr ""
-
-#, fuzzy
-#| msgid "Downloads"
-msgid "Downloading lyrics"
-msgstr "Stahování"
 
 msgid "Downloading lyrics... {count} checked"
 msgstr ""
@@ -7406,6 +7396,16 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Download started"
+#~ msgid "Downloading artwork"
+#~ msgstr "Stahování začalo"
+
+#, fuzzy
+#~| msgid "Downloads"
+#~ msgid "Downloading lyrics"
+#~ msgstr "Stahování"
 
 #, fuzzy
 #~| msgid "Lyrics settings"

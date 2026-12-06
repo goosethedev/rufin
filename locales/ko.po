@@ -1674,13 +1674,7 @@ msgstr ""
 msgid "Downloading Japanese dictionary..."
 msgstr ""
 
-msgid "Downloading artwork"
-msgstr ""
-
 msgid "Downloading artwork... {count} checked"
-msgstr ""
-
-msgid "Downloading lyrics"
 msgstr ""
 
 msgid "Downloading lyrics... {count} checked"

@@ -1909,14 +1909,8 @@ msgstr "Terunduh"
 msgid "Downloading Japanese dictionary..."
 msgstr "Mengunduh kamus bahasa Jepang..."
 
-msgid "Downloading artwork"
-msgstr "Mengunduh sampul"
-
 msgid "Downloading artwork... {count} checked"
 msgstr "Mengunduh sampul... {count} diperiksa"
-
-msgid "Downloading lyrics"
-msgstr "Mengunduh lirik"
 
 msgid "Downloading lyrics... {count} checked"
 msgstr "Mengunduh lirik... {count} diperiksa"
@@ -6607,6 +6601,12 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid "Downloading artwork"
+#~ msgstr "Mengunduh sampul"
+
+#~ msgid "Downloading lyrics"
+#~ msgstr "Mengunduh lirik"
 
 #~ msgid ""
 #~ "This is not supported natively by this source, but Rufin can show partial "
