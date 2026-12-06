@@ -332,13 +332,6 @@ msgstr ""
 "définir comme illustration du morceau ?"
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-"Ce n'est pas pris en charge nativement par cette source, mais Rufin peut "
-"montrer des étoiles partielles et les arrondir pour la source"
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -601,6 +594,11 @@ msgstr "Ajouté à"
 
 msgid "Added"
 msgstr "Ajouté"
+
+#, fuzzy
+#| msgid "Dance"
+msgid "Advanced"
+msgstr "Dance"
 
 msgid "Album Artists"
 msgstr "Artistes de l’album"
@@ -882,9 +880,6 @@ msgstr "Dossier de sauvegarde"
 
 msgid "Backup Password"
 msgstr "Mot de passe de sauvegarde"
-
-msgid "Backup Settings"
-msgstr "Paramètres de sauvegarde"
 
 msgid "Backup exported"
 msgstr "Sauvegarde exportée"
@@ -2187,6 +2182,11 @@ msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr ""
 "Les fichiers nécessitent des balises Mood/BPM intégrées. Non pris en charge "
 "pour Jellyfin"
+
+#, fuzzy
+#| msgid "File size"
+msgid "Files"
+msgstr "Taille du fichier"
 
 msgid "Filled spectrum"
 msgstr "Spectre rempli"
@@ -4034,6 +4034,11 @@ msgstr "Sélection de plage"
 msgid "Rating"
 msgstr "Note"
 
+#, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "Note"
+
 msgid "Reading tags..."
 msgstr "Lecture des balises..."
 
@@ -4596,6 +4601,11 @@ msgstr "Types de publication secondaires"
 msgid "Secret storage"
 msgstr "Stockage des identifiants"
 
+#, fuzzy
+#| msgid "Privacy & Security"
+msgid "Security"
+msgstr "Confidentialité et sécurité"
+
 msgid "Seek Backward"
 msgstr "Reculer dans la lecture"
 
@@ -5010,6 +5020,9 @@ msgstr "Type de source"
 
 msgid "Source"
 msgstr "Source"
+
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
 
 msgid "Sources"
 msgstr "Sources"
@@ -6177,6 +6190,16 @@ msgstr "L'option de mise à jour automatique de {app_name} est invalide."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenue dans l’installation de Rufin"
+
+#~ msgid ""
+#~ "This is not supported natively by this source, but Rufin can show partial "
+#~ "stars and then round them up for the source"
+#~ msgstr ""
+#~ "Ce n'est pas pris en charge nativement par cette source, mais Rufin peut "
+#~ "montrer des étoiles partielles et les arrondir pour la source"
+
+#~ msgid "Backup Settings"
+#~ msgstr "Paramètres de sauvegarde"
 
 #~ msgid "Local storage"
 #~ msgstr "Stockage local"

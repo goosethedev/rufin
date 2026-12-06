@@ -311,13 +311,6 @@ msgstr ""
 "do item?"
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-"Isso não é suportado nativamente por esta fonte, mas o Rufin pode mostrar "
-"estrelas parciais e arredondá-las para cima para a fonte"
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -577,6 +570,11 @@ msgstr "Adicionado a"
 
 msgid "Added"
 msgstr "Adicionado a"
+
+#, fuzzy
+#| msgid "Dance"
+msgid "Advanced"
+msgstr "Dança"
 
 msgid "Album Artists"
 msgstr "Artistas do álbum"
@@ -874,9 +872,6 @@ msgstr "Pasta de backup"
 
 msgid "Backup Password"
 msgstr "Senha de backup"
-
-msgid "Backup Settings"
-msgstr "Configurações de backup"
 
 msgid "Backup exported"
 msgstr "Backup exportado"
@@ -2225,6 +2220,11 @@ msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr ""
 "Os arquivos precisam de tags de Humor/BPM gravadas neles. Não suportado para "
 "Jellyfin"
+
+#, fuzzy
+#| msgid "File size"
+msgid "Files"
+msgstr "Tamanho do arquivo"
 
 msgid "Filled spectrum"
 msgstr "Espectro preenchido"
@@ -4156,6 +4156,11 @@ msgstr "Seleção de intervalo"
 msgid "Rating"
 msgstr "Avaliação"
 
+#, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "Avaliação"
+
 msgid "Reading tags..."
 msgstr "Lendo tags..."
 
@@ -4738,6 +4743,11 @@ msgstr "Abrir notas de lançamento"
 msgid "Secret storage"
 msgstr "Armazenamento secreto"
 
+#, fuzzy
+#| msgid "Privacy & Security"
+msgid "Security"
+msgstr "Privacidade e segurança"
+
 msgid "Seek Backward"
 msgstr "Retroceder"
 
@@ -5166,6 +5176,9 @@ msgstr "Tipo de fonte"
 
 msgid "Source"
 msgstr "Fonte"
+
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
 
 msgid "Sources"
 msgstr "Fontes"
@@ -6414,6 +6427,16 @@ msgstr "A opção de atualização automática do {app_name} é inválida."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bem-vindo à configuração do Rufin"
+
+#~ msgid ""
+#~ "This is not supported natively by this source, but Rufin can show partial "
+#~ "stars and then round them up for the source"
+#~ msgstr ""
+#~ "Isso não é suportado nativamente por esta fonte, mas o Rufin pode mostrar "
+#~ "estrelas parciais e arredondá-las para cima para a fonte"
+
+#~ msgid "Backup Settings"
+#~ msgstr "Configurações de backup"
 
 #~ msgid "Local storage"
 #~ msgstr "Armazenamento local"

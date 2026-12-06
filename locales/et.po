@@ -302,13 +302,6 @@ msgstr ""
 "määrata kirje põhiliseks kaanepildiks?"
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-"See allikas sisimas ei toeta seda funktsionaalsust, kuid Rufin suudab kuvada "
-"osalisi tärne ja seejärel need allika jaoks ümardada"
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -562,6 +555,11 @@ msgstr "Lisatud asukohta"
 
 msgid "Added"
 msgstr "Lisatud"
+
+#, fuzzy
+#| msgid "Dance"
+msgid "Advanced"
+msgstr "Tantsumuusika"
 
 msgid "Album Artists"
 msgstr "Albumi esitajad"
@@ -861,9 +859,6 @@ msgstr "Varunduse kaust"
 
 msgid "Backup Password"
 msgstr "Varunduse salasõna"
-
-msgid "Backup Settings"
-msgstr "Varunduse seadistused"
 
 msgid "Backup exported"
 msgstr "Varukoopia on tehtud"
@@ -2226,6 +2221,11 @@ msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr ""
 "Selleks peavad failides olema meeleolu/BPM-i sildid. Jellyfinis vastav tugi "
 "puudub"
+
+#, fuzzy
+#| msgid "File size"
+msgid "Files"
+msgstr "Faili suurus"
 
 msgid "Filled spectrum"
 msgstr "Täidetud spekter"
@@ -4218,6 +4218,11 @@ msgstr "Vahemiku valik"
 msgid "Rating"
 msgstr "Hinnang"
 
+#, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "Hinnang"
+
 msgid "Reading tags..."
 msgstr "Loen silte…"
 
@@ -4829,6 +4834,11 @@ msgstr "Vaata versiooniteavet"
 msgid "Secret storage"
 msgstr "Salajane salvestusruum"
 
+#, fuzzy
+#| msgid "Privacy & Security"
+msgid "Security"
+msgstr "Privaatsus ja turvalisus"
+
 msgid "Seek Backward"
 msgstr "Keri tagasi"
 
@@ -5292,6 +5302,9 @@ msgstr "Allika tüüp"
 
 msgid "Source"
 msgstr "Allikas"
+
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
 
 msgid "Sources"
 msgstr "Allikad"
@@ -6605,6 +6618,16 @@ msgstr "Rakenduse automaatse uuenduse seadistus on vigane: {app_name}."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
+
+#~ msgid ""
+#~ "This is not supported natively by this source, but Rufin can show partial "
+#~ "stars and then round them up for the source"
+#~ msgstr ""
+#~ "See allikas sisimas ei toeta seda funktsionaalsust, kuid Rufin suudab "
+#~ "kuvada osalisi tärne ja seejärel need allika jaoks ümardada"
+
+#~ msgid "Backup Settings"
+#~ msgstr "Varunduse seadistused"
 
 #~ msgid "Local storage"
 #~ msgstr "Kohalik andmeruum"

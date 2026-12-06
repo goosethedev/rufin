@@ -314,14 +314,6 @@ msgstr ""
 "für das Element festlegen?"
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-"Diese Quelle unterstützt dies nicht direkt, aber Rufin kann Zwischenwerte "
-"bei der Sternebewertung anzeigen und diese anschließend für die Quelle "
-"aufrunden"
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -587,6 +579,11 @@ msgstr "Hinzugefügt zu"
 
 msgid "Added"
 msgstr "Hinzugefügt"
+
+#, fuzzy
+#| msgid "Dance"
+msgid "Advanced"
+msgstr "Dance"
 
 msgid "Album Artists"
 msgstr "Album-Künstler"
@@ -884,9 +881,6 @@ msgstr "Sicherungsordner"
 
 msgid "Backup Password"
 msgstr "Sicherungspasswort"
-
-msgid "Backup Settings"
-msgstr "Sicherungseinstellungen"
 
 msgid "Backup exported"
 msgstr "Sicherung exportiert"
@@ -2242,6 +2236,11 @@ msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr ""
 "Die Dateien müssen mit Mood-/BPM-Tags versehen werden. Für Jellyfin nicht "
 "unterstützt"
+
+#, fuzzy
+#| msgid "File size"
+msgid "Files"
+msgstr "Dateigröße"
 
 msgid "Filled spectrum"
 msgstr "Gefülltes Spektrum"
@@ -4179,6 +4178,11 @@ msgstr "Bereichsauswahl"
 msgid "Rating"
 msgstr "Bewertung"
 
+#, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "Bewertung"
+
 msgid "Reading tags..."
 msgstr "Tags werden gelesen …"
 
@@ -4760,6 +4764,11 @@ msgstr "Sekundäre Veröffentlichungstypen"
 msgid "Secret storage"
 msgstr "Anmeldedaten-Speicher"
 
+#, fuzzy
+#| msgid "Privacy & Security"
+msgid "Security"
+msgstr "Datenschutz & Sicherheit"
+
 msgid "Seek Backward"
 msgstr "Zurückspulen"
 
@@ -5189,6 +5198,9 @@ msgstr "Quellentyp"
 
 msgid "Source"
 msgstr "Quelle"
+
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
 
 msgid "Sources"
 msgstr "Quellen"
@@ -6442,6 +6454,17 @@ msgstr "Die Option für automatische Updates von {app_name} ist ungültig."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Willkommen beim Rufin-Setup"
+
+#~ msgid ""
+#~ "This is not supported natively by this source, but Rufin can show partial "
+#~ "stars and then round them up for the source"
+#~ msgstr ""
+#~ "Diese Quelle unterstützt dies nicht direkt, aber Rufin kann Zwischenwerte "
+#~ "bei der Sternebewertung anzeigen und diese anschließend für die Quelle "
+#~ "aufrunden"
+
+#~ msgid "Backup Settings"
+#~ msgstr "Sicherungseinstellungen"
 
 #~ msgid "Local storage"
 #~ msgstr "Lokaler Speicher"

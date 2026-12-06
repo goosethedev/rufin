@@ -250,11 +250,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -505,6 +500,9 @@ msgstr ""
 
 msgid "Added"
 msgstr "Lisätty"
+
+msgid "Advanced"
+msgstr ""
 
 msgid "Album Artists"
 msgstr "Albumiesittäjät"
@@ -831,9 +829,6 @@ msgid "Backup Folder"
 msgstr ""
 
 msgid "Backup Password"
-msgstr ""
-
-msgid "Backup Settings"
 msgstr ""
 
 msgid "Backup exported"
@@ -2247,6 +2242,11 @@ msgstr "Tiedostonimi"
 
 msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr ""
+
+#, fuzzy
+#| msgid "File size"
+msgid "Files"
+msgstr "Tiedostokoko"
 
 msgid "Filled spectrum"
 msgstr ""
@@ -4294,6 +4294,11 @@ msgid "Rating"
 msgstr "Arvio"
 
 #, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "Arvio"
+
+#, fuzzy
 #| msgid "Saving..."
 msgid "Reading tags..."
 msgstr "Tallennetaan..."
@@ -4966,6 +4971,11 @@ msgstr "Avaa julkaisutiedot"
 msgid "Secret storage"
 msgstr "Salaisuuden tallennustila"
 
+#, fuzzy
+#| msgid "Privacy & Security"
+msgid "Security"
+msgstr "Tietosuoja ja turvallisuus"
+
 msgid "Seek Backward"
 msgstr "Kelaa taaksepäin"
 
@@ -5456,6 +5466,9 @@ msgstr "Lähde"
 
 msgid "Source"
 msgstr "Lähde"
+
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
 
 msgid "Sources"
 msgstr "Lähteet"

@@ -240,11 +240,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -481,6 +476,9 @@ msgid "Added to"
 msgstr ""
 
 msgid "Added"
+msgstr ""
+
+msgid "Advanced"
 msgstr ""
 
 msgid "Album Artists"
@@ -760,9 +758,6 @@ msgid "Backup Folder"
 msgstr ""
 
 msgid "Backup Password"
-msgstr ""
-
-msgid "Backup Settings"
 msgstr ""
 
 msgid "Backup exported"
@@ -2040,6 +2035,9 @@ msgid "Filename"
 msgstr ""
 
 msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
+msgstr ""
+
+msgid "Files"
 msgstr ""
 
 msgid "Filled spectrum"
@@ -3848,6 +3846,9 @@ msgstr ""
 msgid "Rating"
 msgstr ""
 
+msgid "Ratings"
+msgstr ""
+
 msgid "Reading tags..."
 msgstr ""
 
@@ -4403,6 +4404,9 @@ msgstr ""
 msgid "Secret storage"
 msgstr ""
 
+msgid "Security"
+msgstr ""
+
 msgid "Seek Backward"
 msgstr ""
 
@@ -4814,6 +4818,9 @@ msgid "Source type"
 msgstr ""
 
 msgid "Source"
+msgstr ""
+
+msgid "Sources that keep only whole stars get the rating rounded up"
 msgstr ""
 
 msgid "Sources"

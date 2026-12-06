@@ -251,11 +251,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -549,6 +544,11 @@ msgstr "Přidáno do"
 #| msgid "Added to"
 msgid "Added"
 msgstr "Přidáno do"
+
+#, fuzzy
+#| msgid "Dance"
+msgid "Advanced"
+msgstr "Taneční hudba"
 
 msgid "Album Artists"
 msgstr "Interpreti alba"
@@ -894,11 +894,6 @@ msgstr "Hudební složka"
 #| msgid "Password"
 msgid "Backup Password"
 msgstr "Heslo"
-
-#, fuzzy
-#| msgid "Lyrics settings"
-msgid "Backup Settings"
-msgstr "Nastavení textu skladeb"
 
 msgid "Backup exported"
 msgstr ""
@@ -2559,6 +2554,11 @@ msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr ""
 "Soubory musí obsahovat značky Mood/BPM. Tato funkce není v aplikaci Jellyfin "
 "podporována"
+
+#, fuzzy
+#| msgid "Rename"
+msgid "Files"
+msgstr "Přejmenovat"
 
 msgid "Filled spectrum"
 msgstr ""
@@ -4771,6 +4771,11 @@ msgid "Rating"
 msgstr "Hodnocení"
 
 #, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "Hodnocení"
+
+#, fuzzy
 #| msgid "Saving..."
 msgid "Reading tags..."
 msgstr "Ukládání..."
@@ -5484,6 +5489,11 @@ msgstr "Otevřít poznámky k verzi"
 msgid "Secret storage"
 msgstr "Tajné úložiště"
 
+#, fuzzy
+#| msgid "Privacy and Security"
+msgid "Security"
+msgstr "Soukromí a bezpečnost"
+
 msgid "Seek Backward"
 msgstr "Vyhledat vzad"
 
@@ -6003,6 +6013,9 @@ msgstr "Zdroje"
 #| msgid "Sources"
 msgid "Source"
 msgstr "Zdroje"
+
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
 
 msgid "Sources"
 msgstr "Zdroje"
@@ -7385,6 +7398,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Lyrics settings"
+#~ msgid "Backup Settings"
+#~ msgstr "Nastavení textu skladeb"
 
 #, fuzzy
 #~| msgid "Lyrics loaded"

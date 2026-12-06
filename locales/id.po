@@ -309,13 +309,6 @@ msgstr ""
 "menjadikannya sampul untuk item ini?"
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-"Sumber ini tidak mendukung hal ini secara bawaan, tetapi Rufin dapat "
-"menampilkan setengah bintang lalu membulatkannya ke atas untuk sumber ini"
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -594,6 +587,10 @@ msgstr "Ditambahkan ke"
 #| msgid "Added to"
 msgid "Added"
 msgstr "Ditambahkan ke"
+
+#, fuzzy
+msgid "Advanced"
+msgstr "Dance"
 
 msgid "Album Artists"
 msgstr "Artis Album"
@@ -899,9 +896,6 @@ msgstr "Folder Cadangan"
 
 msgid "Backup Password"
 msgstr "Buat Kata Sandi Cadangan"
-
-msgid "Backup Settings"
-msgstr "Pengaturan Cadangan"
 
 msgid "Backup exported"
 msgstr "Cadangan diekspor"
@@ -2302,6 +2296,11 @@ msgstr "Nama file"
 msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr ""
 "File harus memiliki tag Mood/BPM tertulis. Tidak didukung untuk Jellyfin"
+
+#, fuzzy
+#| msgid "File size"
+msgid "Files"
+msgstr "Ukuran file"
 
 msgid "Filled spectrum"
 msgstr "Spektrum terisi"
@@ -4305,6 +4304,11 @@ msgstr "Pilihan rentang"
 msgid "Rating"
 msgstr "Penilaian"
 
+#, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "Penilaian"
+
 msgid "Reading tags..."
 msgstr "Membaca tag..."
 
@@ -4912,6 +4916,11 @@ msgstr "Jenis rilis sekunder"
 msgid "Secret storage"
 msgstr "Penyimpanan rahasia"
 
+#, fuzzy
+#| msgid "Privacy & Security"
+msgid "Security"
+msgstr "Privasi & Keamanan"
+
 msgid "Seek Backward"
 msgstr "Mundur"
 
@@ -5358,6 +5367,9 @@ msgid "Source type"
 msgstr ""
 
 msgid "Source"
+msgstr ""
+
+msgid "Sources that keep only whole stars get the rating rounded up"
 msgstr ""
 
 msgid "Sources"
@@ -6587,6 +6599,16 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid ""
+#~ "This is not supported natively by this source, but Rufin can show partial "
+#~ "stars and then round them up for the source"
+#~ msgstr ""
+#~ "Sumber ini tidak mendukung hal ini secara bawaan, tetapi Rufin dapat "
+#~ "menampilkan setengah bintang lalu membulatkannya ke atas untuk sumber ini"
+
+#~ msgid "Backup Settings"
+#~ msgstr "Pengaturan Cadangan"
 
 #~ msgid "Local storage"
 #~ msgstr "Penyimpanan lokal"

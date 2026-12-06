@@ -319,13 +319,6 @@ msgstr ""
 "ayarlamak ister misiniz?"
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-"Bu, kaynak tarafından yerel olarak desteklenmiyor, ancak Rufin kısmi "
-"yıldızları gösterebilir ve ardından kaynak için yukarı yuvarlayabilir"
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -583,6 +576,11 @@ msgstr "Şuraya eklendi"
 
 msgid "Added"
 msgstr "Eklendi"
+
+#, fuzzy
+#| msgid "Dance"
+msgid "Advanced"
+msgstr "Dans"
 
 msgid "Album Artists"
 msgstr "Albüm Sanatçıları"
@@ -869,9 +867,6 @@ msgstr "Yedek Klasörü"
 
 msgid "Backup Password"
 msgstr "Yedek Parolası"
-
-msgid "Backup Settings"
-msgstr "Yedek Ayarları"
 
 msgid "Backup exported"
 msgstr "Yedek dışa aktarıldı"
@@ -2186,6 +2181,11 @@ msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr ""
 "Dosyalarda Mood/BPM etiketlerinin yazılı olması gerekir. Jellyfin için "
 "desteklenmez"
+
+#, fuzzy
+#| msgid "File size"
+msgid "Files"
+msgstr "Dosya boyutu"
 
 msgid "Filled spectrum"
 msgstr "Dolgulu spektrum"
@@ -4042,6 +4042,11 @@ msgstr "Aralık seçimi"
 msgid "Rating"
 msgstr "Puanlama"
 
+#, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "Puanlama"
+
 msgid "Reading tags..."
 msgstr "Etiketler okunuyor..."
 
@@ -4608,6 +4613,11 @@ msgstr "İkincil sürüm türleri"
 msgid "Secret storage"
 msgstr "Gizli depolama"
 
+#, fuzzy
+#| msgid "Privacy & Security"
+msgid "Security"
+msgstr "Gizlilik ve Güvenlik"
+
 msgid "Seek Backward"
 msgstr "Geri Sar"
 
@@ -5027,6 +5037,9 @@ msgstr "Kaynak türü"
 
 msgid "Source"
 msgstr "Kaynak"
+
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
 
 msgid "Sources"
 msgstr "Kaynaklar"
@@ -6223,6 +6236,16 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#~ msgid ""
+#~ "This is not supported natively by this source, but Rufin can show partial "
+#~ "stars and then round them up for the source"
+#~ msgstr ""
+#~ "Bu, kaynak tarafından yerel olarak desteklenmiyor, ancak Rufin kısmi "
+#~ "yıldızları gösterebilir ve ardından kaynak için yukarı yuvarlayabilir"
+
+#~ msgid "Backup Settings"
+#~ msgstr "Yedek Ayarları"
 
 #~ msgid "Local storage"
 #~ msgstr "Yerel depolama"

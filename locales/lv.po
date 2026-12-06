@@ -281,13 +281,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-"Šis avots to neatbalsta, taču Rufin var rādīt daļējas zvaigznes un pēc tam "
-"noapaļot tās šim avotam"
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -580,6 +573,11 @@ msgstr "Pievienots"
 #| msgid "Added to"
 msgid "Added"
 msgstr "Pievienots"
+
+#, fuzzy
+#| msgid "Dance"
+msgid "Advanced"
+msgstr "Dejas"
 
 msgid "Album Artists"
 msgstr "Albumu izpildītāji"
@@ -915,9 +913,6 @@ msgstr "Rezerves kopijas mape"
 
 msgid "Backup Password"
 msgstr "Rezerves kopijas parole"
-
-msgid "Backup Settings"
-msgstr "Rezerves kopiju iestatījumi"
 
 msgid "Backup exported"
 msgstr "Eksportētā reze veskopija"
@@ -2512,6 +2507,11 @@ msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr ""
 "Failiem jābūt pievienotām noskaņas/BPM tagām. Neatbalstīts programmai "
 "Jellyfin"
+
+#, fuzzy
+#| msgid "Files"
+msgid "Files"
+msgstr "Faili"
 
 msgid "Filled spectrum"
 msgstr "Aizpildīts spektrs"
@@ -4651,6 +4651,11 @@ msgid "Rating"
 msgstr "Vērtējums"
 
 #, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "Vērtējums"
+
+#, fuzzy
 #| msgid "Loading..."
 msgid "Reading tags..."
 msgstr "Ielādē..."
@@ -5330,6 +5335,11 @@ msgstr "Atvērt izdevuma piezīmes"
 msgid "Secret storage"
 msgstr "Slēptā krātuve"
 
+#, fuzzy
+#| msgid "Privacy and Security"
+msgid "Security"
+msgstr "Privātums un drošība"
+
 msgid "Seek Backward"
 msgstr "Pārtīt atpakaļ"
 
@@ -5831,6 +5841,9 @@ msgstr "Avota tips"
 
 msgid "Source"
 msgstr "Avots"
+
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
 
 msgid "Sources"
 msgstr "Avoti"
@@ -7247,6 +7260,16 @@ msgstr "Lietotnes {app_name} automātiskās atjaunināšanas opcija ir nederīga
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Laipni lūdzam Rufin instalācijas programmā"
+
+#~ msgid ""
+#~ "This is not supported natively by this source, but Rufin can show partial "
+#~ "stars and then round them up for the source"
+#~ msgstr ""
+#~ "Šis avots to neatbalsta, taču Rufin var rādīt daļējas zvaigznes un pēc "
+#~ "tam noapaļot tās šim avotam"
+
+#~ msgid "Backup Settings"
+#~ msgstr "Rezerves kopiju iestatījumi"
 
 #, fuzzy
 #~| msgid "Lyrics storage"

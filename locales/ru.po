@@ -319,14 +319,6 @@ msgstr ""
 "установить его в качестве обложки для этого элемента?"
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-"Этот источник не поддерживает отображение частичных звёзд, но Rufin может "
-"отображать частичные оценки в виде звёзд, а затем округлять их для данного "
-"источника"
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -587,6 +579,11 @@ msgstr "Добавлено в"
 
 msgid "Added"
 msgstr "Добавлено"
+
+#, fuzzy
+#| msgid "Dance"
+msgid "Advanced"
+msgstr "Танцевальная"
 
 msgid "Album Artists"
 msgstr "Авторы альбома"
@@ -879,9 +876,6 @@ msgstr "Папка для резервных копий"
 
 msgid "Backup Password"
 msgstr "Пароль резервной копии"
-
-msgid "Backup Settings"
-msgstr "Настройки резервного копирования"
 
 msgid "Backup exported"
 msgstr "Резервная копия экспортирована"
@@ -2226,6 +2220,11 @@ msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr ""
 "Для файлов необходимо указать теги «Настроение» и «BPM». Не поддерживается "
 "для Jellyfin"
+
+#, fuzzy
+#| msgid "File size"
+msgid "Files"
+msgstr "Размер файла"
 
 msgid "Filled spectrum"
 msgstr "Заполненный спектр"
@@ -4130,6 +4129,11 @@ msgstr "Выбор диапазона"
 msgid "Rating"
 msgstr "Оценка"
 
+#, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "Оценка"
+
 msgid "Reading tags..."
 msgstr "Чтение тегов..."
 
@@ -4706,6 +4710,11 @@ msgstr "Вторичные типы выпуска"
 msgid "Secret storage"
 msgstr "Скрытое хранилище"
 
+#, fuzzy
+#| msgid "Privacy & Security"
+msgid "Security"
+msgstr "Конфиденциальность и безопасность"
+
 msgid "Seek Backward"
 msgstr "Перемотать назад"
 
@@ -5129,6 +5138,9 @@ msgstr "Тип источника"
 
 msgid "Source"
 msgstr "Источник"
+
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
 
 msgid "Sources"
 msgstr "Источники"
@@ -6387,6 +6399,17 @@ msgstr "Параметр автоматического обновления {ap
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Добро пожаловать в программу установки Rufin"
+
+#~ msgid ""
+#~ "This is not supported natively by this source, but Rufin can show partial "
+#~ "stars and then round them up for the source"
+#~ msgstr ""
+#~ "Этот источник не поддерживает отображение частичных звёзд, но Rufin может "
+#~ "отображать частичные оценки в виде звёзд, а затем округлять их для "
+#~ "данного источника"
+
+#~ msgid "Backup Settings"
+#~ msgstr "Настройки резервного копирования"
 
 #~ msgid "Local storage"
 #~ msgstr "Локальный источник"

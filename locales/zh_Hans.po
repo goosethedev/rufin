@@ -249,11 +249,6 @@ msgid ""
 msgstr "这是 Rufin 使用的备用封面，是否设为条目封面？"
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr "此数据源不支持，但 Rufin 可显示半星，并在同步时向上取整"
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr "此播放列表由 Rufin 创建。可包含任何数据源的条目，但不会同步到远端。"
@@ -493,6 +488,11 @@ msgstr "已添加到"
 
 msgid "Added"
 msgstr "已添加"
+
+#, fuzzy
+#| msgid "Dance"
+msgid "Advanced"
+msgstr "舞曲"
 
 msgid "Album Artists"
 msgstr "专辑艺人"
@@ -780,9 +780,6 @@ msgstr "备份文件夹"
 
 msgid "Backup Password"
 msgstr "备份密码"
-
-msgid "Backup Settings"
-msgstr "备份设置"
 
 msgid "Backup exported"
 msgstr "备份已导出"
@@ -2085,6 +2082,11 @@ msgstr "文件名"
 
 msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr "文件需包含情绪或 BPM 标签。Jellyfin 不支持"
+
+#, fuzzy
+#| msgid "File size"
+msgid "Files"
+msgstr "文件大小"
 
 msgid "Filled spectrum"
 msgstr "填充频谱"
@@ -3948,6 +3950,11 @@ msgstr "范围选择"
 msgid "Rating"
 msgstr "评分"
 
+#, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "评分"
+
 msgid "Reading tags..."
 msgstr "正在读取标签…"
 
@@ -4514,6 +4521,11 @@ msgstr "次要发行类型"
 msgid "Secret storage"
 msgstr "凭据存储"
 
+#, fuzzy
+#| msgid "Privacy & Security"
+msgid "Security"
+msgstr "隐私与安全"
+
 msgid "Seek Backward"
 msgstr "快退"
 
@@ -4933,6 +4945,9 @@ msgstr "数据源类型"
 
 msgid "Source"
 msgstr "数据源"
+
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
 
 msgid "Sources"
 msgstr "数据源"
@@ -6127,6 +6142,14 @@ msgstr "{app_name} 的自动更新选项不可用。"
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "欢迎使用 Rufin 安装程序"
+
+#~ msgid ""
+#~ "This is not supported natively by this source, but Rufin can show partial "
+#~ "stars and then round them up for the source"
+#~ msgstr "此数据源不支持，但 Rufin 可显示半星，并在同步时向上取整"
+
+#~ msgid "Backup Settings"
+#~ msgstr "备份设置"
 
 #~ msgid "Local storage"
 #~ msgstr "本地存储"

@@ -242,11 +242,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
-msgstr ""
-
-msgid ""
 "This is owned by Rufin. It can include entries from all configured sources "
 "but it is not synced to remotes."
 msgstr ""
@@ -536,6 +531,11 @@ msgstr "已加入"
 #| msgid "Added to"
 msgid "Added"
 msgstr "已加入"
+
+#, fuzzy
+#| msgid "Dance"
+msgid "Advanced"
+msgstr "舞曲"
 
 msgid "Album Artists"
 msgstr "專輯藝人"
@@ -877,11 +877,6 @@ msgstr "音樂資料夾"
 #| msgid "Password"
 msgid "Backup Password"
 msgstr "密碼"
-
-#, fuzzy
-#| msgid "App settings"
-msgid "Backup Settings"
-msgstr "應用程式設定"
 
 msgid "Backup exported"
 msgstr ""
@@ -2506,6 +2501,11 @@ msgstr "重新命名"
 
 msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr "檔案需要有 Mood/BPM 的標籤。不支援 Jellyfin"
+
+#, fuzzy
+#| msgid "Rename"
+msgid "Files"
+msgstr "重新命名"
 
 msgid "Filled spectrum"
 msgstr ""
@@ -4671,6 +4671,11 @@ msgid "Rating"
 msgstr "評分"
 
 #, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
+msgstr "評分"
+
+#, fuzzy
 #| msgid "Saving..."
 msgid "Reading tags..."
 msgstr "正在儲存..."
@@ -5358,6 +5363,11 @@ msgstr "開啟更新記錄"
 msgid "Secret storage"
 msgstr "私密儲存空間"
 
+#, fuzzy
+#| msgid "Privacy and Security"
+msgid "Security"
+msgstr "隱私與安全"
+
 msgid "Seek Backward"
 msgstr ""
 
@@ -5865,6 +5875,9 @@ msgstr "無來源"
 #| msgid "No source"
 msgid "Source"
 msgstr "無來源"
+
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
 
 msgid "Sources"
 msgstr ""
@@ -7173,6 +7186,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "App settings"
+#~ msgid "Backup Settings"
+#~ msgstr "應用程式設定"
 
 #, fuzzy
 #~| msgid "Lyrics loaded"
