@@ -3375,9 +3375,6 @@ msgstr "Davet bağlantısı"
 msgid "New playlist"
 msgstr "Yeni çalma listesi"
 
-msgid "New release is available"
-msgstr "Yeni sürüm mevcut"
-
 msgid "Newly added"
 msgstr "Yeni eklenen"
 
@@ -4083,6 +4080,11 @@ msgstr "Gizli mod kapalı"
 
 msgid "Private mode is on"
 msgstr "Gizli mod açık"
+
+#, fuzzy
+#| msgid "Couldn’t download Japanese dictionary"
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr "Japonca sözlük indirilemedi"
 
 msgid "Private mode"
 msgstr "Gizli mod"
@@ -6417,6 +6419,9 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#~ msgid "New release is available"
+#~ msgstr "Yeni sürüm mevcut"
 
 #~ msgid "Downloading artwork"
 #~ msgstr "Kapak görseli indiriliyor"

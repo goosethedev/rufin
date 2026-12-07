@@ -3885,11 +3885,6 @@ msgstr "Ārējās saites"
 msgid "New playlist"
 msgstr "Jauns atskaņošanas saraksts"
 
-#, fuzzy
-#| msgid "No network address available"
-msgid "New release is available"
-msgstr "Nav pieejama neviena tīkla adrese"
-
 msgid "Newly added"
 msgstr "Nesen pievienotie"
 
@@ -4683,6 +4678,11 @@ msgstr "Privātais režīms ir izslēgts"
 
 msgid "Private mode is on"
 msgstr "Privātais režīms ir ieslēgts"
+
+#, fuzzy
+#| msgid "Couldn’t download Japanese dictionary"
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr "Nevarēja lejupielādēt japāņu vārdnīcu"
 
 msgid "Private mode"
 msgstr "Privātais režīms"
@@ -7435,6 +7435,11 @@ msgstr "Lietotnes {app_name} automātiskās atjaunināšanas opcija ir nederīga
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Laipni lūdzam Rufin instalācijas programmā"
+
+#, fuzzy
+#~| msgid "No network address available"
+#~ msgid "New release is available"
+#~ msgstr "Nav pieejama neviena tīkla adrese"
 
 #, fuzzy
 #~| msgid "Show artwork"

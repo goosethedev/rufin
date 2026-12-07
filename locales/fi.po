@@ -3548,9 +3548,6 @@ msgstr "Kutsu"
 msgid "New playlist"
 msgstr "Uusi soittolista"
 
-msgid "New release is available"
-msgstr "Uusi versio on saatavilla"
-
 msgid "Newly added"
 msgstr "Äskettäin lisätty"
 
@@ -4320,6 +4317,11 @@ msgstr "Yksityinen tila on pois päältä"
 
 msgid "Private mode is on"
 msgstr "Yksityinen tila on päällä"
+
+#, fuzzy
+#| msgid "Couldn’t download Japanese dictionary"
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr "Japaninkielistä sanastoa ei voitu ladata"
 
 msgid "Private mode"
 msgstr "Yksityinen tila"
@@ -6986,6 +6988,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tervetuloa Rufinin asennukseen"
+
+#~ msgid "New release is available"
+#~ msgstr "Uusi versio on saatavilla"
 
 #~ msgid "Downloading artwork"
 #~ msgstr "Ladataan kuvitusta"

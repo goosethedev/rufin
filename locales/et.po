@@ -3507,9 +3507,6 @@ msgstr "Kutsu"
 msgid "New playlist"
 msgstr "Uus esitusloend"
 
-msgid "New release is available"
-msgstr "Rakenduse uus versioon on saadaval"
-
 msgid "Newly added"
 msgstr "Äsjalisatud"
 
@@ -4255,6 +4252,11 @@ msgstr "Privaatne režiim on lülitatud välja"
 
 msgid "Private mode is on"
 msgstr "Privaatne režiim on lülitatud sisse"
+
+#, fuzzy
+#| msgid "Couldn’t download Japanese dictionary"
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr "Jaapani keele sõnastiku laadimine ei õnnestunud"
 
 msgid "Private mode"
 msgstr "Privaatne režiim"
@@ -6799,6 +6801,9 @@ msgstr "Rakenduse automaatse uuenduse seadistus on vigane: {app_name}."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
+
+#~ msgid "New release is available"
+#~ msgstr "Rakenduse uus versioon on saadaval"
 
 #~ msgid "Downloading artwork"
 #~ msgstr "Laadin kaanepilti alla"

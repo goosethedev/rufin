@@ -3403,9 +3403,6 @@ msgstr "Enlace de invitación"
 msgid "New playlist"
 msgstr "Nueva lista de reproducción"
 
-msgid "New release is available"
-msgstr "Nueva versión disponible"
-
 msgid "Newly added"
 msgstr "Recientemente añadidos"
 
@@ -4111,6 +4108,11 @@ msgstr "El modo privado esta desactivado"
 
 msgid "Private mode is on"
 msgstr "El modo privado está activado"
+
+#, fuzzy
+#| msgid "Couldn’t download Japanese dictionary"
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr "No se pudo descargar el diccionario Japonés"
 
 msgid "Private mode"
 msgstr "Modo privado"
@@ -6468,6 +6470,9 @@ msgstr "La opción de actualización automática de {app_name} no es válida."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenido al instalador de Rufin"
+
+#~ msgid "New release is available"
+#~ msgstr "Nueva versión disponible"
 
 #~ msgid "Downloading artwork"
 #~ msgstr "Descargando portada"

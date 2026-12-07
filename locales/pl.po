@@ -3293,9 +3293,6 @@ msgstr ""
 msgid "New playlist"
 msgstr ""
 
-msgid "New release is available"
-msgstr ""
-
 msgid "Newly added"
 msgstr ""
 
@@ -3984,6 +3981,9 @@ msgid "Private mode is off"
 msgstr ""
 
 msgid "Private mode is on"
+msgstr ""
+
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
 msgstr ""
 
 msgid "Private mode"
