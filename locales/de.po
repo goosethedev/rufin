@@ -34,8 +34,8 @@ msgstr ""
 msgid ""
 "A relay locked with a token takes it at the end of its address: ?token=..."
 msgstr ""
-"Wenn ein Relay durch ein Token geschützt ist, hänge es an die Adresse an: "
-"?token=..."
+"Wenn ein Relay durch ein Token geschützt ist, hänge es an die Adresse an: ?"
+"token=..."
 
 msgid ""
 "A video plays its subtitles in this language, as its file names it: en, eng, "
@@ -382,6 +382,21 @@ msgstr ""
 "Lautstärkeunterschiede innerhalb eines Albums."
 
 msgid ""
+"While Rufin plays, calls, notifications and alarms aren't heard on this "
+"output."
+msgstr ""
+
+msgid ""
+"While Rufin plays, it has this output in exclusive mode and other apps "
+"aren't heard on it."
+msgstr ""
+
+msgid ""
+"While Rufin plays, other apps and this sound card's other outputs aren't "
+"heard."
+msgstr ""
+
+msgid ""
 "You have set Rufin to automatically download your entire library. This can "
 "use a lot of data. Do you confirm?"
 msgstr ""
@@ -470,6 +485,9 @@ msgstr "API-Schlüssel"
 
 msgid "About Rufin"
 msgstr "Über Rufin"
+
+msgid "About bit-perfect playback"
+msgstr ""
 
 msgid "About the public relays"
 msgstr "Über öffentliche Relays"
@@ -812,6 +830,9 @@ msgstr "Audioausgabe fehlgeschlagen"
 msgid "Audio output"
 msgstr "Audioausgabe"
 
+msgid "Audio processing is off during bit-perfect playback"
+msgstr ""
+
 msgid "Audio processing is unavailable while casting"
 msgstr "Audioverarbeitung ist beim Übertragen nicht verfügbar"
 
@@ -940,6 +961,19 @@ msgstr "Neben dem Cover"
 
 msgid "Bit depth"
 msgstr "Bittiefe"
+
+msgid "Bit-perfect at {rates} kHz"
+msgstr ""
+
+#, fuzzy
+#| msgid "Bit-perfect"
+msgid "Bit-perfect playback"
+msgstr "Bitgenau"
+
+#, fuzzy
+#| msgid "Bit-perfect"
+msgid "Bit-perfect settings"
+msgstr "Bitgenau"
 
 msgid "Bit-perfect"
 msgstr "Bitgenau"
@@ -1081,7 +1115,17 @@ msgstr "Chat"
 msgid "Check for updates"
 msgstr "Nach Updates suchen"
 
+#, fuzzy
+#| msgid "Checking..."
+msgid "Check"
+msgstr "Wird überprüft …"
+
 msgid "Checking the user token..."
+msgstr "Benutzer-Token wird überprüft …"
+
+#, fuzzy
+#| msgid "Checking the user token..."
+msgid "Checking with a test tone..."
 msgstr "Benutzer-Token wird überprüft …"
 
 msgid "Choose Folder"
@@ -1089,6 +1133,9 @@ msgstr "Ordner auswählen"
 
 msgid "Choose Server"
 msgstr "Server auswählen"
+
+msgid "Choose a device for bit-perfect playback"
+msgstr ""
 
 msgid "Choose a local music folder"
 msgstr "Lokalen Musikordner auswählen"
@@ -1324,6 +1371,9 @@ msgstr "Konfigurierte Elemente: {count}"
 msgid "Confirm"
 msgstr "Bestätigen"
 
+msgid "Connect a USB DAC or USB-C headphone adapter to play bit-perfect."
+msgstr ""
+
 msgid "Connect a device"
 msgstr "Gerät verbinden"
 
@@ -1433,6 +1483,11 @@ msgstr "Kopieren"
 
 msgid "Copyright"
 msgstr "Copyright"
+
+#, fuzzy
+#| msgid "Content only"
+msgid "Core stream only"
+msgstr "Nur Inhalte"
 
 msgid "Could not load listening overview"
 msgstr "Höraktivität konnte nicht geladen werden"
@@ -1584,6 +1639,9 @@ msgstr "Anpassen"
 
 msgid "Cut"
 msgstr "Ausschneiden"
+
+msgid "DTS"
+msgstr ""
 
 msgid "Daily"
 msgstr "Täglich"
@@ -1789,6 +1847,12 @@ msgstr[1] "Möchtest du die Metadatenänderungen auf {count} Titel anwenden?"
 
 msgid "Do you want to use the existing configuration?"
 msgstr "Möchtest du die vorhandene Konfiguration verwenden?"
+
+msgid "Dolby Digital Plus"
+msgstr ""
+
+msgid "Dolby Digital"
+msgstr ""
 
 msgid "Don't duplicate"
 msgstr "Duplikate vermeiden"
@@ -2235,6 +2299,9 @@ msgstr ""
 "Zeigt breite und hohe Cover vollständig im Rahmen an, ohne die Ränder "
 "abzuschneiden"
 
+msgid "Fixed level"
+msgstr ""
+
 msgid "Fixed position"
 msgstr "Feste Position"
 
@@ -2323,6 +2390,11 @@ msgstr "Bass-Anhebung"
 
 msgid "Full Treble"
 msgstr "Höhen-Anhebung"
+
+#, fuzzy
+#| msgid "Full"
+msgid "Full mode"
+msgstr "Vollständig"
 
 msgid "Full"
 msgstr "Vollständig"
@@ -2495,6 +2567,9 @@ msgstr "Stunde"
 msgid "Hours"
 msgstr "Stunden"
 
+msgid "How bit-perfect playback works"
+msgstr ""
+
 msgid "Hz"
 msgstr "Hz"
 
@@ -2589,6 +2664,9 @@ msgstr "Elementmenüs"
 
 msgid "Items"
 msgstr "Elemente"
+
+msgid "Its level is fixed: set the volume on your amplifier or headphones."
+msgstr ""
 
 msgid "January {year}"
 msgstr "Januar {year}"
@@ -2886,6 +2964,14 @@ msgstr "Lokal"
 msgid "Locate Folder"
 msgstr "Ordner auswählen"
 
+msgid "Lock delay (ms)"
+msgstr ""
+
+#, fuzzy
+#| msgid "Lock metadata"
+msgid "Lock delay"
+msgstr "Metadaten sperren"
+
 msgid "Lock metadata"
 msgstr "Metadaten sperren"
 
@@ -3108,6 +3194,10 @@ msgstr "Stimmungen"
 
 msgid "More actions"
 msgstr "Weitere Aktionen"
+
+msgid ""
+"More rates, such as 44.1 kHz. Some phones then need the device replugged."
+msgstr ""
 
 msgid "More"
 msgstr "Mehr"
@@ -3384,6 +3474,9 @@ msgstr "Keine Netzwerkadresse verfügbar"
 msgid "No network devices found"
 msgstr "Keine Netzwerkgeräte gefunden"
 
+msgid "No output here can play bit-perfect."
+msgstr ""
+
 msgid "No playable entries were found"
 msgstr "Keine abspielbaren Einträge gefunden"
 
@@ -3433,6 +3526,14 @@ msgstr "Normalisierungsbereich"
 
 msgid "Not available while listening together"
 msgstr "Beim gemeinsamen Hören nicht verfügbar"
+
+msgid "Not bit-perfect: {changes}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Nothing here yet"
+msgid "Not checked yet"
+msgstr "Hier ist noch nichts"
 
 msgid "Not connected"
 msgstr "Nicht verbunden"
@@ -3778,6 +3879,11 @@ msgstr "Als Nächstes abspielen"
 msgid "Play Rufin's picks instead of the server's own"
 msgstr "Rufins Auswahl anstelle der Serverauswahl wiedergeben"
 
+#, fuzzy
+#| msgid "Playing"
+msgid "Play again"
+msgstr "Wird wiedergegeben"
+
 msgid "Play album"
 msgstr "Album abspielen"
 
@@ -3801,8 +3907,8 @@ msgstr "Radio abspielen"
 
 msgid "Play the song and press Time line as the line marked Next starts"
 msgstr ""
-"Spiele den Titel ab und drücke auf „Zeilenbeginn setzen“, sobald die mit „"
-"Weiter“ gekennzeichnete Zeile beginnt."
+"Spiele den Titel ab und drücke auf „Zeilenbeginn setzen“, sobald die mit "
+"„Weiter“ gekennzeichnete Zeile beginnt."
 
 msgid "Play track"
 msgstr "Titel abspielen"
@@ -3875,6 +3981,9 @@ msgstr "Playlist"
 
 msgid "Playlists"
 msgstr "Playlists"
+
+msgid "Plays a quiet tone through it, pausing what plays"
+msgstr ""
 
 msgid "Plays from"
 msgstr "Wiedergabe ab"
@@ -4045,6 +4154,9 @@ msgstr "Zufällig"
 
 msgid "Range selection"
 msgstr "Bereichsauswahl"
+
+msgid "Rates"
+msgstr ""
 
 msgid "Rating"
 msgstr "Bewertung"
@@ -4415,14 +4527,28 @@ msgstr "Rufin Connect"
 msgid "Rufin JSON"
 msgstr "Rufin JSON"
 
+msgid "Rufin can't have this output to itself now."
+msgstr ""
+
 msgid "Rufin data folder"
 msgstr "Rufin-Datenordner"
+
+#, fuzzy
+#| msgid "Rufin needs local access to {path}"
+msgid "Rufin has no access to this sound card."
+msgstr "Rufin benötigt lokalen Zugriff auf {path}"
 
 msgid "Rufin host"
 msgstr "Rufin-Host"
 
+msgid "Rufin lets go of it after 10 seconds paused."
+msgstr ""
+
 msgid "Rufin needs local access to {path}"
 msgstr "Rufin benötigt lokalen Zugriff auf {path}"
+
+msgid "Rufin's volume sets this device's own level."
+msgstr ""
 
 msgid "Rule actions"
 msgstr "Regelaktionen"
@@ -4912,6 +5038,9 @@ msgstr "Angemeldete Geräte"
 msgid "Signing in..."
 msgstr "Anmeldung läuft …"
 
+msgid "Silence before playback, for receivers slow to lock"
+msgstr ""
+
 msgid "Similar artists from ListenBrainz"
 msgstr "Ähnliche Künstler von ListenBrainz"
 
@@ -5211,6 +5340,9 @@ msgstr "Tags"
 msgid "Take back your vote · {votes} of {needed}"
 msgstr "Stimme zurückziehen · {votes} von {needed}"
 
+msgid "Tap a rate to leave it out; tracks at it are converted"
+msgstr ""
+
 msgid "Tap where they go"
 msgstr "Tippe auf die gewünschte Position"
 
@@ -5224,6 +5356,11 @@ msgid "Techno"
 msgstr "Techno"
 
 msgid "Test connection"
+msgstr "Verbindung testen"
+
+#, fuzzy
+#| msgid "Test connection"
+msgid "Test tone"
 msgstr "Verbindung testen"
 
 msgid "Text"
@@ -5322,6 +5459,9 @@ msgstr "Diese Einladung ist nicht mehr gültig."
 msgid "This is not a room invite"
 msgstr "Dies ist keine Einladung zu einem Raum."
 
+msgid "This is not meant to be used as an always-on setting."
+msgstr ""
+
 msgid "This is not one of Rufin's avatars"
 msgstr "Dieser Avatar gehört nicht zu Rufin."
 
@@ -5333,6 +5473,9 @@ msgstr "Dies ist nicht verfügbar"
 
 msgid "This item has no link to share"
 msgstr "Für dieses Element ist kein Link zum Teilen vorhanden"
+
+msgid "This output doesn't allow exclusive mode."
+msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
 msgstr "Diese Playlist akzeptiert nur Titel von {source}"
@@ -5762,6 +5905,9 @@ msgstr "Auswahl durch Auto-DJ und Radio"
 msgid "Where are your devices?"
 msgstr "Wo befinden sich deine Geräte?"
 
+msgid "While Rufin plays, other apps aren't heard on this output."
+msgstr ""
+
 msgid "Wide"
 msgstr "Breit"
 
@@ -5845,6 +5991,9 @@ msgstr "Dein eigenes Relay"
 
 msgid "Your queue is empty."
 msgstr "Deine Warteschlange ist leer."
+
+msgid "Your receiver decodes"
+msgstr ""
 
 msgid "Your {period} in Rufin"
 msgstr "Dein Rückblick in Rufin · {period}"
@@ -5944,6 +6093,12 @@ msgstr "gestern"
 
 msgid "{action} (Shuffle)"
 msgstr "{action} (Zufallswiedergabe)"
+
+msgid "{bits} bit at {rates} kHz"
+msgstr ""
+
+msgid "{bits} bit {rate} kHz"
+msgstr ""
 
 msgid "{browser} on {system}"
 msgstr "{browser} auf {system}"
@@ -6061,6 +6216,12 @@ msgstr[1] "{field} · Unterschiedlich in {count} Titeln"
 
 msgid "{filter}: {value}"
 msgstr "{filter}: {value}"
+
+msgid "{first} and {last}"
+msgstr ""
+
+msgid "{low}–{high}"
+msgstr ""
 
 msgid "{minutes} min"
 msgstr "{minutes} Min."
@@ -6881,9 +7042,6 @@ msgstr "Willkommen beim Rufin-Setup"
 #~ msgstr[1] ""
 #~ "Ungespeicherte Änderungen. {direct} direkt, {prefix} Präfix, {metadata} "
 #~ "Metadaten, {unmatched} nicht zugeordnet von insgesamt {total} Titeln"
-
-#~ msgid "Checking..."
-#~ msgstr "Wird überprüft …"
 
 #~ msgid "File path replacement"
 #~ msgstr "Dateipfadersetzung"
