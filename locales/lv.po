@@ -4684,6 +4684,11 @@ msgstr "Privātais režīms ir izslēgts"
 msgid "Private mode is on"
 msgstr "Privātais režīms ir ieslēgts"
 
+#, fuzzy
+#| msgid "Couldn’t download Japanese dictionary"
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr "Nevarēja lejupielādēt japāņu vārdnīcu"
+
 msgid "Private mode"
 msgstr "Privātais režīms"
 

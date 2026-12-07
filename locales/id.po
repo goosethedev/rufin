@@ -4337,6 +4337,11 @@ msgstr "Mode privat mati"
 msgid "Private mode is on"
 msgstr "Mode privat menyala"
 
+#, fuzzy
+#| msgid "Couldn’t download Japanese dictionary"
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr "Gagal mengunduh kamus bahasa Jepang"
+
 msgid "Private mode"
 msgstr "Mode privat"
 

@@ -4112,6 +4112,11 @@ msgstr "El modo privado esta desactivado"
 msgid "Private mode is on"
 msgstr "El modo privado está activado"
 
+#, fuzzy
+#| msgid "Couldn’t download Japanese dictionary"
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr "No se pudo descargar el diccionario Japonés"
+
 msgid "Private mode"
 msgstr "Modo privado"
 

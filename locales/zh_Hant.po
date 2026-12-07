@@ -4470,6 +4470,9 @@ msgstr "無痕模式已關閉"
 msgid "Private mode is on"
 msgstr "無痕模式已開啟"
 
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr ""
+
 msgid "Private mode"
 msgstr "無痕模式"
 

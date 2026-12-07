@@ -4798,6 +4798,9 @@ msgstr "Soukromý režim je vypnutý"
 msgid "Private mode is on"
 msgstr "Soukromý režim je zapnutý"
 
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr ""
+
 msgid "Private mode"
 msgstr "Soukromý režim"
 

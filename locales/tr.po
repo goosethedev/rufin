@@ -4084,6 +4084,11 @@ msgstr "Gizli mod kapalı"
 msgid "Private mode is on"
 msgstr "Gizli mod açık"
 
+#, fuzzy
+#| msgid "Couldn’t download Japanese dictionary"
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr "Japonca sözlük indirilemedi"
+
 msgid "Private mode"
 msgstr "Gizli mod"
 

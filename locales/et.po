@@ -4256,6 +4256,11 @@ msgstr "Privaatne režiim on lülitatud välja"
 msgid "Private mode is on"
 msgstr "Privaatne režiim on lülitatud sisse"
 
+#, fuzzy
+#| msgid "Couldn’t download Japanese dictionary"
+msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
+msgstr "Jaapani keele sõnastiku laadimine ei õnnestunud"
+
 msgid "Private mode"
 msgstr "Privaatne režiim"
 
