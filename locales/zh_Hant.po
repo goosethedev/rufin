@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-07 16:27+0000\n"
+"PO-Revision-Date: 2026-12-07 16:38+0000\n"
 "Last-Translator: ByronJY <byronjy@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/rufin/app/zh_Hant/>\n"
@@ -2091,7 +2091,7 @@ msgid "End of this track"
 msgstr "無法載入此資料夾"
 
 msgid "End room"
-msgstr ""
+msgstr "結束房間"
 
 msgid "End the room?"
 msgstr "結束房間？"
@@ -2836,7 +2836,7 @@ msgid "Join to copy its sources and sign-ins"
 msgstr ""
 
 msgid "Join {room}?"
-msgstr ""
+msgstr "加入 {room}？"
 
 msgid "Join"
 msgstr ""
@@ -2969,13 +2969,13 @@ msgid "Leave out tracks rated two stars or lower"
 msgstr ""
 
 msgid "Leave room"
-msgstr ""
+msgstr "離開房間"
 
 msgid "Leave the password empty to keep the saved credential"
 msgstr ""
 
 msgid "Leave this room first"
-msgstr ""
+msgstr "請先離開當前房間"
 
 msgid "Leaving the app during a video keeps its picture in a small window"
 msgstr ""
@@ -4968,10 +4968,10 @@ msgid "Romanization"
 msgstr "收藏"
 
 msgid "Room"
-msgstr ""
+msgstr "房間"
 
 msgid "Rooms"
-msgstr ""
+msgstr "房間"
 
 msgid "Rounded bars"
 msgstr ""
@@ -6007,16 +6007,16 @@ msgid "The old invite no longer lets anyone in"
 msgstr "元資料已經不再能編輯"
 
 msgid "The room ended"
-msgstr ""
+msgstr "房間已結束"
 
 msgid "The room is full"
-msgstr ""
+msgstr "房間已滿"
 
 msgid "The room is unreachable"
-msgstr ""
+msgstr "無法連接房間"
 
 msgid "The room stays yours: nobody took it over"
-msgstr ""
+msgstr "房間還是你的：沒人佔用它"
 
 msgid "The same Wi-Fi or wired network"
 msgstr ""
@@ -6075,7 +6075,7 @@ msgid "This invite is no longer valid"
 msgstr "元資料已經不再能編輯"
 
 msgid "This is not a room invite"
-msgstr ""
+msgstr "無法識別房間邀請"
 
 msgid "This is not meant to be used as an always-on setting."
 msgstr ""
@@ -6102,10 +6102,10 @@ msgid "This replaces the room's queue."
 msgstr ""
 
 msgid "This room is open on this device already"
-msgstr ""
+msgstr "此房間已在此裝置上開啟"
 
 msgid "This room uses another version of Rufin. Please update Rufin."
-msgstr ""
+msgstr "此房間使用不同版本 Rufin，請更新 Rufin"
 
 msgid "This source cannot edit this field"
 msgstr ""
@@ -6643,7 +6643,7 @@ msgid "You have {have} of {songs} songs"
 msgstr ""
 
 msgid "You host the room now"
-msgstr ""
+msgstr "現在你主持這個房間"
 
 #, fuzzy
 #| msgid "No sources configured"
@@ -6965,13 +6965,13 @@ msgid "{name}'s menu"
 msgstr ""
 
 msgid "{name}'s room"
-msgstr ""
+msgstr "{name} 的房間"
 
 msgid "{n} lines have no time yet"
 msgstr ""
 
 msgid "{room} can't be reached right now"
-msgstr ""
+msgstr "目前無法連接房間 {room}"
 
 msgid "{stage} ({completed} of {total}, {cached} cached)"
 msgstr ""
