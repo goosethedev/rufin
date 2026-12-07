@@ -3451,9 +3451,6 @@ msgstr "Ссылка для приглашения"
 msgid "New playlist"
 msgstr "Новый плейлист"
 
-msgid "New release is available"
-msgstr "Доступна новая версия"
-
 msgid "Newly added"
 msgstr "Недавно добавленные"
 
@@ -6587,6 +6584,9 @@ msgstr "Параметр автоматического обновления {ap
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Добро пожаловать в программу установки Rufin"
+
+#~ msgid "New release is available"
+#~ msgstr "Доступна новая версия"
 
 #~ msgid "Downloading artwork"
 #~ msgstr "Загрузка обложки"

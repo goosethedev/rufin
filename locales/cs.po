@@ -3943,11 +3943,6 @@ msgstr "Odkazy na externí stránky"
 msgid "New playlist"
 msgstr "Nový playlist"
 
-#, fuzzy
-#| msgid "No network devices found"
-msgid "New release is available"
-msgstr "Nebyly nalezeny žádné sítové zařízení"
-
 msgid "Newly added"
 msgstr "Nově přidané"
 
@@ -7576,6 +7571,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "No network devices found"
+#~ msgid "New release is available"
+#~ msgstr "Nebyly nalezeny žádné sítové zařízení"
 
 #, fuzzy
 #~| msgid "Download started"

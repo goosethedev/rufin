@@ -3375,9 +3375,6 @@ msgstr "Neuer Einladungslink"
 msgid "New playlist"
 msgstr "Neue Playlist"
 
-msgid "New release is available"
-msgstr "Neue Veröffentlichung verfügbar"
-
 msgid "Newly added"
 msgstr "Zuletzt hinzugefügt"
 
@@ -6369,6 +6366,9 @@ msgstr "Die Option für automatische Updates von {app_name} ist ungültig."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Willkommen beim Rufin-Setup"
+
+#~ msgid "New release is available"
+#~ msgstr "Neue Veröffentlichung verfügbar"
 
 #~ msgid "Downloading artwork"
 #~ msgstr "Cover werden heruntergeladen"

@@ -3601,9 +3601,6 @@ msgstr "Undang"
 msgid "New playlist"
 msgstr "Playlist baru"
 
-msgid "New release is available"
-msgstr "Rilis baru tersedia"
-
 msgid "Newly added"
 msgstr "Baru ditambahkan"
 
@@ -6785,6 +6782,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid "New release is available"
+#~ msgstr "Rilis baru tersedia"
 
 #~ msgid "Downloading artwork"
 #~ msgstr "Mengunduh sampul"

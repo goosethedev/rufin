@@ -3635,11 +3635,6 @@ msgstr ""
 msgid "New playlist"
 msgstr "Cancella Playlist"
 
-#, fuzzy
-#| msgid "Artist unavailable"
-msgid "New release is available"
-msgstr "Artista non disponibile"
-
 msgid "Newly added"
 msgstr ""
 
@@ -6812,6 +6807,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Artist unavailable"
+#~ msgid "New release is available"
+#~ msgstr "Artista non disponibile"
 
 #, fuzzy
 #~| msgid "Download started"

@@ -3283,9 +3283,6 @@ msgstr "邀请链接"
 msgid "New playlist"
 msgstr "新建播放列表"
 
-msgid "New release is available"
-msgstr "新版本可用"
-
 msgid "Newly added"
 msgstr "最近添加"
 
@@ -6328,6 +6325,9 @@ msgstr "{app_name} 的自动更新选项不可用。"
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "欢迎使用 Rufin 安装程序"
+
+#~ msgid "New release is available"
+#~ msgstr "新版本可用"
 
 #~ msgid "Downloading artwork"
 #~ msgstr "正在下载封面"

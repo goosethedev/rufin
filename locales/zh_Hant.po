@@ -3624,11 +3624,6 @@ msgstr "外部網站連結"
 msgid "New playlist"
 msgstr "新增播放清單"
 
-#, fuzzy
-#| msgid "No network devices found"
-msgid "New release is available"
-msgstr "找不到網路裝置"
-
 msgid "Newly added"
 msgstr "最新加入"
 
@@ -7063,6 +7058,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "No network devices found"
+#~ msgid "New release is available"
+#~ msgstr "找不到網路裝置"
 
 #, fuzzy
 #~| msgid "Download started"
