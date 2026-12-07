@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-07 14:54+0000\n"
+"PO-Revision-Date: 2026-12-07 15:13+0000\n"
 "Last-Translator: ByronJY <byronjy@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/rufin/app/zh_Hant/>\n"
@@ -952,22 +952,18 @@ msgid "C"
 msgstr ""
 
 msgid "CUE file"
-msgstr "CUE file"
+msgstr "CUE 檔案"
 
 #, fuzzy
 #| msgid "Loading folders..."
 msgid "Cache streamed tracks"
 msgstr "資料夾載入中..."
 
-#, fuzzy
-#| msgid "Cached"
 msgid "Cache"
-msgstr "已快取"
+msgstr "快取"
 
-#, fuzzy
-#| msgid "Cached"
 msgid "Cached data"
-msgstr "已快取"
+msgstr "快取數據"
 
 msgid "Cached"
 msgstr "已快取"
@@ -1018,23 +1014,17 @@ msgstr "選擇音樂資料夾"
 msgid "Certificate authority (PEM)"
 msgstr ""
 
-#, fuzzy
-#| msgid "Change Secret Storage"
 msgid "Change Profile"
-msgstr "變更敏感存儲空間"
+msgstr "更改配置文件"
 
 msgid "Change Secret Storage"
 msgstr "變更敏感存儲空間"
 
-#, fuzzy
-#| msgid "Change Secret Storage"
 msgid "Change Source"
-msgstr "變更敏感存儲空間"
+msgstr "變更來源"
 
-#, fuzzy
-#| msgid "Change Secret Storage"
 msgid "Change sort order"
-msgstr "變更敏感存儲空間"
+msgstr "變更排序"
 
 msgid "Change"
 msgstr "變更"
@@ -1057,10 +1047,8 @@ msgstr "套用變更到 {count} 個曲目"
 msgid "Changes take effect after restarting Rufin"
 msgstr ""
 
-#, fuzzy
-#| msgid "Change"
 msgid "Channels"
-msgstr "變更"
+msgstr "聲道"
 
 #, fuzzy
 #| msgid "{count} day ago"
@@ -1082,25 +1070,19 @@ msgstr ""
 msgid "Check"
 msgstr "檢查中..."
 
-#, fuzzy
-#| msgid "Connecting to music server..."
 msgid "Checking the user token..."
-msgstr "正在連接到音樂伺服器..."
+msgstr "正在檢查用戶 token..."
 
 #, fuzzy
 #| msgid "Connecting to music server..."
 msgid "Checking with a test tone..."
 msgstr "正在連接到音樂伺服器..."
 
-#, fuzzy
-#| msgid "Locate Folder"
 msgid "Choose Folder"
-msgstr "定位資料夾"
+msgstr "選擇資料夾"
 
-#, fuzzy
-#| msgid "Locate Folder"
 msgid "Choose Server"
-msgstr "定位資料夾"
+msgstr "選擇伺服器"
 
 msgid "Choose a device for bit-perfect playback"
 msgstr ""
@@ -1108,28 +1090,20 @@ msgstr ""
 msgid "Choose a local music folder"
 msgstr "選擇本地音樂資料夾"
 
-#, fuzzy
-#| msgid "Locate Folder"
 msgid "Choose an address"
-msgstr "定位資料夾"
+msgstr "選擇位址"
 
 msgid "Choose at least one local music folder"
 msgstr "選擇至少一個本地音樂資料夾"
 
-#, fuzzy
-#| msgid "Locate Folder"
 msgid "Choose avatar"
-msgstr "定位資料夾"
+msgstr "選擇頭像"
 
-#, fuzzy
-#| msgid "Connection"
 msgid "Choose connection"
-msgstr "連接"
+msgstr "選擇連接"
 
-#, fuzzy
-#| msgid "Locate Folder"
 msgid "Choose folder"
-msgstr "定位資料夾"
+msgstr "選擇資料夾"
 
 msgid "Choose one or more folders to scan and play directly from this computer"
 msgstr "選擇一個或多個資料夾掃描，並直接由此電腦播放"
@@ -1149,10 +1123,8 @@ msgstr ""
 msgid "Choose"
 msgstr "選擇"
 
-#, fuzzy
-#| msgid "Choose"
 msgid "Choose..."
-msgstr "選擇"
+msgstr "選擇…"
 
 msgid "Circular spectrum"
 msgstr ""
@@ -1160,10 +1132,8 @@ msgstr ""
 msgid "Classical"
 msgstr "古典"
 
-#, fuzzy
-#| msgid "Search lyrics"
 msgid "Clear EBU R128 cache"
-msgstr "搜尋歌詞"
+msgstr "清除 EBU R128 快取"
 
 msgid "Clear Japanese dictionary"
 msgstr ""
@@ -1171,93 +1141,67 @@ msgstr ""
 msgid "Clear Mapping"
 msgstr ""
 
-#, fuzzy
-#| msgid "Play album"
 msgid "Clear album"
-msgstr "播放專輯"
+msgstr "清除專輯"
 
-#, fuzzy
-#| msgid "Search lyrics"
 msgid "Clear all cache"
-msgstr "搜尋歌詞"
+msgstr "清除所有快取"
 
 msgid "Clear all cache?"
 msgstr "清除所有快取？"
 
-#, fuzzy
-#| msgid "Play album"
 msgid "Clear all data"
-msgstr "播放專輯"
+msgstr "清除所有數據"
 
 msgid "Clear all data?"
 msgstr "清除所有資料？"
 
-#, fuzzy
-#| msgid "Play artist"
 msgid "Clear artist"
-msgstr "播放藝人"
+msgstr "清除藝人"
 
-#, fuzzy
-#| msgid "Search Lyrics"
 msgid "Clear artwork cache"
-msgstr "搜尋歌詞"
+msgstr "清除封面快取"
 
 msgid "Clear fetched lyrics for this track"
 msgstr "清除此曲目已抓取的歌詞"
 
-#, fuzzy
-#| msgid "Search lyrics"
 msgid "Clear fingerprint cache"
-msgstr "搜尋歌詞"
+msgstr "清除指紋快取"
 
 #, fuzzy
 #| msgid "Search lyrics"
 msgid "Clear lookup cache"
 msgstr "搜尋歌詞"
 
-#, fuzzy
-#| msgid "Search lyrics"
 msgid "Clear lyrics cache"
-msgstr "搜尋歌詞"
+msgstr "清除歌詞快取"
 
 msgid "Clear queue"
 msgstr "清除播放佇列"
 
-#, fuzzy
-#| msgid "Selection"
 msgid "Clear selection"
-msgstr "選擇"
+msgstr "清除選擇"
 
-#, fuzzy
-#| msgid "Search lyrics"
 msgid "Clear stream cache"
-msgstr "搜尋歌詞"
+msgstr "清除串流快取"
 
-#, fuzzy
-#| msgid "Add a title"
 msgid "Clear the time"
-msgstr "新增標題"
+msgstr "清除時間"
 
 msgid "Clear this cache?"
 msgstr "清除快取？"
 
-#, fuzzy
-#| msgid "Add a title"
 msgid "Clear title"
-msgstr "新增標題"
+msgstr "清除標題"
 
 msgid "Clear video previews"
 msgstr ""
 
-#, fuzzy
-#| msgid "Search Lyrics"
 msgid "Clear waveform cache"
-msgstr "搜尋歌詞"
+msgstr "清除波形圖快取"
 
-#, fuzzy
-#| msgid "Clear queue"
 msgid "Clear"
-msgstr "清除播放佇列"
+msgstr "清除"
 
 msgid "Clearing queue also clears the current song"
 msgstr ""
@@ -1294,10 +1238,8 @@ msgstr ""
 msgid "Collapse sidebar"
 msgstr "折疊側邊欄"
 
-#, fuzzy
-#| msgid "Collapse sidebar"
 msgid "Collapse/expand sidebar"
-msgstr "折疊側邊欄"
+msgstr "收折/展開側邊欄"
 
 msgid "Collection"
 msgstr "收藏"
@@ -1319,18 +1261,14 @@ msgstr ""
 msgid "Columns"
 msgstr ""
 
-#, fuzzy
-#| msgid "No lyrics"
 msgid "Combine lyrics and visualizer"
-msgstr "無歌詞"
+msgstr "合併歌詞與頻譜"
 
 msgid "Comfortable"
 msgstr ""
 
-#, fuzzy
-#| msgid "Collection"
 msgid "Commands"
-msgstr "收藏"
+msgstr "指令"
 
 msgid "Comment text"
 msgstr ""
@@ -1338,10 +1276,8 @@ msgstr ""
 msgid "Comment"
 msgstr ""
 
-#, fuzzy
-#| msgid "Compact"
 msgid "Compact cards"
-msgstr "緊湊"
+msgstr "緊湊卡片"
 
 msgid "Compact"
 msgstr "緊湊"
@@ -1349,10 +1285,8 @@ msgstr "緊湊"
 msgid "Compare these emoji on both devices"
 msgstr ""
 
-#, fuzzy
-#| msgid "Collection"
 msgid "Compilation"
-msgstr "收藏"
+msgstr "合輯"
 
 msgid "Complete sign-in in your browser"
 msgstr ""
