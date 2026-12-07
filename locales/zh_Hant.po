@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-07 15:25+0000\n"
+"PO-Revision-Date: 2026-12-07 15:43+0000\n"
 "Last-Translator: ByronJY <byronjy@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/rufin/app/zh_Hant/>\n"
@@ -1376,7 +1376,7 @@ msgid "Contents"
 msgstr "內容"
 
 msgid "Continue from {device}"
-msgstr "從 {device} 繼續…"
+msgstr "從 {device} 繼續"
 
 msgid "Continue where another device left off, or control what it plays"
 msgstr ""
@@ -2095,10 +2095,8 @@ msgstr "無法載入此資料夾"
 msgid "End room"
 msgstr ""
 
-#, fuzzy
-#| msgid "Edit metadata"
 msgid "End the room?"
-msgstr "編輯元資料"
+msgstr "結束房間？"
 
 msgid "End"
 msgstr ""
@@ -2890,10 +2888,8 @@ msgstr "快捷鍵"
 msgid "Keyboard shortcuts"
 msgstr "快捷鍵"
 
-#, fuzzy
-#| msgid "Find your ListenBrainz user token"
 msgid "Koito, Maloja and other ListenBrainz servers."
-msgstr "尋找您的 ListenBrainz 使用者憑證"
+msgstr "Koito、Maloja 和其他 ListenBrainz 伺服器"
 
 msgid "LED spectrum"
 msgstr ""
@@ -3064,10 +3060,8 @@ msgstr ""
 msgid "Listener"
 msgstr "ListenBrainz"
 
-#, fuzzy
-#| msgid "Searching for devices..."
 msgid "Listening overview"
-msgstr "正在尋找裝置..."
+msgstr "收聽概覽"
 
 #, fuzzy
 #| msgid "ListenBrainz"
@@ -3281,10 +3275,8 @@ msgstr "已快取"
 msgid "Matched"
 msgstr "已快取"
 
-#, fuzzy
-#| msgid "No matching tracks"
 msgid "Matching tracks..."
-msgstr "無匹配的曲目"
+msgstr "正在匹配曲目…"
 
 msgid "Maximum frequency (Hz)"
 msgstr ""
@@ -3461,10 +3453,8 @@ msgstr "從釘選中移除"
 msgid "Move to top"
 msgstr "上移"
 
-#, fuzzy
-#| msgid "Move down"
 msgid "Move to..."
-msgstr "下移"
+msgstr "移至…"
 
 msgid "Move up"
 msgstr "上移"
@@ -3585,7 +3575,7 @@ msgid "Needs review"
 msgstr "總覽"
 
 msgid "NetEase"
-msgstr "NetEase"
+msgstr "網易雲音樂"
 
 msgid "Network used to send local and proxied media to casting devices"
 msgstr ""
@@ -4766,10 +4756,8 @@ msgstr "移除並刪除"
 msgid "Remove device"
 msgstr "移除資料夾"
 
-#, fuzzy
-#| msgid "Remove folder"
 msgid "Remove device?"
-msgstr "移除資料夾"
+msgstr "移除裝置？"
 
 msgid "Remove folder"
 msgstr "移除資料夾"
@@ -4887,10 +4875,8 @@ msgstr ""
 msgid "Replaces the visualizer"
 msgstr "無歌詞"
 
-#, fuzzy
-#| msgid "Saving..."
 msgid "ReplayGain tags"
-msgstr "正在儲存..."
+msgstr "回放增益標籤"
 
 msgid "ReplayGain"
 msgstr ""
@@ -4920,10 +4906,8 @@ msgstr "最近播放"
 msgid "Reset to defaults"
 msgstr "重置回預設值"
 
-#, fuzzy
-#| msgid "Reset to defaults"
 msgid "Reset to defaults?"
-msgstr "重置回預設值"
+msgstr "恢復預設設定？"
 
 msgid "Reset"
 msgstr "重置"
@@ -5129,10 +5113,8 @@ msgstr "儲存至"
 msgid "Saved"
 msgstr "已儲存"
 
-#, fuzzy
-#| msgid "Saved"
 msgid "Saved..."
-msgstr "已儲存"
+msgstr "已儲存…"
 
 msgid "Saving..."
 msgstr "正在儲存..."
@@ -5429,12 +5411,9 @@ msgstr ""
 msgid "Set the Discord activity type to Listening"
 msgstr ""
 
-#, fuzzy
-#| msgid "{count} day ago"
-#| msgid_plural "{count} days ago"
 msgid "Set {count} play count."
 msgid_plural "Set {count} play counts."
-msgstr[0] "{count} 天之前"
+msgstr[0] "已為 {count} 首曲目設置播放次數"
 
 #, fuzzy
 #| msgid "Metadata source"
@@ -5629,15 +5608,11 @@ msgstr ""
 msgid "Sign in"
 msgstr ""
 
-#, fuzzy
-#| msgid "Connecting to {device}..."
 msgid "Signed-in devices"
-msgstr "正在連接到 {device}..."
+msgstr "已登入裝置"
 
-#, fuzzy
-#| msgid "No lyrics"
 msgid "Signing in..."
-msgstr "無歌詞"
+msgstr "正在登入…"
 
 msgid "Silence before playback, for receivers slow to lock"
 msgstr ""
@@ -5832,10 +5807,8 @@ msgstr "播放藝人"
 msgid "Start Listening"
 msgstr "ListenBrainz"
 
-#, fuzzy
-#| msgid "Saving..."
 msgid "Start from"
-msgstr "正在儲存..."
+msgstr "基於"
 
 msgid "Start minimized"
 msgstr ""
@@ -5843,10 +5816,8 @@ msgstr ""
 msgid "Start playing automatically"
 msgstr ""
 
-#, fuzzy
-#| msgid "Saving..."
 msgid "Start"
-msgstr "正在儲存..."
+msgstr "開始"
 
 #, fuzzy
 #| msgid "Search Again"
@@ -5999,10 +5970,8 @@ msgstr ""
 msgid "System default"
 msgstr "系統預設值"
 
-#, fuzzy
-#| msgid "System default"
 msgid "System flatpak:"
-msgstr "系統預設值"
+msgstr "系統級 Flatpak："
 
 #, fuzzy
 #| msgid "System"
@@ -6468,10 +6437,8 @@ msgstr "強調色"
 msgid "Use access token instead"
 msgstr "取得登入授權"
 
-#, fuzzy
-#| msgid "Waiting for connection"
 msgid "Use an existing connection?"
-msgstr "正在等候連線"
+msgstr "使用現有連接？"
 
 #, fuzzy
 #| msgid "Favorite tracks"
@@ -6602,15 +6569,11 @@ msgstr ""
 msgid "Waiting for connection"
 msgstr "正在等候連線"
 
-#, fuzzy
-#| msgid "Searching for devices..."
 msgid "Waiting for device"
-msgstr "正在尋找裝置..."
+msgstr "正在等待裝置"
 
-#, fuzzy
-#| msgid "Searching for devices..."
 msgid "Waiting for the host"
-msgstr "正在尋找裝置..."
+msgstr "正在等待裝置"
 
 msgid "Waiting for the other device to approve"
 msgstr ""
@@ -6656,10 +6619,8 @@ msgstr "連接"
 msgid "What Auto DJ and radio pick"
 msgstr ""
 
-#, fuzzy
-#| msgid "Next audio device"
 msgid "Where are your devices?"
-msgstr "下一個音訊裝置"
+msgstr "裝置位於何處？"
 
 msgid "While Rufin plays, other apps aren't heard on this output."
 msgstr ""
@@ -6756,10 +6717,8 @@ msgstr ""
 msgid "Your name"
 msgstr "藝人名稱"
 
-#, fuzzy
-#| msgid "API key"
 msgid "Your own relay"
-msgstr "API 金鑰"
+msgstr "自建中繼"
 
 msgid "Your queue is empty."
 msgstr ""
@@ -7098,11 +7057,9 @@ msgid ""
 msgstr ""
 
 #. Windows installer: DirectoryConflict.
-#, fuzzy
-#| msgid "Choose an existing local folder"
 msgctxt "Windows installer"
 msgid "Choose a separate installation folder."
-msgstr "選擇已存在的本地資料夾"
+msgstr "請選擇單獨的安裝資料夾"
 
 #. Windows installer: CloseToInstall. {app_name} is the application display name.
 msgctxt "Windows installer"
