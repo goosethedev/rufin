@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-07 15:13+0000\n"
+"PO-Revision-Date: 2026-12-07 15:25+0000\n"
 "Last-Translator: ByronJY <byronjy@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/rufin/app/zh_Hant/>\n"
@@ -738,10 +738,8 @@ msgstr ""
 msgid "Ascending"
 msgstr "生序"
 
-#, fuzzy
-#| msgid "Nothing in this folder"
 msgid "Asked in this order."
-msgstr "此資料夾沒有任何東西"
+msgstr "按此順序查詢"
 
 msgid "Audio effects"
 msgstr ""
@@ -954,10 +952,8 @@ msgstr ""
 msgid "CUE file"
 msgstr "CUE 檔案"
 
-#, fuzzy
-#| msgid "Loading folders..."
 msgid "Cache streamed tracks"
-msgstr "資料夾載入中..."
+msgstr "快取串流曲目"
 
 msgid "Cache"
 msgstr "快取"
@@ -1065,10 +1061,8 @@ msgstr ""
 msgid "Check for updates"
 msgstr ""
 
-#, fuzzy
-#| msgid "Checking..."
 msgid "Check"
-msgstr "檢查中..."
+msgstr "檢查"
 
 msgid "Checking the user token..."
 msgstr "正在檢查用戶 token..."
@@ -1300,10 +1294,8 @@ msgstr ""
 msgid "Composer"
 msgstr ""
 
-#, fuzzy
-#| msgid "Connection"
 msgid "Condition"
-msgstr "連接"
+msgstr "狀態"
 
 msgid "Configure another"
 msgstr ""
@@ -1317,25 +1309,17 @@ msgstr ""
 msgid "Connect a USB DAC or USB-C headphone adapter to play bit-perfect."
 msgstr ""
 
-#, fuzzy
-#| msgid "Connecting to {device}..."
 msgid "Connect a device"
-msgstr "正在連接到 {device}..."
+msgstr "連接裝置"
 
-#, fuzzy
-#| msgid "Connection failed"
 msgid "Connect is not enabled"
-msgstr "連接失敗"
+msgstr "連線功能未啟用"
 
-#, fuzzy
-#| msgid "Connection"
 msgid "Connect manually"
-msgstr "連接"
+msgstr "手動連接"
 
-#, fuzzy
-#| msgid "Connection"
 msgid "Connect to Rufin"
-msgstr "連接"
+msgstr "連接 Rufin"
 
 msgid "Connect"
 msgstr "連接"
@@ -1343,18 +1327,14 @@ msgstr "連接"
 msgid "Connected as {username}"
 msgstr "已以 {username} 的身份連接"
 
-#, fuzzy
-#| msgid "Connected"
 msgid "Connected devices"
-msgstr "已連接"
+msgstr "已連接裝置"
 
 msgid "Connected"
 msgstr "已連接"
 
-#, fuzzy
-#| msgid "Connecting to {device}..."
 msgid "Connecting devices"
-msgstr "正在連接到 {device}..."
+msgstr "正在連接裝置"
 
 msgid "Connecting to music server..."
 msgstr "正在連接到音樂伺服器..."
@@ -1368,53 +1348,35 @@ msgstr "連接中…"
 msgid "Connection failed"
 msgstr "連接失敗"
 
-#, fuzzy
-#| msgid "Connecting to {device}..."
 msgid "Connection lost. Reconnecting..."
-msgstr "正在連接到 {device}..."
+msgstr "連線中斷，正在重新連線…"
 
-#, fuzzy
-#| msgid "Connection failed"
 msgid "Connection name"
-msgstr "連接失敗"
+msgstr "連接名稱"
 
-#, fuzzy
-#| msgid "Connection"
 msgid "Connection options"
-msgstr "連接"
+msgstr "連接選項"
 
-#, fuzzy
-#| msgid "Connection"
 msgid "Connection settings"
-msgstr "連接"
+msgstr "連接設定"
 
-#, fuzzy
-#| msgid "Connection failed"
 msgid "Connection test has failed"
-msgstr "連接失敗"
+msgstr "連線測試失敗"
 
 msgid "Connection"
 msgstr "連接"
 
-#, fuzzy
-#| msgid "Continue"
 msgid "Content only"
-msgstr "繼續"
+msgstr "內容"
 
-#, fuzzy
-#| msgid "Continue"
 msgid "Content size"
-msgstr "繼續"
+msgstr "內容大小"
 
-#, fuzzy
-#| msgid "Continue"
 msgid "Contents"
-msgstr "繼續"
+msgstr "內容"
 
-#, fuzzy
-#| msgid "Connecting to {device}..."
 msgid "Continue from {device}"
-msgstr "正在連接到 {device}..."
+msgstr "從 {device} 繼續…"
 
 msgid "Continue where another device left off, or control what it plays"
 msgstr ""
@@ -1443,38 +1405,28 @@ msgstr ""
 msgid "Copy invitation"
 msgstr ""
 
-#, fuzzy
-#| msgid "Copy"
 msgid "Copy invite"
-msgstr "複製"
+msgstr "複製邀請"
 
-#, fuzzy
-#| msgid "Copy"
 msgid "Copy link"
-msgstr "複製"
+msgstr "複製連結"
 
 msgid "Copy"
 msgstr "複製"
 
-#, fuzzy
-#| msgid "Copy"
 msgid "Copyright"
-msgstr "複製"
+msgstr "版權"
 
 #, fuzzy
 #| msgid "Continue"
 msgid "Core stream only"
 msgstr "繼續"
 
-#, fuzzy
-#| msgid "Couldn't load this folder"
 msgid "Could not load listening overview"
-msgstr "無法載入此資料夾"
+msgstr "無法載入收聽概覽"
 
-#, fuzzy
-#| msgid "Couldn't load this folder"
 msgid "Could not load page"
-msgstr "無法載入此資料夾"
+msgstr "無法載入頁面"
 
 #, fuzzy
 #| msgid "Couldn't load this folder"
@@ -2366,10 +2318,8 @@ msgstr "重新搜尋"
 msgid "Fetching lyrics"
 msgstr "搜尋歌詞"
 
-#, fuzzy
-#| msgid "Search Lyrics"
 msgid "Fetching metadata..."
-msgstr "搜尋歌詞"
+msgstr "正在獲取元資料…"
 
 #, fuzzy
 #| msgid "Smart playlists"
@@ -2433,10 +2383,8 @@ msgstr ""
 msgid "Find your token"
 msgstr "尋找您的 ListenBrainz 使用者憑證"
 
-#, fuzzy
-#| msgid "No lyrics"
 msgid "Finding lyrics..."
-msgstr "無歌詞"
+msgstr "正在查找歌詞…"
 
 msgid "Finish the last track"
 msgstr ""
@@ -2800,11 +2748,9 @@ msgstr "編輯元資料"
 msgid "Import"
 msgstr ""
 
-#, fuzzy
-#| msgid "Delete Playlist"
 msgid "Imported {count} listen."
 msgid_plural "Imported {count} listens."
-msgstr[0] "刪除播放清單"
+msgstr[0] "已導入 {count} 條播放紀錄"
 
 msgid "Imports files into the library, and watches added folders for changes."
 msgstr ""
