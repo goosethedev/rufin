@@ -79,6 +79,11 @@ msgid ""
 msgstr "從這個伺服器所下載的內容將被移除，且自動化規則會被關閉"
 
 msgid ""
+"Drag a marker on the waveform to move its line, or pick a line to time it "
+"word by word"
+msgstr ""
+
+msgid ""
 "Files without an album artist tag form one album per folder instead of one "
 "per artist"
 msgstr ""
@@ -141,6 +146,15 @@ msgstr ""
 msgid ""
 "Open Rufin Connect on another device, connect via Join button or by copying "
 "invitation code"
+msgstr ""
+
+msgid ""
+"Press Time word as each word starts; a word ends where the next one starts"
+msgstr ""
+
+msgid ""
+"Profiles come from AutoEQ, which picks the best measurement of each "
+"headphone. The one you choose becomes this output's equalizer."
 msgstr ""
 
 msgid ""
@@ -225,11 +239,6 @@ msgstr "感謝您使用 Rufin！如果遇到問題或有任何建議，請在 Gi
 msgid ""
 "This is a fallback artwork Rufin uses, do you want to set this as the item "
 "artwork?"
-msgstr ""
-
-msgid ""
-"This is not supported natively by this source, but Rufin can show partial "
-"stars and then round them up for the source"
 msgstr ""
 
 msgid ""
@@ -506,6 +515,9 @@ msgstr "加入最愛"
 msgid "Add tracks when fewer than this many remain"
 msgstr "當剩餘的曲目數量少於此時新增曲目"
 
+msgid "Add up to 50 songs at once and vote to skip. More asks the host."
+msgstr ""
+
 msgid "Add"
 msgstr "新增"
 
@@ -519,6 +531,11 @@ msgstr "已加入"
 #| msgid "Added to"
 msgid "Added"
 msgstr "已加入"
+
+#, fuzzy
+#| msgid "Dance"
+msgid "Advanced"
+msgstr "舞曲"
 
 msgid "Album Artists"
 msgstr "專輯藝人"
@@ -588,6 +605,11 @@ msgstr "所有音樂"
 msgid "All Playlists"
 msgstr "所有播放清單"
 
+#, fuzzy
+#| msgid "All Playlists"
+msgid "All pass"
+msgstr "所有播放清單"
+
 msgid "All time"
 msgstr ""
 
@@ -606,11 +628,19 @@ msgid "Allow remote connections"
 msgstr ""
 
 #, fuzzy
+#| msgid "Yellow"
+msgid "Allow"
+msgstr "黃色"
+
+#, fuzzy
 #| msgid "Add to Playlist"
 msgid "Already in your library"
 msgstr "加入播放清單"
 
 msgid "Also album types and tag suggestions"
+msgstr ""
+
+msgid "Altered"
 msgstr ""
 
 msgid "Alternate addresses"
@@ -788,6 +818,15 @@ msgstr "自動 DJ"
 msgid "AutoEQ / APO"
 msgstr ""
 
+msgid "AutoEQ has profiles for these headphones"
+msgstr ""
+
+msgid "AutoEQ headphone profiles"
+msgstr ""
+
+msgid "AutoEQ, import, rename, delete"
+msgstr ""
+
 #, fuzzy
 #| msgid "Automatic updates"
 msgid "Automatic Backups"
@@ -809,8 +848,16 @@ msgstr "自動更新"
 msgid "Automatic"
 msgstr "自動"
 
+msgid "Avatars"
+msgstr ""
+
 msgid "BPM"
 msgstr "BPM"
+
+#, fuzzy
+#| msgid "Back"
+msgid "Back 2 s"
+msgstr "返回"
 
 msgid "Back in the room"
 msgstr ""
@@ -833,11 +880,6 @@ msgstr "音樂資料夾"
 #| msgid "Password"
 msgid "Backup Password"
 msgstr "密碼"
-
-#, fuzzy
-#| msgid "App settings"
-msgid "Backup Settings"
-msgstr "應用程式設定"
 
 msgid "Backup exported"
 msgstr ""
@@ -864,6 +906,9 @@ msgid "Balance"
 msgstr "舞曲"
 
 msgid "Band layout"
+msgstr ""
+
+msgid "Band pass"
 msgstr ""
 
 msgid "Band"
@@ -902,6 +947,9 @@ msgstr ""
 msgid "Bit depth"
 msgstr ""
 
+msgid "Bit-perfect"
+msgstr ""
+
 msgid "Bitrate"
 msgstr ""
 
@@ -929,6 +977,9 @@ msgid "Brightness (%)"
 msgstr ""
 
 msgid "Brightness {}"
+msgstr ""
+
+msgid "Built in"
 msgstr ""
 
 #, fuzzy
@@ -1034,6 +1085,11 @@ msgstr "變更敏感存儲空間"
 msgid "Change"
 msgstr "變更"
 
+#, fuzzy
+#| msgid "Change Secret Storage"
+msgid "Changes Found Hourly"
+msgstr "變更敏感存儲空間"
+
 msgid "Changes apply to {count} track"
 msgid_plural "Changes apply to {count} tracks"
 msgstr[0] "套用變更到 {count} 個曲目"
@@ -1052,7 +1108,16 @@ msgstr ""
 msgid "Channels"
 msgstr "變更"
 
+#, fuzzy
+#| msgid "{count} day ago"
+#| msgid_plural "{count} days ago"
+msgid "Chat ({count})"
+msgstr "{count} 天之前"
+
 msgid "Chat on Matrix"
+msgstr ""
+
+msgid "Chat"
 msgstr ""
 
 msgid "Check for updates"
@@ -1083,6 +1148,11 @@ msgstr "定位資料夾"
 
 msgid "Choose at least one local music folder"
 msgstr "選擇至少一個本地音樂資料夾"
+
+#, fuzzy
+#| msgid "Locate Folder"
+msgid "Choose avatar"
+msgstr "定位資料夾"
 
 #, fuzzy
 #| msgid "Connection"
@@ -1199,6 +1269,11 @@ msgstr "選擇"
 #| msgid "Search lyrics"
 msgid "Clear stream cache"
 msgstr "搜尋歌詞"
+
+#, fuzzy
+#| msgid "Add a title"
+msgid "Clear the time"
+msgstr "新增標題"
 
 #, fuzzy
 #| msgid "Search lyrics"
@@ -1512,6 +1587,11 @@ msgstr "無法載入此資料夾"
 
 #, fuzzy
 #| msgid "Could not update favorites"
+msgid "Could not make a new invite"
+msgstr "無法更新最愛"
+
+#, fuzzy
+#| msgid "Could not update favorites"
 msgid "Could not open browser"
 msgstr "無法更新最愛"
 
@@ -1546,6 +1626,11 @@ msgstr "無法儲存診斷記錄"
 #, fuzzy
 #| msgid "Could not update favorites"
 msgid "Could not share: {error}"
+msgstr "無法更新最愛"
+
+#, fuzzy
+#| msgid "Could not update favorites"
+msgid "Could not take over the room"
 msgstr "無法更新最愛"
 
 #, fuzzy
@@ -1624,6 +1709,9 @@ msgstr "智慧播放清單"
 
 msgid "Create"
 msgstr "建立"
+
+msgid "Creating a room opens it at this link again"
+msgstr ""
 
 msgid ""
 "Credit the artists a tag names after feat. or ft. as artists of their own"
@@ -1722,6 +1810,9 @@ msgid "Debug logging"
 msgstr "除錯記錄"
 
 msgid "December {year}"
+msgstr ""
+
+msgid "Decline"
 msgstr ""
 
 msgid "Decrease"
@@ -1909,6 +2000,9 @@ msgstr ""
 msgid "Discord access in Flatpak"
 msgstr ""
 
+msgid "Dismiss"
+msgstr ""
+
 msgid "Display"
 msgstr ""
 
@@ -1969,18 +2063,8 @@ msgstr "已下載"
 msgid "Downloading Japanese dictionary..."
 msgstr ""
 
-#, fuzzy
-#| msgid "Download started"
-msgid "Downloading artwork"
-msgstr "已開始下載"
-
 msgid "Downloading artwork... {count} checked"
 msgstr ""
-
-#, fuzzy
-#| msgid "Downloads"
-msgid "Downloading lyrics"
-msgstr "下載"
 
 msgid "Downloading lyrics... {count} checked"
 msgstr ""
@@ -2233,6 +2317,9 @@ msgstr "所有內容，包含新曲目"
 msgid "Excluded folders"
 msgstr "新增資料夾"
 
+msgid "Exclusive"
+msgstr ""
+
 msgid "Expand lyrics and visualizer"
 msgstr ""
 
@@ -2419,6 +2506,11 @@ msgstr "重新命名"
 msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr "檔案需要有 Mood/BPM 的標籤。不支援 Jellyfin"
 
+#, fuzzy
+#| msgid "Rename"
+msgid "Files"
+msgstr "重新命名"
+
 msgid "Filled spectrum"
 msgstr ""
 
@@ -2493,6 +2585,11 @@ msgid "For this import or export only. Leave empty for an unencrypted archive."
 msgstr ""
 
 #, fuzzy
+#| msgid "This device"
+msgid "For {device}"
+msgstr "此裝置"
+
+#, fuzzy
 #| msgid "Forget Server"
 msgid "Forget Source"
 msgstr "遺忘伺服器"
@@ -2507,6 +2604,11 @@ msgstr ""
 
 msgid "Format"
 msgstr ""
+
+#, fuzzy
+#| msgid "Forward"
+msgid "Forward 2 s"
+msgstr "前進"
 
 msgid "Forward"
 msgstr "前進"
@@ -2654,6 +2756,12 @@ msgstr ""
 msgid "Halo"
 msgstr ""
 
+msgid "Headphone model"
+msgstr ""
+
+msgid "Headphones"
+msgstr ""
+
 msgid "Heard"
 msgstr ""
 
@@ -2684,6 +2792,9 @@ msgid "High Contrast Dark"
 msgstr ""
 
 msgid "High Contrast Light"
+msgstr ""
+
+msgid "High pass"
 msgstr ""
 
 msgid "High shelf"
@@ -2804,6 +2915,9 @@ msgstr ""
 msgid "Increase"
 msgstr "增加"
 
+msgid "Initials"
+msgstr ""
+
 msgid "Install available updates when Rufin starts"
 msgstr "在 Rufin 啟動時安裝可用的更新"
 
@@ -2895,6 +3009,9 @@ msgstr "讓 Rufin 在視窗關閉後仍然保持運行"
 msgid "Keep music available offline. Folder changes only affect new downloads"
 msgstr "使音樂在離線時仍然可用。資料夾的變更只會影響新的下載"
 
+msgid "Keep room link persistent"
+msgstr ""
+
 #, fuzzy
 #| msgid "Keep Rufin running after closing the window"
 msgid "Keep running in the background"
@@ -2904,6 +3021,11 @@ msgid "Keeps your devices in sync"
 msgstr ""
 
 msgid "Keyboard Shortcuts"
+msgstr "快捷鍵"
+
+#, fuzzy
+#| msgid "Keyboard Shortcuts"
+msgid "Keyboard shortcuts"
 msgstr "快捷鍵"
 
 #, fuzzy
@@ -3044,6 +3166,11 @@ msgstr ""
 msgid "Linear"
 msgstr "線性"
 
+#, fuzzy
+#| msgid "Linear"
+msgid "Lines"
+msgstr "線性"
+
 msgid "Link copied"
 msgstr ""
 
@@ -3163,11 +3290,6 @@ msgstr "本地資料夾"
 msgid "Local playback saved"
 msgstr "播放速度"
 
-#, fuzzy
-#| msgid "Lyrics loaded"
-msgid "Local storage"
-msgstr "歌詞已載入"
-
 msgid "Local"
 msgstr "本地"
 
@@ -3205,6 +3327,9 @@ msgstr "正在連接到 {device}..."
 
 msgid "Loudness normalization"
 msgstr "響度正規化"
+
+msgid "Low pass"
+msgstr ""
 
 msgid "Low shelf"
 msgstr ""
@@ -3252,6 +3377,17 @@ msgstr "歌詞"
 
 msgid "MP3"
 msgstr ""
+
+msgid "Make host"
+msgstr ""
+
+msgid "Make {name} host and leave"
+msgstr ""
+
+#, fuzzy
+#| msgid "Preset"
+msgid "Manage presets"
+msgstr "預設集"
 
 msgid "Manage"
 msgstr "管理"
@@ -3301,6 +3437,9 @@ msgstr "最大年份"
 msgid "May {year}"
 msgstr "最大年份"
 
+msgid "Members can control playback"
+msgstr ""
+
 msgid "Menu"
 msgstr "選單"
 
@@ -3308,6 +3447,9 @@ msgstr "選單"
 #| msgid "Menu"
 msgid "Menus"
 msgstr "選單"
+
+msgid "Message"
+msgstr ""
 
 msgid "Metadata changed before it was saved. Reload it before trying again."
 msgstr ""
@@ -3375,6 +3517,9 @@ msgid "Mix (play next)"
 msgstr "任意播放（接續播放）"
 
 msgid "Mix"
+msgstr ""
+
+msgid "Mixed from {from} to {to} channels"
 msgstr ""
 
 msgid "Mixes"
@@ -3612,6 +3757,11 @@ msgid "New folder"
 msgstr "新增資料夾"
 
 #, fuzzy
+#| msgid "External site links"
+msgid "New invite link"
+msgstr "外部網站連結"
+
+#, fuzzy
 #| msgid "New Playlist"
 msgid "New playlist"
 msgstr "新增播放清單"
@@ -3690,6 +3840,11 @@ msgstr "無資料夾被選擇"
 
 msgid "No folders selected"
 msgstr "無資料夾被選擇"
+
+#, fuzzy
+#| msgid "No network devices found"
+msgid "No headphones found"
+msgstr "找不到網路裝置"
 
 msgid "No limit"
 msgstr "無上限"
@@ -3807,6 +3962,11 @@ msgid "Not connected"
 msgstr "未連接"
 
 #, fuzzy
+#| msgid "Search Lyrics"
+msgid "Not for rooms on this network only"
+msgstr "搜尋歌詞"
+
+#, fuzzy
 #| msgid "Add to Playlist"
 msgid "Not in your library"
 msgstr "加入播放清單"
@@ -3828,6 +3988,9 @@ msgid "Not set"
 msgstr "未連接"
 
 msgid "Not valid"
+msgstr ""
+
+msgid "Notch"
 msgstr ""
 
 msgid "Nothing here yet"
@@ -3886,6 +4049,9 @@ msgstr ""
 
 msgid "Off"
 msgstr "關閉"
+
+msgid "Off: they add up to 50 songs and vote to skip"
+msgstr ""
 
 msgid "Offline"
 msgstr ""
@@ -3996,6 +4162,9 @@ msgstr "在 Navidrome 上打開"
 
 msgid "Open release notes"
 msgstr "開啟更新記錄"
+
+msgid "Open room when Rufin starts"
+msgstr ""
 
 #, fuzzy
 #| msgid "App settings"
@@ -4193,6 +4362,11 @@ msgid "Play count"
 msgstr "播放次數"
 
 #, fuzzy
+#| msgid "Play/Pause"
+msgid "Play or pause"
+msgstr "播放/暫停"
+
+#, fuzzy
 #| msgid "Play radio"
 msgid "Play radio later"
 msgstr "播放電台"
@@ -4204,6 +4378,9 @@ msgstr "播放電台"
 
 msgid "Play radio"
 msgstr "播放電台"
+
+msgid "Play the song and press Time line as the line marked Next starts"
+msgstr ""
 
 msgid "Play track"
 msgstr "播放曲目"
@@ -4498,6 +4675,11 @@ msgid "Range selection"
 msgstr "選擇"
 
 msgid "Rating"
+msgstr "評分"
+
+#, fuzzy
+#| msgid "Rating"
+msgid "Ratings"
 msgstr "評分"
 
 #, fuzzy
@@ -4828,6 +5010,9 @@ msgstr ""
 msgid "Require SMB encryption"
 msgstr ""
 
+msgid "Resampled from {from} to {to} kHz"
+msgstr ""
+
 #, fuzzy
 #| msgid "Appearance"
 msgid "Reset appearance"
@@ -4904,8 +5089,10 @@ msgstr ""
 msgid "Rock"
 msgstr "搖滾"
 
-msgid "Romaji"
-msgstr "羅馬拼音"
+#, fuzzy
+#| msgid "Collection"
+msgid "Romanization"
+msgstr "收藏"
 
 msgid "Room"
 msgstr ""
@@ -5186,6 +5373,11 @@ msgstr "開啟更新記錄"
 msgid "Secret storage"
 msgstr "私密儲存空間"
 
+#, fuzzy
+#| msgid "Privacy and Security"
+msgid "Security"
+msgstr "隱私與安全"
+
 msgid "Seek Backward"
 msgstr ""
 
@@ -5266,6 +5458,9 @@ msgid "Self-host an Iroh Relay"
 msgstr ""
 
 msgid "Self-hosted scrobbling"
+msgstr ""
+
+msgid "Send"
 msgstr ""
 
 msgid "September {year}"
@@ -5364,6 +5559,9 @@ msgstr ""
 #| msgid "Search queue"
 msgid "Shares your queue"
 msgstr "搜尋佇列"
+
+msgid "Shortened from {from} to {to} bits"
+msgstr ""
 
 #, fuzzy
 #| msgid "Show Rufin"
@@ -5589,6 +5787,9 @@ msgstr "僅未播放過的曲目"
 msgid "Skip"
 msgstr ""
 
+msgid "Skipped by vote"
+msgstr ""
+
 msgid "Slate"
 msgstr ""
 
@@ -5688,6 +5889,9 @@ msgstr "無來源"
 msgid "Source"
 msgstr "無來源"
 
+msgid "Sources that keep only whole stars get the rating rounded up"
+msgstr ""
+
 msgid "Sources"
 msgstr ""
 
@@ -5783,7 +5987,7 @@ msgstr ""
 msgid "Storage"
 msgstr "私密儲存空間"
 
-msgid "Store calculated loudness in supported Local music files"
+msgid "Store calculated loudness in supported music files"
 msgstr ""
 
 #, fuzzy
@@ -5902,6 +6106,9 @@ msgstr "系統"
 msgid "Tags"
 msgstr ""
 
+msgid "Take back your vote · {votes} of {needed}"
+msgstr ""
+
 msgid "Tap where they go"
 msgstr ""
 
@@ -5940,6 +6147,14 @@ msgstr ""
 msgid "The files are deleted where they are stored. This cannot be undone."
 msgstr ""
 
+msgid "The host controls playback"
+msgstr ""
+
+#, fuzzy
+#| msgid "Metadata editing is no longer available"
+msgid "The old invite no longer lets anyone in"
+msgstr "元資料已經不再能編輯"
+
 msgid "The room ended"
 msgstr ""
 
@@ -5949,6 +6164,9 @@ msgstr ""
 msgid "The room is unreachable"
 msgstr ""
 
+msgid "The room stays yours: nobody took it over"
+msgstr ""
+
 msgid "The same Wi-Fi or wired network"
 msgstr ""
 
@@ -5956,6 +6174,9 @@ msgid "The settings in this section go back to their defaults."
 msgstr ""
 
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
+msgstr ""
+
+msgid "The system's limit on watched folders is reached"
 msgstr ""
 
 msgid "TheAudioDB album ID"
@@ -5970,6 +6191,9 @@ msgid "Theme"
 msgstr "主題"
 
 msgid "These emoji match"
+msgstr ""
+
+msgid "They go at the end of the queue."
 msgstr ""
 
 msgid "This browser"
@@ -6002,6 +6226,9 @@ msgstr "元資料已經不再能編輯"
 msgid "This is not a room invite"
 msgstr ""
 
+msgid "This is not one of Rufin's avatars"
+msgstr ""
+
 msgid "This is owned by {source} and synced to it."
 msgstr ""
 
@@ -6012,6 +6239,12 @@ msgid "This item has no link to share"
 msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
+msgstr ""
+
+msgid "This replaces the room's queue."
+msgstr ""
+
+msgid "This room is open on this device already"
 msgstr ""
 
 msgid "This room uses another version of Rufin. Please update Rufin."
@@ -6035,7 +6268,21 @@ msgstr ""
 msgid "Thursday"
 msgstr ""
 
+#, fuzzy
+#| msgid "No folder selected"
+msgid "Time line"
+msgstr "無資料夾被選擇"
+
+msgid "Time the next line or word"
+msgstr ""
+
+msgid "Time word"
+msgstr ""
+
 msgid "Time"
+msgstr ""
+
+msgid "Timing"
 msgstr ""
 
 msgid "Title (merged)"
@@ -6190,6 +6437,9 @@ msgid "Turn on private mode"
 msgstr "開啟無痕模式"
 
 msgid "Turns off lookups, scrobbling, play reporting and update checks"
+msgstr ""
+
+msgid "Type a time"
 msgstr ""
 
 msgid "Type to search or create a new playlist"
@@ -6423,12 +6673,20 @@ msgstr ""
 msgid "Volume"
 msgstr ""
 
+msgid "Vote to skip · {votes} of {needed}"
+msgstr ""
+
 msgid "Waiting for connection"
 msgstr "正在等候連線"
 
 #, fuzzy
 #| msgid "Searching for devices..."
 msgid "Waiting for device"
+msgstr "正在尋找裝置..."
+
+#, fuzzy
+#| msgid "Searching for devices..."
+msgid "Waiting for the host"
 msgstr "正在尋找裝置..."
 
 msgid "Waiting for the other device to approve"
@@ -6438,6 +6696,9 @@ msgid "Warnings"
 msgstr ""
 
 msgid "Waveform seekbar"
+msgstr ""
+
+msgid "Waveform"
 msgstr ""
 
 msgid "Waveforms"
@@ -6492,6 +6753,9 @@ msgstr "視窗"
 msgid "Without genres and descriptions"
 msgstr ""
 
+msgid "Words"
+msgstr ""
+
 msgid "Write EBU R128 tags to files"
 msgstr ""
 
@@ -6526,10 +6790,23 @@ msgstr "是"
 msgid "You have {have} of {songs} songs"
 msgstr ""
 
+msgid "You host the room now"
+msgstr ""
+
 #, fuzzy
 #| msgid "No sources configured"
 msgid "You need to configure a local address"
 msgstr "未設置來源"
+
+#, fuzzy
+#| msgid "Remove from Pins"
+msgid "You were removed from the room"
+msgstr "從釘選中移除"
+
+#, fuzzy
+#| msgid "Remove from Pins"
+msgid "You were removed from this room"
+msgstr "從釘選中移除"
 
 msgid "You"
 msgstr ""
@@ -6565,6 +6842,12 @@ msgid "Your {period} in Rufin"
 msgstr ""
 
 msgid "Your {period}"
+msgstr ""
+
+msgid "Zoom in"
+msgstr ""
+
+msgid "Zoom out"
 msgstr ""
 
 msgid "above {rating}"
@@ -6721,6 +7004,12 @@ msgid "{count} month ago"
 msgid_plural "{count} months ago"
 msgstr[0] "{count} 個月之前"
 
+#, fuzzy
+#| msgid "{count} month ago"
+#| msgid_plural "{count} months ago"
+msgid "{count} more waiting"
+msgstr "{count} 個月之前"
+
 msgid "{count} of {members} can play this"
 msgstr ""
 
@@ -6756,6 +7045,13 @@ msgid "{count} track"
 msgid_plural "{count} tracks"
 msgstr[0] "{count} 首曲目"
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{count} video"
+msgid_plural "{count} videos"
+msgstr[0] "已選擇 {count} 個資料夾"
+
 msgid "{count} week ago"
 msgid_plural "{count} weeks ago"
 msgstr[0] "{count} 週之前"
@@ -6780,15 +7076,38 @@ msgstr ""
 msgid "{name} added {title}"
 msgstr ""
 
+msgid "{name} joined"
+msgstr ""
+
+#, fuzzy
+#| msgid "Rename"
+msgid "{name} left"
+msgstr "重新命名"
+
 #, fuzzy
 #| msgid "Select All"
 msgid "{name} played {title}"
 msgstr "全選"
 
+msgid "{name} wants to add {count} songs"
+msgstr ""
+
+msgid "{name} wants to play {count} songs now"
+msgstr ""
+
 msgid "{name} will need to sign in again."
 msgstr ""
 
+msgid "{name}'s menu"
+msgstr ""
+
 msgid "{name}'s room"
+msgstr ""
+
+msgid "{n} lines have no time yet"
+msgstr ""
+
+msgid "{room} can't be reached right now"
 msgstr ""
 
 msgid "{stage} ({completed} of {total}, {cached} cached)"
@@ -6883,6 +7202,29 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Download started"
+#~ msgid "Downloading artwork"
+#~ msgstr "已開始下載"
+
+#, fuzzy
+#~| msgid "Downloads"
+#~ msgid "Downloading lyrics"
+#~ msgstr "下載"
+
+#, fuzzy
+#~| msgid "App settings"
+#~ msgid "Backup Settings"
+#~ msgstr "應用程式設定"
+
+#, fuzzy
+#~| msgid "Lyrics loaded"
+#~ msgid "Local storage"
+#~ msgstr "歌詞已載入"
+
+#~ msgid "Romaji"
+#~ msgstr "羅馬拼音"
 
 #, fuzzy
 #~| msgid "Auto DJ"
@@ -7090,11 +7432,6 @@ msgstr ""
 #~ "saved token for"
 #~ msgstr ""
 #~ "這會移除伺服器，以及其音樂庫元資料快取、播放佇列快照、已儲存的登入憑證"
-
-#, fuzzy
-#~| msgid "This device"
-#~ msgid "Another device"
-#~ msgstr "此裝置"
 
 #, fuzzy
 #~| msgid "Change Secret Storage"
