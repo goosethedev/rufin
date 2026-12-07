@@ -321,11 +321,13 @@ pub use file::documents::{
 pub use file::local::media::{
     local_access_locator, local_media_identity_path, read_local_track_reference,
 };
+pub use file::local::scan::LOCAL_PARSER_VERSION;
 pub use file::media::{FileGrouping, regroup_file_source, set_file_grouping};
 pub use file::metadata::read_embedded_lyrics;
 pub use file::playlist::{
     import_local_playlist_file, playlist_file_is_non_audio, playlist_file_revision,
 };
+pub use file::remote::scan::PARSER_VERSION as REMOTE_PARSER_VERSION;
 pub use file::remote::smb::list_smb_shares;
 pub use file::remote::webdav::nextcloud::authorize_nextcloud;
 pub use file::remote::{
