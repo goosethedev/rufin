@@ -1638,6 +1638,11 @@ msgid "Date added"
 msgstr "新增日期"
 
 #, fuzzy
+#| msgid "Could not update favorites"
+msgid "Date favorited"
+msgstr "無法更新最愛"
+
+#, fuzzy
 #| msgid "Date added"
 msgid "Date modified"
 msgstr "新增日期"
