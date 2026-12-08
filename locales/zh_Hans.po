@@ -4482,6 +4482,11 @@ msgstr "Rufin 需要本地路径 {path} 的访问权限"
 msgid "Rufin host"
 msgstr "Rufin 主机"
 
+#, fuzzy
+#| msgid "Rufin host"
+msgid "Rufin icon"
+msgstr "Rufin 主机"
+
 msgid "Rufin lets go of it after 10 seconds paused."
 msgstr ""
 

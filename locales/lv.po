@@ -5252,6 +5252,11 @@ msgstr ""
 msgid "Rufin host"
 msgstr "Rufin serveris"
 
+#, fuzzy
+#| msgid "Rufin host"
+msgid "Rufin icon"
+msgstr "Rufin serveris"
+
 msgid "Rufin lets go of it after 10 seconds paused."
 msgstr ""
 

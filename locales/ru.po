@@ -4668,6 +4668,11 @@ msgstr "Rufin нужен локальный доступ к {path}"
 msgid "Rufin host"
 msgstr "Хост Rufin"
 
+#, fuzzy
+#| msgid "Rufin host"
+msgid "Rufin icon"
+msgstr "Хост Rufin"
+
 msgid "Rufin lets go of it after 10 seconds paused."
 msgstr ""
 
