@@ -4600,6 +4600,11 @@ msgstr "Rufin necesita acceso local a {path}"
 msgid "Rufin host"
 msgstr "Host de Rufin"
 
+#, fuzzy
+#| msgid "Rufin host"
+msgid "Rufin icon"
+msgstr "Host de Rufin"
+
 msgid "Rufin lets go of it after 10 seconds paused."
 msgstr ""
 
