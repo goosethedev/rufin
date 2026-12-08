@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-08 16:14+0000\n"
+"PO-Revision-Date: 2026-12-08 17:27+0000\n"
 "Last-Translator: ByronJY <byronjy@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/rufin/app/zh_Hant/>\n"
@@ -178,13 +178,13 @@ msgid ""
 "Remove everything Rufin keeps about Local, including its favorites, ratings "
 "and lyrics? Your music files will not be deleted."
 msgstr ""
-"是否刪除 Rufin 保存的所有本機內容，包含收藏夾、評分和歌詞？您的音樂檔案不會被"
-"刪除。"
+"是否刪除 Rufin 保存的所有本機內容，包含最愛、評分和歌詞？您的音樂檔案不會被刪"
+"除。"
 
 msgid ""
 "Remove everything Rufin keeps about {name}, including its favorites, ratings "
 "and lyrics?"
-msgstr "是否刪除 Rufin 保存的所有 {name} 內容，包含收藏夾、評分和歌詞？"
+msgstr "是否刪除 Rufin 保存的所有 {name} 內容，包含最愛、評分和歌詞？"
 
 msgid ""
 "Replace the selected contents and remove these configured sources?\n"
@@ -997,10 +997,10 @@ msgid "Casting changes apply to the next stream"
 msgstr "套用變更到 {count} 個曲目"
 
 msgid "Casting network"
-msgstr ""
+msgstr "投放網路"
 
 msgid "Casting"
-msgstr ""
+msgstr "投放"
 
 #, fuzzy
 #| msgid "Select Music Folder"
@@ -1046,7 +1046,7 @@ msgid "Changes apply to {count} tracks"
 msgstr "套用變更到 {count} 個曲目"
 
 msgid "Changes take effect after restarting Rufin"
-msgstr ""
+msgstr "更動將在重啟 Rufin 後生效"
 
 msgid "Channels"
 msgstr "聲道"
@@ -1058,7 +1058,7 @@ msgid "Chat ({count})"
 msgstr "{count} 天之前"
 
 msgid "Chat on Matrix"
-msgstr ""
+msgstr "在 Matrix 上聊天"
 
 msgid "Chat"
 msgstr ""
@@ -1637,10 +1637,8 @@ msgstr ""
 msgid "Date added"
 msgstr "新增日期"
 
-#, fuzzy
-#| msgid "Could not update favorites"
 msgid "Date favorited"
-msgstr "無法更新最愛"
+msgstr "最愛日期"
 
 #, fuzzy
 #| msgid "Date added"
@@ -2153,15 +2151,11 @@ msgstr ""
 msgid "Ever played"
 msgstr "從未播放"
 
-#, fuzzy
-#| msgid "Tracks from your five latest albums"
 msgid "Every track of your favorite albums"
-msgstr "五個最新專輯的曲目"
+msgstr "最愛專輯中的所有曲目"
 
-#, fuzzy
-#| msgid "No favorites yet"
 msgid "Every track of your favorite artists"
-msgstr "暫無最愛"
+msgstr "最愛藝人的所有曲目"
 
 msgid "Everyone stops listening together"
 msgstr ""
@@ -2219,7 +2213,7 @@ msgid "Export preset"
 msgstr "智慧播放清單"
 
 msgid "Export your listening history in Rufin"
-msgstr ""
+msgstr "匯出 Rufin 聆聽紀錄"
 
 msgid "Export"
 msgstr ""
@@ -2247,41 +2241,29 @@ msgstr "當播放暫停或繼續時淡出或淡入"
 msgid "Fall speed (%)"
 msgstr ""
 
-#, fuzzy
-#| msgid "Favorites"
 msgid "Favorite Albums"
-msgstr "最愛"
+msgstr "最愛專輯"
 
-#, fuzzy
-#| msgid "Favorites"
 msgid "Favorite Artists"
-msgstr "最愛"
+msgstr "最愛藝人"
 
-#, fuzzy
-#| msgid "Favorite tracks"
 msgid "Favorite Tracks"
-msgstr "最愛的曲目"
+msgstr "最愛曲目"
 
-#, fuzzy
-#| msgid "Favorite tracks"
 msgid "Favorite current track"
-msgstr "最愛的曲目"
+msgstr "最愛當前曲目"
 
 msgid "Favorite tracks"
-msgstr "最愛的曲目"
+msgstr "最愛曲目"
 
 msgid "Favorite"
 msgstr "最愛"
 
-#, fuzzy
-#| msgid "Favorite tracks"
 msgid "Favorites and ratings"
-msgstr "最愛的曲目"
+msgstr "最愛與評分"
 
-#, fuzzy
-#| msgid "Favorites"
 msgid "Favorites only"
-msgstr "最愛"
+msgstr "僅最愛"
 
 msgid "Favorites"
 msgstr "最愛"
@@ -2448,10 +2430,8 @@ msgstr "此裝置"
 msgid "Forget Source"
 msgstr "遺忘伺服器"
 
-#, fuzzy
-#| msgid "Could not update favorites"
 msgid "Forgotten favorites"
-msgstr "無法更新最愛"
+msgstr "被遺忘的最愛"
 
 msgid "Format not supported"
 msgstr ""
@@ -2661,7 +2641,7 @@ msgid "Highlight hovered row"
 msgstr ""
 
 msgid "History"
-msgstr "歷史"
+msgstr "歷史紀錄"
 
 msgid "Hold and drag to resize"
 msgstr "按住並拖曳以縮放"
@@ -3661,15 +3641,11 @@ msgstr "暫無快取伺服器路徑"
 msgid "No downloads queued"
 msgstr "已加入下載佇列"
 
-#, fuzzy
-#| msgid "No favorites yet"
 msgid "No favorite albums yet"
-msgstr "暫無最愛"
+msgstr "暫無最愛專輯"
 
-#, fuzzy
-#| msgid "No favorites yet"
 msgid "No favorite artists yet"
-msgstr "暫無最愛"
+msgstr "暫無最愛藝人"
 
 msgid "No favorites yet"
 msgstr "暫無最愛"
@@ -5380,7 +5356,7 @@ msgid "Show System Information"
 msgstr "重新搜尋"
 
 msgid "Show a badge for favorited items"
-msgstr ""
+msgstr "最愛項目顯示徽章"
 
 msgid "Show artwork"
 msgstr ""
@@ -5693,7 +5669,7 @@ msgid "Sources"
 msgstr ""
 
 msgid "Sources, sign-ins, playlists, favorites, history and preferences"
-msgstr ""
+msgstr "來源、登入資訊、播放清單、最愛、歷史記錄和偏好設定"
 
 msgid "Spacing"
 msgstr ""
@@ -5850,7 +5826,7 @@ msgid "Swipe right"
 msgstr "複製"
 
 msgid "Switch Search/Favorites tabs"
-msgstr "切換 搜尋/收藏 標籤頁"
+msgstr "切換 搜尋/最愛 標籤頁"
 
 msgid "Switch between layouts"
 msgstr ""
@@ -6182,7 +6158,7 @@ msgid "Tracks per refill"
 msgstr "曲目電台"
 
 msgid "Tracks you marked as favorite"
-msgstr ""
+msgstr "標記為最愛的曲目"
 
 msgid "Tracks"
 msgstr "曲目"
@@ -6419,7 +6395,7 @@ msgid "Verify server certificate"
 msgstr "驗證伺服器的憑證"
 
 msgid "Version History"
-msgstr ""
+msgstr "版本歷史"
 
 msgid "Via relay"
 msgstr ""
