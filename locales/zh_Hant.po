@@ -125,7 +125,8 @@ msgstr "沒有結果 ¯\\_(°╭╮°)_/¯"
 msgid ""
 "No secret service found. Rufin will use a file to store its credentials. "
 "Cancelling will not save credentials at all."
-msgstr "未發現 secret service。 Rufin 將使用檔案儲存憑證。取消則不會儲存任何憑證。"
+msgstr ""
+"未發現 secret service。 Rufin 將使用檔案儲存憑證。取消則不會儲存任何憑證。"
 
 #, python-brace-format
 msgid ""
@@ -473,8 +474,16 @@ msgstr "新增規則"
 msgid "Add server"
 msgstr "新增伺服器"
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
 msgstr "加入最愛"
+
+#, fuzzy
+#| msgid "Add to folder"
+msgid "Add to Home screen"
+msgstr "加入資料夾"
 
 msgid "Add to Playlist"
 msgstr "加入播放清單"
@@ -624,11 +633,21 @@ msgstr "任意位置"
 msgid "Anywhere, through your own relay"
 msgstr "任意位置，透過自建中繼"
 
+#, fuzzy
+#| msgid "App icon"
+msgid "App icon shortcuts"
+msgstr "應用程式圖示"
+
 msgid "App icon"
 msgstr "應用程式圖示"
 
 msgid "App settings"
 msgstr "應用程式設定"
+
+#, fuzzy
+#| msgid "Import theme"
+msgid "App theme"
+msgstr "匯入主題"
 
 msgid "Appearance"
 msgstr "外觀"
@@ -772,6 +791,14 @@ msgid "Automatic updates"
 msgstr "自動更新"
 
 msgid "Automatic"
+msgstr "自動"
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+#, fuzzy
+#| msgid "Automatic"
+msgid "Automation"
 msgstr "自動"
 
 msgid "Avatars"
@@ -1185,6 +1212,11 @@ msgstr "當前播放字詞的顏色"
 msgid "Colored"
 msgstr "彩色"
 
+#, fuzzy
+#| msgid "Colored"
+msgid "Colors"
+msgstr "彩色"
+
 msgid "Column borders"
 msgstr "行邊框"
 
@@ -1429,6 +1461,9 @@ msgstr "無法下載日語辭典"
 
 msgid "Country"
 msgstr "國家"
+
+msgid "Cover"
+msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
 msgstr "媒體庫中缺失的封面和藝人圖片"
@@ -2412,6 +2447,9 @@ msgstr ""
 msgid "Home"
 msgstr "首頁"
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 msgid "Homepage"
 msgstr "首頁"
 
@@ -2703,6 +2741,9 @@ msgstr "舊版"
 
 msgid "Legal"
 msgstr "法律資訊"
+
+msgid "Let other apps control Rufin"
+msgstr ""
 
 #, fuzzy
 #| msgid "Sidebar Items"
@@ -3603,6 +3644,9 @@ msgstr "循環播放"
 #| msgid "Open on Navidrome"
 msgid "On servers"
 msgstr "在 Navidrome 上打開"
+
+msgid "On tap"
+msgstr ""
 
 #, fuzzy
 #| msgid "Search Lyrics"
@@ -4538,6 +4582,9 @@ msgstr "恢復預設設定？"
 msgid "Reset"
 msgstr "重置"
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr "響應"
 
@@ -4755,6 +4802,9 @@ msgstr "儲存至"
 
 msgid "Saved"
 msgstr "已儲存"
+
+msgid "Saved, a Home section or stations"
+msgstr ""
 
 msgid "Saved..."
 msgstr "已儲存…"
@@ -5046,6 +5096,9 @@ msgstr "共享金鑰"
 msgid "Shares your queue"
 msgstr "分享播放佇列"
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -5153,11 +5206,19 @@ msgstr "顯示/隱藏右側邊欄"
 msgid "Showcase"
 msgstr "展示櫃"
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr "在 Discord 個人資料中顯示當前曲目"
 
 msgid "Shows what you play on your Discord profile"
 msgstr "在 Discord 個人資料中顯示當前曲目"
+
+#, fuzzy
+#| msgid "Shuffle"
+msgid "Shuffle all"
+msgstr "隨機播放"
 
 msgid "Shuffle"
 msgstr "隨機播放"
@@ -5599,7 +5660,13 @@ msgstr ""
 msgid "The files are deleted where they are stored. This cannot be undone."
 msgstr ""
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
+msgstr ""
+
+msgid "The line being sung"
 msgstr ""
 
 #, fuzzy
@@ -5771,6 +5838,11 @@ msgstr "專輯"
 
 #, fuzzy
 #| msgid "Album artists"
+msgid "Top artist"
+msgstr "專輯藝人"
+
+#, fuzzy
+#| msgid "Album artists"
 msgid "Top artists"
 msgstr "專輯藝人"
 
@@ -5864,6 +5936,11 @@ msgstr "譯者"
 #| msgid "Prefer translations"
 msgid "Translators"
 msgstr "偏好翻譯"
+
+#, fuzzy
+#| msgid "Dynamic background"
+msgid "Transparent background"
+msgstr "動態背景"
 
 msgid "Tray icon"
 msgstr ""
@@ -6131,6 +6208,9 @@ msgstr "正在等待裝置"
 msgid "Waiting for the other device to approve"
 msgstr ""
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr ""
 
@@ -6170,6 +6250,9 @@ msgstr "歡迎使用 Rufin"
 msgid "What Auto DJ and radio pick"
 msgstr "自動 DJ 與電台選取"
 
+msgid "What plays and what comes next"
+msgstr ""
+
 msgid "Where are your devices?"
 msgstr "裝置位於何處？"
 
@@ -6178,6 +6261,15 @@ msgstr "Rufin 播放時，其他應用程式的聲音不會出現在這個輸出
 
 msgid "Wide"
 msgstr "較寬"
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
+msgstr ""
 
 msgid "Width unit"
 msgstr ""
@@ -6274,6 +6366,11 @@ msgstr ""
 
 msgid "Your receiver decodes"
 msgstr ""
+
+#, fuzzy
+#| msgid "You host the room now"
+msgid "Your tops of the month"
+msgstr "現在你主持這個房間"
 
 msgid "Your {period} in Rufin"
 msgstr ""

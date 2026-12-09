@@ -540,8 +540,16 @@ msgstr "Lisa reegel"
 msgid "Add server"
 msgstr "Lisa server"
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
 msgstr "Lisa lemmikuks"
+
+#, fuzzy
+#| msgid "Add to folder"
+msgid "Add to Home screen"
+msgstr "Lisa kausta"
 
 msgid "Add to Playlist"
 msgstr "Lisa esitusloendisse"
@@ -693,11 +701,21 @@ msgstr "Ükspuha kus"
 msgid "Anywhere, through your own relay"
 msgstr ""
 
+#, fuzzy
+#| msgid "App icon"
+msgid "App icon shortcuts"
+msgstr "Rakenduse ikoon"
+
 msgid "App icon"
 msgstr "Rakenduse ikoon"
 
 msgid "App settings"
 msgstr "Rakenduse seadistused"
+
+#, fuzzy
+#| msgid "Import theme"
+msgid "App theme"
+msgstr "Impordi kujundus"
 
 msgid "Appearance"
 msgstr "Välimus"
@@ -843,6 +861,14 @@ msgid "Automatic updates"
 msgstr "Automaatsed uuendused"
 
 msgid "Automatic"
+msgstr "Automaatne"
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+#, fuzzy
+#| msgid "Automatic"
+msgid "Automation"
 msgstr "Automaatne"
 
 msgid "Avatars"
@@ -1285,6 +1311,11 @@ msgstr "Taasesituse ajal värvi aktiivsed sõnad"
 msgid "Colored"
 msgstr "Värvitud"
 
+#, fuzzy
+#| msgid "Colored"
+msgid "Colors"
+msgstr "Värvitud"
+
 msgid "Column borders"
 msgstr "Veergude piirjooned"
 
@@ -1545,6 +1576,9 @@ msgstr "Jaapani keele sõnastiku laadimine ei õnnestunud"
 
 msgid "Country"
 msgstr "Riik"
+
+msgid "Cover"
+msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
 msgstr ""
@@ -2586,6 +2620,9 @@ msgstr ""
 msgid "Home"
 msgstr "Avaleht"
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 msgid "Homepage"
 msgstr "Avaleht"
 
@@ -2895,6 +2932,9 @@ msgstr "Vanem versioon"
 #| msgid "Legacy"
 msgid "Legal"
 msgstr "Vanem versioon"
+
+msgid "Let other apps control Rufin"
+msgstr ""
 
 #, fuzzy
 #| msgid "Sidebar Items"
@@ -3760,6 +3800,9 @@ msgstr "Korda"
 #| msgid "Open on server"
 msgid "On servers"
 msgstr "Ava serveris"
+
+msgid "On tap"
+msgstr ""
 
 #, fuzzy
 #| msgid "Search artwork"
@@ -4659,6 +4702,9 @@ msgstr "Taasta vaikimisi väärtus"
 msgid "Reset"
 msgstr "Lähtesta"
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr "Vastus"
 
@@ -4877,6 +4923,9 @@ msgstr "Salvestatud asukohta"
 
 msgid "Saved"
 msgstr "Salvestatud"
+
+msgid "Saved, a Home section or stations"
+msgstr ""
 
 msgid "Saved..."
 msgstr "Salvestatud..."
@@ -5179,6 +5228,9 @@ msgstr "Jagatud saladus"
 msgid "Shares your queue"
 msgstr "Otsi esitusjärjekorrast"
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -5284,11 +5336,19 @@ msgstr "Kuva/peida parempoolne külgriba"
 msgid "Showcase"
 msgstr "Esiletõstetud"
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr ""
 
 msgid "Shows what you play on your Discord profile"
 msgstr ""
+
+#, fuzzy
+#| msgid "Shuffle"
+msgid "Shuffle all"
+msgstr "Sega lood"
 
 msgid "Shuffle"
 msgstr "Sega lood"
@@ -5729,7 +5789,13 @@ msgstr "Seda ühendust pole enam olemas"
 msgid "The files are deleted where they are stored. This cannot be undone."
 msgstr ""
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
+msgstr ""
+
+msgid "The line being sung"
 msgstr ""
 
 #, fuzzy
@@ -5914,6 +5980,11 @@ msgstr "Tarvikud"
 msgid "Top albums"
 msgstr "Populaarsemad albumid"
 
+#, fuzzy
+#| msgid "Top artists"
+msgid "Top artist"
+msgstr "Populaarsemad esitajad"
+
 msgid "Top artists"
 msgstr "Populaarsemad esitajad"
 
@@ -6005,6 +6076,11 @@ msgstr "Eelista tõlkeid"
 #| msgid "Prefer translations"
 msgid "Translators"
 msgstr "Eelista tõlkeid"
+
+#, fuzzy
+#| msgid "Dynamic background"
+msgid "Transparent background"
+msgstr "Dünaamiline taust"
 
 #, fuzzy
 #| msgid "Show tray icon"
@@ -6278,6 +6354,9 @@ msgstr "Ootan seadme järel"
 msgid "Waiting for the other device to approve"
 msgstr "Ootan teise seadme kinnitust"
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr ""
 
@@ -6322,6 +6401,9 @@ msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
 msgid "What Auto DJ and radio pick"
 msgstr ""
 
+msgid "What plays and what comes next"
+msgstr ""
+
 #, fuzzy
 #| msgid "Nearby devices"
 msgid "Where are your devices?"
@@ -6332,6 +6414,15 @@ msgstr ""
 
 msgid "Wide"
 msgstr "Lai"
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
+msgstr ""
 
 msgid "Width unit"
 msgstr "Laiuse ühik"
@@ -6431,6 +6522,9 @@ msgid "Your queue is empty."
 msgstr "Sinu esitusjärjekord on tühi."
 
 msgid "Your receiver decodes"
+msgstr ""
+
+msgid "Your tops of the month"
 msgstr ""
 
 msgid "Your {period} in Rufin"

@@ -487,8 +487,16 @@ msgstr "Lisää sääntö"
 msgid "Add server"
 msgstr "Lisää palvelin"
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
 msgstr "Lisää suosikkeihin"
+
+#, fuzzy
+#| msgid "Add to folder"
+msgid "Add to Home screen"
+msgstr "Lisää kansioon"
 
 msgid "Add to Playlist"
 msgstr "Lisää soittolistaan"
@@ -660,11 +668,21 @@ msgstr ""
 msgid "Anywhere, through your own relay"
 msgstr ""
 
+#, fuzzy
+#| msgid "App icon"
+msgid "App icon shortcuts"
+msgstr "Sovelluksen kuvake"
+
 msgid "App icon"
 msgstr "Sovelluksen kuvake"
 
 msgid "App settings"
 msgstr "Sovelluksen asetukset"
+
+#, fuzzy
+#| msgid "Export"
+msgid "App theme"
+msgstr "Vie"
 
 msgid "Appearance"
 msgstr "Ulkoasu"
@@ -828,6 +846,14 @@ msgid "Automatic updates"
 msgstr "Automaattiset päivitykset"
 
 msgid "Automatic"
+msgstr "Automaattinen"
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+#, fuzzy
+#| msgid "Automatic"
+msgid "Automation"
 msgstr "Automaattinen"
 
 msgid "Avatars"
@@ -1309,6 +1335,11 @@ msgid "Colored"
 msgstr "Väriteema"
 
 #, fuzzy
+#| msgid "Color scheme"
+msgid "Colors"
+msgstr "Väriteema"
+
+#, fuzzy
 #| msgid "Columns"
 msgid "Column borders"
 msgstr "Sarakkeet"
@@ -1579,6 +1610,9 @@ msgid "Couldn’t download Japanese dictionary"
 msgstr "Japaninkielistä sanastoa ei voitu ladata"
 
 msgid "Country"
+msgstr ""
+
+msgid "Cover"
 msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
@@ -2641,6 +2675,9 @@ msgstr ""
 msgid "Home"
 msgstr "Koti"
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 #, fuzzy
 #| msgid "Home"
 msgid "Homepage"
@@ -2968,6 +3005,9 @@ msgid "Legacy"
 msgstr ""
 
 msgid "Legal"
+msgstr ""
+
+msgid "Let other apps control Rufin"
 msgstr ""
 
 #, fuzzy
@@ -3857,6 +3897,9 @@ msgstr "Kertaa"
 #| msgid "Open on server"
 msgid "On servers"
 msgstr "Avaa palvelimella"
+
+msgid "On tap"
+msgstr ""
 
 msgid "On this network only"
 msgstr "Vain tässä verkossa"
@@ -4802,6 +4845,9 @@ msgstr "Palauta oletusarvot"
 msgid "Reset"
 msgstr "Palauta oletukset"
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr ""
 
@@ -5028,6 +5074,9 @@ msgstr "Lisää kansio"
 
 msgid "Saved"
 msgstr "Tallennettu"
+
+msgid "Saved, a Home section or stations"
+msgstr ""
 
 #, fuzzy
 #| msgid "Saved"
@@ -5355,6 +5404,9 @@ msgstr "Jaettu salaisuus"
 msgid "Shares your queue"
 msgstr ""
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -5470,11 +5522,19 @@ msgstr "Näytä/piilota oikea sivupalkki"
 msgid "Showcase"
 msgstr "Esittelyssä"
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr ""
 
 msgid "Shows what you play on your Discord profile"
 msgstr ""
+
+#, fuzzy
+#| msgid "Shuffle"
+msgid "Shuffle all"
+msgstr "Satunnaistoisto"
 
 msgid "Shuffle"
 msgstr "Satunnaistoisto"
@@ -5934,7 +5994,13 @@ msgstr ""
 msgid "The files are deleted where they are stored. This cannot be undone."
 msgstr ""
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
+msgstr ""
+
+msgid "The line being sung"
 msgstr ""
 
 #, fuzzy
@@ -6106,6 +6172,11 @@ msgstr "Työkalut"
 msgid "Top albums"
 msgstr "Suosituimmat albumit"
 
+#, fuzzy
+#| msgid "Top artists"
+msgid "Top artist"
+msgstr "Suosituimmat esittäjät"
+
 msgid "Top artists"
 msgstr "Suosituimmat esittäjät"
 
@@ -6209,6 +6280,11 @@ msgstr "Suosi käännöksiä"
 #| msgid "Prefer translations"
 msgid "Translators"
 msgstr "Suosi käännöksiä"
+
+#, fuzzy
+#| msgid "Dynamic background"
+msgid "Transparent background"
+msgstr "Dynaaminen tausta"
 
 #, fuzzy
 #| msgid "Show tray icon"
@@ -6502,6 +6578,9 @@ msgstr "Haetaan laitteita..."
 msgid "Waiting for the other device to approve"
 msgstr "Odotetaan toisen laitteen hyväksyntää"
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr ""
 
@@ -6548,6 +6627,9 @@ msgstr "Tervetuloa Rufinin asennukseen"
 msgid "What Auto DJ and radio pick"
 msgstr ""
 
+msgid "What plays and what comes next"
+msgstr ""
+
 #, fuzzy
 #| msgid "Nearby devices"
 msgid "Where are your devices?"
@@ -6557,6 +6639,15 @@ msgid "While Rufin plays, other apps aren't heard on this output."
 msgstr ""
 
 msgid "Wide"
+msgstr ""
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
 msgstr ""
 
 msgid "Width unit"
@@ -6655,6 +6746,9 @@ msgid "Your queue is empty."
 msgstr "Jono on tyhjä."
 
 msgid "Your receiver decodes"
+msgstr ""
+
+msgid "Your tops of the month"
 msgstr ""
 
 msgid "Your {period} in Rufin"

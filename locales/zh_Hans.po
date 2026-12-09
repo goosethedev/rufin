@@ -479,8 +479,16 @@ msgstr "添加规则"
 msgid "Add server"
 msgstr "添加服务器"
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
 msgstr "添加到收藏"
+
+#, fuzzy
+#| msgid "Add to folder"
+msgid "Add to Home screen"
+msgstr "添加到文件夹"
 
 msgid "Add to Playlist"
 msgstr "添加到播放列表"
@@ -636,11 +644,21 @@ msgstr "任意位置"
 msgid "Anywhere, through your own relay"
 msgstr "任意位置，通过自建中继"
 
+#, fuzzy
+#| msgid "App icon"
+msgid "App icon shortcuts"
+msgstr "应用图标"
+
 msgid "App icon"
 msgstr "应用图标"
 
 msgid "App settings"
 msgstr "应用设置"
+
+#, fuzzy
+#| msgid "Import theme"
+msgid "App theme"
+msgstr "导入主题"
 
 msgid "Appearance"
 msgstr "外观"
@@ -784,6 +802,14 @@ msgid "Automatic updates"
 msgstr "自动更新"
 
 msgid "Automatic"
+msgstr "自动"
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+#, fuzzy
+#| msgid "Automatic"
+msgid "Automation"
 msgstr "自动"
 
 msgid "Avatars"
@@ -1220,6 +1246,11 @@ msgstr "当前播放字词的颜色"
 msgid "Colored"
 msgstr "彩色"
 
+#, fuzzy
+#| msgid "Colored"
+msgid "Colors"
+msgstr "彩色"
+
 msgid "Column borders"
 msgstr "列边框"
 
@@ -1470,6 +1501,9 @@ msgstr "无法下载日语词典"
 
 msgid "Country"
 msgstr "国家/地区"
+
+msgid "Cover"
+msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
 msgstr "媒体库中缺失的封面和艺人图片"
@@ -2477,6 +2511,9 @@ msgstr "显示前六个有曲目的"
 msgid "Home"
 msgstr "首页"
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 msgid "Homepage"
 msgstr "首页"
 
@@ -2765,6 +2802,9 @@ msgstr "旧版"
 
 msgid "Legal"
 msgstr "法律信息"
+
+msgid "Let other apps control Rufin"
+msgstr ""
 
 msgid "Library items"
 msgstr "媒体库条目"
@@ -3572,6 +3612,9 @@ msgstr "循环播放"
 #| msgid "Open on server"
 msgid "On servers"
 msgstr "在服务器上打开"
+
+msgid "On tap"
+msgstr ""
 
 msgid "On this network only"
 msgstr "仅本地网络"
@@ -4407,6 +4450,9 @@ msgstr "恢复默认设置？"
 msgid "Reset"
 msgstr "重置"
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr "响应"
 
@@ -4620,6 +4666,9 @@ msgstr "已保存到"
 
 msgid "Saved"
 msgstr "已保存"
+
+msgid "Saved, a Home section or stations"
+msgstr ""
 
 msgid "Saved..."
 msgstr "已保存…"
@@ -4891,6 +4940,9 @@ msgstr "共享密钥"
 msgid "Shares your queue"
 msgstr "共享播放队列"
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -4992,11 +5044,19 @@ msgstr "显示/隐藏右侧栏"
 msgid "Showcase"
 msgstr "推荐单曲"
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr "在 Discord 个人资料中显示当前曲目"
 
 msgid "Shows what you play on your Discord profile"
 msgstr "在 Discord 个人资料中显示当前曲目"
+
+#, fuzzy
+#| msgid "Shuffle"
+msgid "Shuffle all"
+msgstr "随机播放"
 
 msgid "Shuffle"
 msgstr "随机播放"
@@ -5393,7 +5453,13 @@ msgstr "连接已失效"
 msgid "The files are deleted where they are stored. This cannot be undone."
 msgstr "文件将原地删除，且无法撤销。"
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
+msgstr ""
+
+msgid "The line being sung"
 msgstr ""
 
 #, fuzzy
@@ -5563,6 +5629,11 @@ msgstr "工具"
 msgid "Top albums"
 msgstr "最爱专辑"
 
+#, fuzzy
+#| msgid "Top artists"
+msgid "Top artist"
+msgstr "最爱艺人"
+
 msgid "Top artists"
 msgstr "最爱艺人"
 
@@ -5644,6 +5715,11 @@ msgstr "译者"
 
 msgid "Translators"
 msgstr "译者"
+
+#, fuzzy
+#| msgid "Dynamic background"
+msgid "Transparent background"
+msgstr "动态背景"
 
 msgid "Tray icon"
 msgstr "托盘图标"
@@ -5897,6 +5973,9 @@ msgstr "正在等待设备"
 msgid "Waiting for the other device to approve"
 msgstr "等待另一台设备授权"
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr "警告"
 
@@ -5938,6 +6017,9 @@ msgstr "欢迎使用 Rufin"
 msgid "What Auto DJ and radio pick"
 msgstr "自动 DJ 与电台选曲"
 
+msgid "What plays and what comes next"
+msgstr ""
+
 msgid "Where are your devices?"
 msgstr "设备位于何处？"
 
@@ -5946,6 +6028,15 @@ msgstr ""
 
 msgid "Wide"
 msgstr "较宽"
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
+msgstr ""
 
 msgid "Width unit"
 msgstr "宽度单位"
@@ -6035,6 +6126,9 @@ msgid "Your queue is empty."
 msgstr "队列为空。"
 
 msgid "Your receiver decodes"
+msgstr ""
+
+msgid "Your tops of the month"
 msgstr ""
 
 msgid "Your {period} in Rufin"

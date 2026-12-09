@@ -567,8 +567,16 @@ msgstr "Kural ekle"
 msgid "Add server"
 msgstr "Sunucu ekle"
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
 msgstr "Favorilere Ekle"
+
+#, fuzzy
+#| msgid "Add to folder"
+msgid "Add to Home screen"
+msgstr "Klasöre ekle"
 
 msgid "Add to Playlist"
 msgstr "Çalma Listesine Ekle"
@@ -722,11 +730,21 @@ msgstr "Her yerde"
 msgid "Anywhere, through your own relay"
 msgstr "Her yerde, kendi aktarıcınız üzerinden"
 
+#, fuzzy
+#| msgid "App icon"
+msgid "App icon shortcuts"
+msgstr "Uygulama simgesi"
+
 msgid "App icon"
 msgstr "Uygulama simgesi"
 
 msgid "App settings"
 msgstr "Uygulama ayarları"
+
+#, fuzzy
+#| msgid "Import theme"
+msgid "App theme"
+msgstr "Temayı içe aktar"
 
 msgid "Appearance"
 msgstr "Görünüm"
@@ -871,6 +889,14 @@ msgid "Automatic updates"
 msgstr "Otomatik güncellemeler"
 
 msgid "Automatic"
+msgstr "Otomatik"
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+#, fuzzy
+#| msgid "Automatic"
+msgid "Automation"
 msgstr "Otomatik"
 
 msgid "Avatars"
@@ -1318,6 +1344,11 @@ msgstr "Oynatma sırasında etkin kelimenin rengi"
 msgid "Colored"
 msgstr "Renkli"
 
+#, fuzzy
+#| msgid "Colored"
+msgid "Colors"
+msgstr "Renkli"
+
 msgid "Column borders"
 msgstr "Sütun kenarlıkları"
 
@@ -1567,6 +1598,9 @@ msgstr "Japonca sözlük indirilemedi"
 
 msgid "Country"
 msgstr "Ülke"
+
+msgid "Cover"
+msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
 msgstr "Kitaplığınızda olmayan kapaklar ve sanatçı görselleri"
@@ -2571,6 +2605,9 @@ msgstr "\"Ana Sayfa\", parçaları olan ilk altı tanesini gösterir"
 msgid "Home"
 msgstr "Ana Sayfa"
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 msgid "Homepage"
 msgstr "Ana sayfa"
 
@@ -2856,6 +2893,9 @@ msgstr "Eski"
 
 msgid "Legal"
 msgstr "Yasal Bilgiler"
+
+msgid "Let other apps control Rufin"
+msgstr ""
 
 msgid "Library items"
 msgstr "Kitaplık öğeleri"
@@ -3664,6 +3704,9 @@ msgstr "Tekrar tekrar"
 #| msgid "Open on server"
 msgid "On servers"
 msgstr "Sunucuda aç"
+
+msgid "On tap"
+msgstr ""
 
 msgid "On this network only"
 msgstr "Yalnızca bu ağda"
@@ -4497,6 +4540,9 @@ msgstr "Varsayılanlara sıfırlansın mı?"
 msgid "Reset"
 msgstr "Sıfırla"
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr "Yanıt"
 
@@ -4712,6 +4758,9 @@ msgstr "Şuraya kaydedildi"
 
 msgid "Saved"
 msgstr "Kaydedildi"
+
+msgid "Saved, a Home section or stations"
+msgstr ""
 
 msgid "Saved..."
 msgstr "Kaydedildi..."
@@ -4984,6 +5033,9 @@ msgstr "Paylaşılan gizli anahtar"
 msgid "Shares your queue"
 msgstr "Kuyruğunuzu paylaşır"
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -5085,11 +5137,19 @@ msgstr "Sağ kenar çubuğunu göster/gizle"
 msgid "Showcase"
 msgstr "Vitrin"
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr "Discord profilinizde ne çaldığınızı gösterir"
 
 msgid "Shows what you play on your Discord profile"
 msgstr "Discord profilinizde ne çaldığınızı gösterir"
+
+#, fuzzy
+#| msgid "Shuffle"
+msgid "Shuffle all"
+msgstr "Karıştır"
 
 msgid "Shuffle"
 msgstr "Karıştır"
@@ -5486,7 +5546,13 @@ msgstr "Bağlantı artık mevcut değil"
 msgid "The files are deleted where they are stored. This cannot be undone."
 msgstr "Dosyalar depolandıkları yerden silinir. Bu geri alınamaz."
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
+msgstr ""
+
+msgid "The line being sung"
 msgstr ""
 
 #, fuzzy
@@ -5654,6 +5720,11 @@ msgstr "Araçlar"
 msgid "Top albums"
 msgstr "En iyi albümler"
 
+#, fuzzy
+#| msgid "Top artists"
+msgid "Top artist"
+msgstr "En iyi sanatçılar"
+
 msgid "Top artists"
 msgstr "En iyi sanatçılar"
 
@@ -5733,6 +5804,11 @@ msgstr "Çeviriler"
 
 msgid "Translators"
 msgstr "Çevirmenler"
+
+#, fuzzy
+#| msgid "Dynamic background"
+msgid "Transparent background"
+msgstr "Dinamik arka plan"
 
 msgid "Tray icon"
 msgstr "Sistem tepsisi simgesi"
@@ -5988,6 +6064,9 @@ msgstr "Cihaz bekleniyor"
 msgid "Waiting for the other device to approve"
 msgstr "Diğer cihazın onaylaması bekleniyor"
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr "Uyarılar"
 
@@ -6029,6 +6108,9 @@ msgstr "Rufin'e Hoş Geldiniz"
 msgid "What Auto DJ and radio pick"
 msgstr "Auto DJ ve radyo seçimi nedir"
 
+msgid "What plays and what comes next"
+msgstr ""
+
 msgid "Where are your devices?"
 msgstr "Cihazlarınız nerede?"
 
@@ -6037,6 +6119,15 @@ msgstr ""
 
 msgid "Wide"
 msgstr "Geniş"
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
+msgstr ""
 
 msgid "Width unit"
 msgstr "Genişlik birimi"
@@ -6124,6 +6215,9 @@ msgid "Your queue is empty."
 msgstr "Kuyruğunuz boş."
 
 msgid "Your receiver decodes"
+msgstr ""
+
+msgid "Your tops of the month"
 msgstr ""
 
 msgid "Your {period} in Rufin"
