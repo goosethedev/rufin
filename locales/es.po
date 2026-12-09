@@ -2985,9 +2985,6 @@ msgstr[1] ""
 msgid "Local files and folders"
 msgstr "Archivos y carpetas locales"
 
-msgid "Local imports and access"
-msgstr "Importaciones y accesos locales"
-
 msgid "Local library"
 msgstr "Biblioteca local"
 
@@ -6590,6 +6587,9 @@ msgstr "La opción de actualización automática de {app_name} no es válida."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bienvenido al instalador de Rufin"
+
+#~ msgid "Local imports and access"
+#~ msgstr "Importaciones y accesos locales"
 
 #~ msgid "New release is available"
 #~ msgstr "Nueva versión disponible"

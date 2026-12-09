@@ -3147,9 +3147,6 @@ msgstr[0] "Pemetaan file lokal: {matched} dari {total} jalur server cocok"
 msgid "Local files and folders"
 msgstr "File dan folder lokal"
 
-msgid "Local imports and access"
-msgstr "Impor dan akses lokal"
-
 msgid "Local library"
 msgstr "Pustaka lokal"
 
@@ -6897,6 +6894,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid "Local imports and access"
+#~ msgstr "Impor dan akses lokal"
 
 #~ msgid "New release is available"
 #~ msgstr "Rilis baru tersedia"

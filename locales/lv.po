@@ -3397,9 +3397,6 @@ msgstr[2] ""
 msgid "Local files and folders"
 msgstr "Lokālā mūzikas mape"
 
-msgid "Local imports and access"
-msgstr "Lokālie importi un piekļuve"
-
 msgid "Local library"
 msgstr "Lokālā mūzikas bibliotēka"
 
@@ -7557,6 +7554,9 @@ msgstr "Lietotnes {app_name} automātiskās atjaunināšanas opcija ir nederīga
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Laipni lūdzam Rufin instalācijas programmā"
+
+#~ msgid "Local imports and access"
+#~ msgstr "Lokālie importi un piekļuve"
 
 #, fuzzy
 #~| msgid "No network address available"
