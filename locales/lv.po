@@ -1245,6 +1245,11 @@ msgstr "Izvēlēties serveri"
 msgid "Choose a device for bit-perfect playback"
 msgstr ""
 
+#, fuzzy
+#| msgid "Choose at least one local music folder"
+msgid "Choose a folder inside a music folder"
+msgstr "Izvēlieties vismaz vienu lokālo mūzikas mapi"
+
 msgid "Choose a local music folder"
 msgstr "Izvēlieties lokālo mūzikas mapi"
 
