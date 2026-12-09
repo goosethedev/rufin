@@ -423,6 +423,9 @@ msgstr ""
 msgid "A new update is available, restart to apply"
 msgstr "Saadaval on uuendus, selle kasutamiseks käivita rakendus uuesti"
 
+msgid "A queue you replace or clear is kept here."
+msgstr ""
+
 msgid "A server reached at its local address is not cached"
 msgstr ""
 
@@ -3568,6 +3571,11 @@ msgstr "Serveri puhverdatud asukoht pole veel saadaval"
 msgid "No downloads queued"
 msgstr "Ühtegi allalaadimist pole järjekorras"
 
+#, fuzzy
+#| msgid "Clear queue"
+msgid "No earlier queues"
+msgstr "Tühjenda esitusjärjekord"
+
 msgid "No favorite albums yet"
 msgstr "Lemmikalbumeid veel pole"
 
@@ -3739,6 +3747,11 @@ msgid "Nothing queued"
 msgstr "Mitte midagi pole lisatud järjekorda"
 
 #, fuzzy
+#| msgid "Nothing queued"
+msgid "Nothing saved"
+msgstr "Mitte midagi pole lisatud järjekorda"
+
+#, fuzzy
 #| msgid "Nothing played yet"
 msgid "Nothing to play here"
 msgstr "Mitte midagi pole esitatud"
@@ -3783,9 +3796,19 @@ msgid "Offline"
 msgstr "Pole võrgus"
 
 #, fuzzy
+#| msgid "Connected devices"
+msgid "On other devices"
+msgstr "Ühendatud seadmed"
+
+#, fuzzy
 #| msgid "Repeat"
 msgid "On repeat"
 msgstr "Korda"
+
+#, fuzzy
+#| msgid "Open on server"
+msgid "On servers"
+msgstr "Ava serveris"
 
 #, fuzzy
 #| msgid "Search artwork"
@@ -4315,6 +4338,11 @@ msgstr "Q"
 msgid "Quality"
 msgstr ""
 
+#, fuzzy
+#| msgid "History"
+msgid "Queue history"
+msgstr "Ajalugu"
+
 msgid "Queue tracks to show"
 msgstr "Lisa näidatavad lood esitusjärjekorda"
 
@@ -4695,6 +4723,9 @@ msgstr "Lähtesta vaikimisi väärtused ilma eelseadistusi kustutamata"
 msgid "Restore player layout"
 msgstr "Taasta pleieri paigutus"
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
@@ -4854,6 +4885,9 @@ msgstr "Salvesta esitusloendi muudatused automaatselt"
 msgid "Save preset"
 msgstr "Salvesta eelseadistus"
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr "Salvesta"
 
@@ -4872,6 +4906,22 @@ msgid "Saved preset"
 msgstr "Salvestatud eelseadistus"
 
 msgid "Saved to"
+msgstr "Salvestatud asukohta"
+
+msgid "Saved today from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved today"
+msgstr "Salvestatud asukohta"
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved {date}"
 msgstr "Salvestatud asukohta"
 
 msgid "Saved"
@@ -5736,6 +5786,9 @@ msgstr ""
 msgid "The old invite no longer lets anyone in"
 msgstr "Objekt pole enam saadaval"
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr ""
 
@@ -5770,6 +5823,9 @@ msgstr "TheAudioDB esitaja tunnus"
 
 msgid "Theme"
 msgstr "Kujundus"
+
+msgid "There is no playback to continue"
+msgstr ""
 
 msgid "These emoji match"
 msgstr "Need emojid klapivad"
@@ -5838,6 +5894,11 @@ msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
 msgstr "Siia esitusloendisse saab lisada vaid lugusid allikast {source}"
+
+#, fuzzy
+#| msgid "Item is no longer available"
+msgid "This queue is no longer kept"
+msgstr "Objekt pole enam saadaval"
 
 msgid "This replaces the room's queue."
 msgstr ""
@@ -6514,6 +6575,11 @@ msgstr "on"
 msgid "not in the last"
 msgstr ""
 
+#, fuzzy
+#| msgid "Window"
+msgid "now"
+msgstr "Aken"
+
 msgid "of these rules"
 msgstr ""
 
@@ -6587,6 +6653,12 @@ msgid_plural "{count} folders"
 msgstr[0] "{count} kaust"
 msgstr[1] "{count} kausta"
 
+#, fuzzy
+#| msgid "{count} play"
+#| msgid_plural "{count} plays"
+msgid "{count} h"
+msgstr "{count} esitamine"
+
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] "{count} rea lugemine ei õnnestunud."
@@ -6602,6 +6674,12 @@ msgstr[1] ""
 #| msgid_plural "Imported {count} listens."
 msgid "{count} listening"
 msgstr "{count} kuulamine on imporditud."
+
+#, fuzzy
+#| msgid "{count} album"
+#| msgid_plural "{count} albums"
+msgid "{count} min"
+msgstr "{count} album"
 
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
@@ -6725,6 +6803,11 @@ msgstr ""
 msgid "{n} lines have no time yet"
 msgstr ""
 
+#, fuzzy
+#| msgid "{stage} ({count} of {total} tracks)"
+msgid "{position} of {total}"
+msgstr "{stage} ({count} / {total} tracks)"
+
 msgid "{room} can't be reached right now"
 msgstr ""
 
@@ -6739,6 +6822,14 @@ msgstr "{stage}: {completed} / {total}"
 
 msgid "{stage}: {completed}"
 msgstr "{stage}: {completed}"
+
+#, fuzzy
+#| msgid "{count} folder"
+#| msgid_plural "{count} folders"
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] "{count} kaust"
+msgstr[1] "{count} kaust"
 
 msgid "{title} and {count} more"
 msgstr ""
@@ -6945,11 +7036,6 @@ msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
 #~ msgid "Home blocks"
 #~ msgstr "Avalehe plokid"
 
-#, fuzzy
-#~| msgid "{stage} ({count} of {total} tracks)"
-#~ msgid "{shown} of {total} shown"
-#~ msgstr "{stage} ({count} / {total} tracks)"
-
 #~ msgid "128 kbps"
 #~ msgstr "128 kbps"
 
@@ -6972,11 +7058,6 @@ msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
 #~ msgstr ""
 #~ "Kasuta serveri „Instant Mix“ valikut raadiorežiimi ja automaatse diskori "
 #~ "jaoks."
-
-#, fuzzy
-#~| msgid "Window"
-#~ msgid "now"
-#~ msgstr "Aken"
 
 #~ msgid "All tracks"
 #~ msgstr "Kõik lood"

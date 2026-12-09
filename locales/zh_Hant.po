@@ -356,6 +356,9 @@ msgstr "其他網路中的裝置需透過中繼和邀請以連線"
 msgid "A new update is available, restart to apply"
 msgstr "有新版本可用，重啟應用以更新"
 
+msgid "A queue you replace or clear is kept here."
+msgstr ""
+
 msgid "A server reached at its local address is not cached"
 msgstr "透過本地位址存取的伺服器不會被快取"
 
@@ -3585,6 +3588,11 @@ msgstr "暫無快取伺服器路徑"
 msgid "No downloads queued"
 msgstr "下載佇列為空"
 
+#, fuzzy
+#| msgid "Clear queue"
+msgid "No earlier queues"
+msgstr "清除播放佇列"
+
 msgid "No favorite albums yet"
 msgstr "暫無最愛專輯"
 
@@ -3773,6 +3781,11 @@ msgid "Nothing queued"
 msgstr "未佇列任何內容"
 
 #, fuzzy
+#| msgid "Nothing queued"
+msgid "Nothing saved"
+msgstr "未佇列任何內容"
+
+#, fuzzy
 #| msgid "Nothing played yet"
 msgid "Nothing to play here"
 msgstr "尚未播放任何內容"
@@ -3821,9 +3834,19 @@ msgid "Offline"
 msgstr ""
 
 #, fuzzy
+#| msgid "Connected devices"
+msgid "On other devices"
+msgstr "已連接裝置"
+
+#, fuzzy
 #| msgid "Repeat"
 msgid "On repeat"
 msgstr "重複播放"
+
+#, fuzzy
+#| msgid "Open on Navidrome"
+msgid "On servers"
+msgstr "在 Navidrome 上打開"
 
 #, fuzzy
 #| msgid "Search Lyrics"
@@ -4386,6 +4409,11 @@ msgid "Quality"
 msgstr ""
 
 #, fuzzy
+#| msgid "History"
+msgid "Queue history"
+msgstr "歷史紀錄"
+
+#, fuzzy
 #| msgid "Queue a track to begin"
 msgid "Queue tracks to show"
 msgstr "將曲目加入佇列的開頭"
@@ -4789,6 +4817,9 @@ msgstr "恢復預設，並保留已儲存的預設"
 msgid "Restore player layout"
 msgstr ""
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr "恢復讀音、卡拉 OK、字體和佈局；儲存保持不變"
 
@@ -4948,6 +4979,9 @@ msgstr ""
 msgid "Save preset"
 msgstr "儲存至"
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr "儲存"
 
@@ -4971,6 +5005,22 @@ msgid "Saved preset"
 msgstr "儲存至"
 
 msgid "Saved to"
+msgstr "儲存至"
+
+msgid "Saved today from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved today"
+msgstr "儲存至"
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved {date}"
 msgstr "儲存至"
 
 msgid "Saved"
@@ -5849,6 +5899,9 @@ msgstr ""
 msgid "The old invite no longer lets anyone in"
 msgstr "元資料已經不再能編輯"
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr "房間已結束"
 
@@ -5881,6 +5934,9 @@ msgstr "TheAudioDB 藝人 ID"
 
 msgid "Theme"
 msgstr "主題"
+
+msgid "There is no playback to continue"
+msgstr ""
 
 msgid "These emoji match"
 msgstr ""
@@ -5938,6 +5994,11 @@ msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
 msgstr ""
+
+#, fuzzy
+#| msgid "Metadata editing is no longer available"
+msgid "This queue is no longer kept"
+msgstr "元資料已經不再能編輯"
 
 msgid "This replaces the room's queue."
 msgstr ""
@@ -6597,6 +6658,11 @@ msgstr "是"
 msgid "not in the last"
 msgstr ""
 
+#, fuzzy
+#| msgid "Window"
+msgid "now"
+msgstr "視窗"
+
 msgid "of these rules"
 msgstr ""
 
@@ -6669,6 +6735,12 @@ msgid "{count} folder"
 msgid_plural "{count} folders"
 msgstr[0] "已選擇 {count} 個資料夾"
 
+#, fuzzy
+#| msgid "{count} day ago"
+#| msgid_plural "{count} days ago"
+msgid "{count} h"
+msgstr "{count} 天之前"
+
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] ""
@@ -6679,6 +6751,12 @@ msgstr[0] ""
 
 msgid "{count} listening"
 msgstr "{count} 人正在收聽"
+
+#, fuzzy
+#| msgid "{count} album"
+#| msgid_plural "{count} albums"
+msgid "{count} min"
+msgstr "{count} 張專輯"
 
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
@@ -6793,6 +6871,12 @@ msgstr "{name} 的房間"
 msgid "{n} lines have no time yet"
 msgstr ""
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{position} of {total}"
+msgstr "已選擇 {count} 個資料夾"
+
 msgid "{room} can't be reached right now"
 msgstr "目前無法連接房間 {room}"
 
@@ -6807,6 +6891,13 @@ msgstr ""
 
 msgid "{stage}: {completed}"
 msgstr ""
+
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] "已選擇 {count} 個資料夾"
 
 msgid "{title} and {count} more"
 msgstr ""
@@ -6975,11 +7066,6 @@ msgstr "歡迎使用 Rufin 安裝程序"
 
 #~ msgid "kbps"
 #~ msgstr "kbps"
-
-#, fuzzy
-#~| msgid "Window"
-#~ msgid "now"
-#~ msgstr "視窗"
 
 #~ msgid "All tracks"
 #~ msgstr "所有曲目"

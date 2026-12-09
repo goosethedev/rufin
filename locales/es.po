@@ -453,6 +453,9 @@ msgstr "Un dispositivo en otra red necesita un relay y una invitación"
 msgid "A new update is available, restart to apply"
 msgstr "Hay una actualización disponible, reinicie para aplicarla"
 
+msgid "A queue you replace or clear is kept here."
+msgstr ""
+
 msgid "A server reached at its local address is not cached"
 msgstr "Un servidor alcanzado en su ubicación local no está en caché"
 
@@ -3462,6 +3465,11 @@ msgstr "No hay una ruta al servidor en caché aún"
 msgid "No downloads queued"
 msgstr "No hay descargas pendientes"
 
+#, fuzzy
+#| msgid "Clear queue"
+msgid "No earlier queues"
+msgstr "Vaciar cola de reproducción"
+
 msgid "No favorite albums yet"
 msgstr "Aún no hay álbumes favoritos"
 
@@ -3628,6 +3636,11 @@ msgstr "No se está reproduciendo nada"
 msgid "Nothing queued"
 msgstr "No hay nada en la cola"
 
+#, fuzzy
+#| msgid "Nothing queued"
+msgid "Nothing saved"
+msgstr "No hay nada en la cola"
+
 msgid "Nothing to play here"
 msgstr "No hay nada que reproducir aquí"
 
@@ -3670,8 +3683,18 @@ msgstr ""
 msgid "Offline"
 msgstr "Sin conexión"
 
+#, fuzzy
+#| msgid "Connected devices"
+msgid "On other devices"
+msgstr "Dispositivos conectados"
+
 msgid "On repeat"
 msgstr "En repetición"
+
+#, fuzzy
+#| msgid "Open on server"
+msgid "On servers"
+msgstr "Abrir en el servidor"
 
 msgid "On this network only"
 msgstr "Solo en esta red"
@@ -4167,6 +4190,11 @@ msgstr "Q"
 msgid "Quality"
 msgstr ""
 
+#, fuzzy
+#| msgid "History"
+msgid "Queue history"
+msgstr "Historial"
+
 msgid "Queue tracks to show"
 msgstr "Pistas en la cola que mostrar"
 
@@ -4515,6 +4543,9 @@ msgstr "Recuperar predeterminados sin eliminar preajustes guardados"
 msgid "Restore player layout"
 msgstr "Restaurar la disposición del reproductor"
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr "Recuperar lecturas, karaoke y fuentes; el almacenamiento se queda"
 
@@ -4670,6 +4701,9 @@ msgstr "Guardar automáticamente los cambios de las listas de reproducción"
 msgid "Save preset"
 msgstr "Guardar preajuste"
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr "Guardar"
 
@@ -4690,6 +4724,22 @@ msgid "Saved preset"
 msgstr "Preajuste guardado"
 
 msgid "Saved to"
+msgstr "Guardado en"
+
+msgid "Saved today from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved today"
+msgstr "Guardado en"
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved {date}"
 msgstr "Guardado en"
 
 msgid "Saved"
@@ -5483,6 +5533,9 @@ msgstr ""
 msgid "The old invite no longer lets anyone in"
 msgstr "Esta invitación ya no es válida"
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr "La sala finalizó"
 
@@ -5517,6 +5570,9 @@ msgstr "ID de artista de TheAudioDB"
 
 msgid "Theme"
 msgstr "Tema"
+
+msgid "There is no playback to continue"
+msgstr ""
 
 msgid "These emoji match"
 msgstr "Estos emojis concuerdan"
@@ -5570,6 +5626,11 @@ msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
 msgstr "Esta lista de reproducción solo acepta pistas de {source}"
+
+#, fuzzy
+#| msgid "This invite is no longer valid"
+msgid "This queue is no longer kept"
+msgstr "Esta invitación ya no es válida"
 
 msgid "This replaces the room's queue."
 msgstr ""
@@ -6186,6 +6247,11 @@ msgstr "está"
 msgid "not in the last"
 msgstr "no en lo último"
 
+#, fuzzy
+#| msgid "Window"
+msgid "now"
+msgstr "Ventana"
+
 msgid "of these rules"
 msgstr "de estas reglas"
 
@@ -6257,6 +6323,12 @@ msgid_plural "{count} folders"
 msgstr[0] "{count} carpeta"
 msgstr[1] "{count} carpetas"
 
+#, fuzzy
+#| msgid "{count} play"
+#| msgid_plural "{count} plays"
+msgid "{count} h"
+msgstr "{count} reproducción"
+
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] "{count} línea no se pudo leer."
@@ -6269,6 +6341,12 @@ msgstr[1] "{count} reproducciones ya estaban en Rufin."
 
 msgid "{count} listening"
 msgstr "{count} escuchando"
+
+#, fuzzy
+#| msgid "{count} album"
+#| msgid_plural "{count} albums"
+msgid "{count} min"
+msgstr "{count} álbum"
 
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
@@ -6392,6 +6470,11 @@ msgstr "Sala de {name}"
 msgid "{n} lines have no time yet"
 msgstr ""
 
+#, fuzzy
+#| msgid "{status} · {stage} {completed}{total}"
+msgid "{position} of {total}"
+msgstr "{status} · {stage} {completed}{total}"
+
 msgid "{room} can't be reached right now"
 msgstr ""
 
@@ -6406,6 +6489,13 @@ msgstr "{stage}: {completed} / {total}"
 
 msgid "{stage}: {completed}"
 msgstr "{stage}: {completed}"
+
+#, fuzzy
+#| msgid "{title} and {count} more"
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] "{title} y {count} más"
+msgstr[1] "{title} y {count} más"
 
 msgid "{title} and {count} more"
 msgstr "{title} y {count} más"
@@ -6631,11 +6721,6 @@ msgstr "Bienvenido al instalador de Rufin"
 #~ msgid "Home blocks"
 #~ msgstr "Bloques de inicio"
 
-#, fuzzy
-#~| msgid "{status} · {stage} {completed}{total}"
-#~ msgid "{shown} of {total} shown"
-#~ msgstr "{status} · {stage} {completed}{total}"
-
 #~ msgid "128 kbps"
 #~ msgstr "128 kbps"
 
@@ -6656,11 +6741,6 @@ msgstr "Bienvenido al instalador de Rufin"
 
 #~ msgid "Use the server's Instant Mix for Radio and Auto DJ."
 #~ msgstr "Usa el Mix Instantáneo del servidor para Radio y Auto DJ."
-
-#, fuzzy
-#~| msgid "Window"
-#~ msgid "now"
-#~ msgstr "Ventana"
 
 #~ msgid "All tracks"
 #~ msgstr "Todas las pistas"

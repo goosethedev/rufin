@@ -398,6 +398,9 @@ msgstr ""
 msgid "A new update is available, restart to apply"
 msgstr ""
 
+msgid "A queue you replace or clear is kept here."
+msgstr ""
+
 msgid "A server reached at its local address is not cached"
 msgstr ""
 
@@ -3694,6 +3697,11 @@ msgstr ""
 msgid "No downloads queued"
 msgstr "Download messo in coda"
 
+#, fuzzy
+#| msgid "Clear queue"
+msgid "No earlier queues"
+msgstr "Rimuovi coda"
+
 msgid "No favorite albums yet"
 msgstr ""
 
@@ -3858,6 +3866,11 @@ msgstr ""
 msgid "Nothing queued"
 msgstr ""
 
+#, fuzzy
+#| msgid "Diagnostic log saved"
+msgid "Nothing saved"
+msgstr "Log di diagnostica salvati"
+
 msgid "Nothing to play here"
 msgstr ""
 
@@ -3900,8 +3913,18 @@ msgstr ""
 msgid "Offline"
 msgstr ""
 
+#, fuzzy
+#| msgid "Connected"
+msgid "On other devices"
+msgstr "Connesso"
+
 msgid "On repeat"
 msgstr ""
+
+#, fuzzy
+#| msgid "Add Rule"
+msgid "On servers"
+msgstr "Aggiungi Regola"
 
 #, fuzzy
 #| msgid "Casting network"
@@ -4403,6 +4426,9 @@ msgstr ""
 msgid "Quality"
 msgstr ""
 
+msgid "Queue history"
+msgstr ""
+
 msgid "Queue tracks to show"
 msgstr ""
 
@@ -4789,6 +4815,9 @@ msgstr ""
 msgid "Restore player layout"
 msgstr ""
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
@@ -4952,6 +4981,9 @@ msgstr ""
 msgid "Save preset"
 msgstr ""
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr ""
 
@@ -4971,6 +5003,20 @@ msgstr ""
 
 msgid "Saved to"
 msgstr ""
+
+msgid "Saved today from {client}"
+msgstr ""
+
+msgid "Saved today"
+msgstr ""
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Add folder"
+msgid "Saved {date}"
+msgstr "Aggiungi cartella"
 
 msgid "Saved"
 msgstr ""
@@ -5806,6 +5852,9 @@ msgstr ""
 msgid "The old invite no longer lets anyone in"
 msgstr "Artista non disponibile"
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr ""
 
@@ -5837,6 +5886,9 @@ msgid "TheAudioDB artist ID"
 msgstr ""
 
 msgid "Theme"
+msgstr ""
+
+msgid "There is no playback to continue"
 msgstr ""
 
 msgid "These emoji match"
@@ -5895,6 +5947,11 @@ msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
 msgstr ""
+
+#, fuzzy
+#| msgid "Artist unavailable"
+msgid "This queue is no longer kept"
+msgstr "Artista non disponibile"
 
 msgid "This replaces the room's queue."
 msgstr ""
@@ -6541,6 +6598,9 @@ msgstr ""
 msgid "not in the last"
 msgstr ""
 
+msgid "now"
+msgstr ""
+
 msgid "of these rules"
 msgstr ""
 
@@ -6613,6 +6673,11 @@ msgid_plural "{count} folders"
 msgstr[0] "Connessione fallita"
 msgstr[1] "Connessione fallita"
 
+#, fuzzy
+#| msgid "Connection failed"
+msgid "{count} h"
+msgstr "Connessione fallita"
+
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] ""
@@ -6627,6 +6692,11 @@ msgstr[1] ""
 #| msgid "Delete Playlist"
 msgid "{count} listening"
 msgstr "Cancella Playlist"
+
+#, fuzzy
+#| msgid "Connection failed"
+msgid "{count} min"
+msgstr "Connessione fallita"
 
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
@@ -6740,6 +6810,11 @@ msgstr ""
 msgid "{n} lines have no time yet"
 msgstr ""
 
+#, fuzzy
+#| msgid "Artwork"
+msgid "{position} of {total}"
+msgstr "Copertina"
+
 msgid "{room} can't be reached right now"
 msgstr ""
 
@@ -6754,6 +6829,13 @@ msgstr ""
 
 msgid "{stage}: {completed}"
 msgstr ""
+
+#, fuzzy
+#| msgid "Connection failed"
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] "Connessione fallita"
+msgstr[1] "Connessione fallita"
 
 msgid "{title} and {count} more"
 msgstr ""

@@ -407,6 +407,9 @@ msgstr ""
 msgid "A new update is available, restart to apply"
 msgstr ""
 
+msgid "A queue you replace or clear is kept here."
+msgstr ""
+
 msgid "A server reached at its local address is not cached"
 msgstr ""
 
@@ -3952,6 +3955,11 @@ msgstr "Vēl nav kešota servera ceļa"
 msgid "No downloads queued"
 msgstr "Lejupielādēt no rindas"
 
+#, fuzzy
+#| msgid "Clear queue"
+msgid "No earlier queues"
+msgstr "Notīrīt rindu"
+
 msgid "No favorite albums yet"
 msgstr "Vēl nav iecienītāko albumu"
 
@@ -4135,6 +4143,11 @@ msgid "Nothing queued"
 msgstr "Rindā nav neviena elementa"
 
 #, fuzzy
+#| msgid "Nothing queued"
+msgid "Nothing saved"
+msgstr "Rindā nav neviena elementa"
+
+#, fuzzy
 #| msgid "Nothing played yet"
 msgid "Nothing to play here"
 msgstr "Vēl nekas nav atskaņots"
@@ -4181,9 +4194,19 @@ msgid "Offline"
 msgstr ""
 
 #, fuzzy
+#| msgid "Connected"
+msgid "On other devices"
+msgstr "Savienots"
+
+#, fuzzy
 #| msgid "Repeat"
 msgid "On repeat"
 msgstr "Atkārtot"
+
+#, fuzzy
+#| msgid "Open on server"
+msgid "On servers"
+msgstr "Atvērt serverī"
 
 #, fuzzy
 #| msgid "Show artwork"
@@ -4739,6 +4762,11 @@ msgstr ""
 msgid "Quality"
 msgstr ""
 
+#, fuzzy
+#| msgid "History"
+msgid "Queue history"
+msgstr "Vēsture"
+
 msgid "Queue tracks to show"
 msgstr "Pievienojiet dziesmas rindai, lai tās tiktu rādītas"
 
@@ -5159,6 +5187,9 @@ msgstr ""
 msgid "Restore player layout"
 msgstr "Atjaunot atskaņotāja izkārtojumu"
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
@@ -5330,6 +5361,9 @@ msgstr "Automātiski saglabāt atskaņošanas saraksta izmaiņas"
 msgid "Save preset"
 msgstr "Saglabāts iepriekš iestatījums"
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr "Saglabāt"
 
@@ -5349,6 +5383,22 @@ msgid "Saved preset"
 msgstr "Saglabāts iepriekš iestatījums"
 
 msgid "Saved to"
+msgstr "Saglabāts:"
+
+msgid "Saved today from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved today"
+msgstr "Saglabāts:"
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved {date}"
 msgstr "Saglabāts:"
 
 msgid "Saved"
@@ -6294,6 +6344,9 @@ msgstr ""
 msgid "The old invite no longer lets anyone in"
 msgstr "Metadatu rediģēšana vairs nav pieejama"
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr ""
 
@@ -6330,6 +6383,9 @@ msgstr "MusicBrainz izpildītāja ID"
 
 msgid "Theme"
 msgstr "Tēma"
+
+msgid "There is no playback to continue"
+msgstr ""
 
 msgid "These emoji match"
 msgstr ""
@@ -6398,6 +6454,11 @@ msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
 msgstr "Šajā atskaņošanas sarakstā var ievietot tikai {source} dziesmas"
+
+#, fuzzy
+#| msgid "Metadata editing is no longer available"
+msgid "This queue is no longer kept"
+msgstr "Metadatu rediģēšana vairs nav pieejama"
 
 msgid "This replaces the room's queue."
 msgstr ""
@@ -7110,6 +7171,11 @@ msgstr "ir"
 msgid "not in the last"
 msgstr ""
 
+#, fuzzy
+#| msgid "Window"
+msgid "now"
+msgstr "Logs"
+
 msgid "of these rules"
 msgstr ""
 
@@ -7199,6 +7265,12 @@ msgstr[1] "izvēlētā {count} mape"
 msgstr[2] "izvēlētas {count} mapes"
 
 #, fuzzy
+#| msgid "{count} day ago"
+#| msgid_plural "{count} days ago"
+msgid "{count} h"
+msgstr "pirms {count} dienām"
+
+#, fuzzy
 #| msgid "Some playlist entries could not be imported"
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
@@ -7216,6 +7288,12 @@ msgstr[2] ""
 #| msgid "Delete Playlist"
 msgid "{count} listening"
 msgstr "Dzēst atskaņošanas sarakstu"
+
+#, fuzzy
+#| msgid "{count} album"
+#| msgid_plural "{count} albums"
+msgid "{count} min"
+msgstr "{count} albumi"
 
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
@@ -7352,6 +7430,11 @@ msgstr ""
 msgid "{n} lines have no time yet"
 msgstr ""
 
+#, fuzzy
+#| msgid "{status} · {stage} {completed}{total}"
+msgid "{position} of {total}"
+msgstr "{statuss} · {posms} {pabeigts}{kopā}"
+
 msgid "{room} can't be reached right now"
 msgstr ""
 
@@ -7374,6 +7457,15 @@ msgstr "{statuss} · {posms} {pabeigts}{kopā}"
 #| msgid "{status} · {stage} {completed}{total}"
 msgid "{stage}: {completed}"
 msgstr "{statuss} · {posms} {pabeigts}{kopā}"
+
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] "izvēlētas {count} mapes"
+msgstr[1] "izvēlētas {count} mapes"
+msgstr[2] "izvēlētas {count} mapes"
 
 msgid "{title} and {count} more"
 msgstr ""
@@ -7579,11 +7671,6 @@ msgstr "Laipni lūdzam Rufin instalācijas programmā"
 #~ msgid "Home blocks"
 #~ msgstr "Sākuma bloki"
 
-#, fuzzy
-#~| msgid "{status} · {stage} {completed}{total}"
-#~ msgid "{shown} of {total} shown"
-#~ msgstr "{statuss} · {posms} {pabeigts}{kopā}"
-
 #~ msgid "128 kbps"
 #~ msgstr "128 kbps"
 
@@ -7605,11 +7692,6 @@ msgstr "Laipni lūdzam Rufin instalācijas programmā"
 #~ msgid "Use the server's Instant Mix for Radio and Auto DJ."
 #~ msgstr ""
 #~ "Izmantot servera funkciju Instant Mix” radio un automātiskajam DJ režīmam."
-
-#, fuzzy
-#~| msgid "Window"
-#~ msgid "now"
-#~ msgstr "Logs"
 
 #~ msgid "All tracks"
 #~ msgstr "Visas dziesmas"

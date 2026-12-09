@@ -464,6 +464,9 @@ msgstr ""
 msgid "A new update is available, restart to apply"
 msgstr "Une nouvelle mise à jour est disponible, redémarrer pour l'appliquer"
 
+msgid "A queue you replace or clear is kept here."
+msgstr ""
+
 msgid "A server reached at its local address is not cached"
 msgstr "Un serveur joint à son adresse locale n’est pas mis en cache"
 
@@ -3425,6 +3428,11 @@ msgstr "Aucun chemin de serveur en cache pour le moment"
 msgid "No downloads queued"
 msgstr "Pas de téléchargements en attente"
 
+#, fuzzy
+#| msgid "Clear queue"
+msgid "No earlier queues"
+msgstr "Effacer la file d'attente"
+
 msgid "No favorite albums yet"
 msgstr "Pas encore d’albums favoris"
 
@@ -3583,6 +3591,11 @@ msgstr "Aucune lecture en cours"
 msgid "Nothing queued"
 msgstr "Rien en file d'attente"
 
+#, fuzzy
+#| msgid "Nothing queued"
+msgid "Nothing saved"
+msgstr "Rien en file d'attente"
+
 msgid "Nothing to play here"
 msgstr "Rien à jouer ici"
 
@@ -3627,8 +3640,18 @@ msgstr "Désactivé : ils ajoutent jusqu’à 50 morceaux et votent pour passer
 msgid "Offline"
 msgstr "Hors ligne"
 
+#, fuzzy
+#| msgid "Connected devices"
+msgid "On other devices"
+msgstr "Appareils connectés"
+
 msgid "On repeat"
 msgstr "En boucle"
+
+#, fuzzy
+#| msgid "Open on server"
+msgid "On servers"
+msgstr "Ouvrir sur le serveur"
 
 msgid "On this network only"
 msgstr "Sur ce réseau uniquement"
@@ -4125,6 +4148,11 @@ msgstr "Q"
 msgid "Quality"
 msgstr "Qualité"
 
+#, fuzzy
+#| msgid "History"
+msgid "Queue history"
+msgstr "Historique"
+
 msgid "Queue tracks to show"
 msgstr "Morceaux de la file d’attente à afficher"
 
@@ -4468,6 +4496,9 @@ msgstr ""
 msgid "Restore player layout"
 msgstr "Restaurer la disposition du lecteur"
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 "Rétablit les lectures, le karaoké, les polices et la mise en page ; le "
@@ -4621,6 +4652,9 @@ msgstr "Enregistrer automatiquement les modifications de playlist"
 msgid "Save preset"
 msgstr "Enregistrer le préréglage"
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr "Enregistrer"
 
@@ -4641,6 +4675,22 @@ msgid "Saved preset"
 msgstr "Préréglage enregistré"
 
 msgid "Saved to"
+msgstr "Enregistré dans"
+
+msgid "Saved today from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved today"
+msgstr "Enregistré dans"
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved {date}"
 msgstr "Enregistré dans"
 
 msgid "Saved"
@@ -5421,6 +5471,9 @@ msgstr "L’hôte contrôle la lecture"
 msgid "The old invite no longer lets anyone in"
 msgstr "L’ancienne invitation ne permet plus à personne d’entrer"
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr "Le salon est terminé"
 
@@ -5455,6 +5508,11 @@ msgstr "ID d’artiste TheAudioDB"
 
 msgid "Theme"
 msgstr "Thème"
+
+#, fuzzy
+#| msgid "The room is not playing this song"
+msgid "There is no playback to continue"
+msgstr "Le salon ne lit pas ce morceau"
 
 msgid "These emoji match"
 msgstr "Ces émojis correspondent"
@@ -5506,6 +5564,11 @@ msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
 msgstr "Cette playlist n’accepte que les morceaux de {source}"
+
+#, fuzzy
+#| msgid "This invite is no longer valid"
+msgid "This queue is no longer kept"
+msgstr "Cette invitation n’est plus valide"
 
 msgid "This replaces the room's queue."
 msgstr "Cela remplace la file d’attente du salon."
@@ -6099,6 +6162,11 @@ msgstr "est"
 msgid "not in the last"
 msgstr "pas dans les derniers"
 
+#, fuzzy
+#| msgid "Window"
+msgid "now"
+msgstr "Fenêtre"
+
 msgid "of these rules"
 msgstr "de ces règles"
 
@@ -6168,6 +6236,12 @@ msgid_plural "{count} folders"
 msgstr[0] "{count} dossier"
 msgstr[1] "{count} dossiers"
 
+#, fuzzy
+#| msgid "{count} play"
+#| msgid_plural "{count} plays"
+msgid "{count} h"
+msgstr "{count} lecture"
+
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] "{count} ligne ne peut être lue."
@@ -6180,6 +6254,12 @@ msgstr[1] "{count} écoutes étaient déjà dans Rufin."
 
 msgid "{count} listening"
 msgstr "{count} à l’écoute"
+
+#, fuzzy
+#| msgid "{count} album"
+#| msgid_plural "{count} albums"
+msgid "{count} min"
+msgstr "{count} album"
 
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
@@ -6285,6 +6365,11 @@ msgstr "Salon de {name}"
 msgid "{n} lines have no time yet"
 msgstr "{n} lignes n’ont pas encore de minutage"
 
+#, fuzzy
+#| msgid "{shown} of {total} shown"
+msgid "{position} of {total}"
+msgstr "{shown} sur {total} affichés"
+
 msgid "{room} can't be reached right now"
 msgstr "{room} est injoignable pour le moment"
 
@@ -6299,6 +6384,13 @@ msgstr "{stage} : {completed} / {total}"
 
 msgid "{stage}: {completed}"
 msgstr "{stage} : {completed}"
+
+#, fuzzy
+#| msgid "{title} and {count} more"
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] "{title} et {count} de plus"
+msgstr[1] "{title} et {count} de plus"
 
 msgid "{title} and {count} more"
 msgstr "{title} et {count} de plus"
@@ -6489,9 +6581,6 @@ msgstr "Bienvenue dans l’installation de Rufin"
 #~ msgid "Share songs"
 #~ msgstr "Partager les morceaux"
 
-#~ msgid "The room is not playing this song"
-#~ msgstr "Le salon ne lit pas ce morceau"
-
 #~ msgid "This room does not share songs"
 #~ msgstr "Ce salon ne partage pas de morceaux"
 
@@ -6549,9 +6638,6 @@ msgstr "Bienvenue dans l’installation de Rufin"
 #~ "Lire les sélections du serveur ; celles de Rufin comblent le manque quand "
 #~ "il en propose trop peu"
 
-#~ msgid "{shown} of {total} shown"
-#~ msgstr "{shown} sur {total} affichés"
-
 #~ msgid "128 kbps"
 #~ msgstr "128 kbps"
 
@@ -6572,11 +6658,6 @@ msgstr "Bienvenue dans l’installation de Rufin"
 
 #~ msgid "Use the server's Instant Mix for Radio and Auto DJ."
 #~ msgstr "Utiliser le mix instantané du serveur pour la radio et l’Auto DJ."
-
-#, fuzzy
-#~| msgid "Window"
-#~ msgid "now"
-#~ msgstr "Fenêtre"
 
 #~ msgid "All tracks"
 #~ msgstr "Tous les morceaux"

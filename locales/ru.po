@@ -448,6 +448,9 @@ msgstr "Устройству в другой сети требуется рет�
 msgid "A new update is available, restart to apply"
 msgstr "Доступно новое обновление, перезагрузите, чтобы применить"
 
+msgid "A queue you replace or clear is kept here."
+msgstr ""
+
 msgid "A server reached at its local address is not cached"
 msgstr "Сервер, к которому обращаются по его локальному адресу, не кэшируется"
 
@@ -3510,6 +3513,11 @@ msgstr "Пока нет кэшированных путей к серверу"
 msgid "No downloads queued"
 msgstr "Нет загрузок в очереди"
 
+#, fuzzy
+#| msgid "Clear queue"
+msgid "No earlier queues"
+msgstr "Очистить очередь"
+
 msgid "No favorite albums yet"
 msgstr "Пока нет избранных альбомов"
 
@@ -3676,6 +3684,11 @@ msgstr "Не играет"
 msgid "Nothing queued"
 msgstr "В очереди ничего нет"
 
+#, fuzzy
+#| msgid "Nothing queued"
+msgid "Nothing saved"
+msgstr "В очереди ничего нет"
+
 msgid "Nothing to play here"
 msgstr "Здесь нечего воспроизводить"
 
@@ -3718,8 +3731,18 @@ msgstr ""
 msgid "Offline"
 msgstr "Оффлайн"
 
+#, fuzzy
+#| msgid "Connected devices"
+msgid "On other devices"
+msgstr "Подключенные устройства"
+
 msgid "On repeat"
 msgstr "На повторе"
+
+#, fuzzy
+#| msgid "Open on server"
+msgid "On servers"
+msgstr "Открыть на сервере"
 
 msgid "On this network only"
 msgstr "Только в этой сети"
@@ -4226,6 +4249,11 @@ msgstr "Q"
 msgid "Quality"
 msgstr ""
 
+#, fuzzy
+#| msgid "History"
+msgid "Queue history"
+msgstr "История"
+
 msgid "Queue tracks to show"
 msgstr "Отобразить треки в очереди"
 
@@ -4584,6 +4612,9 @@ msgstr "Восстановить настройки по умолчанию, н�
 msgid "Restore player layout"
 msgstr "Восстановить макет плеера"
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
@@ -4738,6 +4769,9 @@ msgstr "Автоматически сохранять изменения в пл
 msgid "Save preset"
 msgstr "Сохранить пресет"
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr "Сохранить"
 
@@ -4760,6 +4794,22 @@ msgid "Saved preset"
 msgstr "Сохраненный пресет"
 
 msgid "Saved to"
+msgstr "Сохранено в"
+
+msgid "Saved today from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved today"
+msgstr "Сохранено в"
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved {date}"
 msgstr "Сохранено в"
 
 msgid "Saved"
@@ -5553,6 +5603,9 @@ msgstr ""
 msgid "The old invite no longer lets anyone in"
 msgstr "Это приглашение больше недействительно"
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr "Комната закончилась"
 
@@ -5587,6 +5640,11 @@ msgstr "Идентификатор исполнителя TheAudioDB"
 
 msgid "Theme"
 msgstr "Тема"
+
+#, fuzzy
+#| msgid "The room is not playing this song"
+msgid "There is no playback to continue"
+msgstr "В комнате не воспроизводится эта песня"
 
 msgid "These emoji match"
 msgstr "Эти эмодзи соответствуют"
@@ -5644,6 +5702,11 @@ msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
 msgstr "В этот плейлист можно добавлять только треки из источника {source}"
+
+#, fuzzy
+#| msgid "This invite is no longer valid"
+msgid "This queue is no longer kept"
+msgstr "Это приглашение больше недействительно"
 
 msgid "This replaces the room's queue."
 msgstr ""
@@ -6276,6 +6339,11 @@ msgstr "является"
 msgid "not in the last"
 msgstr "не за последние"
 
+#, fuzzy
+#| msgid "Window"
+msgid "now"
+msgstr "Окно"
+
 msgid "of these rules"
 msgstr "этих правил"
 
@@ -6354,6 +6422,12 @@ msgstr[0] "{count} папка"
 msgstr[1] "{count} папки"
 msgstr[2] "{count} папок"
 
+#, fuzzy
+#| msgid "{count} play"
+#| msgid_plural "{count} plays"
+msgid "{count} h"
+msgstr "{count} воспроизведение"
+
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] "Не удалось прочитать {count} строку."
@@ -6368,6 +6442,12 @@ msgstr[2] "{count} прослушиваний уже было в Rufin."
 
 msgid "{count} listening"
 msgstr "{count} слушают"
+
+#, fuzzy
+#| msgid "{count} album"
+#| msgid_plural "{count} albums"
+msgid "{count} min"
+msgstr "{count} альбом"
 
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
@@ -6506,6 +6586,11 @@ msgstr "Комната {name}"
 msgid "{n} lines have no time yet"
 msgstr ""
 
+#, fuzzy
+#| msgid "{stage} ({count} of {total} tracks)"
+msgid "{position} of {total}"
+msgstr "{stage} ({count} из {total} треков)"
+
 msgid "{room} can't be reached right now"
 msgstr ""
 
@@ -6520,6 +6605,14 @@ msgstr "{stage}: {completed} / {total}"
 
 msgid "{stage}: {completed}"
 msgstr "{stage}: {completed}"
+
+#, fuzzy
+#| msgid "{name} added {count} songs"
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] "{name} добавил(-а) {count} песен"
+msgstr[1] "{name} добавил(-а) {count} песен"
+msgstr[2] "{name} добавил(-а) {count} песен"
 
 #, fuzzy
 #| msgid "{name} added {count} songs"
@@ -6709,9 +6802,6 @@ msgstr "Добро пожаловать в программу установки
 #~ msgid "Share songs"
 #~ msgstr "Поделиться песнями"
 
-#~ msgid "The room is not playing this song"
-#~ msgstr "В комнате не воспроизводится эта песня"
-
 #~ msgid "This room does not share songs"
 #~ msgstr "В этой комнате нет общих песен"
 
@@ -6768,11 +6858,6 @@ msgstr "Добро пожаловать в программу установки
 #~ msgid "Home blocks"
 #~ msgstr "Основные блоки"
 
-#, fuzzy
-#~| msgid "{stage} ({count} of {total} tracks)"
-#~ msgid "{shown} of {total} shown"
-#~ msgstr "{stage} ({count} из {total} треков)"
-
 #~ msgid "128 kbps"
 #~ msgstr "128 кбит/с"
 
@@ -6793,11 +6878,6 @@ msgstr "Добро пожаловать в программу установки
 
 #~ msgid "Use the server's Instant Mix for Radio and Auto DJ."
 #~ msgstr "Использовать «Мгновенный микс» сервера для радио и «Авто-DJ»."
-
-#, fuzzy
-#~| msgid "Window"
-#~ msgid "now"
-#~ msgstr "Окно"
 
 #~ msgid "All tracks"
 #~ msgstr "Все треки"

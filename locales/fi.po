@@ -362,6 +362,9 @@ msgid "A new update is available, restart to apply"
 msgstr ""
 "Uusi päivitys on saatavilla. Käynnistä uudelleen toteuttaaksesi päivityksen"
 
+msgid "A queue you replace or clear is kept here."
+msgstr ""
+
 msgid "A server reached at its local address is not cached"
 msgstr ""
 
@@ -3605,6 +3608,11 @@ msgstr ""
 msgid "No downloads queued"
 msgstr "Ei latauksia jonossa"
 
+#, fuzzy
+#| msgid "Clear queue"
+msgid "No earlier queues"
+msgstr "Tyhjennä jono"
+
 msgid "No favorite albums yet"
 msgstr "Ei suosikkialbumeja vielä"
 
@@ -3790,6 +3798,11 @@ msgid "Nothing queued"
 msgstr "Ei mitään jonossa"
 
 #, fuzzy
+#| msgid "Nothing queued"
+msgid "Nothing saved"
+msgstr "Ei mitään jonossa"
+
+#, fuzzy
 #| msgid "Nothing played yet"
 msgid "Nothing to play here"
 msgstr "Mitään ei ole vielä toistettu"
@@ -3834,9 +3847,19 @@ msgid "Offline"
 msgstr ""
 
 #, fuzzy
+#| msgid "Connected devices"
+msgid "On other devices"
+msgstr "Yhdistetyt laitteet"
+
+#, fuzzy
 #| msgid "Repeat"
 msgid "On repeat"
 msgstr "Kertaa"
+
+#, fuzzy
+#| msgid "Open on server"
+msgid "On servers"
+msgstr "Avaa palvelimella"
 
 msgid "On this network only"
 msgstr "Vain tässä verkossa"
@@ -4377,6 +4400,11 @@ msgid "Quality"
 msgstr ""
 
 #, fuzzy
+#| msgid "History"
+msgid "Queue history"
+msgstr "Historia"
+
+#, fuzzy
 #| msgid "Queue a track to begin"
 msgid "Queue tracks to show"
 msgstr "Aseta kappale jonoon aloittaaksesi"
@@ -4792,6 +4820,9 @@ msgstr ""
 msgid "Restore player layout"
 msgstr "Palauta soittimen asettelu"
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
@@ -4959,6 +4990,9 @@ msgstr "Tallenna soittolistan muutokset automaattisesti"
 msgid "Save preset"
 msgstr "Tallennettu esiasetus"
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr "Tallenna"
 
@@ -4978,6 +5012,22 @@ msgstr "Tallennettu esiasetus"
 
 msgid "Saved to"
 msgstr ""
+
+msgid "Saved today from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved"
+msgid "Saved today"
+msgstr "Tallennettu"
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Add folder"
+msgid "Saved {date}"
+msgstr "Lisää kansio"
 
 msgid "Saved"
 msgstr "Tallennettu"
@@ -5895,6 +5945,9 @@ msgstr ""
 msgid "The old invite no longer lets anyone in"
 msgstr "Metatietojen muokkaaminen ei ole enää saatavilla"
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr ""
 
@@ -5927,6 +5980,9 @@ msgstr ""
 
 msgid "Theme"
 msgstr "Teema"
+
+msgid "There is no playback to continue"
+msgstr ""
 
 msgid "These emoji match"
 msgstr "Nämä emojit vastaavat"
@@ -5988,6 +6044,11 @@ msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
 msgstr ""
+
+#, fuzzy
+#| msgid "Metadata editing is no longer available"
+msgid "This queue is no longer kept"
+msgstr "Metatietojen muokkaaminen ei ole enää saatavilla"
 
 msgid "This replaces the room's queue."
 msgstr ""
@@ -6684,6 +6745,11 @@ msgstr "on"
 msgid "not in the last"
 msgstr ""
 
+#, fuzzy
+#| msgid "Window"
+msgid "now"
+msgstr "Ikkuna"
+
 msgid "of these rules"
 msgstr ""
 
@@ -6763,6 +6829,12 @@ msgid_plural "{count} folders"
 msgstr[0] "{count} kansio valittu"
 msgstr[1] "{count} kansiota valittu"
 
+#, fuzzy
+#| msgid "{count} day ago"
+#| msgid_plural "{count} days ago"
+msgid "{count} h"
+msgstr "{count} päivä sitten"
+
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] ""
@@ -6777,6 +6849,12 @@ msgstr[1] ""
 #| msgid "Delete Playlist"
 msgid "{count} listening"
 msgstr "Poista soittolista"
+
+#, fuzzy
+#| msgid "{count} album"
+#| msgid_plural "{count} albums"
+msgid "{count} min"
+msgstr "{count} albumi"
 
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
@@ -6905,6 +6983,12 @@ msgstr ""
 msgid "{n} lines have no time yet"
 msgstr ""
 
+#, fuzzy
+#| msgid "{count} folder selected"
+#| msgid_plural "{count} folders selected"
+msgid "{position} of {total}"
+msgstr "{count} kansio valittu"
+
 msgid "{room} can't be reached right now"
 msgstr ""
 
@@ -6919,6 +7003,13 @@ msgstr ""
 
 msgid "{stage}: {completed}"
 msgstr ""
+
+#, fuzzy
+#| msgid "{name} added {count} songs"
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] "{name} lisäsi {count} kappaletta"
+msgstr[1] "{name} lisäsi {count} kappaletta"
 
 #, fuzzy
 #| msgid "{name} added {count} songs"
@@ -7098,11 +7189,6 @@ msgstr "Tervetuloa Rufinin asennukseen"
 
 #~ msgid "Queue and transitions"
 #~ msgstr "Jono ja siirtymät"
-
-#, fuzzy
-#~| msgid "Window"
-#~ msgid "now"
-#~ msgstr "Ikkuna"
 
 #~ msgid "All tracks"
 #~ msgstr "Kaikki kappaleet"

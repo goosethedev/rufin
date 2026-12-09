@@ -450,6 +450,9 @@ msgstr "Başka bir ağdaki cihaz için bir aktarıcı ve davet gerekir"
 msgid "A new update is available, restart to apply"
 msgstr "Yeni bir güncelleme mevcut, uygulamak için yeniden başlatın"
 
+msgid "A queue you replace or clear is kept here."
+msgstr ""
+
 msgid "A server reached at its local address is not cached"
 msgstr "Yerel adresi üzerinden erişilen bir sunucu önbelleğe alınmaz"
 
@@ -3434,6 +3437,11 @@ msgstr "Henüz önbelleğe alınmış sunucu yolu yok"
 msgid "No downloads queued"
 msgstr "Kuyrukta indirme yok"
 
+#, fuzzy
+#| msgid "Clear queue"
+msgid "No earlier queues"
+msgstr "Kuyruğu temizle"
+
 msgid "No favorite albums yet"
 msgstr "Henüz favori albüm yok"
 
@@ -3600,6 +3608,11 @@ msgstr "Çalan bir şey yok"
 msgid "Nothing queued"
 msgstr "Kuyrukta bir şey yok"
 
+#, fuzzy
+#| msgid "Nothing queued"
+msgid "Nothing saved"
+msgstr "Kuyrukta bir şey yok"
+
 msgid "Nothing to play here"
 msgstr "Burada oynatılacak bir şey yok"
 
@@ -3642,8 +3655,18 @@ msgstr ""
 msgid "Offline"
 msgstr "Çevrimdışı"
 
+#, fuzzy
+#| msgid "Connected devices"
+msgid "On other devices"
+msgstr "Bağlı cihazlar"
+
 msgid "On repeat"
 msgstr "Tekrar tekrar"
+
+#, fuzzy
+#| msgid "Open on server"
+msgid "On servers"
+msgstr "Sunucuda aç"
 
 msgid "On this network only"
 msgstr "Yalnızca bu ağda"
@@ -4139,6 +4162,11 @@ msgstr "Q"
 msgid "Quality"
 msgstr "Kalite"
 
+#, fuzzy
+#| msgid "History"
+msgid "Queue history"
+msgstr "Geçmiş"
+
 msgid "Queue tracks to show"
 msgstr "Gösterilecek parçaları kuyruğa al"
 
@@ -4487,6 +4515,9 @@ msgstr "Kaydedilmiş ön ayarları silmeden varsayılanları geri yükle"
 msgid "Restore player layout"
 msgstr "Oynatıcı düzenini geri yükle"
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 "Okunuşları, karaokeyi, yazı tiplerini ve düzeni geri yükle; depolama korunur"
@@ -4641,6 +4672,9 @@ msgstr "Çalma listesi değişikliklerini otomatik kaydet"
 msgid "Save preset"
 msgstr "Ön ayarı kaydet"
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr "Kaydet"
 
@@ -4661,6 +4695,22 @@ msgid "Saved preset"
 msgstr "Ön ayar kaydedildi"
 
 msgid "Saved to"
+msgstr "Şuraya kaydedildi"
+
+msgid "Saved today from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved today"
+msgstr "Şuraya kaydedildi"
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved {date}"
 msgstr "Şuraya kaydedildi"
 
 msgid "Saved"
@@ -5447,6 +5497,9 @@ msgstr ""
 msgid "The old invite no longer lets anyone in"
 msgstr "Bu davet artık geçerli değil"
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr "Oda kapatıldı"
 
@@ -5480,6 +5533,9 @@ msgstr "TheAudioDB sanatçı kimliği"
 
 msgid "Theme"
 msgstr "Tema"
+
+msgid "There is no playback to continue"
+msgstr ""
 
 msgid "These emoji match"
 msgstr "Bu emojiler eşleşiyor"
@@ -5533,6 +5589,11 @@ msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
 msgstr "Bu çalma listesi yalnızca {source} parçalarını kabul eder"
+
+#, fuzzy
+#| msgid "This invite is no longer valid"
+msgid "This queue is no longer kept"
+msgstr "Bu davet artık geçerli değil"
 
 msgid "This replaces the room's queue."
 msgstr ""
@@ -6146,6 +6207,11 @@ msgstr "şudur"
 msgid "not in the last"
 msgstr "son ... içinde değil"
 
+#, fuzzy
+#| msgid "Window"
+msgid "now"
+msgstr "Pencere"
+
 msgid "of these rules"
 msgstr "bu kurallardan"
 
@@ -6214,6 +6280,12 @@ msgid_plural "{count} folders"
 msgstr[0] "{count} klasör"
 msgstr[1] "{count} klasörler"
 
+#, fuzzy
+#| msgid "{count} play"
+#| msgid_plural "{count} plays"
+msgid "{count} h"
+msgstr "{count} çalma"
+
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] "{count} satır okunamadı."
@@ -6226,6 +6298,12 @@ msgstr[1] "{count} dinlemeler zaten Rufin'deydi."
 
 msgid "{count} listening"
 msgstr "{count} dinleyici"
+
+#, fuzzy
+#| msgid "{count} album"
+#| msgid_plural "{count} albums"
+msgid "{count} min"
+msgstr "{count} albüm"
 
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
@@ -6347,6 +6425,11 @@ msgstr "{name} adlı kişinin odası"
 msgid "{n} lines have no time yet"
 msgstr ""
 
+#, fuzzy
+#| msgid "{shown} of {total} shown"
+msgid "{position} of {total}"
+msgstr "{total} içinden {shown} gösteriliyor"
+
 msgid "{room} can't be reached right now"
 msgstr ""
 
@@ -6361,6 +6444,13 @@ msgstr "{stage}: {completed} / {total}"
 
 msgid "{stage}: {completed}"
 msgstr "{stage}: {completed}"
+
+#, fuzzy
+#| msgid "{title} and {count} more"
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] "{title} ve {count} tane daha"
+msgstr[1] "{title} ve {count} tane daha"
 
 msgid "{title} and {count} more"
 msgstr "{title} ve {count} tane daha"
@@ -6585,9 +6675,6 @@ msgstr "Rufin Kurulumuna Hoş Geldiniz"
 #~ msgstr ""
 #~ "Sunucunun kendi seçimlerini oynayın; Rufin, sayı yetersiz olduğu yerlerde "
 #~ "boşlukları doldursun"
-
-#~ msgid "{shown} of {total} shown"
-#~ msgstr "{total} içinden {shown} gösteriliyor"
 
 #~ msgid "128 kbps"
 #~ msgstr "128 kbps"
