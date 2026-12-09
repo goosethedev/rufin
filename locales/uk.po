@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-09 02:17+0000\n"
+"PO-Revision-Date: 2026-12-09 02:31+0000\n"
 "Last-Translator: Володимир Родич <vrodych@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/rufin/app/uk/>"
 "\n"
@@ -100,10 +100,12 @@ msgstr ""
 "Бажаєте автоматично кешувати всі тексти пісень? Це також можна ввімкнути в "
 "розділі «Налаштування» -> «Зберігання»"
 
+#, fuzzy
 msgid ""
 "Downloads from this source will be removed, and automatic rules will be "
 "turned off"
 msgstr ""
+"Завантаження з цього джерела буде видалено, а автоматичні правила — вимкнено."
 
 msgid ""
 "Drag a marker on the waveform to move its line, or pick a line to time it "
@@ -120,10 +122,13 @@ msgid ""
 "an API key."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "If Discord is not installed as a flatpak, you need to give socket access to "
 "Rufin. If it is installed as a flatpak, this is not needed."
 msgstr ""
+"Якщо Discord встановлено не як Flatpak, вам потрібно надати Rufin доступ до "
+"сокета. Якщо ж він встановлений як Flatpak, цього робити не потрібно."
 
 msgid ""
 "List shared folders on this server using the entered credentials or guest "
@@ -144,8 +149,9 @@ msgid ""
 "Music never passes through a public relay. A relay of your own may carry it."
 msgstr ""
 
+#, fuzzy
 msgid "No results ¯\\_(°╭╮°)_/¯"
-msgstr ""
+msgstr "Немає результатів ¯\\_(°╭╮°)_/¯"
 
 msgid ""
 "No secret service found. Rufin will use a file to store its credentials. "
@@ -160,14 +166,18 @@ msgid ""
 "not save credentials at all."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "Only downloads from this rule will be deleted. Shared and manual downloads "
 "stay"
 msgstr ""
+"Будуть видалені лише завантаження згідно цього правила. Спільні та "
+"завантаження вручну залишаться"
 
+#, fuzzy
 msgid ""
 "Only imports the tracks as a playlist, does not watch the folder for changes."
-msgstr ""
+msgstr "Імпортує треки лише як список відтворення; не відстежує зміни в папці."
 
 msgid ""
 "Open Rufin Connect on another device, connect via Join button or by copying "
@@ -188,25 +198,34 @@ msgid ""
 "be absolute."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "Remove all Rufin data and settings except saved connections and credentials? "
 "Rufin will restart after clearing the data."
 msgstr ""
+"Видалити всі дані та налаштування Rufin, за винятком збережених підключень і "
+"облікових даних? Після очищення даних Rufin перезапуститься."
 
+#, fuzzy
 msgid ""
 "Remove all Rufin data, settings and saved logins? Rufin will restart after "
 "clearing the data."
 msgstr ""
+"Видалити всі дані, налаштування та збережені облікові дані Rufin? Після "
+"очищення даних Rufin перезапуститься."
 
 msgid ""
 "Remove everything Rufin keeps about Local, including its favorites, ratings "
 "and lyrics? Your music files will not be deleted."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "Remove everything Rufin keeps about {name}, including its favorites, ratings "
 "and lyrics?"
 msgstr ""
+"Видалити все, що Rufin зберігає стосовно {name}, зокрема вибране, оцінки та "
+"тексти пісень?"
 
 msgid ""
 "Replace the selected contents and remove these configured sources?\n"
