@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-09 21:08+0000\n"
+"PO-Revision-Date: 2026-12-10 13:58+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/rufin/app/sv/>\n"
@@ -83,7 +83,7 @@ msgid ""
 "playback settings and library size"
 msgstr ""
 "Kopierade och sparade loggar börjar med Rufins version, systemet, "
-"uppspelningsinställningarna och bibliotekets storlek."
+"uppspelningsinställningarna och bibliotekets storlek"
 
 msgid ""
 "Devices using Rufin Connect are no longer compatible. Please update Rufin."
@@ -96,27 +96,27 @@ msgid ""
 "Preferences -> Storage"
 msgstr ""
 "Vill du automatiskt mellanlagra alla låttexter? Du kan också aktivera det "
-"här via Inställningar → Lagring."
+"här via Inställningar → Lagring"
 
 msgid ""
 "Downloads from this source will be removed, and automatic rules will be "
 "turned off"
 msgstr ""
-"Nedladdningar från den här källan tas bort och automatiska regler stängs av."
+"Nedladdningar från den här källan tas bort och automatiska regler stängs av"
 
 msgid ""
 "Drag a marker on the waveform to move its line, or pick a line to time it "
 "word by word"
 msgstr ""
 "Dra en markör på vågformen för att flytta dess linje, eller välj en linje "
-"för att tidsätta orden ett i taget."
+"för att tidsätta orden ett i taget"
 
 msgid ""
 "Files without an album artist tag form one album per folder instead of one "
 "per artist"
 msgstr ""
 "Filer utan tagg för albumartist skapar ett album per mapp i stället för ett "
-"per artist."
+"per artist"
 
 msgid ""
 "GNU FM, Maloja and other Last.fm-style servers. On Maloja, the password is "
@@ -137,21 +137,21 @@ msgid ""
 "access"
 msgstr ""
 "Visa delade mappar på den här servern med de angivna inloggningsuppgifterna "
-"eller som gäst."
+"eller som gäst"
 
 msgid ""
 "Listens from Rufin, ListenBrainz or Last.fm, or play counts from other "
 "players"
 msgstr ""
 "Lyssningar från Rufin, ListenBrainz eller Last.fm, eller "
-"uppspelningsräkningar från andra spelare."
+"uppspelningsräkningar från andra spelare"
 
 msgid ""
 "Logs have secrets and absolute folder paths redacted, but you may still want "
 "to review the logs before sharing them"
 msgstr ""
 "Hemligheter och absoluta mappsökvägar maskeras i loggarna, men du bör ändå "
-"granska dem innan du delar dem."
+"granska dem innan du delar dem"
 
 msgid ""
 "Music never passes through a public relay. A relay of your own may carry it."
@@ -187,7 +187,7 @@ msgid ""
 "stay"
 msgstr ""
 "Endast nedladdningar från den här regeln tas bort. Delade och manuella "
-"nedladdningar behålls."
+"nedladdningar behålls"
 
 msgid ""
 "Only imports the tracks as a playlist, does not watch the folder for changes."
@@ -200,12 +200,12 @@ msgid ""
 "invitation code"
 msgstr ""
 "Öppna Rufin Connect på en annan enhet och anslut via knappen Gå med eller "
-"genom att kopiera inbjudningskoden."
+"genom att kopiera inbjudningskoden"
 
 msgid ""
 "Press Time word as each word starts; a word ends where the next one starts"
 msgstr ""
-"Tryck på Tidsätt ord när varje ord börjar. Ett ord slutar där nästa börjar."
+"Tryck på Tidsätt ord när varje ord börjar. Ett ord slutar där nästa börjar"
 
 msgid ""
 "Profiles come from AutoEQ, which picks the best measurement of each "
@@ -280,7 +280,7 @@ msgid ""
 "the renderer"
 msgstr ""
 "Skicka serverns media via den här enheten i stället för att dela "
-"leverantörens URL:er med uppspelningsenheten."
+"leverantörens URL:er med uppspelningsenheten"
 
 msgid ""
 "Rufin asks these services about the music you play. All of this can be "
@@ -377,7 +377,7 @@ msgid ""
 "within each album"
 msgstr ""
 "Spår jämnar ut volymen mellan låtar. Album bevarar de avsedda "
-"volymskillnaderna inom varje album."
+"volymskillnaderna inom varje album"
 
 msgid ""
 "While Rufin plays, calls, notifications and alarms aren't heard on this "
@@ -460,19 +460,19 @@ msgid "6 hours"
 msgstr "6 timmar"
 
 msgid "A device on another network needs a relay and an invitation"
-msgstr "En enhet i ett annat nätverk behöver en reläserver och en inbjudan."
+msgstr "En enhet i ett annat nätverk behöver en reläserver och en inbjudan"
 
 msgid "A new update is available, restart to apply"
-msgstr "En ny uppdatering är tillgänglig. Starta om för att installera den."
+msgstr "En ny uppdatering är tillgänglig. Starta om för att installera den"
 
 msgid "A queue you replace or clear is kept here."
 msgstr "En kö som du ersätter eller rensar sparas här."
 
 msgid "A server reached at its local address is not cached"
-msgstr "En server som nås via sin lokala adress cachelagras inte."
+msgstr "En server som nås via sin lokala adress cachelagras inte"
 
 msgid "A track's synced lyrics show as the subtitle on its video"
-msgstr "Ett spårs synkroniserade låttext visas som undertext i dess video."
+msgstr "Ett spårs synkroniserade låttext visas som undertext i dess video"
 
 msgid "A"
 msgstr "En"
@@ -750,7 +750,7 @@ msgid "App settings"
 msgstr "Appinställningar"
 
 msgid "App theme"
-msgstr "apptema"
+msgstr "Apptema"
 
 msgid "Appearance"
 msgstr "Utseende"
@@ -2102,4381 +2102,4415 @@ msgid "Enter a name and the server's URL."
 msgstr "Ange ett namn och serverns URL."
 
 msgid "Enter a server address and API key"
-msgstr ""
+msgstr "Ange en serveradress och API-nyckel"
 
 msgid "Enter a server address, username, and password"
-msgstr ""
+msgstr "Ange en serveradress, ett användarnamn och ett lösenord"
 
 msgid "Enter the code shown on the new device."
-msgstr ""
+msgstr "Ange koden som visas på den nya enheten."
 
 msgid "Enter this code in Rufin on a device that is already signed in."
-msgstr ""
+msgstr "Ange den här koden i Rufin på en enhet där du redan är inloggad."
 
 msgid "Enter your Nextcloud server address to sign in through your browser"
 msgstr ""
+"Ange adressen till din Nextcloud-server för att logga in via webbläsaren"
 
 msgid "Enter your user token first"
-msgstr ""
+msgstr "Ange först din användartoken"
 
 msgid "Enter your username and password."
-msgstr ""
+msgstr "Ange ditt användarnamn och lösenord."
 
 msgid "Entire Library"
-msgstr ""
+msgstr "Hela biblioteket"
 
 msgid "Equalizer is controlled by the receiver"
-msgstr ""
+msgstr "Equalizern styrs av mottagaren"
 
 msgid "Equalizer"
-msgstr ""
+msgstr "Equalizer"
 
 msgid "Errors"
-msgstr ""
+msgstr "Fel"
 
 msgid "Ever played"
-msgstr ""
+msgstr "Någonsin spelade"
 
 msgid "Every track of your favorite albums"
-msgstr ""
+msgstr "Alla spår från dina favoritalbum"
 
 msgid "Every track of your favorite artists"
-msgstr ""
+msgstr "Alla spår från dina favoritartister"
 
 msgid "Everyone stops listening together"
-msgstr ""
+msgstr "Alla slutar lyssna samtidigt"
 
 msgid "Everything, including new tracks"
-msgstr ""
+msgstr "Allt, inklusive nya spår"
 
 msgid "Excluded folders"
-msgstr ""
+msgstr "Undantagna mappar"
 
 msgid "Exclusive"
-msgstr ""
+msgstr "Exklusiv"
 
 msgid "Expand lyrics and visualizer"
-msgstr ""
+msgstr "Visa mer av låttexten och visualiseringen"
 
 msgid "Expand sidebar"
-msgstr ""
+msgstr "Visa sidopanelen"
 
 msgid "Expires"
-msgstr ""
+msgstr "Upphör"
 
 msgid "Explore"
-msgstr ""
+msgstr "Utforska"
 
 msgid "Export Activity"
-msgstr ""
+msgstr "Exportera aktivitet"
 
 msgid "Export Backup"
-msgstr ""
+msgstr "Exportera säkerhetskopia"
 
 msgid "Export PNG"
-msgstr ""
+msgstr "Exportera PNG"
 
 msgid "Export Playlist"
-msgstr ""
+msgstr "Exportera spellista"
 
 msgid "Export format"
-msgstr ""
+msgstr "Exportformat"
 
 msgid "Export playlist"
-msgstr ""
+msgstr "Exportera spellista"
 
 msgid "Export preset"
-msgstr ""
+msgstr "Exportera förinställning"
 
 msgid "Export your listening history in Rufin"
-msgstr ""
+msgstr "Exportera din lyssningshistorik från Rufin"
 
 msgid "Export"
-msgstr ""
+msgstr "Exportera"
 
 msgid "External lyric lookup is off"
-msgstr ""
+msgstr "Extern sökning efter låttexter är avstängd"
 
 msgid "External lyrics lookup"
-msgstr ""
+msgstr "Extern sökning efter låttexter"
 
 msgid "External metadata lookup"
-msgstr ""
+msgstr "Extern metadatasökning"
 
 msgid "FFT size"
-msgstr ""
+msgstr "FFT-storlek"
 
 msgid "FLAC"
-msgstr ""
+msgstr "FLAC"
 
 msgid "Fade audio when playback is paused or resumed"
-msgstr ""
+msgstr "Tona ljudet när uppspelningen pausas eller återupptas"
 
 msgid "Fall speed (%)"
-msgstr ""
+msgstr "Fallhastighet (%)"
 
 msgid "Favorite Albums"
-msgstr ""
+msgstr "Favoritalbum"
 
 msgid "Favorite Artists"
-msgstr ""
+msgstr "Favoritartister"
 
 msgid "Favorite Tracks"
-msgstr ""
+msgstr "Favoritspår"
 
 msgid "Favorite current track"
-msgstr ""
+msgstr "Favoritmarkera det aktuella spåret"
 
 msgid "Favorite tracks"
-msgstr ""
+msgstr "Favoritspår"
 
 msgid "Favorite"
-msgstr ""
+msgstr "Favorit"
 
 msgid "Favorites and ratings"
-msgstr ""
+msgstr "Favoriter och betyg"
 
 msgid "Favorites only"
-msgstr ""
+msgstr "Endast favoriter"
 
 msgid "Favorites"
-msgstr ""
+msgstr "Favoriter"
 
 msgid "Featured genres"
-msgstr ""
+msgstr "Utvalda genrer"
 
 #, rust-format
 msgid "February {year}"
-msgstr ""
+msgstr "Februari {year}"
 
 msgid "Fetches the next tracks before they play and keeps played ones"
-msgstr ""
+msgstr "Hämtar nästa spår innan de spelas upp och behåller de redan spelade"
 
 msgid "Fetching Home"
-msgstr ""
+msgstr "Hämtar startsidan"
 
 msgid "Fetching albums"
-msgstr ""
+msgstr "Hämtar album"
 
 msgid "Fetching artists"
-msgstr ""
+msgstr "Hämtar artister"
 
 msgid "Fetching artwork"
-msgstr ""
+msgstr "Hämtar bildmaterial"
 
 msgid "Fetching genres"
-msgstr ""
+msgstr "Hämtar genrer"
 
 msgid "Fetching lyrics"
-msgstr ""
+msgstr "Hämtar låttexter"
 
 msgid "Fetching metadata..."
-msgstr ""
+msgstr "Hämtar metadata …"
 
 msgid "Fetching playlists"
-msgstr ""
+msgstr "Hämtar spellistor"
 
 msgid "Few"
-msgstr ""
+msgstr "Få"
 
 msgid "Field"
-msgstr ""
+msgstr "Fält"
 
 msgid "File connection"
-msgstr ""
+msgstr "Filanslutning"
 
 msgid "File format"
-msgstr ""
+msgstr "Filformat"
 
 msgid "File path"
-msgstr ""
+msgstr "Sökväg till fil"
 
 msgid "File size"
-msgstr ""
+msgstr "Filstorlek"
 
 msgid "Filename"
-msgstr ""
+msgstr "Filnamn"
 
 msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
-msgstr ""
+msgstr "Humör-/BPM-taggar måste skrivas till filerna. Stöds inte för Jellyfin"
 
 msgid "Files"
-msgstr ""
+msgstr "Filer"
 
 msgid "Filled spectrum"
-msgstr ""
+msgstr "Fyllt spektrum"
 
 msgid "Filter type"
-msgstr ""
+msgstr "Filtertyp"
 
 msgid "Filter"
-msgstr ""
+msgstr "Filter"
 
 #, rust-format
 msgid "Find in {name}"
-msgstr ""
+msgstr "Sök i {name}"
 
 msgid "Find shares"
-msgstr ""
+msgstr "Sök efter delningar"
 
 msgid "Find your token"
-msgstr ""
+msgstr "Hitta din token"
 
 msgid "Finding lyrics..."
-msgstr ""
+msgstr "Söker efter låttexter …"
 
 msgid "Finish the last track"
-msgstr ""
+msgstr "Spela klart det sista spåret"
 
 #, rust-format
 msgid "Finishes the track playing at {time}"
-msgstr ""
+msgstr "Spåret som spelas upp avslutas vid {time}"
 
 msgid "Fit to height"
-msgstr ""
+msgstr "Anpassa till höjden"
 
 msgid "Fit wide and tall covers inside their frames instead of cropping them"
 msgstr ""
+"Anpassa breda och höga omslag till ramarna i stället för att beskära dem"
 
 msgid "Fixed level"
-msgstr ""
+msgstr "Fast nivå"
 
 msgid "Fixed position"
-msgstr ""
+msgstr "Fast position"
 
 msgid "Flat"
-msgstr ""
+msgstr "Platt"
 
 msgid "Folder name"
-msgstr ""
+msgstr "Mappnamn"
 
 msgid "Folder path"
-msgstr ""
+msgstr "Sökväg till mapp"
 
 msgid "Folder"
-msgstr ""
+msgstr "Mapp"
 
 msgid "Folders"
-msgstr ""
+msgstr "Mappar"
 
 msgid "Follow the app accent with lighter and darker tones"
-msgstr ""
+msgstr "Följ appens accentfärg med ljusare och mörkare nyanser"
 
 msgid "Font family"
-msgstr ""
+msgstr "Typsnittsfamilj"
 
 msgid "Font size (px)"
-msgstr ""
+msgstr "Teckenstorlek (px)"
 
 msgid "For this import or export only. Leave empty for an unencrypted archive."
 msgstr ""
+"Gäller endast den här importen eller exporten. Lämna tomt för ett okrypterat "
+"arkiv."
 
 #, rust-format
 msgid "For {device}"
-msgstr ""
+msgstr "För {device}"
 
 msgid "Forget Source"
-msgstr ""
+msgstr "Glöm källa"
 
 msgid "Forgotten favorites"
-msgstr ""
+msgstr "Glömda favoriter"
 
 msgid "Format not supported"
-msgstr ""
+msgstr "Formatet stöds inte"
 
 msgid "Format"
-msgstr ""
+msgstr "Format"
 
 msgid "Forward 2 s"
-msgstr ""
+msgstr "Framåt 2 sek"
 
 msgid "Forward"
-msgstr ""
+msgstr "Framåt"
 
 msgid "Found Servers"
-msgstr ""
+msgstr "Hittade servrar"
 
 msgid "Found"
-msgstr ""
+msgstr "Hittad"
 
 msgid "Frame rate limit"
-msgstr ""
+msgstr "Gräns för bildfrekvens"
 
 msgid "Frames per second"
-msgstr ""
+msgstr "Bildrutor per sekund"
 
 msgid "Frequency \302\267 Hz"
-msgstr ""
+msgstr "Frekvens 302267 Hz"
 
 msgid "Frequency scale"
-msgstr ""
+msgstr "Frekvensskala"
 
 msgid "Frequency"
-msgstr ""
+msgstr "Frekvens"
 
 msgid "Friday"
-msgstr ""
+msgstr "Fredag"
 
 #, rust-format
 msgid "From {year}"
-msgstr ""
+msgstr "Från {year}"
 
 msgid "Full Bass & Treble"
-msgstr ""
+msgstr "Full bas och diskant"
 
 msgid "Full Bass"
-msgstr ""
+msgstr "Full bas"
 
 msgid "Full Treble"
-msgstr ""
+msgstr "Full diskant"
 
 msgid "Full mode"
-msgstr ""
+msgstr "Fullständigt läge"
 
 msgid "Full"
-msgstr ""
+msgstr "Full"
 
 msgid "Fullscreen player"
-msgstr ""
+msgstr "Helskärmsspelare"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Helskärm"
 
 msgid "Furigana"
-msgstr ""
+msgstr "Furigana"
 
 msgid "Gain \302\267 dB"
-msgstr ""
+msgstr "Förstärkning 302267 dB"
 
 msgid "Gain"
-msgstr ""
+msgstr "Förstärkning"
 
 msgid "Gapless mode"
-msgstr ""
+msgstr "Utan pauser"
 
 msgid "Gapless"
-msgstr ""
+msgstr "Utan pauser"
 
 msgid "General"
-msgstr ""
+msgstr "Allmänt"
 
 msgid "Genius"
-msgstr ""
+msgstr "Geni"
 
 msgid "Genre radio"
-msgstr ""
+msgstr "Genre-radio"
 
 msgid "Genre tracks"
-msgstr ""
+msgstr "Genre-spår"
 
 msgid "Genre"
-msgstr ""
+msgstr "Genre"
 
 msgid "Genres"
-msgstr ""
+msgstr "Genrer"
 
 msgid "Get a personal key"
-msgstr ""
+msgstr "Skaffa en personlig nyckel"
 
 msgid "Go to Album"
-msgstr ""
+msgstr "Gå till album"
 
 #, rust-format
 msgid "Go to {artist}"
-msgstr ""
+msgstr "Gå till {artist}"
 
 msgid "Go to"
-msgstr ""
+msgstr "Gå till"
 
 msgid "Google Cast"
-msgstr ""
+msgstr "Google Cast"
 
 msgid "Gradient end"
-msgstr ""
+msgstr "Gradientens slut"
 
 msgid "Gradient start"
-msgstr ""
+msgstr "Gradientens början"
 
 msgid "Graphic"
-msgstr ""
+msgstr "Grafik"
 
 msgid "Green"
-msgstr ""
+msgstr "Grön"
 
 msgid "Grid labels"
-msgstr ""
+msgstr "Rutnätsmarkeringar"
 
 msgid "Grid spacing"
-msgstr ""
+msgstr "Rutnätsavstånd"
 
 msgid "Grid"
-msgstr ""
+msgstr "Rutnät"
 
 msgid "Grids"
-msgstr ""
+msgstr "Rutnät"
 
 msgid "Group albums by folder"
-msgstr ""
+msgstr "Gruppera album efter mapp"
 
 msgid "Grouping"
-msgstr ""
+msgstr "Gruppering"
 
 msgid "Guest / public access"
-msgstr ""
+msgstr "Gäst-/offentlig åtkomst"
 
 msgid "Halo"
-msgstr ""
+msgstr "Halo"
 
 msgid "Headphone model"
-msgstr ""
+msgstr "Hörlursmodell"
 
 msgid "Headphones"
-msgstr ""
+msgstr "Hörlurar"
 
 msgid "Heard"
-msgstr ""
+msgstr "Hört"
 
 msgid "Height (%)"
-msgstr ""
+msgstr "Höjd (%)"
 
 msgid "Help"
-msgstr ""
+msgstr "Hjälp"
 
 msgid "Hi-res"
-msgstr ""
+msgstr "Högupplöst"
 
 msgid "Hidden"
-msgstr ""
+msgstr "Dold"
 
 msgid "Hide after"
-msgstr ""
+msgstr "Dölj efter"
 
 msgid "Hide controls when idle"
-msgstr ""
+msgstr "Dölj reglage när de är inaktiva"
 
 msgid "Hide sidebar"
-msgstr ""
+msgstr "Dölj sidopanelen"
 
 msgid "High Contrast Dark"
-msgstr ""
+msgstr "Mörkt läge med hög kontrast"
 
 msgid "High Contrast Light"
-msgstr ""
+msgstr "Ljust läge med hög kontrast"
 
 msgid "High pass"
-msgstr ""
+msgstr "Högpassfilter"
 
 msgid "High shelf"
-msgstr ""
+msgstr "Hög hylla"
 
 msgid "Highlight hovered row"
-msgstr ""
+msgstr "Markera raden när pekaren hålls över den"
 
 msgid "History"
-msgstr ""
+msgstr "Historik"
 
 msgid "Hold and drag to resize"
-msgstr ""
+msgstr "Håll och dra för att ändra storlek"
 
 msgid "Hold any of these to shuffle"
-msgstr ""
+msgstr "Håll ned någon av dessa för att blanda"
 
 msgid "Hold to reorder"
-msgstr ""
+msgstr "Håll ned för att ändra ordning"
 
 msgid "Home Profile"
-msgstr ""
+msgstr "Hemprofil"
 
 msgid "Home shows the first six that have tracks"
-msgstr ""
+msgstr "På startsidan visas de första sex som innehåller spår"
 
 msgid "Home"
-msgstr ""
+msgstr "Hem"
 
 msgid "Home's mixes, one tap each"
-msgstr ""
+msgstr "Blandningar på startsidan, en tryckning per blandning"
 
 msgid "Homepage"
-msgstr ""
+msgstr "Startsida"
 
 msgid "Host"
-msgstr ""
+msgstr "Värd"
 
 msgid "Hour"
-msgstr ""
+msgstr "Timme"
 
 msgid "Hours"
-msgstr ""
+msgstr "Timmar"
 
 msgid "How bit-perfect playback works"
-msgstr ""
+msgstr "Så fungerar bitperfekt uppspelning"
 
 msgid "Hz"
-msgstr ""
+msgstr "Hz"
 
 msgid "If the page doesn't load, then Libre.fm blocks your IP range/VPN"
 msgstr ""
+"Om sidan inte läses in blockerar Libre.fm ditt IP-intervall eller din VPN"
 
 msgid "Ignore playback volume"
-msgstr ""
+msgstr "Ignorera uppspelningsvolymen"
 
 msgid "Image files"
-msgstr ""
+msgstr "Bildfiler"
 
 msgid "Image"
-msgstr ""
+msgstr "Bild"
 
 msgid "Import Activity"
-msgstr ""
+msgstr "Importera aktivitet"
 
 msgid "Import Backup"
-msgstr ""
+msgstr "Importera säkerhetskopia"
 
 msgid "Import Playlist"
-msgstr ""
+msgstr "Importera spellista"
 
 msgid "Import preset"
-msgstr ""
+msgstr "Importera förinställning"
 
 msgid "Import theme"
-msgstr ""
+msgstr "Importera tema"
 
 msgid "Import"
-msgstr ""
+msgstr "Importera"
 
 #, rust-format
 msgid "Imported {count} listen."
 msgid_plural "Imported {count} listens."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Importerade {count} lyssningar."
+msgstr[1] "Importerade {count} lyssningar."
 
 msgid "Imports files into the library, and watches added folders for changes."
 msgstr ""
+"Importerar filer till biblioteket och bevakar tillagda mappar efter "
+"ändringar."
 
 msgid "In place of the lyrics"
-msgstr ""
+msgstr "I stället för låttexten"
 
 msgid "In playlist"
-msgstr ""
+msgstr "I spellista"
 
 msgid "Inactive at this sample rate"
-msgstr ""
+msgstr "Inaktiv vid den här samplingsfrekvensen"
 
 msgid "Include detailed Rufin diagnostics"
-msgstr ""
+msgstr "Ta med detaljerad diagnostik från Rufin"
 
 msgid "Include system information"
-msgstr ""
+msgstr "Ta med systeminformation"
 
 msgid "Increase"
-msgstr ""
+msgstr "Öka"
 
 msgid "Initials"
-msgstr ""
+msgstr "Initialer"
 
 msgid "Install available updates when Rufin starts"
-msgstr ""
+msgstr "Installera tillgängliga uppdateringar när Rufin startar"
 
 msgid "Installed"
-msgstr ""
+msgstr "Installerad"
 
 msgid "Instrumental"
-msgstr ""
+msgstr "Instrumental"
 
 msgid "Integrations"
-msgstr ""
+msgstr "Integrationer"
 
 msgid "Invite link"
-msgstr ""
+msgstr "Inbjudningslänk"
 
 msgid "Invite"
-msgstr ""
+msgstr "Bjud in"
 
 msgid "Iroh relay"
-msgstr ""
+msgstr "Iroh-reläserver"
 
 msgid "Item ID"
-msgstr ""
+msgstr "Objekt-ID"
 
 msgid "Item is no longer available"
-msgstr ""
+msgstr "Objektet är inte längre tillgängligt"
 
 msgid "Item menus"
-msgstr ""
+msgstr "Objektmenyer"
 
 msgid "Items"
-msgstr ""
+msgstr "Objekt"
 
 msgid "Its level is fixed: set the volume on your amplifier or headphones."
-msgstr ""
+msgstr "Nivån är fast: ställ in volymen på förstärkaren eller hörlurarna."
 
 #, rust-format
 msgid "January {year}"
-msgstr ""
+msgstr "Januari {year}"
 
 msgid "Japanese dictionary"
-msgstr ""
+msgstr "Japansk ordbok"
 
 msgid "Jellyfin"
-msgstr ""
+msgstr "Jellyfin"
 
 msgid "Join a room"
-msgstr ""
+msgstr "Gå med i ett rum"
 
 msgid "Join profile"
-msgstr ""
+msgstr "Anslut profil"
 
 msgid "Join to copy its sources and sign-ins"
-msgstr ""
+msgstr "Anslut för att kopiera dess källor och inloggningar"
 
 #, rust-format
 msgid "Join {room}?"
-msgstr ""
+msgstr "Gå med i {room}?"
 
 msgid "Join"
-msgstr ""
+msgstr "Gå med"
 
 #, rust-format
 msgid "July {year}"
-msgstr ""
+msgstr "Juli {year}"
 
 #, rust-format
 msgid "June {year}"
-msgstr ""
+msgstr "Juni {year}"
 
 msgid "Karaoke Playback"
-msgstr ""
+msgstr "Karaokeuppspelning"
 
 msgid "Karaoke highlight color"
-msgstr ""
+msgstr "Markeringsfärg för karaoke"
 
 msgid "Karaoke mode"
-msgstr ""
+msgstr "Karaokeläge"
 
 msgid "Keep Editing"
-msgstr ""
+msgstr "Fortsätt redigera"
 
 msgid "Keep Rufin running after closing the window"
-msgstr ""
+msgstr "Låt Rufin fortsätta köras när fönstret stängs"
 
 msgid "Keep music available offline. Folder changes only affect new downloads"
 msgstr ""
+"Ha musiken tillgänglig offline. Mappändringar påverkar endast nya "
+"nedladdningar"
 
 msgid "Keep room link persistent"
-msgstr ""
+msgstr "Behåll rumslänken permanent"
 
 msgid "Keep running in the background"
-msgstr ""
+msgstr "Fortsätt köra i bakgrunden"
 
 msgid "Keeps your devices in sync"
-msgstr ""
+msgstr "Håller dina enheter synkroniserade"
 
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Kortkommandon"
 
 msgid "Keyboard shortcuts"
-msgstr ""
+msgstr "Kortkommandon"
 
 msgid "Koito, Maloja and other ListenBrainz servers."
-msgstr ""
+msgstr "Koito, Maloja och andra ListenBrainz-servrar."
 
 msgid "LED spectrum"
-msgstr ""
+msgstr "LED-spektrum"
 
 msgid "LIVE"
-msgstr ""
+msgstr "LIVE"
 
 msgid "LRCLIB"
-msgstr ""
+msgstr "LRCLIB"
 
 msgid "Labels"
-msgstr ""
+msgstr "Etiketter"
 
 msgid "Language and readings"
-msgstr ""
+msgstr "Språk och läsuttal"
 
 msgid "Language"
-msgstr ""
+msgstr "Språk"
 
 msgid "Laptop/Headphones"
-msgstr ""
+msgstr "Bärbar dator/hörlurar"
 
 msgid "Large"
-msgstr ""
+msgstr "Stor"
 
 msgid "Last 3 months"
-msgstr ""
+msgstr "De senaste 3 månaderna"
 
 msgid "Last 30 days"
-msgstr ""
+msgstr "De senaste 30 dagarna"
 
 msgid "Last 365 days"
-msgstr ""
+msgstr "De senaste 365 dagarna"
 
 msgid "Last 7 days"
-msgstr ""
+msgstr "De senaste 7 dagarna"
 
 msgid "Last played"
-msgstr ""
+msgstr "Senast spelad"
 
 msgid "Last year"
-msgstr ""
+msgstr "Förra året"
 
 #, rust-format
 msgid "Last {count} day"
 msgid_plural "Last {count} days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Senaste dagen ({count})"
+msgstr[1] "De senaste {count} dagarna"
 
 msgid "Last.fm"
-msgstr ""
+msgstr "Last.fm"
 
 msgid "Later"
-msgstr ""
+msgstr "Senare"
 
 msgid "Layout"
-msgstr ""
+msgstr "Layout"
 
 msgid "Leave empty for an unencrypted archive."
-msgstr ""
+msgstr "Lämna tomt för ett okrypterat arkiv."
 
 msgid "Leave fullscreen"
-msgstr ""
+msgstr "Lämna helskärmsläget"
 
 msgid "Leave out tracks rated two stars or lower"
-msgstr ""
+msgstr "Utelämna spår med betyget två stjärnor eller lägre"
 
 msgid "Leave room"
-msgstr ""
+msgstr "Lämna rummet"
 
 msgid "Leave the password empty to keep the saved credential"
 msgstr ""
+"Lämna lösenordsfältet tomt för att behålla de sparade inloggningsuppgifterna"
 
 msgid "Leave this room first"
-msgstr ""
+msgstr "Lämna det här rummet först"
 
 msgid "Leaving the app during a video keeps its picture in a small window"
-msgstr ""
+msgstr "Om du lämnar appen medan en video spelas visas den i ett litet fönster"
 
 msgid "Left sidebar"
-msgstr ""
+msgstr "Vänster sidopanel"
 
 msgid "Legacy authorization"
-msgstr ""
+msgstr "Äldre behörighetsmetod"
 
 msgid "Legacy password (Subsonic)"
-msgstr ""
+msgstr "Äldre lösenord (Subsonic)"
 
 msgid "Legacy password"
-msgstr ""
+msgstr "Äldre lösenord"
 
 msgid "Legacy"
-msgstr ""
+msgstr "Äldre"
 
 msgid "Legal"
-msgstr ""
+msgstr "Juridiskt"
 
 msgid "Let other apps control Rufin"
-msgstr ""
+msgstr "Låt andra appar styra Rufin"
 
 msgid "Library items"
-msgstr ""
+msgstr "Biblioteksposter"
 
 msgid "Library"
-msgstr ""
+msgstr "Bibliotek"
 
 msgid "Light"
-msgstr ""
+msgstr "Ljust"
 
 msgid "Limit"
-msgstr ""
+msgstr "Begränsning"
 
 msgid "Line spacing (px)"
-msgstr ""
+msgstr "Radavstånd (px)"
 
 msgid "Linear"
-msgstr ""
+msgstr "Linjär"
 
 msgid "Lines"
-msgstr ""
+msgstr "Rader"
 
 msgid "Link copied"
-msgstr ""
+msgstr "Länk kopierad"
 
 msgid "Link exported file"
-msgstr ""
+msgstr "Länka exporterad fil"
 
 msgid "Link to file..."
-msgstr ""
+msgstr "Länka till fil …"
 
 msgid "Link"
-msgstr ""
+msgstr "Länk"
 
 msgid "Linked file"
-msgstr ""
+msgstr "Länkad fil"
 
 msgid "Links"
-msgstr ""
+msgstr "Länkar"
 
 msgid "ListenBrainz API"
-msgstr ""
+msgstr "ListenBrainz-API"
 
 msgid "ListenBrainz or Audioscrobbler API"
-msgstr ""
+msgstr "ListenBrainz- eller Audioscrobbler-API"
 
 msgid "Listener"
-msgstr ""
+msgstr "Lyssnare"
 
 msgid "Listening overview"
-msgstr ""
+msgstr "Lyssningsöversikt"
 
 msgid "Listening"
-msgstr ""
+msgstr "Lyssnar"
 
 msgid "Live"
-msgstr ""
+msgstr "Live"
 
 msgid "Load file contents"
-msgstr ""
+msgstr "Läs in filinnehåll"
 
 msgid "Loading cached lookups..."
-msgstr ""
+msgstr "Läser in cachade sökresultat …"
 
 msgid "Loading related tracks..."
-msgstr ""
+msgstr "Läser in relaterade spår …"
 
 msgid "Loading..."
-msgstr ""
+msgstr "Läser in …"
 
 msgid "Local Address"
-msgstr ""
+msgstr "Lokal adress"
 
 msgid "Local File Access"
-msgstr ""
+msgstr "Åtkomst till lokala filer"
 
 msgid "Local File Mapping"
-msgstr ""
+msgstr "Mappning av lokala filer"
 
 msgid "Local Folders"
-msgstr ""
+msgstr "Lokala mappar"
 
 msgid "Local Prefix"
-msgstr ""
+msgstr "Lokalt prefix"
 
 msgid "Local file access configured"
-msgstr ""
+msgstr "Åtkomst till lokala filer har konfigurerats"
 
 msgid "Local file access is required before these tags can be saved."
-msgstr ""
+msgstr "Åtkomst till lokala filer krävs innan dessa taggar kan sparas."
 
 #, rust-format
 msgid "Local file mapping: {matched} of {total} server path matches"
 msgid_plural "Local file mapping: {matched} of {total} server paths match"
 msgstr[0] ""
+"Mappning av lokala filer: {matched} av {total} sökväg på servern matchar"
 msgstr[1] ""
+"Mappning av lokala filer: {matched} av {total} sökvägar på servern matchar"
 
 msgid "Local files and folders"
-msgstr ""
+msgstr "Lokala filer och mappar"
 
 msgid "Local library"
-msgstr ""
+msgstr "Lokalt bibliotek"
 
 msgid "Local music folder"
-msgstr ""
+msgstr "Lokal musikmapp"
 
 msgid "Local network permission is required for remote connections"
-msgstr ""
+msgstr "Åtkomst till lokalt nätverk krävs för fjärranslutningar"
 
 msgid "Local network permission was denied"
-msgstr ""
+msgstr "Åtkomst till lokalt nätverk nekades"
 
 msgid "Local network"
-msgstr ""
+msgstr "Lokalt nätverk"
 
 msgid "Local playback saved"
-msgstr ""
+msgstr "Lokal uppspelning sparad"
 
 msgid "Local"
-msgstr ""
+msgstr "Lokalt"
 
 msgid "Locate Folder"
-msgstr ""
+msgstr "Hitta mapp"
 
 msgid "Lock delay (ms)"
-msgstr ""
+msgstr "Fördröjning innan låsning (ms)"
 
 msgid "Lock delay"
-msgstr ""
+msgstr "Fördröjning innan låsning"
 
 msgid "Lock metadata"
-msgstr ""
+msgstr "Lås metadata"
 
 msgid "Logarithmic"
-msgstr ""
+msgstr "Logaritmisk"
 
 msgid "Logs are copied"
-msgstr ""
+msgstr "Loggar har kopierats"
 
 msgid "Logs"
-msgstr ""
+msgstr "Loggar"
 
 msgid "Look up the artists that listeners play alongside the current one"
 msgstr ""
+"Sök efter artister som lyssnare spelar tillsammans med den aktuella artisten"
 
 msgid "Lookup"
-msgstr ""
+msgstr "Sökning"
 
 msgid "Lookups"
-msgstr ""
+msgstr "Sökningar"
 
 msgid "Lossless"
-msgstr ""
+msgstr "Förlustfri"
 
 msgid "Lost the room. Reconnecting..."
-msgstr ""
+msgstr "Anslutningen till rummet bröts. Ansluter igen …"
 
 msgid "Loudness normalization"
-msgstr ""
+msgstr "Ljudstyrkenormalisering"
 
 msgid "Low pass"
-msgstr ""
+msgstr "Lågpassfilter"
 
 msgid "Low shelf"
-msgstr ""
+msgstr "Låg hylla"
 
 msgid "Lyrics and visualizer under the cover"
-msgstr ""
+msgstr "Låttext och visualisering under omslaget"
 
 msgid "Lyrics and visualizer"
-msgstr ""
+msgstr "Låttext och visualisering"
 
 msgid "Lyrics background opacity"
-msgstr ""
+msgstr "Bakgrundens opacitet för låttext"
 
 msgid "Lyrics from LRCLIB, NetEase, Genius and SimpMusic when a track has none"
 msgstr ""
+"Låttexter från LRCLIB, NetEase, Genius och SimpMusic när ett spår saknar "
+"låttext"
 
 msgid "Lyrics loaded"
-msgstr ""
+msgstr "Låttexten har lästs in"
 
 msgid "Lyrics offset (ms)"
-msgstr ""
+msgstr "Förskjutning av låttext (ms)"
 
 msgid "Lyrics on the picture"
-msgstr ""
+msgstr "Låttext ovanpå bilden"
 
 msgid "Lyrics storage"
-msgstr ""
+msgstr "Lagring av låttexter"
 
 msgid "Lyrics will appear here."
-msgstr ""
+msgstr "Låttext visas här."
 
 msgid "Lyrics your library doesn't have"
-msgstr ""
+msgstr "Låttexter som saknas i ditt bibliotek"
 
 msgid "Lyrics"
-msgstr ""
+msgstr "Låttext"
 
 msgid "MP3"
-msgstr ""
+msgstr "MP3"
 
 msgid "Make host"
-msgstr ""
+msgstr "Gör till värd"
 
 #, rust-format
 msgid "Make {name} host and leave"
-msgstr ""
+msgstr "Gör {name} till värd och lämna"
 
 msgid "Manage presets"
-msgstr ""
+msgstr "Hantera förinställningar"
 
 msgid "Manage"
-msgstr ""
+msgstr "Hantera"
 
 msgid "Many"
-msgstr ""
+msgstr "Många"
 
 msgid "Mapped Local Path"
-msgstr ""
+msgstr "Mappad lokal sökväg"
 
 #, rust-format
 msgid "March {year}"
-msgstr ""
+msgstr "Mars {year}"
 
 msgid "Match"
-msgstr ""
+msgstr "Matcha"
 
 msgid "Matched"
-msgstr ""
+msgstr "Matchad"
 
 msgid "Matching tracks..."
-msgstr ""
+msgstr "Matchar spår …"
 
 msgid "Maximum frequency (Hz)"
-msgstr ""
+msgstr "Högsta frekvens (Hz)"
 
 msgid "Maximum level (dB)"
-msgstr ""
+msgstr "Högsta nivå (dB)"
 
 msgid "Maximum year"
-msgstr ""
+msgstr "Senaste år"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Högsta"
 
 #, rust-format
 msgid "May {year}"
-msgstr ""
+msgstr "Maj {year}"
 
 msgid "Members can control playback"
-msgstr ""
+msgstr "Medlemmar kan styra uppspelningen"
 
 msgid "Menu"
-msgstr ""
+msgstr "Meny"
 
 msgid "Menus"
-msgstr ""
+msgstr "Menyer"
 
 msgid "Message"
-msgstr ""
+msgstr "Meddelande"
 
 msgid "Metadata changed before it was saved. Reload it before trying again."
 msgstr ""
+"Metadata ändrades innan de sparades. Läs in dem igen innan du försöker på "
+"nytt."
 
 msgid "Metadata editing is no longer available"
-msgstr ""
+msgstr "Det går inte längre att redigera metadata"
 
 msgid "Metadata editing requires Local access"
-msgstr ""
+msgstr "Åtkomst till lokala filer krävs för att redigera metadata"
 
 msgid "Metadata lookups"
-msgstr ""
+msgstr "Metadatasökningar"
 
 msgid "Metadata saved"
-msgstr ""
+msgstr "Metadata har sparats"
 
 msgid "Metadata was saved, but refreshing the source failed."
-msgstr ""
+msgstr "Metadata sparades, men det gick inte att uppdatera källan."
 
 msgid "Metadata"
-msgstr ""
+msgstr "Metadata"
 
 msgid "Minimize overview"
-msgstr ""
+msgstr "Minimera översikten"
 
 msgid "Minimum frequency (Hz)"
-msgstr ""
+msgstr "Lägsta frekvens (Hz)"
 
 msgid "Minimum level (dB)"
-msgstr ""
+msgstr "Lägsta nivå (dB)"
 
 msgid "Minimum year"
-msgstr ""
+msgstr "Tidigaste år"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Lägsta"
 
 msgid "Minutes"
-msgstr ""
+msgstr "Minuter"
 
 msgid "Mirrored bars"
-msgstr ""
+msgstr "Speglade staplar"
 
 msgid "Mirrored"
-msgstr ""
+msgstr "Speglad"
 
 msgid "Mix (play later)"
-msgstr ""
+msgstr "Blanda (spela upp senare)"
 
 msgid "Mix (play next)"
-msgstr ""
+msgstr "Blanda (spela upp härnäst)"
 
 msgid "Mix"
-msgstr ""
+msgstr "Blanda"
 
 #, rust-format
 msgid "Mixed from {from} to {to} channels"
-msgstr ""
+msgstr "Kanalerna blandades från {from} till {to}"
 
 msgid "Mixes"
-msgstr ""
+msgstr "Blandningar"
 
 msgid "Mode"
-msgstr ""
+msgstr "Läge"
 
 msgid "Monday"
-msgstr ""
+msgstr "Måndag"
 
 msgid "Mono"
-msgstr ""
+msgstr "Mono"
 
 msgid "Month"
-msgstr ""
+msgstr "Månad"
 
 msgid "Monthly"
-msgstr ""
+msgstr "Varje månad"
 
 msgid "Mood tracks"
-msgstr ""
+msgstr "Spår efter stämning"
 
 msgid "Mood"
-msgstr ""
+msgstr "Stämning"
 
 msgid "Moods"
-msgstr ""
+msgstr "Stämningar"
 
 msgid "More actions"
-msgstr ""
+msgstr "Fler åtgärder"
 
 msgid "More rates, such as 44.1 kHz. Some phones then need the device replugged."
 msgstr ""
+"Fler frekvenser, till exempel 44,1 kHz. Vissa telefoner måste då kopplas in "
+"igen."
 
 msgid "More"
-msgstr ""
+msgstr "Fler"
 
 msgid "Most Played"
-msgstr ""
+msgstr "Mest spelade"
 
 msgid "Most Skipped"
-msgstr ""
+msgstr "Mest överhoppade"
 
 msgid "Most played"
-msgstr ""
+msgstr "Mest spelade"
 
 msgid "Most skipped"
-msgstr ""
+msgstr "Mest överhoppade"
 
 msgid "Motion"
-msgstr ""
+msgstr "Rörelse"
 
 msgid "Move down"
-msgstr ""
+msgstr "Flytta ned"
 
 msgid "Move to bottom"
-msgstr ""
+msgstr "Flytta längst ned"
 
 msgid "Move to top"
-msgstr ""
+msgstr "Flytta längst upp"
 
 msgid "Move to..."
-msgstr ""
+msgstr "Flytta till …"
 
 msgid "Move up"
-msgstr ""
+msgstr "Flytta upp"
 
 msgid "Moves playback between them"
-msgstr ""
+msgstr "Flyttar uppspelningen mellan dem"
 
 msgid "Multi-selection"
-msgstr ""
+msgstr "Flerval"
 
 msgid "Music Folder"
-msgstr ""
+msgstr "Musikmapp"
 
 msgid "Music access permission was denied"
-msgstr ""
+msgstr "Åtkomst till musik nekades"
 
 #, rust-format
 msgid "Music folder is unavailable: {folder}"
-msgstr ""
+msgstr "Musikmappen är inte tillgänglig: {folder}"
 
 msgid "Music folder"
-msgstr ""
+msgstr "Musikmapp"
 
 msgid "Music folders on the Rufin machine"
-msgstr ""
+msgstr "Musikmappar på Rufin-datorn"
 
 msgid "Music on this device"
-msgstr ""
+msgstr "Musik på den här enheten"
 
 msgid "MusicBrainz album artist ID"
-msgstr ""
+msgstr "MusicBrainz-ID för albumartist"
 
 msgid "MusicBrainz artist ID"
-msgstr ""
+msgstr "MusicBrainz-ID för artist"
 
 msgid "MusicBrainz or Last.fm"
-msgstr ""
+msgstr "MusicBrainz eller Last.fm"
 
 msgid "MusicBrainz recording ID"
-msgstr ""
+msgstr "MusicBrainz-ID för inspelning"
 
 msgid "MusicBrainz release ID"
-msgstr ""
+msgstr "MusicBrainz-ID för utgåva"
 
 msgid "MusicBrainz release group ID"
-msgstr ""
+msgstr "MusicBrainz-ID för utgåvegrupp"
 
 msgid "MusicBrainz release track ID"
-msgstr ""
+msgstr "MusicBrainz-ID för spår på utgåva"
 
 msgid "MusicBrainz"
-msgstr ""
+msgstr "MusicBrainz"
 
 msgid "Musical key"
-msgstr ""
+msgstr "Tonart"
 
 msgid "Mute"
-msgstr ""
+msgstr "Ljud av"
 
 msgid "Muted"
-msgstr ""
+msgstr "Ljud av"
 
 msgid "My music"
-msgstr ""
+msgstr "Min musik"
 
 msgid "Name or stream address"
-msgstr ""
+msgstr "Namn eller strömningsadress"
 
 msgid "Name"
-msgstr ""
+msgstr "Namn"
 
 msgid "Narrow layout threshold"
-msgstr ""
+msgstr "Brytpunkt för smal layout"
 
 msgid "Narrow window"
-msgstr ""
+msgstr "Smalt fönster"
 
 msgid "Navidrome"
-msgstr ""
+msgstr "Navidrome"
 
 msgid "Navigate page items"
-msgstr ""
+msgstr "Navigera bland sidobjekt"
 
 msgid "Navigate to Search"
-msgstr ""
+msgstr "Gå till sökning"
 
 msgid "Navigation"
-msgstr ""
+msgstr "Navigering"
 
 msgid "Nearby devices"
-msgstr ""
+msgstr "Enheter i närheten"
 
 msgid "Nearby discovery"
-msgstr ""
+msgstr "Identifiering i närheten"
 
 msgid "Needed to keep running in the background"
-msgstr ""
+msgstr "Krävs för att fortsätta köras i bakgrunden"
 
 msgid "Needs attention"
-msgstr ""
+msgstr "Kräver åtgärd"
 
 msgid "Needs review"
-msgstr ""
+msgstr "Behöver granskas"
 
 msgid "NetEase"
-msgstr ""
+msgstr "NetEase"
 
 msgid "Network used to send local and proxied media to casting devices"
 msgstr ""
+"Nätverk som används för att skicka lokala medier och proxymedier till "
+"strömningsenheter"
 
 msgid "Never Played"
-msgstr ""
+msgstr "Aldrig spelade"
 
 msgid "Never played"
-msgstr ""
+msgstr "Aldrig spelad"
 
 msgid "New Playlist"
-msgstr ""
+msgstr "Ny spellista"
 
 msgid "New Rufin releases from GitHub"
-msgstr ""
+msgstr "Nya Rufin-versioner från GitHub"
 
 msgid "New Smart Playlist"
-msgstr ""
+msgstr "Ny smart spellista"
 
 msgid "New and unplayed"
-msgstr ""
+msgstr "Nya och ospelade"
 
 #, rust-format
 msgid "New code in {time}"
-msgstr ""
+msgstr "Ny kod om {time}"
 
 msgid "New download rule"
-msgstr ""
+msgstr "Ny nedladdningsregel"
 
 msgid "New file"
-msgstr ""
+msgstr "Ny fil"
 
 msgid "New folder"
-msgstr ""
+msgstr "Ny mapp"
 
 msgid "New invite link"
-msgstr ""
+msgstr "Ny inbjudningslänk"
 
 msgid "New playlist"
-msgstr ""
+msgstr "Ny spellista"
 
 msgid "Newly added"
-msgstr ""
+msgstr "Nyligen tillagda"
 
 msgid "Next Track"
-msgstr ""
+msgstr "Nästa spår"
 
 msgid "Next album"
-msgstr ""
+msgstr "Nästa album"
 
 msgid "Next audio device"
-msgstr ""
+msgstr "Nästa ljudenhet"
 
 msgid "Next page"
-msgstr ""
+msgstr "Nästa sida"
 
 msgid "Next period"
-msgstr ""
+msgstr "Nästa period"
 
 msgid "Next source"
-msgstr ""
+msgstr "Nästa källa"
 
 msgid "Next"
-msgstr ""
+msgstr "Nästa"
 
 msgid "No Servers Found"
-msgstr ""
+msgstr "Inga servrar hittades"
 
 msgid "No albums from this artist yet"
-msgstr ""
+msgstr "Inga album från den här artisten ännu"
 
 msgid "No artwork found"
-msgstr ""
+msgstr "Inget bildmaterial hittades"
 
 msgid "No cached server path yet"
-msgstr ""
+msgstr "Ingen cachad sökväg till servern ännu"
 
 msgid "No downloads queued"
-msgstr ""
+msgstr "Inga nedladdningar i kön"
 
 msgid "No earlier queues"
-msgstr ""
+msgstr "Inga tidigare köer"
 
 msgid "No favorite albums yet"
-msgstr ""
+msgstr "Inga favoritalbum ännu"
 
 msgid "No favorite artists yet"
-msgstr ""
+msgstr "Inga favoritartister ännu"
 
 msgid "No favorites yet"
-msgstr ""
+msgstr "Inga favoriter ännu"
 
 msgid "No file linked"
-msgstr ""
+msgstr "Ingen länkad fil"
 
 msgid "No folders selected"
-msgstr ""
+msgstr "Inga mappar valda"
 
 msgid "No headphones found"
-msgstr ""
+msgstr "Inga hörlurar hittades"
 
 msgid "No limit"
-msgstr ""
+msgstr "Ingen gräns"
 
 msgid "No linked servers found"
-msgstr ""
+msgstr "Inga länkade servrar hittades"
 
 msgid "No listening activity in this period"
-msgstr ""
+msgstr "Ingen lyssningsaktivitet under den här perioden"
 
 msgid "No local file mapping"
-msgstr ""
+msgstr "Ingen mappning av lokala filer"
 
 msgid "No local files or folders configured"
-msgstr ""
+msgstr "Inga lokala filer eller mappar har konfigurerats"
 
 msgid "No lyrics available."
-msgstr ""
+msgstr "Inga låttexter tillgängliga."
 
 msgid "No lyrics"
-msgstr ""
+msgstr "Ingen låttext"
 
 msgid "No matching track in this release"
-msgstr ""
+msgstr "Inget matchande spår på den här utgåvan"
 
 msgid "No matching tracks found"
-msgstr ""
+msgstr "Inga matchande spår hittades"
 
 msgid "No matching tracks"
-msgstr ""
+msgstr "Inga matchande spår"
 
 msgid "No music from this artist yet"
-msgstr ""
+msgstr "Ingen musik från den här artisten ännu"
 
 msgid "No network address available"
-msgstr ""
+msgstr "Ingen nätverksadress tillgänglig"
 
 msgid "No network devices found"
-msgstr ""
+msgstr "Inga nätverksenheter hittades"
 
 msgid "No output here can play bit-perfect."
-msgstr ""
+msgstr "Ingen ljudutgång här kan spela upp bitperfekt."
 
 msgid "No playable entries were found"
-msgstr ""
+msgstr "Inga spelbara poster hittades"
 
 msgid "No playlists yet"
-msgstr ""
+msgstr "Inga spellistor ännu"
 
 msgid "No related tracks found"
-msgstr ""
+msgstr "Inga relaterade spår hittades"
 
 #, rust-format
 msgid "No results for \"{query}\""
-msgstr ""
+msgstr "Inga resultat för ”{query}”"
 
 msgid "No results"
-msgstr ""
+msgstr "Inga resultat"
 
 msgid "No servers found, add one manually or try again"
-msgstr ""
+msgstr "Inga servrar hittades. Lägg till en manuellt eller försök igen"
 
 msgid "No smart playlists yet"
-msgstr ""
+msgstr "Inga smarta spellistor ännu"
 
 msgid "No source"
-msgstr ""
+msgstr "Ingen källa"
 
 msgid "No sources configured"
-msgstr ""
+msgstr "Inga källor har konfigurerats"
 
 msgid "No tracks here yet"
-msgstr ""
+msgstr "Inga spår här ännu"
 
 msgid "No tracks"
-msgstr ""
+msgstr "Inga spår"
 
 msgid "No videos"
-msgstr ""
+msgstr "Inga videor"
 
 msgid "No"
-msgstr ""
+msgstr "Nej"
 
 msgid "None"
-msgstr ""
+msgstr "Ingen"
 
 msgid "Normalization scope"
-msgstr ""
+msgstr "Omfattning för normalisering"
 
 msgid "Not available while listening together"
-msgstr ""
+msgstr "Inte tillgängligt när ni lyssnar tillsammans"
 
 #, rust-format
 msgid "Not bit-perfect: {changes}"
-msgstr ""
+msgstr "Inte bitperfekt: {changes}"
 
 msgid "Not checked yet"
-msgstr ""
+msgstr "Inte kontrollerad ännu"
 
 msgid "Not connected"
-msgstr ""
+msgstr "Inte ansluten"
 
 msgid "Not for rooms on this network only"
-msgstr ""
+msgstr "Gäller inte rum som endast använder det här nätverket"
 
 msgid "Not in your library"
-msgstr ""
+msgstr "Finns inte i ditt bibliotek"
 
 msgid "Not in your library. Sitting this one out."
-msgstr ""
+msgstr "Finns inte i ditt bibliotek. Hoppar över det här spåret."
 
 msgid "Not needed for most servers"
-msgstr ""
+msgstr "Behövs inte för de flesta servrar"
 
 msgid "Not played recently"
-msgstr ""
+msgstr "Inte spelad nyligen"
 
 msgid "Not set"
-msgstr ""
+msgstr "Inte inställd"
 
 msgid "Not valid"
-msgstr ""
+msgstr "Ogiltig"
 
 msgid "Notch"
-msgstr ""
+msgstr "Skårfilter"
 
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Inget här ännu"
 
 msgid "Nothing in this folder"
-msgstr ""
+msgstr "Inget i den här mappen"
 
 msgid "Nothing played yet"
-msgstr ""
+msgstr "Inget har spelats ännu"
 
 msgid "Nothing playing"
-msgstr ""
+msgstr "Spelar inget"
 
 msgid "Nothing queued"
-msgstr ""
+msgstr "Inget i kön"
 
 msgid "Nothing saved"
-msgstr ""
+msgstr "Inget sparat"
 
 msgid "Nothing to play here"
-msgstr ""
+msgstr "Inget att spela upp här"
 
 msgid "Notifications"
-msgstr ""
+msgstr "Aviseringar"
 
 #, rust-format
 msgid "November {year}"
-msgstr ""
+msgstr "November {year}"
 
 msgid "Now Playing"
-msgstr ""
+msgstr "Spelas nu"
 
 msgid "Now playing notifications"
-msgstr ""
+msgstr "Aviseringar om uppspelning"
 
 msgid "Now playing updates"
-msgstr ""
+msgstr "Uppspelningsuppdateringar"
 
 msgid "Number of backups"
-msgstr ""
+msgstr "Antal säkerhetskopior"
 
 msgid "Number of songs"
-msgstr ""
+msgstr "Antal låtar"
 
 #, rust-format
 msgid "October {year}"
-msgstr ""
+msgstr "Oktober {year}"
 
 msgid "Off only for a server you control"
-msgstr ""
+msgstr "Av endast för en server som du styr"
 
 msgid "Off plays videos as audio and hides the pairing entries"
 msgstr ""
+"När detta är avstängt spelas videor upp som ljud och parkopplingsposter döljs"
 
 msgid "Off"
-msgstr ""
+msgstr "Av"
 
 msgid "Off: they add up to 50 songs and vote to skip"
-msgstr ""
+msgstr "Av: de kan lägga till upp till 50 låtar och rösta om att hoppa över"
 
 msgid "Offline"
-msgstr ""
+msgstr "Offline"
 
 msgid "On other devices"
-msgstr ""
+msgstr "På andra enheter"
 
 msgid "On repeat"
-msgstr ""
+msgstr "Upprepa"
 
 msgid "On servers"
-msgstr ""
+msgstr "På servrar"
 
 msgid "On tap"
-msgstr ""
+msgstr "Vid tryck"
 
 msgid "On this network only"
-msgstr ""
+msgstr "Endast i det här nätverket"
 
 msgid "On"
-msgstr ""
+msgstr "På"
 
 msgid "One Name: Value header per line"
-msgstr ""
+msgstr "En Name: Value-rubrik per rad"
 
 msgid "One address per line, pointing to the same collection"
-msgstr ""
+msgstr "En adress per rad som pekar på samma samling"
 
 msgid "One folder path per line; leave empty to include the whole collection"
-msgstr ""
+msgstr "En mappsökväg per rad. Lämna tomt för att ta med hela samlingen"
 
 msgid "One path per line"
-msgstr ""
+msgstr "En sökväg per rad"
 
 msgid "One row shows albums and artists as cards"
-msgstr ""
+msgstr "En rad visar album och artister som kort"
 
 msgid "Online Lookups"
-msgstr ""
+msgstr "Onlinesökningar"
 
 msgid "Only fill missing information"
-msgstr ""
+msgstr "Fyll endast i saknad information"
 
 msgid "Only the host turns Auto DJ on or off"
-msgstr ""
+msgstr "Endast värden kan slå på eller av Automatisk DJ"
 
 msgid "Opacity (%)"
-msgstr ""
+msgstr "Opacitet (%)"
 
 msgid "Open Controller"
-msgstr ""
+msgstr "Öppna styrenheten"
 
 msgid "Open Folder"
-msgstr ""
+msgstr "Öppna mappen"
 
 msgid "Open Rufin Connect"
-msgstr ""
+msgstr "Öppna Rufin Connect"
 
 msgid "Open approval page"
-msgstr ""
+msgstr "Öppna godkännandesidan"
 
 msgid "Open automatically"
-msgstr ""
+msgstr "Öppna automatiskt"
 
 msgid "Open between"
-msgstr ""
+msgstr "Öppna mellan"
 
 msgid "Open custom themes folder"
-msgstr ""
+msgstr "Öppna mappen med anpassade teman"
 
 msgid "Open fullscreen player"
-msgstr ""
+msgstr "Öppna helskärmsspelaren"
 
 msgid "Open homepage"
-msgstr ""
+msgstr "Öppna startsidan"
 
 msgid "Open on Emby"
-msgstr ""
+msgstr "Öppna i Emby"
 
 msgid "Open on Jellyfin"
-msgstr ""
+msgstr "Öppna i Jellyfin"
 
 msgid "Open on Last.fm"
-msgstr ""
+msgstr "Öppna på Last.fm"
 
 msgid "Open on MusicBrainz"
-msgstr ""
+msgstr "Öppna på MusicBrainz"
 
 msgid "Open on Navidrome"
-msgstr ""
+msgstr "Öppna i Navidrome"
 
 msgid "Open on Plex"
-msgstr ""
+msgstr "Öppna i Plex"
 
 msgid "Open on server"
-msgstr ""
+msgstr "Öppna på servern"
 
 msgid "Open release notes"
-msgstr ""
+msgstr "Öppna versionsinformationen"
 
 msgid "Open room when Rufin starts"
-msgstr ""
+msgstr "Öppna rummet när Rufin startar"
 
 msgid "Open settings"
-msgstr ""
+msgstr "Öppna inställningar"
 
 msgid "Open"
-msgstr ""
+msgstr "Öppna"
 
 msgid "OpenSubsonic"
-msgstr ""
+msgstr "OpenSubsonic"
 
 msgid "Opening Last.fm authorization..."
-msgstr ""
+msgstr "Öppnar Last.fm-auktorisering …"
 
 msgid "Opening Libre.fm authorization..."
-msgstr ""
+msgstr "Öppnar Libre.fm-auktorisering …"
 
 msgid "Optional. New images show up sooner with your own key."
-msgstr ""
+msgstr "Valfritt. Nya bilder visas snabbare om du använder en egen nyckel."
 
 msgid "Options"
-msgstr ""
+msgstr "Alternativ"
 
 msgid "Orange"
-msgstr ""
+msgstr "Orange"
 
 msgid "Order"
-msgstr ""
+msgstr "Ordning"
 
 msgid "Original audio"
-msgstr ""
+msgstr "Originalljud"
 
 msgid "Original release date"
-msgstr ""
+msgstr "Ursprungligt utgivningsdatum"
 
 msgid "Original"
-msgstr ""
+msgstr "Ursprunglig"
 
 #, rust-format
 msgid "Original: {value}"
-msgstr ""
+msgstr "Ursprunglig: {value}"
 
 msgid "Other lines opacity (%)"
-msgstr ""
+msgstr "Opacitet för övriga rader (%)"
 
 msgid "Other lines size (%)"
-msgstr ""
+msgstr "Storlek på övriga rader (%)"
 
 msgid "Other releases"
-msgstr ""
+msgstr "Övriga utgåvor"
 
 msgid "Otherwise automatic downloads wait for Wi-Fi"
-msgstr ""
+msgstr "Annars väntar automatiska nedladdningar tills Wi-Fi används"
 
 msgid "Outline bars"
-msgstr ""
+msgstr "Konturstaplar"
 
 msgid "Output gain"
-msgstr ""
+msgstr "Utgångsförstärkning"
 
 msgid "Output"
-msgstr ""
+msgstr "Utgång"
 
 msgid "Override server recommendations"
-msgstr ""
+msgstr "Åsidosätt serverns rekommendationer"
 
 msgid "Overview"
-msgstr ""
+msgstr "Översikt"
 
 msgid "Page links"
-msgstr ""
+msgstr "Sidolänkar"
 
 msgid "Pair with a track"
-msgstr ""
+msgstr "Parkoppla med ett spår"
 
 msgid "Pair with a video"
-msgstr ""
+msgstr "Parkoppla med en video"
 
 msgid "Parametric"
-msgstr ""
+msgstr "Parametrisk"
 
 msgid "Password or token"
-msgstr ""
+msgstr "Lösenord eller token"
 
 msgid "Password"
-msgstr ""
+msgstr "Lösenord"
 
 msgid "Paste"
-msgstr ""
+msgstr "Klistra in"
 
 msgid "Path format"
-msgstr ""
+msgstr "Sökvägsformat"
 
 msgid "Path in Source"
-msgstr ""
+msgstr "Sökväg i källa"
 
 msgid "Path"
-msgstr ""
+msgstr "Sökväg"
 
 msgid "Pause"
-msgstr ""
+msgstr "Pausa"
 
 #, rust-format
 msgid "Pauses at {time}"
-msgstr ""
+msgstr "Pausar vid {time}"
 
 msgid "Pauses when that track ends"
-msgstr ""
+msgstr "Pausar när det spåret slutar"
 
 msgid "Pauses when this track ends"
-msgstr ""
+msgstr "Pausar när det här spåret slutar"
 
 msgid "Peak fall speed (% per second)"
-msgstr ""
+msgstr "Fallhastighet för toppnivå (% per sekund)"
 
 msgid "Peak hold (seconds)"
-msgstr ""
+msgstr "Hålltid för toppnivå (sekunder)"
 
 msgid "Peak"
-msgstr ""
+msgstr "Toppnivå"
 
 msgid "Percent the volume changes per scroll or volume shortcut"
-msgstr ""
+msgstr "Volymändringens procent per rullning eller volymkortkommando"
 
 msgid "Perceptual for a finer control at low volume; Linear for a direct scale"
 msgstr ""
+"Perceptuell styrning ger finare kontroll vid låg volym, linjär styrning ger "
+"en direkt skala"
 
 msgid "Perceptual"
-msgstr ""
+msgstr "Perceptuell"
 
 msgid "Performer"
-msgstr ""
+msgstr "Musiker"
 
 msgid "Personal API key"
-msgstr ""
+msgstr "Personlig API-nyckel"
 
 msgid "Pick"
-msgstr ""
+msgstr "Välj"
 
 msgid "Picture-in-picture"
-msgstr ""
+msgstr "Bild-i-bild"
 
 msgid "Pink"
-msgstr ""
+msgstr "Rosa"
 
 msgid "Plain lyrics"
-msgstr ""
+msgstr "Vanlig låttext"
 
 msgid "Play (shuffled)"
-msgstr ""
+msgstr "Spela upp (blanda)"
 
 msgid "Play Later (shuffled)"
-msgstr ""
+msgstr "Spela upp senare (blanda)"
 
 msgid "Play Later"
-msgstr ""
+msgstr "Spela upp senare"
 
 msgid "Play Next (shuffled)"
-msgstr ""
+msgstr "Spela upp härnäst (blanda)"
 
 msgid "Play Next"
-msgstr ""
+msgstr "Spela upp härnäst"
 
 msgid "Play Rufin's picks instead of the server's own"
-msgstr ""
+msgstr "Spela upp Rufins urval i stället för serverns eget"
 
 msgid "Play again"
-msgstr ""
+msgstr "Spela upp igen"
 
 msgid "Play album"
-msgstr ""
+msgstr "Spela upp album"
 
 msgid "Play artist"
-msgstr ""
+msgstr "Spela upp artist"
 
 msgid "Play count"
-msgstr ""
+msgstr "Antal uppspelningar"
 
 msgid "Play or pause"
-msgstr ""
+msgstr "Spela upp eller pausa"
 
 msgid "Play radio later"
-msgstr ""
+msgstr "Spela upp radio senare"
 
 msgid "Play radio next"
-msgstr ""
+msgstr "Spela upp radio härnäst"
 
 msgid "Play radio"
-msgstr ""
+msgstr "Spela upp radio"
 
 msgid "Play the song and press Time line as the line marked Next starts"
-msgstr ""
+msgstr "Spela upp låten och tryck på Tidsätt rad när raden märkt Nästa börjar"
 
 msgid "Play track"
-msgstr ""
+msgstr "Spela upp spår"
 
 msgid "Play"
-msgstr ""
+msgstr "Spela upp"
 
 msgid "Play/Pause"
-msgstr ""
+msgstr "Spela upp/Pausa"
 
 msgid "Playback controls"
-msgstr ""
+msgstr "Uppspelningsreglage"
 
 msgid "Playback position"
-msgstr ""
+msgstr "Uppspelningsposition"
 
 msgid "Playback speed"
-msgstr ""
+msgstr "Uppspelningshastighet"
 
 msgid "Playback"
-msgstr ""
+msgstr "Uppspelning"
 
 msgid "Played"
-msgstr ""
+msgstr "Spelad"
 
 msgid "Player"
-msgstr ""
+msgstr "Spelare"
 
 #, rust-format
 msgid "Playing from {}"
-msgstr ""
+msgstr "Spelar från {}"
 
 msgid "Playing from"
-msgstr ""
+msgstr "Spelar från"
 
 msgid "Playing on this device"
-msgstr ""
+msgstr "Spelar upp på den här enheten"
 
 #, rust-format
 msgid "Playing on {device}"
-msgstr ""
+msgstr "Spelar upp på {device}"
 
 msgid "Playing stream"
-msgstr ""
+msgstr "Spelar upp ström"
 
 msgid "Playing"
-msgstr ""
+msgstr "Spelar upp"
 
 msgid "Playlist File"
-msgstr ""
+msgstr "Spellistefil"
 
 msgid "Playlist file changed"
-msgstr ""
+msgstr "Spellistefilen har ändrats"
 
 msgid "Playlist files"
-msgstr ""
+msgstr "Spellistefiler"
 
 msgid "Playlist name"
-msgstr ""
+msgstr "Spellistans namn"
 
 msgid "Playlist order"
-msgstr ""
+msgstr "Spellisteordning"
 
 msgid "Playlist radio"
-msgstr ""
+msgstr "Spellisteradio"
 
 msgid "Playlist tracks"
-msgstr ""
+msgstr "Spår i spellista"
 
 msgid "Playlist"
-msgstr ""
+msgstr "Spellista"
 
 msgid "Playlists"
-msgstr ""
+msgstr "Spellistor"
 
 msgid "Plays a quiet tone through it, pausing what plays"
-msgstr ""
+msgstr "Spelar upp en tyst ton genom den och pausar det som spelas"
 
 msgid "Plays from"
-msgstr ""
+msgstr "Spelar upp från"
 
 msgid "Plays this device's music on the others"
-msgstr ""
+msgstr "Spelar upp musiken från den här enheten på de andra"
 
 msgid "Plays"
-msgstr ""
+msgstr "Spelar upp"
 
 msgid "Plex Account"
-msgstr ""
+msgstr "Plex-konto"
 
 msgid "Plex"
-msgstr ""
+msgstr "Plex"
 
 msgid "Pop"
-msgstr ""
+msgstr "Pop"
 
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 msgid "Position"
-msgstr ""
+msgstr "Position"
 
 msgid "Preamp"
-msgstr ""
+msgstr "Förförstärkning"
 
 msgid "Prefer distinct track covers"
-msgstr ""
+msgstr "Föredra unika spårbilder"
 
 msgid "Prefer server lyrics"
-msgstr ""
+msgstr "Föredra serverns låttexter"
 
 msgid "Preferences"
-msgstr ""
+msgstr "Inställningar"
 
 msgid "Preferred subtitle language"
-msgstr ""
+msgstr "Föredraget undertextspråk"
 
 msgid "Preparing library..."
-msgstr ""
+msgstr "Förbereder biblioteket …"
 
 msgid "Presence and links"
-msgstr ""
+msgstr "Närvaro och länkar"
 
 msgid "Preserve channels"
-msgstr ""
+msgstr "Behåll kanaler"
 
 msgid "Preserve pitch"
-msgstr ""
+msgstr "Behåll tonhöjd"
 
 msgid "Preset text"
-msgstr ""
+msgstr "Förinställningstext"
 
 msgid "Preset"
-msgstr ""
+msgstr "Förinställning"
 
 msgid "Presets"
-msgstr ""
+msgstr "Förinställningar"
 
 msgid "Prevent automatic metadata refreshes from replacing these values"
-msgstr ""
+msgstr "Hindra automatiska metadatauppdateringar från att ersätta dessa värden"
 
 msgid "Previous Track"
-msgstr ""
+msgstr "Föregående spår"
 
 msgid "Previous album"
-msgstr ""
+msgstr "Föregående album"
 
 msgid "Previous audio device"
-msgstr ""
+msgstr "Föregående ljudenhet"
 
 msgid "Previous page"
-msgstr ""
+msgstr "Föregående sida"
 
 msgid "Previous period"
-msgstr ""
+msgstr "Föregående period"
 
 msgid "Previous"
-msgstr ""
+msgstr "Föregående"
 
 msgid "Privacy & Security"
-msgstr ""
+msgstr "Sekretess och säkerhet"
 
 msgid "Privacy policy"
-msgstr ""
+msgstr "Integritetspolicy"
 
 msgid "Private mode is off"
-msgstr ""
+msgstr "Privat läge är av"
 
 msgid "Private mode is on"
-msgstr ""
+msgstr "Privat läge är på"
 
 msgid "Private mode is on, so Rufin does not download the Japanese dictionary"
-msgstr ""
+msgstr "Privat läge är på, så Rufin hämtar inte den japanska ordboken"
 
 msgid "Private mode"
-msgstr ""
+msgstr "Privat läge"
 
 msgid "Profile PIN"
-msgstr ""
+msgstr "Profilens PIN-kod"
 
 msgid "Profile up to date"
-msgstr ""
+msgstr "Profilen är uppdaterad"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protokoll"
 
 msgid "Providers"
-msgstr ""
+msgstr "Leverantörer"
 
 msgid "Proxy casting through Rufin"
-msgstr ""
+msgstr "Strömning via Rufins proxy"
 
 msgid "Public relays"
-msgstr ""
+msgstr "Offentliga reläservrar"
 
 msgid "Public"
-msgstr ""
+msgstr "Offentlig"
 
 msgid "Purple"
-msgstr ""
+msgstr "Lila"
 
 msgid "Q"
-msgstr ""
+msgstr "Q"
 
 msgid "Quality"
-msgstr ""
+msgstr "Kvalitet"
 
 msgid "Queue history"
-msgstr ""
+msgstr "Köhistorik"
 
 msgid "Queue tracks to show"
-msgstr ""
+msgstr "Antal köspår som visas"
 
 msgid "Queue"
-msgstr ""
+msgstr "Kö"
 
 msgid "Queued"
-msgstr ""
+msgstr "Köad"
 
 msgid "Quick Connect code"
-msgstr ""
+msgstr "Snabbanslutningskod"
 
 msgid "Quick Connect"
-msgstr ""
+msgstr "Snabbanslutning"
 
 msgid "Quick Mix"
-msgstr ""
+msgstr "Snabbmix"
 
 msgid "Quit Rufin"
-msgstr ""
+msgstr "Avsluta Rufin"
 
 msgid "Quit"
-msgstr ""
+msgstr "Avsluta"
 
 msgid "Radio"
-msgstr ""
+msgstr "Radio"
 
 msgid "Raised panes in Dark"
-msgstr ""
+msgstr "Upphöjda paneler i mörkt läge"
 
 msgid "Raised panes in Light"
-msgstr ""
+msgstr "Upphöjda paneler i ljust läge"
 
 msgid "Raised panes"
-msgstr ""
+msgstr "Upphöjda paneler"
 
 msgid "Random"
-msgstr ""
+msgstr "Slumpmässig"
 
 msgid "Range selection"
-msgstr ""
+msgstr "Intervallmarkering"
 
 msgid "Rates"
-msgstr ""
+msgstr "Frekvenser"
 
 msgid "Rating"
-msgstr ""
+msgstr "Betyg"
 
 msgid "Ratings"
-msgstr ""
+msgstr "Betyg"
 
 msgid "Reading tags..."
-msgstr ""
+msgstr "Läser taggar …"
 
 msgid "Ready"
-msgstr ""
+msgstr "Klar"
 
 msgid "Receiving profile"
-msgstr ""
+msgstr "Tar emot profil"
 
 msgid "Recent searches"
-msgstr ""
+msgstr "Senaste sökningar"
 
 msgid "Recently added"
-msgstr ""
+msgstr "Nyligen tillagda"
 
 msgid "Recently heard songs"
-msgstr ""
+msgstr "Nyligen hörda låtar"
 
 msgid "Recently played"
-msgstr ""
+msgstr "Nyligen spelade"
 
 msgid "Recently released"
-msgstr ""
+msgstr "Nyligen utgivna"
 
 msgid "Recommended when your server provides one"
-msgstr ""
+msgstr "Rekommenderas när servern tillhandahåller en"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Anslut igen"
 
 msgid "Record label"
-msgstr ""
+msgstr "Skivbolag"
 
 msgid "Recording"
-msgstr ""
+msgstr "Inspelning"
 
 msgid "Red"
-msgstr ""
+msgstr "Röd"
 
 msgid "Rediscover"
-msgstr ""
+msgstr "Sök igen"
 
 msgid "Redo"
-msgstr ""
+msgstr "Gör om"
 
 msgid "Reduce motion"
-msgstr ""
+msgstr "Minska rörelser"
 
 msgid "Refresh automatically"
-msgstr ""
+msgstr "Uppdatera automatiskt"
 
 msgid "Refresh"
-msgstr ""
+msgstr "Uppdatera"
 
 msgid "Regenerate access token"
-msgstr ""
+msgstr "Skapa en ny åtkomsttoken"
 
 msgid "Regenerate access token?"
-msgstr ""
+msgstr "Skapa en ny åtkomsttoken?"
 
 msgid "Regenerate"
-msgstr ""
+msgstr "Skapa på nytt"
 
 msgid "Related"
-msgstr ""
+msgstr "Relaterade"
 
 msgid "Relative"
-msgstr ""
+msgstr "Relativ"
 
 msgid "Relay address"
-msgstr ""
+msgstr "Reläserveradress"
 
 msgid "Relay"
-msgstr ""
+msgstr "Reläserver"
 
 msgid "Release date"
-msgstr ""
+msgstr "Utgivningsdatum"
 
 msgid "Release group"
-msgstr ""
+msgstr "Utgåvegrupp"
 
 msgid "Release notifications"
-msgstr ""
+msgstr "Utgivningsaviseringar"
 
 msgid "Release type"
-msgstr ""
+msgstr "Utgåvetyp"
 
 msgid "Release"
-msgstr ""
+msgstr "Utgåva"
 
 #, rust-format
 msgid "Released {year}"
-msgstr ""
+msgstr "Utgiven {year}"
 
 msgid "Reload from file"
-msgstr ""
+msgstr "Läs in från fil igen"
 
 msgid "Reload metadata to review the current values."
-msgstr ""
+msgstr "Läs in metadata igen för att granska de aktuella värdena."
 
 msgid "Reload themes"
-msgstr ""
+msgstr "Läs in teman igen"
 
 msgid "Reload to apply changes"
-msgstr ""
+msgstr "Läs in igen för att verkställa ändringarna"
 
 msgid "Reload"
-msgstr ""
+msgstr "Läs in igen"
 
 msgid "Remix"
-msgstr ""
+msgstr "Remix"
 
 msgid "Remixes"
-msgstr ""
+msgstr "Remixer"
 
 msgid "Remote folders on a Windows share or NAS"
-msgstr ""
+msgstr "Fjärrmappar på en Windows-utdelning eller NAS"
 
 msgid "Remote folders over WebDAV"
-msgstr ""
+msgstr "Fjärrmappar via WebDAV"
 
 msgid "Remote folders"
-msgstr ""
+msgstr "Fjärrmappar"
 
 msgid "Remote lyrics"
-msgstr ""
+msgstr "Fjärrlåttexter"
 
 msgid "Remove All Downloads"
-msgstr ""
+msgstr "Ta bort alla nedladdningar"
 
 msgid "Remove Download"
-msgstr ""
+msgstr "Ta bort nedladdning"
 
 msgid "Remove Downloads"
-msgstr ""
+msgstr "Ta bort nedladdningar"
 
 msgid "Remove Rule and Delete Downloads"
-msgstr ""
+msgstr "Ta bort regel och radera nedladdningar"
 
 msgid "Remove Rule and Downloads"
-msgstr ""
+msgstr "Ta bort regel och nedladdningar"
 
 msgid "Remove Rule, Keep Downloads"
-msgstr ""
+msgstr "Ta bort regel, behåll nedladdningar"
 
 msgid "Remove all downloads"
-msgstr ""
+msgstr "Ta bort alla nedladdningar"
 
 msgid "Remove and Delete"
-msgstr ""
+msgstr "Ta bort och radera"
 
 msgid "Remove band"
-msgstr ""
+msgstr "Ta bort band"
 
 msgid "Remove device"
-msgstr ""
+msgstr "Ta bort enhet"
 
 msgid "Remove device?"
-msgstr ""
+msgstr "Ta bort enhet?"
 
 msgid "Remove folder"
-msgstr ""
+msgstr "Ta bort mapp"
 
 msgid "Remove from Favorites"
-msgstr ""
+msgstr "Ta bort från favoriter"
 
 msgid "Remove from Playlist"
-msgstr ""
+msgstr "Ta bort från spellista"
 
 msgid "Remove from Queue"
-msgstr ""
+msgstr "Ta bort från kön"
 
 msgid "Remove from Saved"
-msgstr ""
+msgstr "Ta bort bland sparade"
 
 msgid "Remove from folder"
-msgstr ""
+msgstr "Ta bort från mapp"
 
 msgid "Remove from room"
-msgstr ""
+msgstr "Ta bort från rummet"
 
 #, rust-format
 msgid "Remove from {playlist}"
-msgstr ""
+msgstr "Ta bort från {playlist}"
 
 msgid "Remove group"
-msgstr ""
+msgstr "Ta bort grupp"
 
 msgid "Remove image"
-msgstr ""
+msgstr "Ta bort bild"
 
 msgid "Remove rule"
-msgstr ""
+msgstr "Ta bort regel"
 
 msgid "Remove search"
-msgstr ""
+msgstr "Ta bort sökning"
 
 msgid "Remove server"
-msgstr ""
+msgstr "Ta bort server"
 
 msgid "Remove unavailable tracks"
-msgstr ""
+msgstr "Ta bort otillgängliga spår"
 
 msgid "Remove video"
-msgstr ""
+msgstr "Ta bort video"
 
 msgid "Remove"
-msgstr ""
+msgstr "Ta bort"
 
 msgid "Removed from"
-msgstr ""
+msgstr "Borttagen från"
 
 msgid "Rename file"
-msgstr ""
+msgstr "Byt namn på fil"
 
 msgid "Rename folder"
-msgstr ""
+msgstr "Byt namn på mapp"
 
 msgid "Rename preset"
-msgstr ""
+msgstr "Byt namn på förinställning"
 
 msgid "Rename"
-msgstr ""
+msgstr "Byt namn"
 
 msgid "Repeat all"
-msgstr ""
+msgstr "Upprepa alla"
 
 msgid "Repeat off"
-msgstr ""
+msgstr "Upprepa inte"
 
 msgid "Repeat one"
-msgstr ""
+msgstr "Upprepa en"
 
 msgid "Repeat"
-msgstr ""
+msgstr "Upprepa"
 
 msgid "Replace file contents"
-msgstr ""
+msgstr "Ersätt filinnehåll"
 
 msgid "Replace saved custom headers"
-msgstr ""
+msgstr "Ersätt sparade anpassade huvuden"
 
 msgid "Replaces the visualizer"
-msgstr ""
+msgstr "Ersätter visualiseringen"
 
 msgid "ReplayGain tags"
-msgstr ""
+msgstr "ReplayGain-taggar"
 
 msgid "ReplayGain"
-msgstr ""
+msgstr "ReplayGain"
 
 msgid "Report an Issue"
-msgstr ""
+msgstr "Rapportera ett problem"
 
 #, rust-format
 msgid "Request failed ({status})"
-msgstr ""
+msgstr "Begäran misslyckades ({status})"
 
 msgid "Require SMB encryption"
-msgstr ""
+msgstr "Kräv SMB-kryptering"
 
 #, rust-format
 msgid "Resampled from {from} to {to} kHz"
-msgstr ""
+msgstr "Omsamplad från {from} till {to} kHz"
 
 msgid "Reset appearance"
-msgstr ""
+msgstr "Återställ utseendet"
 
 msgid "Reset lyrics display"
-msgstr ""
+msgstr "Återställ visningen av låttext"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Återställ standardvärden"
 
 msgid "Reset to defaults?"
-msgstr ""
+msgstr "Återställa standardvärden?"
 
 msgid "Reset"
-msgstr ""
+msgstr "Återställ"
 
 msgid "Resizes from a bar to the queue"
-msgstr ""
+msgstr "Ändrar storlek från en stapel till kön"
 
 msgid "Response"
-msgstr ""
+msgstr "Svar"
 
 msgid "Restart now"
-msgstr ""
+msgstr "Starta om nu"
 
 msgid "Restore User State"
-msgstr ""
+msgstr "Återställ användartillstånd"
 
 msgid "Restore defaults without deleting saved presets"
-msgstr ""
+msgstr "Återställ standardvärden utan att ta bort sparade förinställningar"
 
 msgid "Restore player layout"
-msgstr ""
+msgstr "Återställ spelarens layout"
 
 msgid "Restore queue from server"
-msgstr ""
+msgstr "Återställ kön från servern"
 
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
-msgstr ""
+msgstr "Återställ uttal, karaoke, teckensnitt och layout; lagringen behålls"
 
 msgid "Restore"
-msgstr ""
+msgstr "Återställ"
 
 msgid "Results from radio-browser.info."
-msgstr ""
+msgstr "Resultat från radio-browser.info."
 
 msgid "Results per section"
-msgstr ""
+msgstr "Resultat per avsnitt"
 
 msgid "Resume"
-msgstr ""
+msgstr "Återuppta"
 
 msgid "Resync Library"
-msgstr ""
+msgstr "Synkronisera om biblioteket"
 
 msgid "Retry"
-msgstr ""
+msgstr "Försök igen"
 
 msgid "Ribbon"
-msgstr ""
+msgstr "Band"
 
 msgid "Rich Presence on"
-msgstr ""
+msgstr "Rich Presence är på"
 
 msgid "Right sidebar"
-msgstr ""
+msgstr "Höger sidopanel"
 
 msgid "Rise speed (%)"
-msgstr ""
+msgstr "Ökningshastighet (%)"
 
 msgid "Rock"
-msgstr ""
+msgstr "Rock"
 
 msgid "Romanization"
-msgstr ""
+msgstr "Romanisering"
 
 msgid "Room"
-msgstr ""
+msgstr "Rum"
 
 msgid "Rooms"
-msgstr ""
+msgstr "Rum"
 
 msgid "Rounded bars"
-msgstr ""
+msgstr "Rundade staplar"
 
 msgid "Rounded spectrum"
-msgstr ""
+msgstr "Rundat spektrum"
 
 msgid "Row borders"
-msgstr ""
+msgstr "Radkanter"
 
 msgid "Rows"
-msgstr ""
+msgstr "Rader"
 
 msgid "Rufin Connect stays reachable while the screen is off or Rufin is closed"
 msgstr ""
+"Rufin Connect är fortfarande åtkomligt när skärmen är släckt eller Rufin är "
+"stängt"
 
 msgid "Rufin Connect"
-msgstr ""
+msgstr "Rufin Connect"
 
 msgid "Rufin JSON"
-msgstr ""
+msgstr "Rufin-JSON"
 
 msgid "Rufin can't have this output to itself now."
-msgstr ""
+msgstr "Rufin kan inte använda den här ljudutgången till sig själv just nu."
 
 msgid "Rufin data folder"
-msgstr ""
+msgstr "Rufins datamapp"
 
 msgid "Rufin has no access to this sound card."
-msgstr ""
+msgstr "Rufin saknar åtkomst till det här ljudkortet."
 
 msgid "Rufin host"
-msgstr ""
+msgstr "Rufin-värd"
 
 msgid "Rufin icon"
-msgstr ""
+msgstr "Rufin-ikon"
 
 msgid "Rufin lets go of it after 10 seconds paused."
-msgstr ""
+msgstr "Rufin släpper den efter 10 sekunders paus."
 
 #, rust-format
 msgid "Rufin needs local access to {path}"
-msgstr ""
+msgstr "Rufin behöver lokal åtkomst till {path}"
 
 msgid "Rufin's volume sets this device's own level."
-msgstr ""
+msgstr "Rufins volym ställer in enhetens egen nivå."
 
 msgid "Rule actions"
-msgstr ""
+msgstr "Regelåtgärder"
 
 msgid "Run"
-msgstr ""
+msgstr "Kör"
 
 msgid "Running in the background"
-msgstr ""
+msgstr "Körs i bakgrunden"
 
 msgid "SMB / Samba"
-msgstr ""
+msgstr "SMB/Samba"
 
 msgid "SMB Domain"
-msgstr ""
+msgstr "SMB-domän"
 
 msgid "Same artist"
-msgstr ""
+msgstr "Samma artist"
 
 msgid "Sample peak"
-msgstr ""
+msgstr "Samplingsnivåns toppvärde"
 
 msgid "Sample rate"
-msgstr ""
+msgstr "Samplingsfrekvens"
 
 msgid "Saturday"
-msgstr ""
+msgstr "Lördag"
 
 msgid "Save Diagnostic Log"
-msgstr ""
+msgstr "Spara diagnostiklogg"
 
 msgid "Save Lyrics"
-msgstr ""
+msgstr "Spara låttext"
 
 msgid "Save Server Settings"
-msgstr ""
+msgstr "Spara serverinställningar"
 
 msgid "Save changes automatically"
-msgstr ""
+msgstr "Spara ändringar automatiskt"
 
 msgid "Save filter"
-msgstr ""
+msgstr "Spara filter"
 
 msgid "Save in folder"
-msgstr ""
+msgstr "Spara i mapp"
 
 msgid "Save lyrics automatically"
-msgstr ""
+msgstr "Spara låttexter automatiskt"
 
 msgid "Save playlist changes automatically"
-msgstr ""
+msgstr "Spara spellisteändringar automatiskt"
 
 msgid "Save preset"
-msgstr ""
+msgstr "Spara förinställning"
 
 msgid "Save queue to server"
-msgstr ""
+msgstr "Spara kön på servern"
 
 msgid "Save"
-msgstr ""
+msgstr "Spara"
 
 msgid "Saved Plex Login"
-msgstr ""
+msgstr "Sparad Plex-inloggning"
 
 msgid "Saved logins"
-msgstr ""
+msgstr "Sparade inloggningar"
 
 #, rust-format
 msgid "Saved mapping. {matched} of {total} server path matches"
 msgid_plural "Saved mapping. {matched} of {total} server paths match"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Mappning sparad. {matched} av {total} sökväg på servern matchar"
+msgstr[1] "Mappning sparad. {matched} av {total} sökvägar på servern matchar"
 
 msgid "Saved preset"
-msgstr ""
+msgstr "Sparad förinställning"
 
 msgid "Saved to"
-msgstr ""
+msgstr "Sparad i"
 
 #, rust-format
 msgid "Saved today from {client}"
-msgstr ""
+msgstr "Sparad i dag från {client}"
 
 msgid "Saved today"
-msgstr ""
+msgstr "Sparad i dag"
 
 #, rust-format
 msgid "Saved {date} from {client}"
-msgstr ""
+msgstr "Sparad {date} från {client}"
 
 #, rust-format
 msgid "Saved {date}"
-msgstr ""
+msgstr "Sparad {date}"
 
 msgid "Saved"
-msgstr ""
+msgstr "Sparad"
 
 msgid "Saved, a Home section or stations"
-msgstr ""
+msgstr "Sparad, en Hem-sektion eller stationer"
 
 msgid "Saved..."
-msgstr ""
+msgstr "Sparar …"
 
 msgid "Saving..."
-msgstr ""
+msgstr "Sparar …"
 
 msgid "Scanning tracks"
-msgstr ""
+msgstr "Söker igenom spår"
 
 msgid "Schedule"
-msgstr ""
+msgstr "Schemalägg"
 
 msgid "Scheduled Backup Failed"
-msgstr ""
+msgstr "Schemalagd säkerhetskopiering misslyckades"
 
 msgid "Scheduled Backup Password"
-msgstr ""
+msgstr "Lösenord för schemalagd säkerhetskopia"
 
 msgid "Scheduled backup password saved"
-msgstr ""
+msgstr "Lösenord för schemalagd säkerhetskopia har sparats"
 
 msgid "Scrobble plays"
-msgstr ""
+msgstr "Skrobble-spelningar"
 
 msgid "Scrobbling"
-msgstr ""
+msgstr "Skrobblar"
 
 msgid "Search Again"
-msgstr ""
+msgstr "Sök igen"
 
 msgid "Search Lyrics"
-msgstr ""
+msgstr "Sök efter låttexter"
 
 msgid "Search MusicBrainz"
-msgstr ""
+msgstr "Sök på MusicBrainz"
 
 msgid "Search and commands"
-msgstr ""
+msgstr "Sökning och kommandon"
 
 msgid "Search artwork"
-msgstr ""
+msgstr "Sök efter bildmaterial"
 
 msgid "Search by AcoustID"
-msgstr ""
+msgstr "Sök med AcoustID"
 
 msgid "Search current folder"
-msgstr ""
+msgstr "Sök i aktuell mapp"
 
 #, rust-format
 msgid "Search for \"{query}\""
-msgstr ""
+msgstr "Sök efter ”{query}”"
 
 msgid "Search genres"
-msgstr ""
+msgstr "Sök efter genrer"
 
 msgid "Search in page"
-msgstr ""
+msgstr "Sök på sidan"
 
 msgid "Search is unavailable"
-msgstr ""
+msgstr "Sökning är inte tillgänglig"
 
 msgid "Search lyrics"
-msgstr ""
+msgstr "Sök efter låttexter"
 
 msgid "Search playlists"
-msgstr ""
+msgstr "Sök efter spellistor"
 
 msgid "Search preferences"
-msgstr ""
+msgstr "Sök i inställningar"
 
 msgid "Search queue"
-msgstr ""
+msgstr "Sök i kön"
 
 msgid "Search stations"
-msgstr ""
+msgstr "Sök efter stationer"
 
 msgid "Search this network"
-msgstr ""
+msgstr "Sök i det här nätverket"
 
 msgid "Search unavailable"
-msgstr ""
+msgstr "Sökning är inte tillgänglig"
 
 msgid "Search"
-msgstr ""
+msgstr "Sök"
 
 msgid "Search..."
-msgstr ""
+msgstr "Söker …"
 
 msgid "Searching AcoustID..."
-msgstr ""
+msgstr "Söker på AcoustID …"
 
 msgid "Searching Local Network"
-msgstr ""
+msgstr "Söker i det lokala nätverket"
 
 msgid "Searching MusicBrainz..."
-msgstr ""
+msgstr "Söker på MusicBrainz …"
 
 msgid "Searching for devices..."
-msgstr ""
+msgstr "Söker efter enheter …"
 
 #, rust-format
 msgid "Searching for {provider} servers on the local network..."
-msgstr ""
+msgstr "Söker efter {provider}-servrar i det lokala nätverket …"
 
 msgid "Searching will start automatically"
-msgstr ""
+msgstr "Sökningen startar automatiskt"
 
 msgid "Searching..."
-msgstr ""
+msgstr "Söker …"
 
 msgid "Secondary release types"
-msgstr ""
+msgstr "Sekundära utgåvetyper"
 
 msgid "Secret storage"
-msgstr ""
+msgstr "Lagring av hemligheter"
 
 msgid "Security"
-msgstr ""
+msgstr "Säkerhet"
 
 msgid "Seek Backward"
-msgstr ""
+msgstr "Spola bakåt"
 
 msgid "Seek Forward"
-msgstr ""
+msgstr "Spola framåt"
 
 msgid "Seek playback"
-msgstr ""
+msgstr "Sök i uppspelningen"
 
 #, rust-format
 msgid "Seek to {time}"
-msgstr ""
+msgstr "Sök till {time}"
 
 msgid "Seekbar"
-msgstr ""
+msgstr "Sökfält"
 
 msgid "Segment end"
-msgstr ""
+msgstr "Segmentets slut"
 
 msgid "Segment start"
-msgstr ""
+msgstr "Segmentets början"
 
 msgid "Segmented bars"
-msgstr ""
+msgstr "Segmenterade staplar"
 
 msgid "Select All"
-msgstr ""
+msgstr "Markera alla"
 
 msgid "Select Download Folder"
-msgstr ""
+msgstr "Välj nedladdningsmapp"
 
 msgid "Select Music Folder"
-msgstr ""
+msgstr "Välj musikmapp"
 
 msgid "Select Source"
-msgstr ""
+msgstr "Välj källa"
 
 msgid "Select all"
-msgstr ""
+msgstr "Markera alla"
 
 msgid "Select an entry to show or hide it."
-msgstr ""
+msgstr "Välj en post för att visa eller dölja den."
 
 #, rust-format
 msgid "Select {title}"
-msgstr ""
+msgstr "Välj {title}"
 
 msgid "Selected audio output is unavailable"
-msgstr ""
+msgstr "Den valda ljudutgången är inte tillgänglig"
 
 msgid "Selected folders"
-msgstr ""
+msgstr "Valda mappar"
 
 #, rust-format
 msgid "Selected items: {count}"
-msgstr ""
+msgstr "Markerade objekt: {count}"
 
 msgid "Selected"
-msgstr ""
+msgstr "Markerad"
 
 msgid "Selection"
-msgstr ""
+msgstr "Markering"
 
 msgid "Self-host an Iroh Relay"
-msgstr ""
+msgstr "Driv en egen Iroh-reläserver"
 
 msgid "Self-hosted scrobbling"
-msgstr ""
+msgstr "Egen skrobblingstjänst"
 
 msgid "Send"
-msgstr ""
+msgstr "Skicka"
 
 #, rust-format
 msgid "September {year}"
-msgstr ""
+msgstr "September {year}"
 
 msgid "Server Actions"
-msgstr ""
+msgstr "Serveråtgärder"
 
 msgid "Server Address Override"
-msgstr ""
+msgstr "Åsidosätt serveradress"
 
 msgid "Server Address"
-msgstr ""
+msgstr "Serveradress"
 
 msgid "Server Library"
-msgstr ""
+msgstr "Serverbibliotek"
 
 msgid "Server Prefix"
-msgstr ""
+msgstr "Serverprefix"
 
 msgid "Server Sample"
-msgstr ""
+msgstr "Serverexempel"
 
 msgid "Server Settings"
-msgstr ""
+msgstr "Serverinställningar"
 
 msgid "Server URL"
-msgstr ""
+msgstr "Server-URL"
 
 msgid "Server default"
-msgstr ""
+msgstr "Serverns standardvärde"
 
 #, rust-format
 msgid "Server discovery failed: {error}"
-msgstr ""
+msgstr "Serveridentifieringen misslyckades: {error}"
 
 msgid "Server is unreachable"
-msgstr ""
+msgstr "Servern går inte att nå"
 
 msgid "Server prefix doesn't match"
-msgstr ""
+msgstr "Serverprefixet matchar inte"
 
 msgid "Server"
-msgstr ""
+msgstr "Server"
 
 msgid "Service icons on album and artist pages"
-msgstr ""
+msgstr "Tjänsteikoner på album- och artistsidor"
 
 msgid "Services"
-msgstr ""
+msgstr "Tjänster"
 
 msgid "Set from the line you picked"
-msgstr ""
+msgstr "Ange utifrån den valda raden"
 
 msgid "Set the Discord activity type to Listening"
-msgstr ""
+msgstr "Ställ in Discord-aktivitetstypen till Lyssnar"
 
 #, rust-format
 msgid "Set {count} play count."
 msgid_plural "Set {count} play counts."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ange {count} uppspelning."
+msgstr[1] "Ange {count} uppspelningar."
 
 msgid "Settings and sources"
-msgstr ""
+msgstr "Inställningar och källor"
 
 msgid "Settings"
-msgstr ""
+msgstr "Inställningar"
 
 msgid "Shadow"
-msgstr ""
+msgstr "Skugga"
 
 msgid "Share invite"
-msgstr ""
+msgstr "Dela inbjudan"
 
 msgid "Share"
-msgstr ""
+msgstr "Dela"
 
 msgid "Shared file size"
-msgstr ""
+msgstr "Delad filstorlek"
 
 msgid "Shared secret"
-msgstr ""
+msgstr "Delad hemlighet"
 
 msgid "Shares your queue"
-msgstr ""
+msgstr "Delar din kö"
 
 msgid "Shelf"
-msgstr ""
+msgstr "Hylla"
 
 #, rust-format
 msgid "Shortened from {from} to {to} bits"
-msgstr ""
+msgstr "Förkortad från {from} till {to} bitar"
 
 msgid "Show Rufin in headline"
-msgstr ""
+msgstr "Visa Rufin i rubriken"
 
 msgid "Show Rufin"
-msgstr ""
+msgstr "Visa Rufin"
 
 msgid "Show System Information"
-msgstr ""
+msgstr "Visa systeminformation"
 
 msgid "Show a badge for favorited items"
-msgstr ""
+msgstr "Visa en bricka för favoritmarkerade objekt"
 
 msgid "Show artwork"
-msgstr ""
+msgstr "Visa bildmaterial"
 
 msgid "Show comparison"
-msgstr ""
+msgstr "Visa jämförelse"
 
 msgid "Show current lyrics line"
-msgstr ""
+msgstr "Visa aktuell låttextrad"
 
 msgid "Show downloaded badge"
-msgstr ""
+msgstr "Visa bricka för nedladdat innehåll"
 
 msgid "Show external site links"
-msgstr ""
+msgstr "Visa länkar till externa webbplatser"
 
 msgid "Show header"
-msgstr ""
+msgstr "Visa sidhuvud"
 
 msgid "Show in right sidebar"
-msgstr ""
+msgstr "Visa i höger sidopanel"
 
 msgid "Show lyrics in the right panel"
-msgstr ""
+msgstr "Visa låttext i högerpanelen"
 
 msgid "Show lyrics"
-msgstr ""
+msgstr "Visa låttext"
 
 msgid "Show paused status"
-msgstr ""
+msgstr "Visa pausad status"
 
 msgid "Show peak markers"
-msgstr ""
+msgstr "Visa toppnivåmarkörer"
 
 msgid "Show playback queue"
-msgstr ""
+msgstr "Visa uppspelningskö"
 
 msgid "Show ratings in the bottom bar"
-msgstr ""
+msgstr "Visa betyg i det nedre fältet"
 
 msgid "Show sidebar"
-msgstr ""
+msgstr "Visa sidopanel"
 
 msgid "Show star ratings"
-msgstr ""
+msgstr "Visa stjärnbetyg"
 
 msgid "Show tray icon"
-msgstr ""
+msgstr "Visa ikon i meddelandefältet"
 
 msgid "Show video in sidebar"
-msgstr ""
+msgstr "Visa video i sidopanelen"
 
 msgid "Show video"
-msgstr ""
+msgstr "Visa video"
 
 msgid "Show visualizer and lyrics in the right panel"
-msgstr ""
+msgstr "Visa visualisering och låttext i högerpanelen"
 
 msgid "Show visualizer in the right panel"
-msgstr ""
+msgstr "Visa visualisering i högerpanelen"
 
 msgid "Show visualizer"
-msgstr ""
+msgstr "Visa visualisering"
 
 msgid "Show whole covers"
-msgstr ""
+msgstr "Visa hela omslag"
 
 msgid "Show"
-msgstr ""
+msgstr "Visa"
 
 msgid "Show/hide lyrics"
-msgstr ""
+msgstr "Visa/dölj låttext"
 
 msgid "Show/hide right sidebar"
-msgstr ""
+msgstr "Visa/dölj höger sidopanel"
 
 msgid "Showcase"
-msgstr ""
+msgstr "Presentation"
 
 msgid "Shown when you hold the app icon"
-msgstr ""
+msgstr "Visas när du håller appikonen nedtryckt"
 
 msgid "Shows what you are playing on your Discord profile"
-msgstr ""
+msgstr "Visar vad du spelar upp på din Discord-profil"
 
 msgid "Shows what you play on your Discord profile"
-msgstr ""
+msgstr "Visar vad du spelar på din Discord-profil"
 
 msgid "Shuffle all"
-msgstr ""
+msgstr "Blanda alla"
 
 msgid "Shuffle"
-msgstr ""
+msgstr "Blanda"
 
 msgid "Sidebar Items"
-msgstr ""
+msgstr "Objekt i sidopanelen"
 
 #, rust-format
 msgid "Sidebar item {position}"
-msgstr ""
+msgstr "Objekt i sidopanelen {position}"
 
 msgid "Sidebar items"
-msgstr ""
+msgstr "Objekt i sidopanelen"
 
 msgid "Sidebar route by position"
-msgstr ""
+msgstr "Ordna sidopanelens vyer efter position"
 
 msgid "Sidebar"
-msgstr ""
+msgstr "Sidopanel"
 
 msgid "Sign In in Browser"
-msgstr ""
+msgstr "Logga in i webbläsaren"
 
 msgid "Sign In with Password"
-msgstr ""
+msgstr "Logga in med lösenord"
 
 msgid "Sign in again"
-msgstr ""
+msgstr "Logga in igen"
 
 msgid "Sign in to Plex first"
-msgstr ""
+msgstr "Logga först in på Plex"
 
 msgid "Sign in with Nextcloud"
-msgstr ""
+msgstr "Logga in med Nextcloud"
 
 msgid "Sign in with a code"
-msgstr ""
+msgstr "Logga in med en kod"
 
 msgid "Sign in"
-msgstr ""
+msgstr "Logga in"
 
 msgid "Signed-in devices"
-msgstr ""
+msgstr "Inloggade enheter"
 
 msgid "Signing in..."
-msgstr ""
+msgstr "Loggar in …"
 
 msgid "Silence before playback, for receivers slow to lock"
-msgstr ""
+msgstr "Tystnad före uppspelning för mottagare som behöver tid att synka"
 
 msgid "Similar artists from ListenBrainz"
-msgstr ""
+msgstr "Liknande artister från ListenBrainz"
 
 msgid "Similar artists"
-msgstr ""
+msgstr "Liknande artister"
 
 msgid "SimpMusic"
-msgstr ""
+msgstr "SimpMusic"
 
 msgid "Single"
-msgstr ""
+msgstr "Singel"
 
 msgid "Singles"
-msgstr ""
+msgstr "Singlar"
 
 msgid "Sitting this one out"
-msgstr ""
+msgstr "Hoppar över det här spåret"
 
 msgid "Size in gigabytes"
-msgstr ""
+msgstr "Storlek i gigabyte"
 
 msgid "Size"
-msgstr ""
+msgstr "Storlek"
 
 msgid "Skip count"
-msgstr ""
+msgstr "Antal överhoppningar"
 
 msgid "Skip low-rated tracks"
-msgstr ""
+msgstr "Hoppa över spår med lågt betyg"
 
 msgid "Skip on the local network"
-msgstr ""
+msgstr "Hoppa över i det lokala nätverket"
 
 msgid "Skip same-album crossfade"
-msgstr ""
+msgstr "Hoppa över övertoning mellan spår från samma album"
 
 msgid "Skip unplayable tracks"
-msgstr ""
+msgstr "Hoppa över ospelbara spår"
 
 msgid "Skip"
-msgstr ""
+msgstr "Hoppa över"
 
 msgid "Skipped by vote"
-msgstr ""
+msgstr "Överhoppad genom omröstning"
 
 msgid "Slate"
-msgstr ""
+msgstr "Skiffergrå"
 
 msgid "Sleep timer"
-msgstr ""
+msgstr "Insomningstimer"
 
 msgid "Small"
-msgstr ""
+msgstr "Liten"
 
 msgid "Smart Playlist"
-msgstr ""
+msgstr "Smart spellista"
 
 msgid "Smart Playlists"
-msgstr ""
+msgstr "Smarta spellistor"
 
 msgid "Smart playlist tracks"
-msgstr ""
+msgstr "Spår i smarta spellistor"
 
 msgid "Smart playlists"
-msgstr ""
+msgstr "Smarta spellistor"
 
 msgid "Soft spectrum"
-msgstr ""
+msgstr "Mjukt spektrum"
 
 msgid "Solid bars"
-msgstr ""
+msgstr "Enfärgade staplar"
 
 msgid "Some playlist entries could not be imported"
-msgstr ""
+msgstr "Det gick inte att importera vissa spellisteposter"
 
 msgid "Some"
-msgstr ""
+msgstr "Några"
 
 msgid "Song and artist links"
-msgstr ""
+msgstr "Länkning av låtar och artister"
 
 msgid "Song title"
-msgstr ""
+msgstr "Låttitel"
 
 msgid "Song"
-msgstr ""
+msgstr "Låt"
 
 msgid "Sort artists and albums by their sort tags instead of their names"
-msgstr ""
+msgstr "Sortera artister och album efter sorteringstaggar i stället för namn"
 
 msgid "Sort by"
-msgstr ""
+msgstr "Sortera efter"
 
 msgid "Sort name"
-msgstr ""
+msgstr "Sorteringsnamn"
 
 msgid "Sort order"
-msgstr ""
+msgstr "Sorteringsordning"
 
 msgid "Sort title"
-msgstr ""
+msgstr "Sorteringstitel"
 
 msgid "Soundtrack"
-msgstr ""
+msgstr "Soundtrack"
 
 msgid "Soundtracks"
-msgstr ""
+msgstr "Soundtrackalbum"
 
 msgid "Source by position"
-msgstr ""
+msgstr "Källa efter position"
 
 msgid "Source is no longer available"
-msgstr ""
+msgstr "Källan är inte längre tillgänglig"
 
 msgid "Source setup is unavailable"
-msgstr ""
+msgstr "Källan kan inte konfigureras"
 
 msgid "Source type"
-msgstr ""
+msgstr "Källtyp"
 
 msgid "Source"
-msgstr ""
+msgstr "Källa"
 
 msgid "Sources that keep only whole stars get the rating rounded up"
-msgstr ""
+msgstr "Källor som endast stöder hela stjärnor avrundar betyget uppåt"
 
 msgid "Sources"
-msgstr ""
+msgstr "Källor"
 
 msgid "Sources, sign-ins, playlists, favorites, history and preferences"
-msgstr ""
+msgstr "Källor, inloggningar, spellistor, favoriter, historik och inställningar"
 
 msgid "Spacing"
-msgstr ""
+msgstr "Mellanrum"
 
 msgid "Spectrum \302\267 dBFS"
-msgstr ""
+msgstr "Spektrum 302267 dBFS"
 
 msgid "Spectrum line"
-msgstr ""
+msgstr "Spektrumlinje"
 
 msgid "Spectrum"
-msgstr ""
+msgstr "Spektrum"
 
 msgid "Speed"
-msgstr ""
+msgstr "Hastighet"
 
 msgid "Split featured artists"
-msgstr ""
+msgstr "Dela upp gästartister"
 
 msgid "Start Listening"
-msgstr ""
+msgstr "Börja lyssna"
 
 msgid "Start from"
-msgstr ""
+msgstr "Starta från"
 
 msgid "Start minimized"
-msgstr ""
+msgstr "Starta minimerad"
 
 msgid "Start playing automatically"
-msgstr ""
+msgstr "Börja spela upp automatiskt"
 
 msgid "Start"
-msgstr ""
+msgstr "Starta"
 
 msgid "Starting page"
-msgstr ""
+msgstr "Startsida"
 
 msgid "Starting..."
-msgstr ""
+msgstr "Startar …"
 
 msgid "Static"
-msgstr ""
+msgstr "Statisk"
 
 #, rust-format
 msgid "Stations are saved on {saved_on}."
-msgstr ""
+msgstr "Stationer sparas i {saved_on}."
 
 msgid "Stations"
-msgstr ""
+msgstr "Stationer"
 
 msgid "Status display"
-msgstr ""
+msgstr "Statusvisning"
 
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 msgid "Stereo for lossy formats"
-msgstr ""
+msgstr "Stereo för format med kvalitetsförlust"
 
 msgid "Stereo"
-msgstr ""
+msgstr "Stereo"
 
 msgid "Stop casting to listen together"
-msgstr ""
+msgstr "Avsluta strömningen för att lyssna tillsammans"
 
 msgid "Stop"
-msgstr ""
+msgstr "Stoppa"
 
 msgid "Storage"
-msgstr ""
+msgstr "Lagring"
 
 msgid "Store calculated loudness in supported music files"
-msgstr ""
+msgstr "Spara beräknad ljudstyrka i musikfiler som stöds"
 
 msgid "Stream address"
-msgstr ""
+msgstr "Strömningsadress"
 
 msgid "Stream cache"
-msgstr ""
+msgstr "Strömningscache"
 
 msgid "Stream quality on mobile data"
-msgstr ""
+msgstr "Strömningskvalitet via mobildata"
 
 msgid "Stream quality"
-msgstr ""
+msgstr "Strömningskvalitet"
 
 msgid "Streaming"
-msgstr ""
+msgstr "Strömning"
 
 msgid "Studio"
-msgstr ""
+msgstr "Studio"
 
 msgid "Studios"
-msgstr ""
+msgstr "Studior"
 
 msgid "Style"
-msgstr ""
+msgstr "Stil"
 
 msgid "Subtitles and audio"
-msgstr ""
+msgstr "Undertexter och ljud"
 
 msgid "Subtitles"
-msgstr ""
+msgstr "Undertexter"
 
 msgid "Suggested stations"
-msgstr ""
+msgstr "Föreslagna stationer"
 
 msgid "Suggested"
-msgstr ""
+msgstr "Föreslagen"
 
 msgid "Sunday"
-msgstr ""
+msgstr "Söndag"
 
 msgid "Swipe left"
-msgstr ""
+msgstr "Svep åt vänster"
 
 msgid "Swipe on a row"
-msgstr ""
+msgstr "Svep på en rad"
 
 msgid "Swipe right"
-msgstr ""
+msgstr "Svep åt höger"
 
 msgid "Switch Search/Favorites tabs"
-msgstr ""
+msgstr "Växla mellan flikarna Sök och Favoriter"
 
 msgid "Switch between layouts"
-msgstr ""
+msgstr "Växla mellan layouter"
 
 msgid "Switch pane"
-msgstr ""
+msgstr "Växla panel"
 
 msgid "Switching library..."
-msgstr ""
+msgstr "Byter bibliotek …"
 
 msgid "Symbolic"
-msgstr ""
+msgstr "Symbolisk"
 
 msgid "Sync folder"
-msgstr ""
+msgstr "Synkroniseringsmapp"
 
 msgid "Synced and plain lyrics"
-msgstr ""
+msgstr "Synkroniserade och vanliga låttexter"
 
 msgid "Synced lyrics"
-msgstr ""
+msgstr "Synkroniserad låttext"
 
 msgid "Synced lyrics, some word by word"
-msgstr ""
+msgstr "Synkroniserad låttext, ibland ord för ord"
 
 msgid "System default"
-msgstr ""
+msgstr "Systemstandard"
 
 msgid "System flatpak:"
-msgstr ""
+msgstr "Systemets Flatpak:"
 
 msgid "System keyring"
-msgstr ""
+msgstr "Systemets nyckelring"
 
 msgid "System"
-msgstr ""
+msgstr "System"
 
 msgid "Tags"
-msgstr ""
+msgstr "Taggar"
 
 #, rust-format
 msgid "Take back your vote \302\267 {votes} of {needed}"
-msgstr ""
+msgstr "Ta tillbaka din röst {votes} av {needed}"
 
 msgid "Tap a rate to leave it out; tracks at it are converted"
 msgstr ""
+"Tryck på ett betyg för att utelämna det. Spår med det betyget konverteras"
 
 msgid "Tap where they go"
-msgstr ""
+msgstr "Tryck där de ska hamna"
 
 msgid "Target loudness"
-msgstr ""
+msgstr "Målljudstyrka"
 
 msgid "Teal"
-msgstr ""
+msgstr "Blågrön"
 
 msgid "Techno"
-msgstr ""
+msgstr "Techno"
 
 msgid "Test connection"
-msgstr ""
+msgstr "Testa anslutningen"
 
 msgid "Test tone"
-msgstr ""
+msgstr "Testton"
 
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 msgid "The API token was not accepted. Please connect again."
-msgstr ""
+msgstr "API-token godkändes inte. Anslut igen."
 
 msgid "The anchored track is gone"
-msgstr ""
+msgstr "Det fästa spåret har tagits bort"
 
 msgid "The changes to this playlist have not been saved."
-msgstr ""
+msgstr "Ändringarna i den här spellistan har inte sparats."
 
 msgid "The closest match wins; on a tie, the higher one."
 msgstr ""
+"Den närmaste matchningen vinner. Vid lika resultat väljs det högre värdet."
 
 msgid "The connection no longer exists"
-msgstr ""
+msgstr "Anslutningen finns inte längre"
 
 msgid "The files are deleted where they are stored. This cannot be undone."
-msgstr ""
+msgstr "Filerna tas bort där de lagras. Det går inte att ångra."
 
 msgid "The first entries Home shows"
-msgstr ""
+msgstr "De första posterna som visas på Hem"
 
 msgid "The host controls playback"
-msgstr ""
+msgstr "Värden styr uppspelningen"
 
 msgid "The line being sung"
-msgstr ""
+msgstr "Raden som sjungs"
 
 msgid "The old invite no longer lets anyone in"
-msgstr ""
+msgstr "Den gamla inbjudan ger inte längre någon åtkomst"
 
 #, rust-format
 msgid "The queue has songs that are not on {server}"
-msgstr ""
+msgstr "Kön innehåller låtar som inte finns på {server}"
 
 msgid "The room ended"
-msgstr ""
+msgstr "Rummet avslutades"
 
 msgid "The room is full"
-msgstr ""
+msgstr "Rummet är fullt"
 
 msgid "The room is unreachable"
-msgstr ""
+msgstr "Rummet går inte att nå"
 
 msgid "The room stays yours: nobody took it over"
-msgstr ""
+msgstr "Rummet är fortfarande ditt: ingen har tagit över det"
 
 msgid "The same Wi-Fi or wired network"
-msgstr ""
+msgstr "Samma Wi-Fi- eller trådbundna nätverk"
 
 msgid "The settings in this section go back to their defaults."
-msgstr ""
+msgstr "Inställningarna i det här avsnittet återställs till standardvärdena."
 
 msgid "The sheet a long press opens. Tap an entry to show or hide it."
 msgstr ""
+"Arket som öppnas när du håller ned. Tryck på en post för att visa eller "
+"dölja den."
 
 msgid "The system's limit on watched folders is reached"
-msgstr ""
+msgstr "Systemets gräns för bevakade mappar har nåtts"
 
 msgid "TheAudioDB album ID"
-msgstr ""
+msgstr "TheAudioDB-album-ID"
 
 msgid "TheAudioDB artist ID"
-msgstr ""
+msgstr "TheAudioDB-artist-ID"
 
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 msgid "There is no playback to continue"
-msgstr ""
+msgstr "Det finns ingen uppspelning att fortsätta"
 
 msgid "These emoji match"
-msgstr ""
+msgstr "De här emojierna matchar"
 
 msgid "They go at the end of the queue."
-msgstr ""
+msgstr "De läggs sist i kön."
 
 msgid "This browser"
-msgstr ""
+msgstr "Den här webbläsaren"
 
 msgid "This can be turned off after pairing if you want"
-msgstr ""
+msgstr "Det här kan stängas av efter parkopplingen om du vill"
 
 msgid "This code is not valid or has expired"
-msgstr ""
+msgstr "Koden är ogiltig eller har upphört att gälla"
 
 msgid "This device is not signed in"
-msgstr ""
+msgstr "Den här enheten är inte inloggad"
 
 msgid "This device was removed from the profile"
-msgstr ""
+msgstr "Den här enheten togs bort från profilen"
 
 msgid "This device"
-msgstr ""
+msgstr "Den här enheten"
 
 msgid "This invite is no longer valid"
-msgstr ""
+msgstr "Den här inbjudan är inte längre giltig"
 
 msgid "This is not a room invite"
-msgstr ""
+msgstr "Det här är ingen rumsinbjudan"
 
 msgid "This is not meant to be used as an always-on setting."
-msgstr ""
+msgstr "Den här inställningen är inte avsedd att vara aktiverad hela tiden."
 
 msgid "This is not one of Rufin's avatars"
-msgstr ""
+msgstr "Det här är inte en av Rufins avatarer"
 
 #, rust-format
 msgid "This is owned by {source} and synced to it."
-msgstr ""
+msgstr "Den här ägs av {source} och synkroniseras med den."
 
 msgid "This isn't available"
-msgstr ""
+msgstr "Det här är inte tillgängligt"
 
 msgid "This item has no link to share"
-msgstr ""
+msgstr "Det finns ingen länk till det här objektet att dela"
 
 msgid "This output doesn't allow exclusive mode."
-msgstr ""
+msgstr "Den här ljudutgången tillåter inte exklusivt läge."
 
 #, rust-format
 msgid "This playlist only accepts {source} tracks"
-msgstr ""
+msgstr "Den här spellistan godtar endast spår från {source}"
 
 msgid "This queue is no longer kept"
-msgstr ""
+msgstr "Den här kön sparas inte längre"
 
 msgid "This replaces the room's queue."
-msgstr ""
+msgstr "Det här ersätter rummets kö."
 
 msgid "This room is open on this device already"
-msgstr ""
+msgstr "Det här rummet är redan öppet på den här enheten"
 
 msgid "This room uses another version of Rufin. Please update Rufin."
-msgstr ""
+msgstr "Rummet använder en annan version av Rufin. Uppdatera Rufin."
 
 msgid "This source cannot edit this field"
-msgstr ""
+msgstr "Den här källan kan inte redigera det här fältet"
 
 msgid "This time last year"
-msgstr ""
+msgstr "Samma tid förra året"
 
 msgid "This will remove all configured state. Do you want to continue?"
-msgstr ""
+msgstr "Allt konfigurerat tillstånd tas bort. Vill du fortsätta?"
 
 msgid "Through public relays"
-msgstr ""
+msgstr "Via offentliga reläservrar"
 
 #, rust-format
 msgid "Through {relay}"
-msgstr ""
+msgstr "Via {relay}"
 
 msgid "Thursday"
-msgstr ""
+msgstr "Torsdag"
 
 msgid "Time line"
-msgstr ""
+msgstr "Tidslinje"
 
 msgid "Time the next line or word"
-msgstr ""
+msgstr "Tidsätt nästa rad eller ord"
 
 msgid "Time word"
-msgstr ""
+msgstr "Tidsätt ord"
 
 msgid "Time"
-msgstr ""
+msgstr "Tid"
 
 msgid "Timing"
-msgstr ""
+msgstr "Tidsättning"
 
 msgid "Title (merged)"
-msgstr ""
+msgstr "Titel (sammanslagen)"
 
 msgid "Title"
-msgstr ""
+msgstr "Titel"
 
 msgid "Toggle Fullscreen"
-msgstr ""
+msgstr "Växla helskärmsläge"
 
 msgid "Tools"
-msgstr ""
+msgstr "Verktyg"
 
 msgid "Top albums"
-msgstr ""
+msgstr "Populäraste album"
 
 msgid "Top artist"
-msgstr ""
+msgstr "Populäraste artist"
 
 msgid "Top artists"
-msgstr ""
+msgstr "Populäraste artister"
 
 msgid "Top genres"
-msgstr ""
+msgstr "Populäraste genrer"
 
 msgid "Top rated"
-msgstr ""
+msgstr "Högst betyg"
 
 msgid "Top tracks"
-msgstr ""
+msgstr "Populäraste spår"
 
 msgid "Total discs"
-msgstr ""
+msgstr "Totalt antal skivor"
 
 msgid "Total tracks"
-msgstr ""
+msgstr "Totalt antal spår"
 
 msgid "Track details"
-msgstr ""
+msgstr "Spårdetaljer"
 
 msgid "Track gain"
-msgstr ""
+msgstr "Spårförstärkning"
 
 msgid "Track number"
-msgstr ""
+msgstr "Spårnummer"
 
 msgid "Track peak"
-msgstr ""
+msgstr "Spårets toppnivå"
 
 msgid "Track radio"
-msgstr ""
+msgstr "Spårradio"
 
 msgid "Track unavailable"
-msgstr ""
+msgstr "Spåret är inte tillgängligt"
 
 #, rust-format
 msgid "Track {number}"
-msgstr ""
+msgstr "Spår {number}"
 
 msgid "Track"
-msgstr ""
+msgstr "Spår"
 
 msgid "Tracks ahead on mobile data"
-msgstr ""
+msgstr "Spår i förväg via mobildata"
 
 msgid "Tracks from every playlist"
-msgstr ""
+msgstr "Spår från alla spellistor"
 
 msgid "Tracks from your five latest albums"
-msgstr ""
+msgstr "Spår från dina fem senaste album"
 
 msgid "Tracks per refill"
-msgstr ""
+msgstr "Spår per påfyllning"
 
 msgid "Tracks you marked as favorite"
-msgstr ""
+msgstr "Spår som du favoritmarkerat"
 
 msgid "Tracks"
-msgstr ""
+msgstr "Spår"
 
 msgid "Transcoded"
-msgstr ""
+msgstr "Omkodad"
 
 msgid "Transition mode"
-msgstr ""
+msgstr "Övergångsläge"
 
 msgid "Translate"
-msgstr ""
+msgstr "Översätt"
 
 msgid "Translation language"
-msgstr ""
+msgstr "Översättningsspråk"
 
 msgid "Translations"
-msgstr ""
+msgstr "Översättningar"
 
 msgid "Translators"
-msgstr ""
+msgstr "Översättare"
 
 msgid "Transparent background"
-msgstr ""
+msgstr "Genomskinlig bakgrund"
 
 msgid "Tray icon"
-msgstr ""
+msgstr "Ikon i meddelandefältet"
 
 msgid "Treble"
-msgstr ""
+msgstr "Diskant"
 
 msgid "Trust self-signed certificate"
-msgstr ""
+msgstr "Lita på självsignerat certifikat"
 
 msgid "Tuesday"
-msgstr ""
+msgstr "Tisdag"
 
 msgid "Turn off only for a server you control"
-msgstr ""
+msgstr "Stäng endast av för en server som du styr"
 
 msgid "Turn off private mode"
-msgstr ""
+msgstr "Stäng av privat läge"
 
 msgid "Turn off"
-msgstr ""
+msgstr "Stäng av"
 
 msgid "Turn on private mode"
-msgstr ""
+msgstr "Aktivera privat läge"
 
 msgid "Turns off lookups, scrobbling, play reporting and update checks"
 msgstr ""
+"Stänger av sökningar, skrobbling, rapportering av uppspelningar och "
+"uppdateringskontroller"
 
 msgid "Type a time"
-msgstr ""
+msgstr "Ange en tid"
 
 msgid "Type to search or create a new playlist"
-msgstr ""
+msgstr "Skriv för att söka eller skapa en ny spellista"
 
 msgid "Type to search"
-msgstr ""
+msgstr "Skriv för att söka"
 
 msgid "Typography"
-msgstr ""
+msgstr "Typografi"
 
 msgid "UPnP"
-msgstr ""
+msgstr "UPnP"
 
 msgid "Unavailable output"
-msgstr ""
+msgstr "Ljudutgången är inte tillgänglig"
 
 msgid "Unavailable"
-msgstr ""
+msgstr "Inte tillgänglig"
 
 msgid "Under the cover"
-msgstr ""
+msgstr "Under omslaget"
 
 msgid "Undo"
-msgstr ""
+msgstr "Ångra"
 
 msgid "Unknown artist"
-msgstr ""
+msgstr "Okänd artist"
 
 msgid "Unknown browser"
-msgstr ""
+msgstr "Okänd webbläsare"
 
 msgid "Unknown disc"
-msgstr ""
+msgstr "Okänd skiva"
 
 msgid "Unlink"
-msgstr ""
+msgstr "Ta bort länk"
 
 msgid "Unmute"
-msgstr ""
+msgstr "Slå på ljudet"
 
 msgid "Unmuted"
-msgstr ""
+msgstr "Ljudet är på"
 
 msgid "Unplayed"
-msgstr ""
+msgstr "Ospelad"
 
 #, rust-format
 msgid "Until {year}"
-msgstr ""
+msgstr "Till och med {year}"
 
 msgid "Untitled"
-msgstr ""
+msgstr "Namnlös"
 
 msgid "Update check interval"
-msgstr ""
+msgstr "Intervall för uppdateringskontroll"
 
 msgid "Update"
-msgstr ""
+msgstr "Uppdatera"
 
 #, rust-format
 msgid "Updated Rufin to {version}"
-msgstr ""
+msgstr "Rufin uppdaterades till {version}"
 
 #, rust-format
 msgid "Updating Rufin to {version}..."
-msgstr ""
+msgstr "Uppdaterar Rufin till {version} …"
 
 msgid "Upload artwork"
-msgstr ""
+msgstr "Ladda upp bildmaterial"
 
 msgid "Use API key"
-msgstr ""
+msgstr "Använd API-nyckel"
 
 msgid "Use Rufin data folder"
-msgstr ""
+msgstr "Använd Rufins datamapp"
 
 msgid "Use Saved Login"
-msgstr ""
+msgstr "Använd sparad inloggning"
 
 msgid "Use This Source"
-msgstr ""
+msgstr "Använd den här källan"
 
 msgid "Use a number above zero"
-msgstr ""
+msgstr "Använd ett tal över noll"
 
 msgid "Use accent color"
-msgstr ""
+msgstr "Använd accentfärg"
 
 msgid "Use access token instead"
-msgstr ""
+msgstr "Använd åtkomsttoken i stället"
 
 msgid "Use an existing connection?"
-msgstr ""
+msgstr "Använd en befintlig anslutning?"
 
 msgid "Use current artwork"
-msgstr ""
+msgstr "Använd aktuellt bildmaterial"
 
 msgid "Use default folder"
-msgstr ""
+msgstr "Använd standardmapp"
 
 msgid "Use different layout below a threshold width"
-msgstr ""
+msgstr "Använd en annan layout under en viss bredd"
 
 msgid "Use each track's own cover when available"
-msgstr ""
+msgstr "Använd spårets eget omslag när det finns"
 
 msgid "Use existing"
-msgstr ""
+msgstr "Använd befintlig"
 
 msgid "Use for this output"
-msgstr ""
+msgstr "Använd för den här ljudutgången"
 
 msgid "Use listening activity"
-msgstr ""
+msgstr "Använd lyssningsaktivitet"
 
 msgid "Use local files for playback, lyrics, and supported metadata editing"
 msgstr ""
+"Använd lokala filer för uppspelning, låttexter och redigering av metadata "
+"som stöds"
 
 msgid "Use sort tags"
-msgstr ""
+msgstr "Använd sorteringstaggar"
 
 msgid "Use source setting"
-msgstr ""
+msgstr "Använd källans inställning"
 
 msgid "User flatpak:"
-msgstr ""
+msgstr "Användarens Flatpak:"
 
 msgid "User token"
-msgstr ""
+msgstr "Användartoken"
 
 msgid "User"
-msgstr ""
+msgstr "Användare"
 
 msgid "Username and password"
-msgstr ""
+msgstr "Användarnamn och lösenord"
 
 msgid "Username or email"
-msgstr ""
+msgstr "Användarnamn eller e-postadress"
 
 msgid "Username"
-msgstr ""
+msgstr "Användarnamn"
 
 msgid "Uses available karaoke lyrics or fetches them from the internet"
-msgstr ""
+msgstr "Använder tillgängliga karaokelåttexter eller hämtar dem från internet"
 
 msgid "Verification Code"
-msgstr ""
+msgstr "Verifieringskod"
 
 msgid "Verify server certificate"
-msgstr ""
+msgstr "Verifiera servercertifikat"
 
 msgid "Version History"
-msgstr ""
+msgstr "Versionshistorik"
 
 msgid "Via relay"
-msgstr ""
+msgstr "Via reläserver"
 
 msgid "Video at this place"
-msgstr ""
+msgstr "Video vid den här positionen"
 
 msgid "Video previews"
-msgstr ""
+msgstr "Förhandsvisningar av video"
 
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgid "Videos"
-msgstr ""
+msgstr "Videor"
 
 msgid "View all"
-msgstr ""
+msgstr "Visa alla"
 
 msgid "View"
-msgstr ""
+msgstr "Visa"
 
 msgid "Visible"
-msgstr ""
+msgstr "Synlig"
 
 msgid "Visualizer"
-msgstr ""
+msgstr "Visualisering"
 
 msgid "Volume Down"
-msgstr ""
+msgstr "Sänk volymen"
 
 msgid "Volume Up"
-msgstr ""
+msgstr "Höj volymen"
 
 msgid "Volume scale"
-msgstr ""
+msgstr "Volymskala"
 
 msgid "Volume step"
-msgstr ""
+msgstr "Volymsteg"
 
 #, rust-format
 msgid "Volume {}"
-msgstr ""
+msgstr "Volym {}"
 
 msgid "Volume"
-msgstr ""
+msgstr "Volym"
 
 #, rust-format
 msgid "Vote to skip \302\267 {votes} of {needed}"
-msgstr ""
+msgstr "Rösta om att hoppa över {votes} av {needed}"
 
 msgid "Waiting for connection"
-msgstr ""
+msgstr "Väntar på anslutning"
 
 msgid "Waiting for device"
-msgstr ""
+msgstr "Väntar på enhet"
 
 msgid "Waiting for the host"
-msgstr ""
+msgstr "Väntar på värden"
 
 msgid "Waiting for the other device to approve"
-msgstr ""
+msgstr "Väntar på att den andra enheten ska godkänna"
 
 msgid "Wallpaper"
-msgstr ""
+msgstr "Bakgrundsbild"
 
 msgid "Warnings"
-msgstr ""
+msgstr "Varningar"
 
 msgid "Waveform seekbar"
-msgstr ""
+msgstr "Vågformsreglage"
 
 msgid "Waveform"
-msgstr ""
+msgstr "Vågform"
 
 msgid "Waveforms"
-msgstr ""
+msgstr "Vågformer"
 
 msgid "WebDAV / Nextcloud"
-msgstr ""
+msgstr "WebDAV/Nextcloud"
 
 msgid "WebDAV"
-msgstr ""
+msgstr "WebDAV"
 
 msgid "Website"
-msgstr ""
+msgstr "Webbplats"
 
 msgid "Wednesday"
-msgstr ""
+msgstr "Onsdag"
 
 msgid "Weekday"
-msgstr ""
+msgstr "Veckodag"
 
 msgid "Weekly"
-msgstr ""
+msgstr "Varje vecka"
 
 msgid "Weighting"
-msgstr ""
+msgstr "Viktning"
 
 msgid "Welcome to Rufin"
-msgstr ""
+msgstr "Välkommen till Rufin"
 
 msgid "What Auto DJ and radio pick"
-msgstr ""
+msgstr "Vad Automatisk DJ och radio väljer"
 
 msgid "What plays and what comes next"
-msgstr ""
+msgstr "Vad som spelas och vad som kommer härnäst"
 
 msgid "Where are your devices?"
-msgstr ""
+msgstr "Var finns dina enheter?"
 
 msgid "While Rufin plays, other apps aren't heard on this output."
-msgstr ""
+msgstr "När Rufin spelar upp ljud hörs inga andra appar via den här utgången."
 
 msgid "Wide"
-msgstr ""
+msgstr "Bred"
 
 msgid "Widget style"
-msgstr ""
+msgstr "Widgetstil"
 
 msgid "Widgets & Shortcuts"
-msgstr ""
+msgstr "Widgetar och genvägar"
 
 msgid "Widgets"
-msgstr ""
+msgstr "Widgetar"
 
 msgid "Width unit"
-msgstr ""
+msgstr "Breddenhet"
 
 msgid "Width"
-msgstr ""
+msgstr "Bredd"
 
 msgid "Window"
-msgstr ""
+msgstr "Fönster"
 
 msgid "Without genres and descriptions"
-msgstr ""
+msgstr "Utan genrer och beskrivningar"
 
 msgid "Words"
-msgstr ""
+msgstr "Ord"
 
 msgid "Write EBU R128 tags to files"
-msgstr ""
+msgstr "Skriv EBU R128-taggar till filer"
 
 msgid "Write Ratings to Files?"
-msgstr ""
+msgstr "Skriva betyg till filer?"
 
 msgid "Write ratings to files"
-msgstr ""
+msgstr "Skriv betyg till filer"
 
 msgid "Write to Files"
-msgstr ""
+msgstr "Skriv till filer"
 
 msgid "Year"
-msgstr ""
+msgstr "År"
 
 msgid "Yearly"
-msgstr ""
+msgstr "Varje år"
 
 msgid "Years"
-msgstr ""
+msgstr "År"
 
 msgid "Yellow"
-msgstr ""
+msgstr "Gul"
 
 msgid "Yes"
-msgstr ""
+msgstr "Ja"
 
 #, rust-format
 msgid "You have {have} of {songs} songs"
-msgstr ""
+msgstr "Du har {have} av {songs} låtar"
 
 msgid "You host the room now"
-msgstr ""
+msgstr "Du är värd för rummet nu"
 
 msgid "You need to configure a local address"
-msgstr ""
+msgstr "Du måste konfigurera en lokal adress"
 
 msgid "You were removed from the room"
-msgstr ""
+msgstr "Du togs bort från rummet"
 
 msgid "You were removed from this room"
-msgstr ""
+msgstr "Du togs bort från det här rummet"
 
 msgid "You"
-msgstr ""
+msgstr "Du"
 
 msgid "Your API key"
-msgstr ""
+msgstr "Din API-nyckel"
 
 msgid "Your library is ready"
-msgstr ""
+msgstr "Ditt bibliotek är klart"
 
 msgid "Your music belongs here"
-msgstr ""
+msgstr "Här hör din musik hemma"
 
 msgid "Your music keeps playing"
-msgstr ""
+msgstr "Din musik fortsätter spela"
 
 msgid "Your name"
-msgstr ""
+msgstr "Ditt namn"
 
 msgid "Your own relay"
-msgstr ""
+msgstr "Din egen reläserver"
 
 msgid "Your queue is empty."
-msgstr ""
+msgstr "Din kö är tom."
 
 msgid "Your receiver decodes"
-msgstr ""
+msgstr "Din mottagare avkodar"
 
 msgid "Your tops of the month"
-msgstr ""
+msgstr "Dina populäraste den här månaden"
 
 #, rust-format
 msgid "Your {period} in Rufin"
-msgstr ""
+msgstr "Ditt {period} i Rufin"
 
 #, rust-format
 msgid "Your {period}"
-msgstr ""
+msgstr "Ditt {period}"
 
 msgid "Zoom in"
-msgstr ""
+msgstr "Zooma in"
 
 msgid "Zoom out"
-msgstr ""
+msgstr "Zooma ut"
 
 #, rust-format
 msgid "above {rating}"
-msgstr ""
+msgstr "över {rating}"
 
 msgid "above"
-msgstr ""
+msgstr "över"
 
 msgid "after"
-msgstr ""
+msgstr "efter"
 
 msgid "all"
-msgstr ""
+msgstr "alla"
 
 #, rust-format
 msgid "and {count} more"
-msgstr ""
+msgstr "och {count} till"
 
 msgid "any"
-msgstr ""
+msgstr "valfri"
 
 msgid "before"
-msgstr ""
+msgstr "före"
 
 #, rust-format
 msgid "below {rating}"
-msgstr ""
+msgstr "under {rating}"
 
 msgid "below"
-msgstr ""
+msgstr "under"
 
 msgid "contains"
-msgstr ""
+msgstr "innehåller"
 
 msgid "days"
-msgstr ""
+msgstr "dagar"
 
 msgid "does not contain"
-msgstr ""
+msgstr "innehåller inte"
 
 msgid "does not equal"
-msgstr ""
+msgstr "är inte lika med"
 
 msgid "equals"
-msgstr ""
+msgstr "är lika med"
 
 msgid "excludes"
-msgstr ""
+msgstr "utesluter"
 
 msgid "fanart.tv key"
-msgstr ""
+msgstr "fanart.tv-nyckel"
 
 msgid "in the last"
-msgstr ""
+msgstr "under de senaste"
 
 msgid "is empty"
-msgstr ""
+msgstr "är tom"
 
 msgid "is not empty"
-msgstr ""
+msgstr "är inte tom"
 
 msgid "is not"
-msgstr ""
+msgstr "är inte"
 
 msgid "is"
-msgstr ""
+msgstr "är"
 
 msgid "not in the last"
-msgstr ""
+msgstr "inte under de senaste"
 
 msgid "now"
-msgstr ""
+msgstr "nu"
 
 msgid "of these rules"
-msgstr ""
+msgstr "av dessa regler"
 
 msgid "of these"
-msgstr ""
+msgstr "av dessa"
 
 msgid "range"
-msgstr ""
+msgstr "intervall"
 
 msgid "to"
-msgstr ""
+msgstr "till"
 
 msgid "today"
-msgstr ""
+msgstr "i dag"
 
 msgid "yesterday"
-msgstr ""
+msgstr "i går"
 
 #, rust-format
 msgid "{action} (Shuffle)"
-msgstr ""
+msgstr "{action} (blanda)"
 
 #, rust-format
 msgid "{bits} bit at {rates} kHz"
-msgstr ""
+msgstr "{bits} bit vid {rates} kHz"
 
 #, rust-format
 msgid "{bits} bit {rate} kHz"
-msgstr ""
+msgstr "{bits} bit {rate} kHz"
 
 #, rust-format
 msgid "{browser} on {system}"
-msgstr ""
+msgstr "{browser} på {system}"
 
 #, rust-format
 msgid "{completed} of {total} ({cached} cached)"
-msgstr ""
+msgstr "{completed} av {total} ({cached} cachade)"
 
 #, rust-format
 msgid "{count} album"
 msgid_plural "{count} albums"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} album"
+msgstr[1] "{count} album"
 
 #, rust-format
 msgid "{count} day ago"
 msgid_plural "{count} days ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "för {count} dag sedan"
+msgstr[1] "för {count} dagar sedan"
 
 #, rust-format
 msgid "{count} entry matches no track in the library."
 msgid_plural "{count} entries match no track in the library."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} post matchar inget spår i biblioteket."
+msgstr[1] "{count} poster matchar inga spår i biblioteket."
 
 #, rust-format
 msgid "{count} entry"
 msgid_plural "{count} entries"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} post"
+msgstr[1] "{count} poster"
 
 #, rust-format
 msgid "{count} filter"
 msgid_plural "{count} filters"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} filter"
+msgstr[1] "{count} filter"
 
 #, rust-format
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} mapp vald"
+msgstr[1] "{count} mappar valda"
 
 #, rust-format
 msgid "{count} folder"
 msgid_plural "{count} folders"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} mapp"
+msgstr[1] "{count} mappar"
 
 #, rust-format
 msgid "{count} h"
-msgstr ""
+msgstr "{count} tim"
 
 #, rust-format
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Det gick inte att läsa {count} rad."
+msgstr[1] "Det gick inte att läsa {count} rader."
 
 #, rust-format
 msgid "{count} listen was already in Rufin."
 msgid_plural "{count} listens were already in Rufin."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} lyssning fanns redan i Rufin."
+msgstr[1] "{count} lyssningar fanns redan i Rufin."
 
 #, rust-format
 msgid "{count} listening"
-msgstr ""
+msgstr "{count} lyssningar"
 
 #, rust-format
 msgid "{count} min"
-msgstr ""
+msgstr "{count} min"
 
 #, rust-format
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "för {count} månad sedan"
+msgstr[1] "för {count} månader sedan"
 
 #, rust-format
 msgid "{count} more waiting"
-msgstr ""
+msgstr "{count} väntar till"
 
 #, rust-format
 msgid "{count} of {members} can play this"
-msgstr ""
+msgstr "{count} av {members} kan spela upp detta"
 
 #, rust-format
 msgid "{count} of {total} selected"
-msgstr ""
+msgstr "{count} av {total} markerade"
 
 #, rust-format
 msgid "{count} play"
 msgid_plural "{count} plays"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} uppspelning"
+msgstr[1] "{count} uppspelningar"
 
 #, rust-format
 msgid "{count} rating is waiting to be written"
 msgid_plural "{count} ratings are waiting to be written"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} betyg väntar på att skrivas"
+msgstr[1] "{count} betyg väntar på att skrivas"
 
 #, rust-format
 msgid "{count} result"
 msgid_plural "{count} results"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} resultat"
+msgstr[1] "{count} resultat"
 
 #, rust-format
 msgid "{count} selected"
 msgid_plural "{count} selected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} markerad"
+msgstr[1] "{count} markerade"
 
 #, rust-format
 msgid "{count} track"
 msgid_plural "{count} tracks"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} spår"
+msgstr[1] "{count} spår"
 
 #, rust-format
 msgid "{count} video"
 msgid_plural "{count} videos"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{count} video"
+msgstr[1] "{count} videor"
 
 #, rust-format
 msgid "{count} week ago"
 msgid_plural "{count} weeks ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "för {count} vecka sedan"
+msgstr[1] "för {count} veckor sedan"
 
 #, rust-format
 msgid "{count} year ago"
 msgid_plural "{count} years ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "för {count} år sedan"
+msgstr[1] "för {count} år sedan"
 
 #, rust-format
 msgid "{field} \302\267 Different across {count} track"
 msgid_plural "{field} \302\267 Different across {count} tracks"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{field} 302267 skiljer sig mellan {count} spår"
+msgstr[1] "{field} 302267 skiljer sig mellan {count} spår"
 
 #, rust-format
 msgid "{filter}: {value}"
-msgstr ""
+msgstr "{filter}: {value}"
 
 #, rust-format
 msgid "{first} and {last}"
-msgstr ""
+msgstr "{first} och {last}"
 
 #, rust-format
 msgid "{low}\342\200\223{high}"
-msgstr ""
+msgstr "{low}342200223{high}"
 
 #, rust-format
 msgid "{minutes} min"
-msgstr ""
+msgstr "{minutes} min"
 
 #, rust-format
 msgid "{name} added {count} songs"
-msgstr ""
+msgstr "{name} lade till {count} låtar"
 
 #, rust-format
 msgid "{name} added {title}"
-msgstr ""
+msgstr "{name} lade till {title}"
 
 #, rust-format
 msgid "{name} joined"
-msgstr ""
+msgstr "{name} gick med"
 
 #, rust-format
 msgid "{name} left"
-msgstr ""
+msgstr "{name} lämnade"
 
 #, rust-format
 msgid "{name} played {title}"
-msgstr ""
+msgstr "{name} spelade upp {title}"
 
 #, rust-format
 msgid "{name} wants to add {count} songs"
-msgstr ""
+msgstr "{name} vill lägga till {count} låtar"
 
 #, rust-format
 msgid "{name} wants to play {count} songs now"
-msgstr ""
+msgstr "{name} vill spela upp {count} låtar nu"
 
 #, rust-format
 msgid "{name} will need to sign in again."
-msgstr ""
+msgstr "{name} måste logga in igen."
 
 #, rust-format
 msgid "{name}'s menu"
-msgstr ""
+msgstr "Menyn för {name}"
 
 #, rust-format
 msgid "{name}'s room"
-msgstr ""
+msgstr "{name}s rum"
 
 #, rust-format
 msgid "{n} lines have no time yet"
-msgstr ""
+msgstr "{n} rader saknar tidsangivelse"
 
 #, rust-format
 msgid "{position} of {total}"
-msgstr ""
+msgstr "{position} av {total}"
 
 #, rust-format
 msgid "{room} can't be reached right now"
-msgstr ""
+msgstr "Det går inte att nå {room} just nu"
 
 #, rust-format
 msgid "{stage} ({completed} of {total}, {cached} cached)"
-msgstr ""
+msgstr "{stage} ({completed} av {total}, {cached} cachade)"
 
 #, rust-format
 msgid "{stage} ({count} of {total} tracks)"
-msgstr ""
+msgstr "{stage} ({count} av {total} spår)"
 
 #, rust-format
 msgid "{stage}: {completed} / {total}"
-msgstr ""
+msgstr "{stage}: {completed} / {total}"
 
 #, rust-format
 msgid "{stage}: {completed}"
-msgstr ""
+msgstr "{stage}: {completed}"
 
 #, rust-format
 msgid "{title} and {count} more song"
 msgid_plural "{title} and {count} more songs"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{title} och {count} låt till"
+msgstr[1] "{title} och {count} låtar till"
 
 #, rust-format
 msgid "{title} and {count} more"
-msgstr ""
+msgstr "{title} och {count} till"
 
 #, rust-format
 msgid "{year}s"
-msgstr ""
+msgstr "{year}-talet"
 
 #. Windows installer: FinishText.
 msgctxt "Windows installer"
@@ -6485,6 +6519,9 @@ msgid ""
 "\n"
 "Click Finish to finalize Setup."
 msgstr ""
+"Rufin har installerats på datorn.\n"
+"\n"
+"Klicka på Slutför för att avsluta installationen."
 
 #. Windows installer: WelcomeText.
 msgctxt "Windows installer"
@@ -6497,58 +6534,67 @@ msgid ""
 "\n"
 "Click Next to continue."
 msgstr ""
+"Rufin är en inbyggd musikspelare för Jellyfin-, Navidrome-/OpenSubsonic-, "
+"Plex- och Emby-servrar samt lokala mappar, WebDAV (inklusive direkt "
+"inloggning i Nextcloud-webbläsaren), Samba och NAS-delningar.\n"
+"\n"
+"Rufin installeras på datorn.\n"
+"\n"
+"Klicka på Nästa för att fortsätta."
 
 #. Windows installer: CleanupFailed.
 msgctxt "Windows installer"
 msgid ""
 "Setup could not remove the existing Rufin files. Close Rufin and try again."
 msgstr ""
+"Det gick inte att ta bort de befintliga Rufin-filerna. Stäng Rufin och "
+"försök igen."
 
 #. Windows installer: DirectoryConflict.
 msgctxt "Windows installer"
 msgid "Choose a separate installation folder."
-msgstr ""
+msgstr "Välj en separat installationsmapp."
 
 #. Windows installer: CloseToInstall. {app_name} is the application display name.
 #, rust-format
 msgctxt "Windows installer"
 msgid "Close {app_name} and try the installation again."
-msgstr ""
+msgstr "Stäng {app_name} och försök installera igen."
 
 #. Windows installer: CloseToUninstall. {app_name} is the application display name.
 #, rust-format
 msgctxt "Windows installer"
 msgid "Close {app_name} and try the uninstall again."
-msgstr ""
+msgstr "Stäng {app_name} och försök avinstallera igen."
 
 #. Windows installer: FinishTitle.
 msgctxt "Windows installer"
 msgid "Completing Rufin Setup"
-msgstr ""
+msgstr "Slutför Rufin-installationen"
 
 #. Windows installer: DesktopShortcut.
 msgctxt "Windows installer"
 msgid "Create desktop shortcut"
-msgstr ""
+msgstr "Skapa genväg på skrivbordet"
 
 #. Windows installer: RemoveCache. {app_name} is the application display name.
 #, rust-format
 msgctxt "Windows installer"
 msgid "Remove {app_name}'s cache"
-msgstr ""
+msgstr "Ta bort cache för {app_name}"
 
 #. Windows installer: InstallWriteFailed.
 msgctxt "Windows installer"
 msgid "Setup could not complete the installation. Please try again."
-msgstr ""
+msgstr "Installationen kunde inte slutföras. Försök igen."
 
 #. Windows installer: InvalidUpdate. {app_name} is the application display name.
 #, rust-format
 msgctxt "Windows installer"
 msgid "The {app_name} automatic update option is invalid."
-msgstr ""
+msgstr "Det automatiska uppdateringsalternativet för {app_name} är ogiltigt."
 
 #. Windows installer: WelcomeTitle.
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
-msgstr ""
+msgstr "Välkommen till Rufin-installationen"
