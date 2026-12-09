@@ -1199,6 +1199,11 @@ msgstr "Seleziona un Server"
 msgid "Choose a device for bit-perfect playback"
 msgstr ""
 
+#, fuzzy
+#| msgid "Choose at least one local music folder"
+msgid "Choose a folder inside a music folder"
+msgstr "Seleziona almeno una cartella con la musica locale"
+
 msgid "Choose a local music folder"
 msgstr "Seleziona una cartella locale"
 

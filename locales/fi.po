@@ -1137,6 +1137,11 @@ msgstr "Valitse palvelin"
 msgid "Choose a device for bit-perfect playback"
 msgstr ""
 
+#, fuzzy
+#| msgid "Choose at least one local music folder"
+msgid "Choose a folder inside a music folder"
+msgstr "Valitse vähintään yksi paikallinen musiikkikansio"
+
 msgid "Choose a local music folder"
 msgstr "Valitse paikallinen musiikkikansio"
 

@@ -1206,6 +1206,11 @@ msgstr "Pilih server"
 msgid "Choose a device for bit-perfect playback"
 msgstr ""
 
+#, fuzzy
+#| msgid "Choose at least one local music folder"
+msgid "Choose a folder inside a music folder"
+msgstr "Pilih minimal satu folder musik lokal"
+
 msgid "Choose a local music folder"
 msgstr "Pilih folder musik lokal"
 

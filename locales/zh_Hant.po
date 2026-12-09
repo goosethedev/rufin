@@ -1040,6 +1040,11 @@ msgstr "選擇伺服器"
 msgid "Choose a device for bit-perfect playback"
 msgstr "選擇一款支援 bit-perfect 播放的裝置"
 
+#, fuzzy
+#| msgid "Choose at least one local music folder"
+msgid "Choose a folder inside a music folder"
+msgstr "選擇至少一個本機音樂資料夾"
+
 msgid "Choose a local music folder"
 msgstr "選擇本機音樂資料夾"
 

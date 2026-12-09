@@ -1140,6 +1140,11 @@ msgstr ""
 msgid "Choose a device for bit-perfect playback"
 msgstr ""
 
+#, fuzzy
+#| msgid "Add a music folder"
+msgid "Choose a folder inside a music folder"
+msgstr "Dodaj folder z muzyką"
+
 msgid "Choose a local music folder"
 msgstr ""
 
