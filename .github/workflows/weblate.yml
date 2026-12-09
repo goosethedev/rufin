@@ -1,26 +1,31 @@
 name: Weblate
 
+# Weblate's pull requests come from its fork, whose own events get no secrets, and GitHub blocks
+# pull_request_target on public repositories, so Checks finishing on one queues it from here.
 on:
-  pull_request_target:
-    branches:
-      - master
+  workflow_run:
+    workflows:
+      - Checks
     types:
-      - opened
-      - reopened
-      - synchronize
+      - completed
 
 permissions: {}
 
 jobs:
   queue:
     name: Queue translation update
-    # Queued again on every push, since Weblate keeps adding to an open pull request.
-    if: github.event.pull_request.user.login == 'weblate' && github.event.pull_request.head.repo.full_name == 'weblate/Rufin'
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.head_repository.full_name == 'weblate/Rufin'
     runs-on: ubuntu-latest
 
     steps:
       - name: Enable auto-merge
         env:
           GH_TOKEN: ${{ secrets.RENOVATE_TOKEN }}
-          PR_URL: ${{ github.event.pull_request.html_url }}
-        run: gh pr merge --auto "$PR_URL"
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          number="$(gh pr list --repo "$GITHUB_REPOSITORY" --author weblate --base master --state open \
+            --json number,headRefOid --jq ".[] | select(.headRefOid == \"$HEAD_SHA\") | .number")"
+          if [[ -n "$number" ]]; then
+            gh pr merge --auto --repo "$GITHUB_REPOSITORY" "$number"
+          fi
