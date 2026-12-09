@@ -346,6 +346,9 @@ msgstr ""
 msgid "A new update is available, restart to apply"
 msgstr ""
 
+msgid "A queue you replace or clear is kept here."
+msgstr ""
+
 msgid "A server reached at its local address is not cached"
 msgstr ""
 
@@ -3226,6 +3229,9 @@ msgstr ""
 msgid "No downloads queued"
 msgstr ""
 
+msgid "No earlier queues"
+msgstr ""
+
 msgid "No favorite albums yet"
 msgstr ""
 
@@ -3382,6 +3388,9 @@ msgstr ""
 msgid "Nothing queued"
 msgstr ""
 
+msgid "Nothing saved"
+msgstr ""
+
 msgid "Nothing to play here"
 msgstr ""
 
@@ -3424,7 +3433,13 @@ msgstr ""
 msgid "Offline"
 msgstr ""
 
+msgid "On other devices"
+msgstr ""
+
 msgid "On repeat"
+msgstr ""
+
+msgid "On servers"
 msgstr ""
 
 msgid "On this network only"
@@ -3907,6 +3922,9 @@ msgstr ""
 msgid "Quality"
 msgstr ""
 
+msgid "Queue history"
+msgstr ""
+
 msgid "Queue tracks to show"
 msgstr ""
 
@@ -4249,6 +4267,9 @@ msgstr ""
 msgid "Restore player layout"
 msgstr ""
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
@@ -4394,6 +4415,9 @@ msgstr ""
 msgid "Save preset"
 msgstr ""
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr ""
 
@@ -4412,6 +4436,18 @@ msgid "Saved preset"
 msgstr ""
 
 msgid "Saved to"
+msgstr ""
+
+msgid "Saved today from {client}"
+msgstr ""
+
+msgid "Saved today"
+msgstr ""
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+msgid "Saved {date}"
 msgstr ""
 
 msgid "Saved"
@@ -5177,6 +5213,9 @@ msgstr ""
 msgid "The old invite no longer lets anyone in"
 msgstr ""
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr ""
 
@@ -5208,6 +5247,9 @@ msgid "TheAudioDB artist ID"
 msgstr ""
 
 msgid "Theme"
+msgstr ""
+
+msgid "There is no playback to continue"
 msgstr ""
 
 msgid "These emoji match"
@@ -5259,6 +5301,9 @@ msgid "This output doesn't allow exclusive mode."
 msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
+msgstr ""
+
+msgid "This queue is no longer kept"
 msgstr ""
 
 msgid "This replaces the room's queue."
@@ -5846,6 +5891,9 @@ msgstr ""
 msgid "not in the last"
 msgstr ""
 
+msgid "now"
+msgstr ""
+
 msgid "of these rules"
 msgstr ""
 
@@ -5911,6 +5959,9 @@ msgid "{count} folder"
 msgid_plural "{count} folders"
 msgstr[0] ""
 
+msgid "{count} h"
+msgstr ""
+
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] ""
@@ -5920,6 +5971,9 @@ msgid_plural "{count} listens were already in Rufin."
 msgstr[0] ""
 
 msgid "{count} listening"
+msgstr ""
+
+msgid "{count} min"
 msgstr ""
 
 msgid "{count} month ago"
@@ -6023,6 +6077,9 @@ msgstr ""
 msgid "{n} lines have no time yet"
 msgstr ""
 
+msgid "{position} of {total}"
+msgstr ""
+
 msgid "{room} can't be reached right now"
 msgstr ""
 
@@ -6037,6 +6094,10 @@ msgstr ""
 
 msgid "{stage}: {completed}"
 msgstr ""
+
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] ""
 
 msgid "{title} and {count} more"
 msgstr ""

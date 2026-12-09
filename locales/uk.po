@@ -7,23 +7,23 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-02 04:09+0000\n"
+"PO-Revision-Date: 2026-12-09 02:31+0000\n"
 "Last-Translator: Володимир Родич <vrodych@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Ukrainian <https://hosted.weblate.org/projects/rufin/app/uk/"
-">\n"
+"Language-Team: Ukrainian <https://hosted.weblate.org/projects/rufin/app/uk/>"
+"\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 msgid ""
 "A Japanese dictionary is downloaded for furigana and romaji readings. This "
 "setting also increases resource usage."
 msgstr ""
-"Для відображення тексту у фуріґаною та ромадзі завантажено словник японської "
+"Для відображення тексту у фуріґана та ромадзі завантажено словник японської "
 "мови. Це може збільшити використання ресурсів додатком."
 
 msgid ""
@@ -35,10 +35,11 @@ msgid ""
 "A relay locked with a token takes it at the end of its address: ?token=..."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "A video plays its subtitles in this language, as its file names it: en, eng, "
 "ja"
-msgstr ""
+msgstr "Відео відображає субтитри мовою, зазначеною у назві файлу: en, eng, ja"
 
 msgid ""
 "Albums and artists are grouped again from your files' tags, which can take a "
@@ -76,10 +77,13 @@ msgstr ""
 "Підключення наявного профілю призведе до видалення всіх даних на цьому "
 "пристрої; ви справді хочете продовжити?"
 
+#, fuzzy
 msgid ""
 "Copied and saved logs start with Rufin’s version, the system, playback "
 "settings and library size"
 msgstr ""
+"Скопійовані та збережені журнали починаються з версії Rufin, відомостей про "
+"систему, налаштувань відтворення та розміру бібліотеки."
 
 #, fuzzy
 msgid ""
@@ -96,10 +100,12 @@ msgstr ""
 "Бажаєте автоматично кешувати всі тексти пісень? Це також можна ввімкнути в "
 "розділі «Налаштування» -> «Зберігання»"
 
+#, fuzzy
 msgid ""
 "Downloads from this source will be removed, and automatic rules will be "
 "turned off"
 msgstr ""
+"Завантаження з цього джерела буде видалено, а автоматичні правила — вимкнено."
 
 msgid ""
 "Drag a marker on the waveform to move its line, or pick a line to time it "
@@ -116,10 +122,13 @@ msgid ""
 "an API key."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "If Discord is not installed as a flatpak, you need to give socket access to "
 "Rufin. If it is installed as a flatpak, this is not needed."
 msgstr ""
+"Якщо Discord встановлено не як Flatpak, вам потрібно надати Rufin доступ до "
+"сокета. Якщо ж він встановлений як Flatpak, цього робити не потрібно."
 
 msgid ""
 "List shared folders on this server using the entered credentials or guest "
@@ -140,8 +149,9 @@ msgid ""
 "Music never passes through a public relay. A relay of your own may carry it."
 msgstr ""
 
+#, fuzzy
 msgid "No results ¯\\_(°╭╮°)_/¯"
-msgstr ""
+msgstr "Немає результатів ¯\\_(°╭╮°)_/¯"
 
 msgid ""
 "No secret service found. Rufin will use a file to store its credentials. "
@@ -156,14 +166,18 @@ msgid ""
 "not save credentials at all."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "Only downloads from this rule will be deleted. Shared and manual downloads "
 "stay"
 msgstr ""
+"Будуть видалені лише завантаження згідно цього правила. Спільні та "
+"завантаження вручну залишаться"
 
+#, fuzzy
 msgid ""
 "Only imports the tracks as a playlist, does not watch the folder for changes."
-msgstr ""
+msgstr "Імпортує треки лише як список відтворення; не відстежує зміни в папці."
 
 msgid ""
 "Open Rufin Connect on another device, connect via Join button or by copying "
@@ -184,25 +198,34 @@ msgid ""
 "be absolute."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "Remove all Rufin data and settings except saved connections and credentials? "
 "Rufin will restart after clearing the data."
 msgstr ""
+"Видалити всі дані та налаштування Rufin, за винятком збережених підключень і "
+"облікових даних? Після очищення даних Rufin перезапуститься."
 
+#, fuzzy
 msgid ""
 "Remove all Rufin data, settings and saved logins? Rufin will restart after "
 "clearing the data."
 msgstr ""
+"Видалити всі дані, налаштування та збережені облікові дані Rufin? Після "
+"очищення даних Rufin перезапуститься."
 
 msgid ""
 "Remove everything Rufin keeps about Local, including its favorites, ratings "
 "and lyrics? Your music files will not be deleted."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "Remove everything Rufin keeps about {name}, including its favorites, ratings "
 "and lyrics?"
 msgstr ""
+"Видалити все, що Rufin зберігає стосовно {name}, зокрема вибране, оцінки та "
+"тексти пісень?"
 
 msgid ""
 "Replace the selected contents and remove these configured sources?\n"
@@ -368,6 +391,9 @@ msgid "A device on another network needs a relay and an invitation"
 msgstr ""
 
 msgid "A new update is available, restart to apply"
+msgstr ""
+
+msgid "A queue you replace or clear is kept here."
 msgstr ""
 
 msgid "A server reached at its local address is not cached"
@@ -3255,6 +3281,9 @@ msgstr ""
 msgid "No downloads queued"
 msgstr ""
 
+msgid "No earlier queues"
+msgstr ""
+
 msgid "No favorite albums yet"
 msgstr ""
 
@@ -3411,6 +3440,9 @@ msgstr ""
 msgid "Nothing queued"
 msgstr ""
 
+msgid "Nothing saved"
+msgstr ""
+
 msgid "Nothing to play here"
 msgstr ""
 
@@ -3453,7 +3485,13 @@ msgstr ""
 msgid "Offline"
 msgstr ""
 
+msgid "On other devices"
+msgstr ""
+
 msgid "On repeat"
+msgstr ""
+
+msgid "On servers"
 msgstr ""
 
 msgid "On this network only"
@@ -3936,6 +3974,9 @@ msgstr ""
 msgid "Quality"
 msgstr ""
 
+msgid "Queue history"
+msgstr ""
+
 msgid "Queue tracks to show"
 msgstr ""
 
@@ -4278,6 +4319,9 @@ msgstr ""
 msgid "Restore player layout"
 msgstr ""
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
@@ -4423,6 +4467,9 @@ msgstr ""
 msgid "Save preset"
 msgstr ""
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr ""
 
@@ -4441,6 +4488,18 @@ msgid "Saved preset"
 msgstr ""
 
 msgid "Saved to"
+msgstr ""
+
+msgid "Saved today from {client}"
+msgstr ""
+
+msgid "Saved today"
+msgstr ""
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+msgid "Saved {date}"
 msgstr ""
 
 msgid "Saved"
@@ -5207,6 +5266,9 @@ msgstr ""
 msgid "The old invite no longer lets anyone in"
 msgstr ""
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr ""
 
@@ -5238,6 +5300,9 @@ msgid "TheAudioDB artist ID"
 msgstr ""
 
 msgid "Theme"
+msgstr ""
+
+msgid "There is no playback to continue"
 msgstr ""
 
 msgid "These emoji match"
@@ -5289,6 +5354,9 @@ msgid "This output doesn't allow exclusive mode."
 msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
+msgstr ""
+
+msgid "This queue is no longer kept"
 msgstr ""
 
 msgid "This replaces the room's queue."
@@ -5876,6 +5944,9 @@ msgstr ""
 msgid "not in the last"
 msgstr ""
 
+msgid "now"
+msgstr ""
+
 msgid "of these rules"
 msgstr ""
 
@@ -5945,6 +6016,9 @@ msgid_plural "{count} folders"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{count} h"
+msgstr ""
+
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] ""
@@ -5956,6 +6030,9 @@ msgstr[0] ""
 msgstr[1] ""
 
 msgid "{count} listening"
+msgstr ""
+
+msgid "{count} min"
 msgstr ""
 
 msgid "{count} month ago"
@@ -6064,6 +6141,9 @@ msgstr ""
 msgid "{n} lines have no time yet"
 msgstr ""
 
+msgid "{position} of {total}"
+msgstr ""
+
 msgid "{room} can't be reached right now"
 msgstr ""
 
@@ -6078,6 +6158,12 @@ msgstr ""
 
 msgid "{stage}: {completed}"
 msgstr ""
+
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "{title} and {count} more"
 msgstr ""

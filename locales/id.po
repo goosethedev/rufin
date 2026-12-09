@@ -434,6 +434,9 @@ msgstr ""
 msgid "A new update is available, restart to apply"
 msgstr "Pembaruan tersedia, mulai ulang untuk menerapkan"
 
+msgid "A queue you replace or clear is kept here."
+msgstr ""
+
 msgid "A server reached at its local address is not cached"
 msgstr ""
 
@@ -3660,6 +3663,11 @@ msgstr "Belum ada jalur server tersimpan di cache"
 msgid "No downloads queued"
 msgstr "Tidak ada unduhan dalam antrean"
 
+#, fuzzy
+#| msgid "Clear queue"
+msgid "No earlier queues"
+msgstr "Kosongkan antrean"
+
 msgid "No favorite albums yet"
 msgstr "Belum ada album favorit"
 
@@ -3828,6 +3836,11 @@ msgstr "Tidak ada yang diputar"
 msgid "Nothing queued"
 msgstr "Antrean kosong"
 
+#, fuzzy
+#| msgid "Nothing queued"
+msgid "Nothing saved"
+msgstr "Antrean kosong"
+
 msgid "Nothing to play here"
 msgstr "Tidak ada yang diputar di sini"
 
@@ -3873,9 +3886,19 @@ msgid "Offline"
 msgstr "Offline"
 
 #, fuzzy
+#| msgid "Connected devices"
+msgid "On other devices"
+msgstr "Perangkat terhubung"
+
+#, fuzzy
 #| msgid "Repeat"
 msgid "On repeat"
 msgstr "Ulangi"
+
+#, fuzzy
+#| msgid "Open on server"
+msgid "On servers"
+msgstr "Buka di server"
 
 #, fuzzy
 #| msgid "Search this network"
@@ -4397,6 +4420,11 @@ msgstr "Q"
 msgid "Quality"
 msgstr ""
 
+#, fuzzy
+#| msgid "History"
+msgid "Queue history"
+msgstr "Riwayat"
+
 msgid "Queue tracks to show"
 msgstr "Antrean lagu yang ditampilkan"
 
@@ -4777,6 +4805,9 @@ msgstr "Pulihkan default tanpa menghapus preset tersimpan"
 msgid "Restore player layout"
 msgstr "Pulihkan tata letak pemutar"
 
+msgid "Restore queue from server"
+msgstr ""
+
 msgid "Restore readings, karaoke, fonts and layout; storage stays"
 msgstr ""
 
@@ -4942,6 +4973,9 @@ msgstr "Simpan perubahan playlist otomatis"
 msgid "Save preset"
 msgstr "Simpan preset"
 
+msgid "Save queue to server"
+msgstr ""
+
 msgid "Save"
 msgstr "Simpan"
 
@@ -4959,6 +4993,22 @@ msgid "Saved preset"
 msgstr "Preset tersimpan"
 
 msgid "Saved to"
+msgstr "Tersimpan di"
+
+msgid "Saved today from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved today"
+msgstr "Tersimpan di"
+
+msgid "Saved {date} from {client}"
+msgstr ""
+
+#, fuzzy
+#| msgid "Saved to"
+msgid "Saved {date}"
 msgstr "Tersimpan di"
 
 msgid "Saved"
@@ -5787,6 +5837,9 @@ msgstr ""
 msgid "The old invite no longer lets anyone in"
 msgstr "Item ini sudah tidak tersedia"
 
+msgid "The queue has songs that are not on {server}"
+msgstr ""
+
 msgid "The room ended"
 msgstr ""
 
@@ -5820,6 +5873,9 @@ msgid "TheAudioDB artist ID"
 msgstr ""
 
 msgid "Theme"
+msgstr ""
+
+msgid "There is no playback to continue"
 msgstr ""
 
 msgid "These emoji match"
@@ -5878,6 +5934,11 @@ msgstr ""
 
 msgid "This playlist only accepts {source} tracks"
 msgstr ""
+
+#, fuzzy
+#| msgid "Item is no longer available"
+msgid "This queue is no longer kept"
+msgstr "Item ini sudah tidak tersedia"
 
 msgid "This replaces the room's queue."
 msgstr ""
@@ -6513,6 +6574,9 @@ msgstr ""
 msgid "not in the last"
 msgstr "Selesaikan lagu terakhir"
 
+msgid "now"
+msgstr ""
+
 msgid "of these rules"
 msgstr ""
 
@@ -6584,6 +6648,11 @@ msgid "{count} folder"
 msgid_plural "{count} folders"
 msgstr[0] "Folder yang dikecualikan"
 
+#, fuzzy
+#| msgid "Excluded folders"
+msgid "{count} h"
+msgstr "Folder yang dikecualikan"
+
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] ""
@@ -6597,6 +6666,11 @@ msgstr[0] ""
 #| msgid_plural "Delete {count} playlists?"
 msgid "{count} listening"
 msgstr "Hapus {count} playlist?"
+
+#, fuzzy
+#| msgid "Excluded folders"
+msgid "{count} min"
+msgstr "Folder yang dikecualikan"
 
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
@@ -6712,6 +6786,11 @@ msgstr ""
 msgid "{n} lines have no time yet"
 msgstr ""
 
+#, fuzzy
+#| msgid "No folders selected"
+msgid "{position} of {total}"
+msgstr "Tidak ada folder dipilih"
+
 msgid "{room} can't be reached right now"
 msgstr ""
 
@@ -6726,6 +6805,12 @@ msgstr ""
 
 msgid "{stage}: {completed}"
 msgstr ""
+
+#, fuzzy
+#| msgid "Excluded folders"
+msgid "{title} and {count} more song"
+msgid_plural "{title} and {count} more songs"
+msgstr[0] "Folder yang dikecualikan"
 
 msgid "{title} and {count} more"
 msgstr ""
