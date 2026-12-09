@@ -569,8 +569,16 @@ msgstr "Добавить правило"
 msgid "Add server"
 msgstr "Добавить сервер"
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
 msgstr "Добавить в избранное"
+
+#, fuzzy
+#| msgid "Add to folder"
+msgid "Add to Home screen"
+msgstr "Добавить в папку"
 
 msgid "Add to Playlist"
 msgstr "Добавить в плейлист"
@@ -727,11 +735,21 @@ msgstr "Где угодно"
 msgid "Anywhere, through your own relay"
 msgstr "Где угодно, через ваш собственный ретранслятор"
 
+#, fuzzy
+#| msgid "App icon"
+msgid "App icon shortcuts"
+msgstr "Иконка приложения"
+
 msgid "App icon"
 msgstr "Иконка приложения"
 
 msgid "App settings"
 msgstr "Настройки приложения"
+
+#, fuzzy
+#| msgid "Import theme"
+msgid "App theme"
+msgstr "Импортировать тему"
 
 msgid "Appearance"
 msgstr "Оформление"
@@ -878,6 +896,14 @@ msgid "Automatic updates"
 msgstr "Автоматические обновления"
 
 msgid "Automatic"
+msgstr "Автоматически"
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+#, fuzzy
+#| msgid "Automatic"
+msgid "Automation"
 msgstr "Автоматически"
 
 msgid "Avatars"
@@ -1330,6 +1356,11 @@ msgstr "Цвет для активного слова во время воспр
 msgid "Colored"
 msgstr "Цветной"
 
+#, fuzzy
+#| msgid "Colored"
+msgid "Colors"
+msgstr "Цветной"
+
 msgid "Column borders"
 msgstr "Границы столбцов"
 
@@ -1586,6 +1617,9 @@ msgstr "Не удалось загрузить японский словарь"
 
 msgid "Country"
 msgstr "Страна"
+
+msgid "Cover"
+msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
 msgstr "Обложки и изображения исполнителей, которых нет в вашей библиотеке"
@@ -2619,6 +2653,9 @@ msgstr "Главная отображает первые шесть плейли
 msgid "Home"
 msgstr "Главная"
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 msgid "Homepage"
 msgstr "Главная"
 
@@ -2916,6 +2953,9 @@ msgstr "Устаревшая версия"
 
 msgid "Legal"
 msgstr "Юридическая информация"
+
+msgid "Let other apps control Rufin"
+msgstr ""
 
 msgid "Library items"
 msgstr "Элементы библиотеки"
@@ -3740,6 +3780,9 @@ msgstr "На повторе"
 #| msgid "Open on server"
 msgid "On servers"
 msgstr "Открыть на сервере"
+
+msgid "On tap"
+msgstr ""
 
 msgid "On this network only"
 msgstr "Только в этой сети"
@@ -4594,6 +4637,9 @@ msgstr "Восстановить настройки по умолчанию"
 msgid "Reset"
 msgstr "Сбросить"
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr "Ответ"
 
@@ -4811,6 +4857,9 @@ msgstr "Сохранено в"
 
 msgid "Saved"
 msgstr "Сохранено"
+
+msgid "Saved, a Home section or stations"
+msgstr ""
 
 msgid "Saved..."
 msgstr "Сохранено..."
@@ -5084,6 +5133,9 @@ msgstr "Общий секретный ключ"
 msgid "Shares your queue"
 msgstr "Делится вашей очередью"
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -5185,11 +5237,19 @@ msgstr "Показать/скрыть правую боковую панель"
 msgid "Showcase"
 msgstr "Демонстрация"
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr "Показывает, что вы воспроизводите в своем профиле Discord"
 
 msgid "Shows what you play on your Discord profile"
 msgstr "Показывает, что вы слушаете в своём профиле Discord"
+
+#, fuzzy
+#| msgid "Shuffle"
+msgid "Shuffle all"
+msgstr "Перемешать"
 
 msgid "Shuffle"
 msgstr "Перемешать"
@@ -5592,7 +5652,13 @@ msgstr "Соединение больше не существует"
 msgid "The files are deleted where they are stored. This cannot be undone."
 msgstr "Файлы удаляются из места их хранения. Это действие нельзя отменить."
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
+msgstr ""
+
+msgid "The line being sung"
 msgstr ""
 
 #, fuzzy
@@ -5770,6 +5836,11 @@ msgstr "Инструменты"
 msgid "Top albums"
 msgstr "Лучшие альбомы"
 
+#, fuzzy
+#| msgid "Top artists"
+msgid "Top artist"
+msgstr "Лучшие исполнители"
+
 msgid "Top artists"
 msgstr "Лучшие исполнители"
 
@@ -5852,6 +5923,11 @@ msgstr "Переводчики"
 
 msgid "Translators"
 msgstr "Переводчики"
+
+#, fuzzy
+#| msgid "Dynamic background"
+msgid "Transparent background"
+msgstr "Динамический фон"
 
 msgid "Tray icon"
 msgstr "Иконка в трее"
@@ -6115,6 +6191,9 @@ msgstr "Ожидание подключения устройства"
 msgid "Waiting for the other device to approve"
 msgstr "Ожидание подтверждения от другого устройства"
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr "Предупреждения"
 
@@ -6156,6 +6235,9 @@ msgstr "Добро пожаловать в Rufin"
 msgid "What Auto DJ and radio pick"
 msgstr "Что выбирают Авто-DJ и радио"
 
+msgid "What plays and what comes next"
+msgstr ""
+
 msgid "Where are your devices?"
 msgstr "Где ваши устройства?"
 
@@ -6164,6 +6246,15 @@ msgstr ""
 
 msgid "Wide"
 msgstr "Широкий"
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
+msgstr ""
 
 msgid "Width unit"
 msgstr "Единица измерения ширины"
@@ -6253,6 +6344,9 @@ msgid "Your queue is empty."
 msgstr "Ваша очередь воспроизведения пуста."
 
 msgid "Your receiver decodes"
+msgstr ""
+
+msgid "Your tops of the month"
 msgstr ""
 
 msgid "Your {period} in Rufin"

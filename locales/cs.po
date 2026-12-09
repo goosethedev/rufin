@@ -525,8 +525,16 @@ msgstr "Přidat pravidlo"
 msgid "Add server"
 msgstr "Přidat server"
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
 msgstr "Přidat do oblíbených"
+
+#, fuzzy
+#| msgid "Add folder"
+msgid "Add to Home screen"
+msgstr "Přidat složku"
 
 msgid "Add to Playlist"
 msgstr "Přidat do playlistu"
@@ -714,11 +722,21 @@ msgstr ""
 
 #, fuzzy
 #| msgid "App settings"
+msgid "App icon shortcuts"
+msgstr "Nastavení aplikace"
+
+#, fuzzy
+#| msgid "App settings"
 msgid "App icon"
 msgstr "Nastavení aplikace"
 
 msgid "App settings"
 msgstr "Nastavení aplikace"
+
+#, fuzzy
+#| msgid "Support"
+msgid "App theme"
+msgstr "Uživatelská podpora"
 
 msgid "Appearance"
 msgstr "Vzhled"
@@ -892,6 +910,14 @@ msgstr "Automatické aktualizace"
 #, fuzzy
 #| msgid "Automatic updates"
 msgid "Automatic"
+msgstr "Automatické aktualizace"
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+#, fuzzy
+#| msgid "Automatic updates"
+msgid "Automation"
 msgstr "Automatické aktualizace"
 
 msgid "Avatars"
@@ -1439,6 +1465,11 @@ msgid "Colored"
 msgstr "Schéma barev"
 
 #, fuzzy
+#| msgid "Color scheme"
+msgid "Colors"
+msgstr "Schéma barev"
+
+#, fuzzy
 #| msgid "Columns"
 msgid "Column borders"
 msgstr "Sloupce"
@@ -1771,6 +1802,9 @@ msgid "Couldn’t download Japanese dictionary"
 msgstr ""
 
 msgid "Country"
+msgstr ""
+
+msgid "Cover"
 msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
@@ -2973,6 +3007,9 @@ msgstr ""
 msgid "Home"
 msgstr "Domovská stránka"
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 #, fuzzy
 #| msgid "Home"
 msgid "Homepage"
@@ -3321,6 +3358,9 @@ msgstr "Stará verze"
 #| msgid "Legacy"
 msgid "Legal"
 msgstr "Stará verze"
+
+msgid "Let other apps control Rufin"
+msgstr ""
 
 #, fuzzy
 #| msgid "Sidebar Items"
@@ -4284,6 +4324,9 @@ msgstr "Opakovat"
 #| msgid "Open on Navidrome"
 msgid "On servers"
 msgstr "Otevřít v Navidrome"
+
+msgid "On tap"
+msgstr ""
 
 #, fuzzy
 #| msgid "Search Lyrics"
@@ -5297,6 +5340,9 @@ msgstr "Obnovit výchozí nastavení"
 msgid "Reset"
 msgstr "Obnovit"
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr ""
 
@@ -5536,6 +5582,9 @@ msgstr "Uložit do"
 
 msgid "Saved"
 msgstr "Uloženo"
+
+msgid "Saved, a Home section or stations"
+msgstr ""
 
 #, fuzzy
 #| msgid "Saved"
@@ -5890,6 +5939,9 @@ msgstr "Sdílený tajný klíč"
 msgid "Shares your queue"
 msgstr "Fronta vyhledávání"
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -6009,11 +6061,19 @@ msgstr "Zobrazit/skrýt pravý postranní panel"
 msgid "Showcase"
 msgstr "Nejlepší"
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr ""
 
 msgid "Shows what you play on your Discord profile"
 msgstr ""
+
+#, fuzzy
+#| msgid "Shuffle"
+msgid "Shuffle all"
+msgstr "Promíchání"
 
 msgid "Shuffle"
 msgstr "Promíchání"
@@ -6495,7 +6555,13 @@ msgstr ""
 msgid "The files are deleted where they are stored. This cannot be undone."
 msgstr ""
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
+msgstr ""
+
+msgid "The line being sung"
 msgstr ""
 
 #, fuzzy
@@ -6675,6 +6741,11 @@ msgstr "Alba"
 
 #, fuzzy
 #| msgid "Album artists"
+msgid "Top artist"
+msgstr "Interpreti alba"
+
+#, fuzzy
+#| msgid "Album artists"
 msgid "Top artists"
 msgstr "Interpreti alba"
 
@@ -6782,6 +6853,9 @@ msgstr "Upřednostnit překlady"
 #| msgid "Prefer translations"
 msgid "Translators"
 msgstr "Upřednostnit překlady"
+
+msgid "Transparent background"
+msgstr ""
 
 #, fuzzy
 #| msgid "Show tray icon"
@@ -7085,6 +7159,9 @@ msgstr "Hledání zařízení..."
 msgid "Waiting for the other device to approve"
 msgstr ""
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr ""
 
@@ -7130,6 +7207,9 @@ msgstr "Spojení"
 msgid "What Auto DJ and radio pick"
 msgstr ""
 
+msgid "What plays and what comes next"
+msgstr ""
+
 #, fuzzy
 #| msgid "Next audio device"
 msgid "Where are your devices?"
@@ -7139,6 +7219,15 @@ msgid "While Rufin plays, other apps aren't heard on this output."
 msgstr ""
 
 msgid "Wide"
+msgstr ""
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
 msgstr ""
 
 msgid "Width unit"
@@ -7239,6 +7328,9 @@ msgid "Your queue is empty."
 msgstr ""
 
 msgid "Your receiver decodes"
+msgstr ""
+
+msgid "Your tops of the month"
 msgstr ""
 
 msgid "Your {period} in Rufin"

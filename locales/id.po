@@ -572,8 +572,16 @@ msgstr "Tambah aturan"
 msgid "Add server"
 msgstr "Tambah aturan"
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
 msgstr "Tambahkan ke Favorit"
+
+#, fuzzy
+#| msgid "Add to folder"
+msgid "Add to Home screen"
+msgstr "Tambahkan ke folder"
 
 msgid "Add to Playlist"
 msgstr "Tambahkan ke Playlist"
@@ -738,11 +746,21 @@ msgstr ""
 
 #, fuzzy
 #| msgid "App settings"
+msgid "App icon shortcuts"
+msgstr "Pengaturan aplikasi"
+
+#, fuzzy
+#| msgid "App settings"
 msgid "App icon"
 msgstr "Pengaturan aplikasi"
 
 msgid "App settings"
 msgstr "Pengaturan aplikasi"
+
+#, fuzzy
+#| msgid "Import theme"
+msgid "App theme"
+msgstr "Impor tema"
 
 msgid "Appearance"
 msgstr "Tampilan"
@@ -895,6 +913,14 @@ msgid "Automatic updates"
 msgstr "Pembaruan otomatis"
 
 msgid "Automatic"
+msgstr "Otomatis"
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+#, fuzzy
+#| msgid "Automatic"
+msgid "Automation"
 msgstr "Otomatis"
 
 msgid "Avatars"
@@ -1354,6 +1380,11 @@ msgstr "Warna untuk kata aktif saat diputar"
 msgid "Colored"
 msgstr "Berwarna"
 
+#, fuzzy
+#| msgid "Colored"
+msgid "Colors"
+msgstr "Berwarna"
+
 msgid "Column borders"
 msgstr "Garis tepi kolom"
 
@@ -1618,6 +1649,9 @@ msgstr "Gagal mengunduh kamus bahasa Jepang"
 
 msgid "Country"
 msgstr "Negara"
+
+msgid "Cover"
+msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
 msgstr "Sampul dan gambar artis yang belum ada di koleksi Anda"
@@ -2712,6 +2746,9 @@ msgstr ""
 msgid "Home"
 msgstr "Beranda"
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 #, fuzzy
 #| msgid "Home"
 msgid "Homepage"
@@ -3036,6 +3073,9 @@ msgstr "Lawas"
 #| msgid "Legacy"
 msgid "Legal"
 msgstr "Lawas"
+
+msgid "Let other apps control Rufin"
+msgstr ""
 
 #, fuzzy
 #| msgid "Library Items"
@@ -3896,6 +3936,9 @@ msgstr "Ulangi"
 #| msgid "Open on server"
 msgid "On servers"
 msgstr "Buka di server"
+
+msgid "On tap"
+msgstr ""
 
 #, fuzzy
 #| msgid "Search this network"
@@ -4787,6 +4830,9 @@ msgstr "Reset ke default"
 msgid "Reset"
 msgstr "Reset"
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr "Respons"
 
@@ -5010,6 +5056,9 @@ msgstr "Tersimpan di"
 
 msgid "Saved"
 msgstr "Tersimpan"
+
+msgid "Saved, a Home section or stations"
+msgstr ""
 
 msgid "Saved..."
 msgstr "Tersimpan..."
@@ -5300,6 +5349,9 @@ msgstr ""
 msgid "Shares your queue"
 msgstr "Cari antrean"
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -5403,11 +5455,19 @@ msgstr ""
 msgid "Showcase"
 msgstr ""
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr ""
 
 msgid "Shows what you play on your Discord profile"
 msgstr ""
+
+#, fuzzy
+#| msgid "Select all"
+msgid "Shuffle all"
+msgstr "Pilih semua"
 
 msgid "Shuffle"
 msgstr ""
@@ -5826,7 +5886,13 @@ msgstr ""
 msgid "The files are deleted where they are stored. This cannot be undone."
 msgstr ""
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
+msgstr ""
+
+msgid "The line being sung"
 msgstr ""
 
 #, fuzzy
@@ -5998,6 +6064,11 @@ msgstr ""
 msgid "Top albums"
 msgstr ""
 
+#, fuzzy
+#| msgid "Play artist"
+msgid "Top artist"
+msgstr "Putar artis"
+
 msgid "Top artists"
 msgstr ""
 
@@ -6084,6 +6155,11 @@ msgstr "Utamakan terjemahan"
 #| msgid "Prefer translations"
 msgid "Translators"
 msgstr "Utamakan terjemahan"
+
+#, fuzzy
+#| msgid "Dynamic background"
+msgid "Transparent background"
+msgstr "Latar belakang dinamis"
 
 msgid "Tray icon"
 msgstr ""
@@ -6337,6 +6413,9 @@ msgstr ""
 msgid "Waiting for the other device to approve"
 msgstr ""
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr ""
 
@@ -6376,6 +6455,9 @@ msgstr ""
 msgid "What Auto DJ and radio pick"
 msgstr ""
 
+msgid "What plays and what comes next"
+msgstr ""
+
 #, fuzzy
 #| msgid "Nearby devices"
 msgid "Where are your devices?"
@@ -6385,6 +6467,15 @@ msgid "While Rufin plays, other apps aren't heard on this output."
 msgstr ""
 
 msgid "Wide"
+msgstr ""
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
 msgstr ""
 
 msgid "Width unit"
@@ -6481,6 +6572,9 @@ msgid "Your queue is empty."
 msgstr ""
 
 msgid "Your receiver decodes"
+msgstr ""
+
+msgid "Your tops of the month"
 msgstr ""
 
 msgid "Your {period} in Rufin"

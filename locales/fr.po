@@ -583,8 +583,16 @@ msgstr "Ajouter une règle"
 msgid "Add server"
 msgstr "Ajouter un serveur"
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
 msgstr "Ajouter aux favoris"
+
+#, fuzzy
+#| msgid "Add to folder"
+msgid "Add to Home screen"
+msgstr "Ajouter au dossier"
 
 msgid "Add to Playlist"
 msgstr "Ajouter à une playlist"
@@ -734,11 +742,21 @@ msgstr "N’importe où"
 msgid "Anywhere, through your own relay"
 msgstr "N’importe où, via votre propre relais"
 
+#, fuzzy
+#| msgid "App icon"
+msgid "App icon shortcuts"
+msgstr "Icône d'application"
+
 msgid "App icon"
 msgstr "Icône d'application"
 
 msgid "App settings"
 msgstr "Paramètres de l’application"
+
+#, fuzzy
+#| msgid "Import theme"
+msgid "App theme"
+msgstr "Importer un thème"
 
 msgid "Appearance"
 msgstr "Apparence"
@@ -884,6 +902,14 @@ msgid "Automatic updates"
 msgstr "Mises à jour automatiques"
 
 msgid "Automatic"
+msgstr "Automatique"
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+#, fuzzy
+#| msgid "Automatic"
+msgid "Automation"
 msgstr "Automatique"
 
 msgid "Avatars"
@@ -1317,6 +1343,11 @@ msgstr "Couleur pour le mot actif pendant la lecture"
 msgid "Colored"
 msgstr "Coloré"
 
+#, fuzzy
+#| msgid "Colored"
+msgid "Colors"
+msgstr "Coloré"
+
 msgid "Column borders"
 msgstr "Bordures des colonnes"
 
@@ -1562,6 +1593,9 @@ msgstr "Impossible de télécharger le dictionnaire japonais"
 
 msgid "Country"
 msgstr "Pays"
+
+msgid "Cover"
+msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
 msgstr "Pochettes et images d’artistes absentes de votre bibliothèque"
@@ -2561,6 +2595,9 @@ msgstr "L’accueil affiche les six premiers qui contiennent des morceaux"
 msgid "Home"
 msgstr "Accueil"
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 msgid "Homepage"
 msgstr "Page d’accueil"
 
@@ -2845,6 +2882,9 @@ msgstr "Hérité"
 
 msgid "Legal"
 msgstr "Mentions légales"
+
+msgid "Let other apps control Rufin"
+msgstr ""
 
 msgid "Library items"
 msgstr "Éléments de la bibliothèque"
@@ -3649,6 +3689,9 @@ msgstr "En boucle"
 #| msgid "Open on server"
 msgid "On servers"
 msgstr "Ouvrir sur le serveur"
+
+msgid "On tap"
+msgstr ""
 
 msgid "On this network only"
 msgstr "Sur ce réseau uniquement"
@@ -4477,6 +4520,9 @@ msgstr "Rétablir les valeurs par défaut ?"
 msgid "Reset"
 msgstr "Réinitialiser"
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr "Réponse"
 
@@ -4692,6 +4738,9 @@ msgstr "Enregistré dans"
 
 msgid "Saved"
 msgstr "Enregistré"
+
+msgid "Saved, a Home section or stations"
+msgstr ""
 
 msgid "Saved..."
 msgstr "Enregistré..."
@@ -4962,6 +5011,9 @@ msgstr "Secret partagé"
 msgid "Shares your queue"
 msgstr "Partage votre file d’attente"
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -5057,11 +5109,19 @@ msgstr "Afficher / masquer la barre latérale droite"
 msgid "Showcase"
 msgstr "Vitrine"
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr "Affiche ce que vous écoutez sur votre profil Discord"
 
 msgid "Shows what you play on your Discord profile"
 msgstr "Affiche ce que vous écoutez sur votre profil Discord"
+
+#, fuzzy
+#| msgid "Shuffle"
+msgid "Shuffle all"
+msgstr "Lecture aléatoire"
 
 msgid "Shuffle"
 msgstr "Lecture aléatoire"
@@ -5462,8 +5522,14 @@ msgstr ""
 "Les fichiers sont supprimés là où ils sont stockés. Cette action est "
 "irréversible."
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
 msgstr "L’hôte contrôle la lecture"
+
+msgid "The line being sung"
+msgstr ""
 
 msgid "The old invite no longer lets anyone in"
 msgstr "L’ancienne invitation ne permet plus à personne d’entrer"
@@ -5625,6 +5691,11 @@ msgstr "Outils"
 msgid "Top albums"
 msgstr "Top albums"
 
+#, fuzzy
+#| msgid "Top artists"
+msgid "Top artist"
+msgstr "Top artistes"
+
 msgid "Top artists"
 msgstr "Top artistes"
 
@@ -5702,6 +5773,11 @@ msgstr "Traductions"
 
 msgid "Translators"
 msgstr "Traducteurs"
+
+#, fuzzy
+#| msgid "Dynamic background"
+msgid "Transparent background"
+msgstr "Arrière-plan dynamique"
 
 msgid "Tray icon"
 msgstr "Icône dans la zone de notification"
@@ -5949,6 +6025,9 @@ msgstr "En attente de l’hôte"
 msgid "Waiting for the other device to approve"
 msgstr "En attente de l’approbation de l’autre appareil"
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr "Avertissements"
 
@@ -5988,6 +6067,9 @@ msgstr "Bienvenue dans Rufin"
 msgid "What Auto DJ and radio pick"
 msgstr "Ce que choisissent Auto DJ et la radio"
 
+msgid "What plays and what comes next"
+msgstr ""
+
 msgid "Where are your devices?"
 msgstr "Où sont vos appareils ?"
 
@@ -5996,6 +6078,15 @@ msgstr ""
 
 msgid "Wide"
 msgstr "Étendu"
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
+msgstr ""
 
 msgid "Width unit"
 msgstr "Unité de largeur"
@@ -6080,6 +6171,11 @@ msgstr "Votre file d’attente est vide."
 
 msgid "Your receiver decodes"
 msgstr ""
+
+#, fuzzy
+#| msgid "You host the room now"
+msgid "Your tops of the month"
+msgstr "Vous êtes maintenant l’hôte du salon"
 
 msgid "Your {period} in Rufin"
 msgstr "Votre {period} dans Rufin"

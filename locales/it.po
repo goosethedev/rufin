@@ -541,8 +541,16 @@ msgstr "Aggiungi Regola"
 msgid "Add server"
 msgstr "Aggiungi Regola"
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
 msgstr "Aggiungi ai Preferiti"
+
+#, fuzzy
+#| msgid "Add folder"
+msgid "Add to Home screen"
+msgstr "Aggiungi cartella"
 
 msgid "Add to Playlist"
 msgstr "Aggiungi alla Playlist"
@@ -723,11 +731,19 @@ msgstr ""
 
 #, fuzzy
 #| msgid "App settings"
+msgid "App icon shortcuts"
+msgstr "Impostazioni dell'app"
+
+#, fuzzy
+#| msgid "App settings"
 msgid "App icon"
 msgstr "Impostazioni dell'app"
 
 msgid "App settings"
 msgstr "Impostazioni dell'app"
+
+msgid "App theme"
+msgstr ""
 
 msgid "Appearance"
 msgstr "Aspetto"
@@ -891,6 +907,14 @@ msgid "Automatic updates"
 msgstr "Aggiornamenti automatici"
 
 msgid "Automatic"
+msgstr "Automatico"
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+#, fuzzy
+#| msgid "Automatic"
+msgid "Automation"
 msgstr "Automatico"
 
 msgid "Avatars"
@@ -1385,6 +1409,11 @@ msgid "Colored"
 msgstr "Schema di colori"
 
 #, fuzzy
+#| msgid "Color scheme"
+msgid "Colors"
+msgstr "Schema di colori"
+
+#, fuzzy
 #| msgid "Columns"
 msgid "Column borders"
 msgstr "Colonne"
@@ -1691,6 +1720,9 @@ msgid "Couldn’t download Japanese dictionary"
 msgstr "Non è stato possibile scaricare il dizionario giapponese"
 
 msgid "Country"
+msgstr ""
+
+msgid "Cover"
 msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
@@ -2779,6 +2811,9 @@ msgstr ""
 msgid "Home"
 msgstr ""
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 msgid "Homepage"
 msgstr ""
 
@@ -3083,6 +3118,9 @@ msgid "Legacy"
 msgstr ""
 
 msgid "Legal"
+msgstr ""
+
+msgid "Let other apps control Rufin"
 msgstr ""
 
 msgid "Library items"
@@ -3922,6 +3960,9 @@ msgstr ""
 #| msgid "Add Rule"
 msgid "On servers"
 msgstr "Aggiungi Regola"
+
+msgid "On tap"
+msgstr ""
 
 #, fuzzy
 #| msgid "Casting network"
@@ -4797,6 +4838,9 @@ msgstr "Aspetto"
 msgid "Reset"
 msgstr ""
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr ""
 
@@ -5016,6 +5060,9 @@ msgid "Saved {date}"
 msgstr "Aggiungi cartella"
 
 msgid "Saved"
+msgstr ""
+
+msgid "Saved, a Home section or stations"
 msgstr ""
 
 msgid "Saved..."
@@ -5297,6 +5344,9 @@ msgstr ""
 msgid "Shares your queue"
 msgstr ""
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -5394,10 +5444,16 @@ msgstr ""
 msgid "Showcase"
 msgstr ""
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr ""
 
 msgid "Shows what you play on your Discord profile"
+msgstr ""
+
+msgid "Shuffle all"
 msgstr ""
 
 msgid "Shuffle"
@@ -5841,7 +5897,13 @@ msgstr ""
 msgid "The files are deleted where they are stored. This cannot be undone."
 msgstr ""
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
+msgstr ""
+
+msgid "The line being sung"
 msgstr ""
 
 #, fuzzy
@@ -6011,6 +6073,11 @@ msgstr "Album"
 
 #, fuzzy
 #| msgid "Album artists"
+msgid "Top artist"
+msgstr "Artisti dell'album"
+
+#, fuzzy
+#| msgid "Album artists"
 msgid "Top artists"
 msgstr "Artisti dell'album"
 
@@ -6104,6 +6171,11 @@ msgstr "Automatico"
 
 msgid "Translators"
 msgstr ""
+
+#, fuzzy
+#| msgid "Dynamic background"
+msgid "Transparent background"
+msgstr "Sfondo dinamico"
 
 msgid "Tray icon"
 msgstr ""
@@ -6367,6 +6439,9 @@ msgstr "Connettendo a {device}..."
 msgid "Waiting for the other device to approve"
 msgstr ""
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr ""
 
@@ -6408,6 +6483,9 @@ msgstr "Connetti a Rufin"
 msgid "What Auto DJ and radio pick"
 msgstr ""
 
+msgid "What plays and what comes next"
+msgstr ""
+
 msgid "Where are your devices?"
 msgstr ""
 
@@ -6415,6 +6493,15 @@ msgid "While Rufin plays, other apps aren't heard on this output."
 msgstr ""
 
 msgid "Wide"
+msgstr ""
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
 msgstr ""
 
 msgid "Width unit"
@@ -6509,6 +6596,9 @@ msgid "Your queue is empty."
 msgstr ""
 
 msgid "Your receiver decodes"
+msgstr ""
+
+msgid "Your tops of the month"
 msgstr ""
 
 msgid "Your {period} in Rufin"

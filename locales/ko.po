@@ -463,7 +463,13 @@ msgstr ""
 msgid "Add server"
 msgstr ""
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
+msgstr ""
+
+msgid "Add to Home screen"
 msgstr ""
 
 msgid "Add to Playlist"
@@ -610,10 +616,16 @@ msgstr ""
 msgid "Anywhere, through your own relay"
 msgstr ""
 
+msgid "App icon shortcuts"
+msgstr ""
+
 msgid "App icon"
 msgstr ""
 
 msgid "App settings"
+msgstr ""
+
+msgid "App theme"
 msgstr ""
 
 msgid "Appearance"
@@ -758,6 +770,12 @@ msgid "Automatic updates"
 msgstr ""
 
 msgid "Automatic"
+msgstr ""
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+msgid "Automation"
 msgstr ""
 
 msgid "Avatars"
@@ -1172,6 +1190,9 @@ msgstr ""
 msgid "Colored"
 msgstr ""
 
+msgid "Colors"
+msgstr ""
+
 msgid "Column borders"
 msgstr ""
 
@@ -1413,6 +1434,9 @@ msgid "Couldn’t download Japanese dictionary"
 msgstr ""
 
 msgid "Country"
+msgstr ""
+
+msgid "Cover"
 msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
@@ -2393,6 +2417,9 @@ msgstr ""
 msgid "Home"
 msgstr ""
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 msgid "Homepage"
 msgstr ""
 
@@ -2663,6 +2690,9 @@ msgid "Legacy"
 msgstr ""
 
 msgid "Legal"
+msgstr ""
+
+msgid "Let other apps control Rufin"
 msgstr ""
 
 msgid "Library items"
@@ -3437,6 +3467,9 @@ msgid "On repeat"
 msgstr ""
 
 msgid "On servers"
+msgstr ""
+
+msgid "On tap"
 msgstr ""
 
 msgid "On this network only"
@@ -4249,6 +4282,9 @@ msgstr ""
 msgid "Reset"
 msgstr ""
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr ""
 
@@ -4448,6 +4484,9 @@ msgid "Saved {date}"
 msgstr ""
 
 msgid "Saved"
+msgstr ""
+
+msgid "Saved, a Home section or stations"
 msgstr ""
 
 msgid "Saved..."
@@ -4718,6 +4757,9 @@ msgstr ""
 msgid "Shares your queue"
 msgstr ""
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -4811,10 +4853,16 @@ msgstr ""
 msgid "Showcase"
 msgstr ""
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr ""
 
 msgid "Shows what you play on your Discord profile"
+msgstr ""
+
+msgid "Shuffle all"
 msgstr ""
 
 msgid "Shuffle"
@@ -5204,7 +5252,13 @@ msgstr ""
 msgid "The files are deleted where they are stored. This cannot be undone."
 msgstr ""
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
+msgstr ""
+
+msgid "The line being sung"
 msgstr ""
 
 msgid "The old invite no longer lets anyone in"
@@ -5360,6 +5414,9 @@ msgstr ""
 msgid "Top albums"
 msgstr ""
 
+msgid "Top artist"
+msgstr ""
+
 msgid "Top artists"
 msgstr ""
 
@@ -5436,6 +5493,9 @@ msgid "Translations"
 msgstr ""
 
 msgid "Translators"
+msgstr ""
+
+msgid "Transparent background"
 msgstr ""
 
 msgid "Tray icon"
@@ -5678,6 +5738,9 @@ msgstr ""
 msgid "Waiting for the other device to approve"
 msgstr ""
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr ""
 
@@ -5717,6 +5780,9 @@ msgstr ""
 msgid "What Auto DJ and radio pick"
 msgstr ""
 
+msgid "What plays and what comes next"
+msgstr ""
+
 msgid "Where are your devices?"
 msgstr ""
 
@@ -5724,6 +5790,15 @@ msgid "While Rufin plays, other apps aren't heard on this output."
 msgstr ""
 
 msgid "Wide"
+msgstr ""
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
 msgstr ""
 
 msgid "Width unit"
@@ -5808,6 +5883,9 @@ msgid "Your queue is empty."
 msgstr ""
 
 msgid "Your receiver decodes"
+msgstr ""
+
+msgid "Your tops of the month"
 msgstr ""
 
 msgid "Your {period} in Rufin"

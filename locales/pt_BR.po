@@ -559,8 +559,16 @@ msgstr "Adicionar regra"
 msgid "Add server"
 msgstr "Adicionar regra"
 
+msgid "Add them from your launcher's widget list"
+msgstr ""
+
 msgid "Add to Favorites"
 msgstr "Adicionar aos favoritos"
+
+#, fuzzy
+#| msgid "Add to folder"
+msgid "Add to Home screen"
+msgstr "Adicionar à pasta"
 
 msgid "Add to Playlist"
 msgstr "Adicionar à playlist"
@@ -722,11 +730,21 @@ msgstr "aqui"
 msgid "Anywhere, through your own relay"
 msgstr ""
 
+#, fuzzy
+#| msgid "App icon"
+msgid "App icon shortcuts"
+msgstr "Ícone"
+
 msgid "App icon"
 msgstr "Ícone"
 
 msgid "App settings"
 msgstr "Configurações do app"
+
+#, fuzzy
+#| msgid "Import theme"
+msgid "App theme"
+msgstr "Importar tema"
 
 msgid "Appearance"
 msgstr "Aparência"
@@ -872,6 +890,14 @@ msgid "Automatic updates"
 msgstr "Atualizações automáticas"
 
 msgid "Automatic"
+msgstr "Automático"
+
+msgid "Automation apps can play, pause and start what you pick for them"
+msgstr ""
+
+#, fuzzy
+#| msgid "Automatic"
+msgid "Automation"
 msgstr "Automático"
 
 msgid "Avatars"
@@ -1324,6 +1350,11 @@ msgstr "Cor da palavra ativa durante a reprodução"
 msgid "Colored"
 msgstr "Colorido"
 
+#, fuzzy
+#| msgid "Colored"
+msgid "Colors"
+msgstr "Colorido"
+
 msgid "Column borders"
 msgstr "Bordas de coluna"
 
@@ -1582,6 +1613,9 @@ msgstr "Não foi possível baixar o dicionário japonês"
 
 msgid "Country"
 msgstr "País"
+
+msgid "Cover"
+msgstr ""
 
 msgid "Covers and artist images your library doesn't have"
 msgstr "Capas e imagens de artistas que sua biblioteca não tem"
@@ -2620,6 +2654,9 @@ msgstr ""
 msgid "Home"
 msgstr "Início"
 
+msgid "Home's mixes, one tap each"
+msgstr ""
+
 msgid "Homepage"
 msgstr "Início"
 
@@ -2926,6 +2963,9 @@ msgstr "Legado"
 #| msgid "Legacy"
 msgid "Legal"
 msgstr "Legado"
+
+msgid "Let other apps control Rufin"
+msgstr ""
 
 msgid "Library items"
 msgstr "Itens da barra lateral"
@@ -3762,6 +3802,9 @@ msgstr "Repetir"
 #| msgid "Open on server"
 msgid "On servers"
 msgstr "Abrir no servidor"
+
+msgid "On tap"
+msgstr ""
 
 #, fuzzy
 #| msgid "Search this network"
@@ -4621,6 +4664,9 @@ msgstr "Restaurar padrões"
 msgid "Reset"
 msgstr "Redefinir"
 
+msgid "Resizes from a bar to the queue"
+msgstr ""
+
 msgid "Response"
 msgstr "Resposta"
 
@@ -4838,6 +4884,9 @@ msgstr "Salvo em"
 
 msgid "Saved"
 msgstr "Salvo"
+
+msgid "Saved, a Home section or stations"
+msgstr ""
 
 msgid "Saved..."
 msgstr "Salvando..."
@@ -5118,6 +5167,9 @@ msgstr "Segredo compartilhado"
 msgid "Shares your queue"
 msgstr "Pesquisar na fila"
 
+msgid "Shelf"
+msgstr ""
+
 msgid "Shortened from {from} to {to} bits"
 msgstr ""
 
@@ -5219,11 +5271,19 @@ msgstr "Mostrar/ocultar barra lateral"
 msgid "Showcase"
 msgstr "Vitrine"
 
+msgid "Shown when you hold the app icon"
+msgstr ""
+
 msgid "Shows what you are playing on your Discord profile"
 msgstr "Mostra o que você está ouvindo no seu perfil do Discord"
 
 msgid "Shows what you play on your Discord profile"
 msgstr "Mostra o que você está ouvindo no seu perfil do Discord"
+
+#, fuzzy
+#| msgid "Shuffle"
+msgid "Shuffle all"
+msgstr "Aleatório"
 
 msgid "Shuffle"
 msgstr "Aleatório"
@@ -5628,7 +5688,13 @@ msgstr ""
 "Os arquivos são excluídos do local onde estão armazenados. Essa ação não "
 "pode ser desfeita."
 
+msgid "The first entries Home shows"
+msgstr ""
+
 msgid "The host controls playback"
+msgstr ""
+
+msgid "The line being sung"
 msgstr ""
 
 #, fuzzy
@@ -5811,6 +5877,11 @@ msgstr "Ferramentas"
 msgid "Top albums"
 msgstr "Principais álbuns"
 
+#, fuzzy
+#| msgid "Top artists"
+msgid "Top artist"
+msgstr "Principais artistas"
+
 msgid "Top artists"
 msgstr "Principais artistas"
 
@@ -5896,6 +5967,11 @@ msgstr "Preferir traduções"
 #| msgid "Prefer translations"
 msgid "Translators"
 msgstr "Preferir traduções"
+
+#, fuzzy
+#| msgid "Dynamic background"
+msgid "Transparent background"
+msgstr "Fundo dinâmico"
 
 msgid "Tray icon"
 msgstr "Mostrar ícone na bandeja"
@@ -6158,6 +6234,9 @@ msgstr "Aguardando dispositivo"
 msgid "Waiting for the other device to approve"
 msgstr "Aguardando o outro dispositivo aprovar"
 
+msgid "Wallpaper"
+msgstr ""
+
 msgid "Warnings"
 msgstr ""
 
@@ -6199,6 +6278,9 @@ msgstr "Bem-vindo à configuração do Rufin"
 msgid "What Auto DJ and radio pick"
 msgstr "O que o DJ automático e o rádio selecionam"
 
+msgid "What plays and what comes next"
+msgstr ""
+
 #, fuzzy
 #| msgid "Nearby devices"
 msgid "Where are your devices?"
@@ -6209,6 +6291,15 @@ msgstr ""
 
 msgid "Wide"
 msgstr "Amplo"
+
+msgid "Widget style"
+msgstr ""
+
+msgid "Widgets & Shortcuts"
+msgstr ""
+
+msgid "Widgets"
+msgstr ""
 
 msgid "Width unit"
 msgstr "Unidade de largura"
@@ -6304,6 +6395,9 @@ msgid "Your queue is empty."
 msgstr "Sua fila está vazia."
 
 msgid "Your receiver decodes"
+msgstr ""
+
+msgid "Your tops of the month"
 msgstr ""
 
 msgid "Your {period} in Rufin"
