@@ -2959,9 +2959,6 @@ msgstr[1] ""
 msgid "Local files and folders"
 msgstr "Yerel dosyalar ve klasörler"
 
-msgid "Local imports and access"
-msgstr "Yerel içe aktarmalar ve erişim"
-
 msgid "Local library"
 msgstr "Yerel kitaplık"
 
@@ -6539,6 +6536,9 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#~ msgid "Local imports and access"
+#~ msgstr "Yerel içe aktarmalar ve erişim"
 
 #~ msgid "New release is available"
 #~ msgstr "Yeni sürüm mevcut"
