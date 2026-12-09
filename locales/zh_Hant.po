@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-08 23:15+0000\n"
+"PO-Revision-Date: 2026-12-09 16:41+0000\n"
 "Last-Translator: ByronJY <byronjy@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/rufin/app/zh_Hant/>\n"
@@ -40,11 +40,11 @@ msgstr "影片的字幕以其檔案名稱所示的語言播放：en、eng、ja"
 msgid ""
 "Albums and artists are grouped again from your files' tags, which can take a "
 "while in a large library."
-msgstr ""
+msgstr "將根據檔案標籤重新分類專輯和藝人，大型媒體庫可能耗時較長。"
 
 msgid ""
 "Approving gives this device access to your profile and saved source logins."
-msgstr ""
+msgstr "授權後，此裝置將存取您的設定檔和已儲存的登入資訊。"
 
 msgid ""
 "Backup file may contain sensitive information. Do you want to set a password?"
@@ -87,7 +87,7 @@ msgstr ""
 msgid ""
 "Files without an album artist tag form one album per folder instead of one "
 "per artist"
-msgstr ""
+msgstr "無專輯藝人標籤的檔案依資料夾合併為專輯，非按藝人"
 
 msgid ""
 "GNU FM, Maloja and other Last.fm-style servers. On Maloja, the password is "
@@ -102,7 +102,7 @@ msgstr "若 Discord 非以 Flatpak 安裝，需授予 Rufin socket 存取權限�
 msgid ""
 "List shared folders on this server using the entered credentials or guest "
 "access"
-msgstr ""
+msgstr "使用已輸入的憑證或訪客身分，列出此伺服器上的共用資料夾"
 
 msgid ""
 "Listens from Rufin, ListenBrainz or Last.fm, or play counts from other "
@@ -125,7 +125,7 @@ msgstr "沒有結果 ¯\\_(°╭╮°)_/¯"
 msgid ""
 "No secret service found. Rufin will use a file to store its credentials. "
 "Cancelling will not save credentials at all."
-msgstr ""
+msgstr "未發現 secret service。 Rufin 將使用檔案儲存憑證。取消則不會儲存任何憑證。"
 
 #, python-brace-format
 msgid ""
@@ -193,7 +193,7 @@ msgid ""
 msgstr ""
 "是否替換選中內容並移除以下已配置來源？\n"
 "{sources}\n"
-"未選中者將保留用戶狀態和登入憑證。"
+"未選中者將保留用戶狀態和登入資訊。"
 
 msgid ""
 "Replace the selected contents with this backup? Local folder permissions may "
@@ -267,7 +267,7 @@ msgstr ""
 msgid ""
 "This will write the stored ratings to your files, and also modify them every "
 "time you change a rating."
-msgstr ""
+msgstr "將現有評分寫入檔案，後續評分修改亦會寫入。"
 
 msgid ""
 "Through public relays, which help devices find each other. They see who "
@@ -357,7 +357,7 @@ msgid "A new update is available, restart to apply"
 msgstr "有新版本可用，重啟應用以更新"
 
 msgid "A queue you replace or clear is kept here."
-msgstr ""
+msgstr "您替換或清除的佇列會保存在這裡。"
 
 msgid "A server reached at its local address is not cached"
 msgstr "透過本地位址存取的伺服器不會被快取"
@@ -404,41 +404,29 @@ msgstr "帳戶"
 msgid "Actions"
 msgstr "操作"
 
-#, fuzzy
-#| msgid "Collections"
 msgid "Active filters"
-msgstr "收藏"
+msgstr "主動濾波器"
 
-#, fuzzy
-#| msgid "Collections"
 msgid "Active {when}"
-msgstr "收藏"
+msgstr "活躍於 {when}"
 
-#, fuzzy
-#| msgid "Collections"
 msgid "Active"
-msgstr "收藏"
+msgstr "已啟用"
 
 msgid "Activity"
 msgstr "播放紀錄"
 
-#, fuzzy
-#| msgid "Add Rule"
 msgid "Add Manually"
-msgstr "新增規則"
+msgstr "手動新增"
 
 msgid "Add SMB folder"
 msgstr "新增 SMB 資料夾"
 
-#, fuzzy
-#| msgid "Add a new source"
 msgid "Add Source"
 msgstr "新增來源"
 
-#, fuzzy
-#| msgid "Add a title"
 msgid "Add Station"
-msgstr "新增標題"
+msgstr "新增電台"
 
 msgid "Add WebDAV folder"
 msgstr "新增 WebDAV 資料夾"
@@ -470,10 +458,8 @@ msgstr "新增當前曲目"
 msgid "Add folder"
 msgstr "新增資料夾"
 
-#, fuzzy
-#| msgid "Add a new source"
 msgid "Add group"
-msgstr "新增來源"
+msgstr "新增分組"
 
 msgid "Add image"
 msgstr "添加圖片"
@@ -481,8 +467,6 @@ msgstr "添加圖片"
 msgid "Add music"
 msgstr "添加音樂"
 
-#, fuzzy
-#| msgid "Add Rule"
 msgid "Add rule"
 msgstr "新增規則"
 
@@ -495,18 +479,14 @@ msgstr "加入最愛"
 msgid "Add to Playlist"
 msgstr "加入播放清單"
 
-#, fuzzy
-#| msgid "Add to Favorites"
 msgid "Add to Saved"
-msgstr "加入最愛"
+msgstr "新增至已儲存"
 
 msgid "Add to folder"
 msgstr "加入資料夾"
 
-#, fuzzy
-#| msgid "Add to Playlist"
 msgid "Add to library"
-msgstr "加入播放清單"
+msgstr "加入媒體庫"
 
 msgid "Add to {saved_on}"
 msgstr "加入 {saved_on}"
@@ -528,8 +508,6 @@ msgstr "由 {name} 新增"
 msgid "Added to"
 msgstr "已加入"
 
-#, fuzzy
-#| msgid "Added to"
 msgid "Added"
 msgstr "已加入"
 
@@ -541,10 +519,8 @@ msgstr "舞曲"
 msgid "Album Artists"
 msgstr "專輯藝人"
 
-#, fuzzy
-#| msgid "Album artists"
 msgid "Album artist sort"
-msgstr "專輯藝人"
+msgstr "專輯藝人 (排序)"
 
 msgid "Album artist"
 msgstr "專輯藝人"
@@ -561,18 +537,14 @@ msgstr "專輯詳情"
 msgid "Album gain"
 msgstr "專輯增益"
 
-#, fuzzy
-#| msgid "Album tracks"
 msgid "Album peak"
-msgstr "專輯曲目"
+msgstr "專輯峰值"
 
 msgid "Album radio"
 msgstr "專輯電台"
 
-#, fuzzy
-#| msgid "Albums"
 msgid "Album sort"
-msgstr "專輯"
+msgstr "專輯 (排序)"
 
 msgid "Album title"
 msgstr "專輯標題"
@@ -598,10 +570,8 @@ msgstr "所有音樂"
 msgid "All Playlists"
 msgstr "所有播放清單"
 
-#, fuzzy
-#| msgid "All Playlists"
 msgid "All pass"
-msgstr "所有播放清單"
+msgstr "全通"
 
 msgid "All time"
 msgstr "不限"
@@ -609,10 +579,8 @@ msgstr "不限"
 msgid "All"
 msgstr "全部"
 
-#, fuzzy
-#| msgid "Downloading"
 msgid "Allow downloading"
-msgstr "正在下載"
+msgstr "允許下載"
 
 msgid "Allow permanently deleting tracks"
 msgstr "允許永久刪除曲目"
@@ -635,10 +603,8 @@ msgstr "改變"
 msgid "Alternate addresses"
 msgstr "備用位址"
 
-#, fuzzy
-#| msgid "Accent color"
 msgid "Alternate row colors"
-msgstr "強調色"
+msgstr "隔列變色"
 
 msgid "Anonymous (WebDAV / SMB)"
 msgstr "匿名 (WebDAV / SMB)"
@@ -667,10 +633,8 @@ msgstr "應用程式設定"
 msgid "Appearance"
 msgstr "外觀"
 
-#, fuzzy
-#| msgid "Appearance"
 msgid "Appears On"
-msgstr "外觀"
+msgstr "參與作品"
 
 msgid "Application name"
 msgstr "應用程式名稱"
@@ -711,10 +675,8 @@ msgstr "藝人圖片、封面、標籤來自 MusicBrainz、Last.fm 和維基數�
 msgid "Artist radio"
 msgstr "藝人電台"
 
-#, fuzzy
-#| msgid "Artists"
 msgid "Artist sort"
-msgstr "藝人"
+msgstr "藝人 (排序)"
 
 msgid "Artist tracks"
 msgstr "藝人曲目"
@@ -728,20 +690,14 @@ msgstr "藝人"
 msgid "Artists"
 msgstr "藝人"
 
-#, fuzzy
-#| msgid "Metadata editing is no longer available"
 msgid "Artwork editing is no longer available"
-msgstr "元資料已經不再能編輯"
+msgstr "封面編輯不可用"
 
-#, fuzzy
-#| msgid "No folder selected"
 msgid "Artwork selected"
-msgstr "無資料夾被選擇"
+msgstr "已選中封面"
 
-#, fuzzy
-#| msgid "Secret storage"
 msgid "Artwork storage"
-msgstr "私密儲存空間"
+msgstr "封面儲存"
 
 msgid "Artwork"
 msgstr "封面"
@@ -806,10 +762,8 @@ msgstr "AutoEQ、匯入、重新命名、刪除"
 msgid "Automatic Backups"
 msgstr "自動備份"
 
-#, fuzzy
-#| msgid "Automatic"
 msgid "Automatic headroom"
-msgstr "自動"
+msgstr "自動餘量"
 
 msgid "Automatic preamp"
 msgstr "自動前級"
@@ -826,10 +780,8 @@ msgstr ""
 msgid "BPM"
 msgstr "BPM"
 
-#, fuzzy
-#| msgid "Back"
 msgid "Back 2 s"
-msgstr "返回"
+msgstr "倒退 2 秒"
 
 msgid "Back in the room"
 msgstr "已重新加入房間"
@@ -841,7 +793,7 @@ msgid "Background blur"
 msgstr "背景模糊"
 
 msgid "Background"
-msgstr "後台服務"
+msgstr "背景"
 
 msgid "Backup Folder"
 msgstr "備份資料夾"
@@ -856,7 +808,7 @@ msgid "Backup failed: {error}"
 msgstr "備份失敗：{error}"
 
 msgid "Backup restored with warnings: {warnings}"
-msgstr "備份已恢復，但存在以下警告：{warnings}"
+msgstr "備份已恢復，但存在警告：{warnings}"
 
 msgid "Backup restored"
 msgstr "備份已恢復"
@@ -964,7 +916,7 @@ msgid "Cache"
 msgstr "快取"
 
 msgid "Cached data"
-msgstr "快取數據"
+msgstr "快取資料"
 
 msgid "Cached"
 msgstr "已快取"
@@ -973,7 +925,7 @@ msgid "Caching Library"
 msgstr "快取庫"
 
 msgid "Caching local library..."
-msgstr "正在快取本地媒體庫..."
+msgstr "正在快取本機媒體庫..."
 
 msgid "Calculating fingerprint..."
 msgstr ""
@@ -990,11 +942,8 @@ msgstr "取消"
 msgid "Cast format"
 msgstr ""
 
-#, fuzzy
-#| msgid "Changes apply to {count} track"
-#| msgid_plural "Changes apply to {count} tracks"
 msgid "Casting changes apply to the next stream"
-msgstr "套用變更到 {count} 個曲目"
+msgstr "投放設定變更將套用於下個音訊流"
 
 msgid "Casting network"
 msgstr "投放網路"
@@ -1002,15 +951,11 @@ msgstr "投放網路"
 msgid "Casting"
 msgstr "投放"
 
-#, fuzzy
-#| msgid "Select Music Folder"
 msgid "Center"
-msgstr "選擇音樂資料夾"
+msgstr "中間"
 
-#, fuzzy
-#| msgid "Select Music Folder"
 msgid "Centered bars"
-msgstr "選擇音樂資料夾"
+msgstr "居中條形"
 
 msgid "Certificate authority (PEM)"
 msgstr ""
@@ -1030,20 +975,15 @@ msgstr "變更排序"
 msgid "Change"
 msgstr "變更"
 
-#, fuzzy
-#| msgid "Change Secret Storage"
 msgid "Changes Found Hourly"
-msgstr "變更敏感存儲空間"
+msgstr "每小時偵測到變化"
 
 msgid "Changes apply to {count} track"
 msgid_plural "Changes apply to {count} tracks"
 msgstr[0] "套用變更到 {count} 個曲目"
 
-#, fuzzy
-#| msgid "Changes apply to {count} track"
-#| msgid_plural "Changes apply to {count} tracks"
 msgid "Changes apply to {count} tracks"
-msgstr "套用變更到 {count} 個曲目"
+msgstr "套用變更到 {count} 首曲目"
 
 msgid "Changes take effect after restarting Rufin"
 msgstr "更動將在重啟 Rufin 後生效"
@@ -1051,17 +991,14 @@ msgstr "更動將在重啟 Rufin 後生效"
 msgid "Channels"
 msgstr "聲道"
 
-#, fuzzy
-#| msgid "{count} day ago"
-#| msgid_plural "{count} days ago"
 msgid "Chat ({count})"
-msgstr "{count} 天之前"
+msgstr "聊聊 ({count})"
 
 msgid "Chat on Matrix"
-msgstr "在 Matrix 上聊天"
+msgstr "在 Matrix 上聊聊"
 
 msgid "Chat"
-msgstr "聊天"
+msgstr "聊聊"
 
 msgid "Check for updates"
 msgstr "檢查更新"
@@ -1072,10 +1009,8 @@ msgstr "檢查"
 msgid "Checking the user token..."
 msgstr "正在檢查用戶令牌…"
 
-#, fuzzy
-#| msgid "Connecting to music server..."
 msgid "Checking with a test tone..."
-msgstr "正在連接到音樂伺服器..."
+msgstr "正在以測試音檢查…"
 
 msgid "Choose Folder"
 msgstr "選擇資料夾"
@@ -1087,13 +1022,13 @@ msgid "Choose a device for bit-perfect playback"
 msgstr "選擇一款支援 bit-perfect 播放的裝置"
 
 msgid "Choose a local music folder"
-msgstr "選擇本地音樂資料夾"
+msgstr "選擇本機音樂資料夾"
 
 msgid "Choose an address"
 msgstr "選擇位址"
 
 msgid "Choose at least one local music folder"
-msgstr "選擇至少一個本地音樂資料夾"
+msgstr "選擇至少一個本機音樂資料夾"
 
 msgid "Choose avatar"
 msgstr "選擇頭像"
@@ -1111,10 +1046,10 @@ msgid "Choose playback output"
 msgstr "選擇播放裝置"
 
 msgid "Choose where your music is. Add more places later in Preferences."
-msgstr "選擇音樂位置。可在偏好設定中新增更多位置。"
+msgstr "選擇音樂位置。稍後可在偏好設定中新增更多位置。"
 
 msgid "Choose where your music is. Add more places later in Settings."
-msgstr "選擇音樂位置。可在設定中新增更多位置。"
+msgstr "選擇音樂位置。稍後可在設定中新增更多位置。"
 
 msgid "Choose whether to keep the completed downloads."
 msgstr "是否保留已下載內容？"
@@ -1150,7 +1085,7 @@ msgid "Clear all cache?"
 msgstr "清除所有快取？"
 
 msgid "Clear all data"
-msgstr "清除所有數據"
+msgstr "清除所有資料"
 
 msgid "Clear all data?"
 msgstr "清除所有資料？"
@@ -1167,10 +1102,8 @@ msgstr "清除此曲目已抓取的歌詞"
 msgid "Clear fingerprint cache"
 msgstr "清除指紋快取"
 
-#, fuzzy
-#| msgid "Search lyrics"
 msgid "Clear lookup cache"
-msgstr "搜尋歌詞"
+msgstr "清除查找快取"
 
 msgid "Clear lyrics cache"
 msgstr "清除歌詞快取"
@@ -1249,10 +1182,8 @@ msgstr "合集"
 msgid "Color for the active word during playback"
 msgstr "當前播放字詞的顏色"
 
-#, fuzzy
-#| msgid "Color scheme"
 msgid "Colored"
-msgstr "色彩配置"
+msgstr "彩色"
 
 msgid "Column borders"
 msgstr "行邊框"
@@ -1433,48 +1364,32 @@ msgstr "無法載入收聽概覽"
 msgid "Could not load page"
 msgstr "無法載入頁面"
 
-#, fuzzy
-#| msgid "Couldn't load this folder"
 msgid "Could not load related tracks"
-msgstr "無法載入此資料夾"
+msgstr "無法載入相關曲目"
 
-#, fuzzy
-#| msgid "Couldn't load this folder"
 msgid "Could not load this page"
-msgstr "無法載入此資料夾"
+msgstr "無法載入頁面"
 
-#, fuzzy
-#| msgid "Could not update favorites"
 msgid "Could not make a new invite"
-msgstr "無法更新最愛"
+msgstr "無法建立新邀請"
 
-#, fuzzy
-#| msgid "Could not update favorites"
 msgid "Could not open browser"
-msgstr "無法更新最愛"
+msgstr "無法開啟瀏覽器"
 
-#, fuzzy
-#| msgid "Could not update favorites"
 msgid "Could not open file: {error}"
-msgstr "無法更新最愛"
+msgstr "無法開啟檔案：{error}"
 
-#, fuzzy
-#| msgid "Could not update favorites"
 msgid "Could not open folder: {error}"
-msgstr "無法更新最愛"
+msgstr "無法開啟資料夾：{error}"
 
-#, fuzzy
-#| msgid "Couldn't load this folder"
 msgid "Could not play this track"
-msgstr "無法載入此資料夾"
+msgstr "無法播放此曲目"
 
 msgid "Could not read artwork"
 msgstr "無法讀取封面"
 
-#, fuzzy
-#| msgid "Could not update favorites"
 msgid "Could not receive live updates"
-msgstr "無法更新最愛"
+msgstr "無法接收即時更新"
 
 msgid "Could not save diagnostic log"
 msgstr "無法儲存診斷記錄"
@@ -1482,41 +1397,29 @@ msgstr "無法儲存診斷記錄"
 msgid "Could not share: {error}"
 msgstr "分享失敗：{error}"
 
-#, fuzzy
-#| msgid "Could not update favorites"
 msgid "Could not take over the room"
-msgstr "無法更新最愛"
+msgstr "無法接管房間"
 
-#, fuzzy
-#| msgid "Could not update favorites"
 msgid "Could not update Rufin to {version}"
-msgstr "無法更新最愛"
+msgstr "無法將 Rufin 更新到 {version}"
 
 msgid "Could not update favorites"
 msgstr "無法更新最愛"
 
-#, fuzzy
-#| msgid "Couldn't connect to {service}"
 msgid "Couldn't connect to the server"
-msgstr "無法連接到 {service}"
+msgstr "無法連接到伺服器"
 
-#, fuzzy
-#| msgid "Couldn't connect to {service}"
 msgid "Couldn't connect"
-msgstr "無法連接到 {service}"
+msgstr "無法連接"
 
-#, fuzzy
-#| msgid "Couldn't load this folder"
 msgid "Couldn't decode this track"
-msgstr "無法載入此資料夾"
+msgstr "無法解碼此曲"
 
 msgid "Couldn't load this folder"
 msgstr "無法載入此資料夾"
 
-#, fuzzy
-#| msgid "Could not update favorites"
 msgid "Couldn't open the sign-in page: {error}"
-msgstr "無法更新最愛"
+msgstr "無法開啟登入頁面：{error}"
 
 msgid "Couldn't search for lyrics"
 msgstr "無法搜尋到歌詞"
@@ -1534,32 +1437,22 @@ msgid "Covers, artist images, tags"
 msgstr "封面、藝人圖片、標籤"
 
 msgid "Covers, rows and text on every page"
-msgstr "所有頁面的封面、行、文本"
+msgstr "所有頁面的封面、內容行和文字"
 
-#, fuzzy
-#| msgid "API keys"
 msgid "Create API keys"
-msgstr "API 金鑰"
+msgstr "建立 API 金鑰"
 
-#, fuzzy
-#| msgid "Delete Playlist"
 msgid "Create a playlist from queue"
-msgstr "刪除播放清單"
+msgstr "由佇列建立播放清單"
 
-#, fuzzy
-#| msgid "Smart playlists"
 msgid "Create a playlist"
-msgstr "智慧播放清單"
+msgstr "建立播放清單"
 
-#, fuzzy
-#| msgid "Create"
 msgid "Create a room"
-msgstr "建立"
+msgstr "建立房間"
 
-#, fuzzy
-#| msgid "Smart playlists"
 msgid "Create playlist"
-msgstr "智慧播放清單"
+msgstr "建立播放清單"
 
 msgid "Create"
 msgstr "建立"
@@ -1583,10 +1476,8 @@ msgstr "交叉淡入淡出模式"
 msgid "Crossfade"
 msgstr "交叉淡入淡出"
 
-#, fuzzy
-#| msgid "Crossfade"
 msgid "Crossfeed"
-msgstr "交叉淡入淡出"
+msgstr "交叉聲道互饋"
 
 msgid "Current artwork"
 msgstr "當前封面"
@@ -1601,16 +1492,16 @@ msgid "Custom bands"
 msgstr "自訂頻段"
 
 msgid "Custom"
-msgstr "自定義"
+msgstr "自定"
 
 msgid "Customization"
-msgstr "自定義"
+msgstr "自定"
 
 msgid "Customize display"
 msgstr "自訂顯示"
 
 msgid "Customize"
-msgstr "自定義"
+msgstr "自定"
 
 msgid "Cut"
 msgstr "剪下"
@@ -1636,10 +1527,8 @@ msgstr "新增日期"
 msgid "Date favorited"
 msgstr "最愛日期"
 
-#, fuzzy
-#| msgid "Date added"
 msgid "Date modified"
-msgstr "新增日期"
+msgstr "修改日期"
 
 msgid "Date"
 msgstr "日期"
@@ -1668,10 +1557,8 @@ msgstr "拒絕"
 msgid "Decrease"
 msgstr "減少"
 
-#, fuzzy
-#| msgid "Restore Default"
 msgid "Default channel"
-msgstr "回復預設值"
+msgstr "預設頻道"
 
 msgid "Default"
 msgstr "預設"
@@ -1682,10 +1569,8 @@ msgstr "永久刪除？"
 msgid "Delete Playlist"
 msgstr "刪除播放清單"
 
-#, fuzzy
-#| msgid "Delete Playlist"
 msgid "Delete Station"
-msgstr "刪除播放清單"
+msgstr "刪除電台"
 
 #, python-brace-format
 msgid "Delete \"{name}\"?"
@@ -1700,15 +1585,11 @@ msgstr "刪除圖片"
 msgid "Delete permanently"
 msgstr "永久刪除"
 
-#, fuzzy
-#| msgid "Delete Playlist"
 msgid "Delete playlist file"
-msgstr "刪除播放清單"
+msgstr "刪除播放清單檔案"
 
-#, fuzzy
-#| msgid "Preset"
 msgid "Delete preset"
-msgstr "預設集"
+msgstr "刪除預設集"
 
 msgid "Delete this station?"
 msgstr "是否刪除電台？"
@@ -1732,10 +1613,8 @@ msgstr ""
 msgid "Descending"
 msgstr "遞減"
 
-#, fuzzy
-#| msgid "Duration"
 msgid "Description"
-msgstr "時長"
+msgstr "描述"
 
 msgid "Detail track columns"
 msgstr "詳情曲目行"
@@ -1749,23 +1628,17 @@ msgstr "詳情"
 msgid "Developers"
 msgstr "開發者"
 
-#, fuzzy
-#| msgid "Rename"
 msgid "Device approved"
-msgstr "重新命名"
+msgstr "裝置已授權"
 
 msgid "Device invitation"
 msgstr "裝置邀請"
 
-#, fuzzy
-#| msgid "Rename"
 msgid "Device name"
-msgstr "重新命名"
+msgstr "裝置名稱"
 
-#, fuzzy
-#| msgid "Rename"
 msgid "Device"
-msgstr "重新命名"
+msgstr "裝置"
 
 msgid "Diagnostic log saved"
 msgstr "已儲存診斷記錄"
@@ -1773,10 +1646,8 @@ msgstr "已儲存診斷記錄"
 msgid "Diagnostic log"
 msgstr "診斷記錄"
 
-#, fuzzy
-#| msgid "Duration"
 msgid "Direct"
-msgstr "時長"
+msgstr "直連"
 
 msgid "Disable battery optimization"
 msgstr "禁用電池最佳化"
@@ -1830,12 +1701,10 @@ msgid "Dismiss"
 msgstr ""
 
 msgid "Display"
-msgstr ""
+msgstr "顯示"
 
-#, fuzzy
-#| msgid "is not empty"
 msgid "Do not encrypt"
-msgstr "不為空"
+msgstr "不加密"
 
 msgid "Do you want to apply metadata changes to {count} track?"
 msgid_plural "Do you want to apply metadata changes to {count} tracks?"
@@ -1854,31 +1723,25 @@ msgid "Don't duplicate"
 msgstr ""
 
 msgid "Donate"
-msgstr ""
+msgstr "贊助"
 
 msgid "Done"
 msgstr ""
 
-#, fuzzy
-#| msgid "Download quality"
 msgid "Download Automatically"
-msgstr "下載品質"
+msgstr "自動下載"
 
 msgid "Download Folder"
 msgstr "下載資料夾"
 
-#, fuzzy
-#| msgid "Download quality"
 msgid "Download Lazily"
-msgstr "下載品質"
+msgstr "按需下載"
 
 msgid "Download Queue"
 msgstr "下載佇列"
 
-#, fuzzy
-#| msgid "Download Folder"
 msgid "Download on Mobile Data"
-msgstr "下載資料夾"
+msgstr "以行動數據下載"
 
 msgid "Download queued"
 msgstr "已加入下載佇列"
@@ -1910,10 +1773,8 @@ msgstr "下載"
 msgid "Drag the ruler, or pick a line as it starts"
 msgstr ""
 
-#, fuzzy
-#| msgid "Drag to reorder"
 msgid "Drag to a folder"
-msgstr "拖曳以重新排序"
+msgstr "拖曳到資料夾"
 
 msgid "Drag to reorder"
 msgstr "拖曳以重新排序"
@@ -1928,13 +1789,13 @@ msgid "Duration"
 msgstr "時長"
 
 msgid "Dynamic background"
-msgstr ""
+msgstr "動態背景"
 
 msgid "Dynamic"
 msgstr ""
 
 msgid "EBU R128 analysis"
-msgstr ""
+msgstr "EBU R128 分析"
 
 msgid "EBU R128 reference level"
 msgstr ""
@@ -1963,25 +1824,17 @@ msgstr ""
 msgid "Edit Lyrics"
 msgstr "編輯歌詞"
 
-#, fuzzy
-#| msgid "Smart Playlist"
 msgid "Edit Smart Playlist"
-msgstr "智慧播放清單"
+msgstr "編輯智慧播放清單"
 
-#, fuzzy
-#| msgid "Add a new source"
 msgid "Edit Source"
-msgstr "新增來源"
+msgstr "編輯來源"
 
-#, fuzzy
-#| msgid "Edit metadata"
 msgid "Edit Station"
-msgstr "編輯元資料"
+msgstr "編輯電台"
 
-#, fuzzy
-#| msgid "No lyrics"
 msgid "Edit lyrics"
-msgstr "無歌詞"
+msgstr "編輯歌詞"
 
 msgid "Edit metadata"
 msgstr "編輯元資料"
@@ -1989,10 +1842,8 @@ msgstr "編輯元資料"
 msgid "Edit saved filter"
 msgstr ""
 
-#, fuzzy
-#| msgid "Edit metadata"
 msgid "Edit theme"
-msgstr "編輯元資料"
+msgstr "編輯主題"
 
 msgid "Edit"
 msgstr "編輯"
@@ -2002,10 +1853,8 @@ msgstr "編輯"
 msgid "Editing"
 msgstr "編輯"
 
-#, fuzzy
-#| msgid "Genre tracks"
 msgid "Embed in track"
-msgstr "曲風曲目"
+msgstr "嵌入曲目"
 
 #, fuzzy
 #| msgid "Connect"
@@ -2015,32 +1864,26 @@ msgstr "連接"
 msgid "Emby"
 msgstr ""
 
-#, fuzzy
-#| msgid "Enable equalizer"
 msgid "Enable Controller"
-msgstr "啟用等化器"
+msgstr "啟用控制端"
 
 msgid "Enable EBU R128 Analysis?"
 msgstr ""
 
-#, fuzzy
-#| msgid "Connect"
 msgid "Enable Rufin Connect"
-msgstr "連接"
+msgstr "啟用 Rufin Connect"
 
 msgid "Enable automatic backups"
-msgstr ""
+msgstr "啟用自動備份"
 
 msgid "Enable background image"
-msgstr ""
+msgstr "封面背景"
 
-#, fuzzy
-#| msgid "Search lyrics"
 msgid "Enable caching lyrics"
-msgstr "搜尋歌詞"
+msgstr "啟用歌詞快取"
 
 msgid "Enable partial star ratings"
-msgstr ""
+msgstr "啟用半星評分"
 
 msgid "Enable private mode"
 msgstr "啟用無痕模式"
@@ -2051,18 +1894,14 @@ msgstr ""
 msgid "Encoding peak"
 msgstr ""
 
-#, fuzzy
-#| msgid "Downloading"
 msgid "Encoding"
-msgstr "正在下載"
+msgstr "編碼"
 
 msgid "Encrypt backups"
-msgstr ""
+msgstr "加密備份"
 
-#, fuzzy
-#| msgid "Couldn't load this folder"
 msgid "End of this track"
-msgstr "無法載入此資料夾"
+msgstr "播完當前曲目"
 
 msgid "End room"
 msgstr "結束房間"
@@ -2133,10 +1972,8 @@ msgstr ""
 msgid "Everything, including new tracks"
 msgstr "所有內容，包含新曲目"
 
-#, fuzzy
-#| msgid "Add folder"
 msgid "Excluded folders"
-msgstr "新增資料夾"
+msgstr "排除的資料夾"
 
 msgid "Exclusive"
 msgstr ""
@@ -2154,43 +1991,35 @@ msgid "Explore"
 msgstr "探索"
 
 msgid "Export Activity"
-msgstr ""
+msgstr "匯出播放紀錄"
 
 msgid "Export Backup"
-msgstr ""
+msgstr "匯出備份"
 
-#, fuzzy
-#| msgid "Smart Playlist"
 msgid "Export PNG"
-msgstr "智慧播放清單"
+msgstr "匯出 PNG"
 
-#, fuzzy
-#| msgid "Smart Playlist"
 msgid "Export Playlist"
-msgstr "智慧播放清單"
+msgstr "匯出播放清單"
 
 msgid "Export format"
-msgstr ""
+msgstr "匯出格式"
 
 msgid "Export playlist"
 msgstr "匯出播放清單"
 
-#, fuzzy
-#| msgid "Smart playlists"
 msgid "Export preset"
-msgstr "智慧播放清單"
+msgstr "匯出預設集"
 
 msgid "Export your listening history in Rufin"
 msgstr "匯出 Rufin 聆聽紀錄"
 
 msgid "Export"
-msgstr ""
+msgstr "匯出"
 
 msgid "External lyric lookup is off"
 msgstr "外部歌詞查找已關閉"
 
-#, fuzzy
-#| msgid "External lyric lookup"
 msgid "External lyrics lookup"
 msgstr "外部歌詞查找"
 
@@ -2198,7 +2027,7 @@ msgid "External metadata lookup"
 msgstr "外部元資料查找"
 
 msgid "FFT size"
-msgstr ""
+msgstr "FFT 大小"
 
 msgid "FLAC"
 msgstr ""
@@ -2207,7 +2036,7 @@ msgid "Fade audio when playback is paused or resumed"
 msgstr "當播放暫停或繼續時淡出或淡入"
 
 msgid "Fall speed (%)"
-msgstr ""
+msgstr "下降速度 (%)"
 
 msgid "Favorite Albums"
 msgstr "最愛專輯"
@@ -2243,76 +2072,58 @@ msgid "February {year}"
 msgstr "{year} 年 2 月"
 
 msgid "Fetches the next tracks before they play and keeps played ones"
-msgstr ""
+msgstr "提前獲取後續曲目，並保留已播放曲目"
 
 msgid "Fetching Home"
 msgstr ""
 
-#, fuzzy
-#| msgid "Artist albums"
 msgid "Fetching albums"
-msgstr "藝人專輯"
+msgstr "正在獲取專輯"
 
 msgid "Fetching artists"
 msgstr ""
 
-#, fuzzy
-#| msgid "Search Lyrics"
 msgid "Fetching artwork"
-msgstr "搜尋歌詞"
+msgstr "正在獲取封面"
 
 msgid "Fetching genres"
 msgstr "正在抓取曲風"
 
-#, fuzzy
-#| msgid "Search lyrics"
 msgid "Fetching lyrics"
-msgstr "搜尋歌詞"
+msgstr "正在獲取歌詞"
 
 msgid "Fetching metadata..."
 msgstr "正在獲取元資料…"
 
-#, fuzzy
-#| msgid "Smart playlists"
 msgid "Fetching playlists"
-msgstr "智慧播放清單"
+msgstr "正在獲取播放清單"
 
 msgid "Few"
-msgstr ""
+msgstr "少"
 
 msgid "Field"
 msgstr ""
 
-#, fuzzy
-#| msgid "Connection"
 msgid "File connection"
-msgstr "連接"
+msgstr "檔案連接"
 
-#, fuzzy
-#| msgid "Folder"
 msgid "File format"
-msgstr "資料夾"
+msgstr "檔案格式"
 
-#, fuzzy
-#| msgid "Folder"
 msgid "File path"
-msgstr "資料夾"
+msgstr "檔案路徑"
 
 msgid "File size"
-msgstr ""
+msgstr "檔案大小"
 
-#, fuzzy
-#| msgid "Rename"
 msgid "Filename"
-msgstr "重新命名"
+msgstr "檔案名稱"
 
 msgid "Files need Mood/BPM tags written on them. Not supported for Jellyfin"
 msgstr "檔案需要有 Mood/BPM 的標籤。不支援 Jellyfin"
 
-#, fuzzy
-#| msgid "Rename"
 msgid "Files"
-msgstr "重新命名"
+msgstr "檔案"
 
 msgid "Filled spectrum"
 msgstr ""
@@ -2336,7 +2147,7 @@ msgid "Finding lyrics..."
 msgstr "正在查找歌詞…"
 
 msgid "Finish the last track"
-msgstr ""
+msgstr "播完最後一曲"
 
 msgid "Finishes the track playing at {time}"
 msgstr ""
@@ -2345,7 +2156,7 @@ msgid "Fit to height"
 msgstr ""
 
 msgid "Fit wide and tall covers inside their frames instead of cropping them"
-msgstr ""
+msgstr "等比縮放顯示完整封面，不裁切"
 
 msgid "Fixed level"
 msgstr ""
@@ -2354,20 +2165,14 @@ msgid "Fixed position"
 msgstr "固定位置"
 
 msgid "Flat"
-msgstr ""
+msgstr "平坦"
 
-#, fuzzy
-#| msgid "Rename"
 msgid "Folder name"
-msgstr "重新命名"
+msgstr "資料夾名稱"
 
-#, fuzzy
-#| msgid "Folder"
 msgid "Folder path"
-msgstr "資料夾"
+msgstr "資料夾路徑"
 
-#, fuzzy
-#| msgid "Folders"
 msgid "Folder"
 msgstr "資料夾"
 
@@ -2389,10 +2194,8 @@ msgstr ""
 msgid "For {device}"
 msgstr "對於 {device}"
 
-#, fuzzy
-#| msgid "Forget Server"
 msgid "Forget Source"
-msgstr "遺忘伺服器"
+msgstr "遺忘來源"
 
 msgid "Forgotten favorites"
 msgstr "被遺忘的最愛"
@@ -2401,12 +2204,10 @@ msgid "Format not supported"
 msgstr ""
 
 msgid "Format"
-msgstr ""
+msgstr "格式"
 
-#, fuzzy
-#| msgid "Forward"
 msgid "Forward 2 s"
-msgstr "前進"
+msgstr "前進 2 秒"
 
 msgid "Forward"
 msgstr "前進"
@@ -2420,16 +2221,14 @@ msgstr ""
 msgid "Frame rate limit"
 msgstr "幀率限制"
 
-#, fuzzy
-#| msgid "Refresh section"
 msgid "Frames per second"
-msgstr "重新整理區塊"
+msgstr "每秒幀數"
 
 msgid "Frequency · Hz"
 msgstr ""
 
 msgid "Frequency scale"
-msgstr ""
+msgstr "頻率刻度"
 
 msgid "Frequency"
 msgstr ""
@@ -2441,13 +2240,13 @@ msgid "From {year}"
 msgstr "由 {year}"
 
 msgid "Full Bass & Treble"
-msgstr ""
+msgstr "高低音增強"
 
 msgid "Full Bass"
 msgstr ""
 
 msgid "Full Treble"
-msgstr ""
+msgstr "高音增強"
 
 #, fuzzy
 #| msgid "Full"
@@ -2457,15 +2256,11 @@ msgstr "完整"
 msgid "Full"
 msgstr "完整"
 
-#, fuzzy
-#| msgid "Open fullscreen player"
 msgid "Fullscreen player"
-msgstr "開啟全螢幕播放器"
+msgstr "全螢幕播放器"
 
-#, fuzzy
-#| msgid "Toggle Fullscreen"
 msgid "Fullscreen"
-msgstr "切換全螢幕"
+msgstr "全螢幕"
 
 msgid "Furigana"
 msgstr "假名注音"
@@ -2483,7 +2278,7 @@ msgid "Gapless"
 msgstr "無縫銜接"
 
 msgid "General"
-msgstr ""
+msgstr "通用"
 
 msgid "Genius"
 msgstr ""
@@ -2506,10 +2301,8 @@ msgstr ""
 msgid "Go to Album"
 msgstr "前往專輯"
 
-#, fuzzy
-#| msgid "Go to Artist"
 msgid "Go to {artist}"
-msgstr "前往藝人"
+msgstr "前往 {artist}"
 
 msgid "Go to"
 msgstr "前往"
@@ -2538,15 +2331,11 @@ msgstr ""
 msgid "Grid"
 msgstr "網格"
 
-#, fuzzy
-#| msgid "Grid"
 msgid "Grids"
 msgstr "網格"
 
-#, fuzzy
-#| msgid "Local music folder"
 msgid "Group albums by folder"
-msgstr "本地音樂資料夾"
+msgstr "按資料夾將專輯分組"
 
 msgid "Grouping"
 msgstr ""
@@ -2578,10 +2367,8 @@ msgstr ""
 msgid "Hidden"
 msgstr "隱藏"
 
-#, fuzzy
-#| msgid "after"
 msgid "Hide after"
-msgstr "晚於"
+msgstr "隱藏"
 
 msgid "Hide controls when idle"
 msgstr ""
@@ -2596,7 +2383,7 @@ msgid "High Contrast Light"
 msgstr ""
 
 msgid "High pass"
-msgstr ""
+msgstr "高通"
 
 msgid "High shelf"
 msgstr ""
@@ -2610,15 +2397,11 @@ msgstr "歷史紀錄"
 msgid "Hold and drag to resize"
 msgstr "按住並拖曳以縮放"
 
-#, fuzzy
-#| msgid "Play Next"
 msgid "Hold any of these to shuffle"
-msgstr "接續播放"
+msgstr "按住任意鈕以隨機播放"
 
-#, fuzzy
-#| msgid "Drag to reorder"
 msgid "Hold to reorder"
-msgstr "拖曳以重新排序"
+msgstr "按住以重新排序"
 
 msgid "Home Profile"
 msgstr ""
@@ -2629,8 +2412,6 @@ msgstr ""
 msgid "Home"
 msgstr "首頁"
 
-#, fuzzy
-#| msgid "Home"
 msgid "Homepage"
 msgstr "首頁"
 
@@ -2638,7 +2419,7 @@ msgid "Host"
 msgstr ""
 
 msgid "Hour"
-msgstr ""
+msgstr "時間"
 
 msgid "Hours"
 msgstr "小時"
@@ -2655,43 +2436,33 @@ msgstr "如果頁面沒有載入，表示 Libre.fm 阻擋了您的 IP 區段或 
 msgid "Ignore playback volume"
 msgstr "忽略播放音量"
 
-#, fuzzy
-#| msgid "Change Secret Storage"
 msgid "Image files"
-msgstr "變更敏感存儲空間"
+msgstr "圖片檔案"
 
 msgid "Image"
 msgstr "圖像"
 
-#, fuzzy
-#| msgid "Smart Playlist"
 msgid "Import Activity"
-msgstr "智慧播放清單"
+msgstr "匯入播放紀錄"
 
 msgid "Import Backup"
-msgstr ""
+msgstr "匯入備份"
 
-#, fuzzy
-#| msgid "Smart Playlist"
 msgid "Import Playlist"
-msgstr "智慧播放清單"
+msgstr "匯入播放清單"
 
-#, fuzzy
-#| msgid "Edit metadata"
 msgid "Import preset"
-msgstr "編輯元資料"
+msgstr "匯入預設集"
 
-#, fuzzy
-#| msgid "Edit metadata"
 msgid "Import theme"
-msgstr "編輯元資料"
+msgstr "匯入主題"
 
 msgid "Import"
-msgstr ""
+msgstr "匯入"
 
 msgid "Imported {count} listen."
 msgid_plural "Imported {count} listens."
-msgstr[0] "已導入 {count} 條播放紀錄。"
+msgstr[0] "已匯入 {count} 條播放紀錄。"
 
 msgid "Imports files into the library, and watches added folders for changes."
 msgstr ""
@@ -2758,7 +2529,7 @@ msgid "Item menus"
 msgstr ""
 
 msgid "Items"
-msgstr ""
+msgstr "項目"
 
 msgid "Its level is fixed: set the volume on your amplifier or headphones."
 msgstr ""
@@ -2775,10 +2546,8 @@ msgstr "Jellyfin"
 msgid "Join a room"
 msgstr "加入房間"
 
-#, fuzzy
-#| msgid "Change Secret Storage"
 msgid "Join profile"
-msgstr "變更敏感存儲空間"
+msgstr "加入設定檔"
 
 msgid "Join to copy its sources and sign-ins"
 msgstr ""
@@ -2816,10 +2585,8 @@ msgstr "使音樂在離線時仍然可用。資料夾的變更只會影響新的
 msgid "Keep room link persistent"
 msgstr ""
 
-#, fuzzy
-#| msgid "Keep Rufin running after closing the window"
 msgid "Keep running in the background"
-msgstr "讓 Rufin 在視窗關閉後仍然保持運行"
+msgstr "允許背景執行"
 
 msgid "Keeps your devices in sync"
 msgstr ""
@@ -2857,7 +2624,7 @@ msgid "Laptop/Headphones"
 msgstr "筆記型電腦/耳機"
 
 msgid "Large"
-msgstr ""
+msgstr "較大"
 
 #, fuzzy
 #| msgid "Last played"
@@ -2928,16 +2695,14 @@ msgstr "舊版授權"
 msgid "Legacy password (Subsonic)"
 msgstr "舊版密碼 (Subsonic)"
 
-#, fuzzy
-#| msgid "Password"
 msgid "Legacy password"
-msgstr "密碼"
+msgstr "舊版密碼"
 
 msgid "Legacy"
-msgstr ""
+msgstr "舊版"
 
 msgid "Legal"
-msgstr ""
+msgstr "法律資訊"
 
 #, fuzzy
 #| msgid "Sidebar Items"
@@ -3028,50 +2793,50 @@ msgid "Local Address"
 msgstr "本機位址"
 
 msgid "Local File Access"
-msgstr ""
+msgstr "本機檔案存取"
 
 msgid "Local File Mapping"
-msgstr ""
+msgstr "本機檔案映射"
 
 msgid "Local Folders"
-msgstr "本地資料夾"
+msgstr "本機資料夾"
 
 msgid "Local Prefix"
-msgstr "本地前綴"
+msgstr "本機前綴"
 
 msgid "Local file access configured"
 msgstr "已配置本機檔案權限"
 
 msgid "Local file access is required before these tags can be saved."
-msgstr ""
+msgstr "授予本機檔案存取權限後方可儲存標籤。"
 
 msgid "Local file mapping: {matched} of {total} server path matches"
 msgid_plural "Local file mapping: {matched} of {total} server paths match"
-msgstr[0] ""
+msgstr[0] "本機檔案映射：已匹配 {matched}/{total} 個伺服器路徑"
 
 msgid "Local files and folders"
-msgstr "本機音樂資料夾"
+msgstr "本機檔案和資料夾"
 
 msgid "Local library"
-msgstr "本地媒體庫"
+msgstr "本機媒體庫"
 
 msgid "Local music folder"
-msgstr "本地音樂資料夾"
+msgstr "本機音樂資料夾"
 
 msgid "Local network permission is required for remote connections"
-msgstr ""
+msgstr "遠端連線需要區域網路權限"
 
 msgid "Local network permission was denied"
-msgstr ""
+msgstr "未獲得區域網路權限"
 
 msgid "Local network"
-msgstr "本地網路"
+msgstr "區域網路"
 
 msgid "Local playback saved"
-msgstr "本地播放已儲存"
+msgstr "已儲存本機播放設定"
 
 msgid "Local"
-msgstr "本地"
+msgstr "本機"
 
 msgid "Locate Folder"
 msgstr "定位資料夾"
@@ -3091,10 +2856,10 @@ msgid "Logarithmic"
 msgstr "對數"
 
 msgid "Logs are copied"
-msgstr ""
+msgstr "日誌已複製"
 
 msgid "Logs"
-msgstr ""
+msgstr "日誌"
 
 msgid "Look up the artists that listeners play alongside the current one"
 msgstr ""
@@ -3117,7 +2882,7 @@ msgid "Loudness normalization"
 msgstr "響度正規化"
 
 msgid "Low pass"
-msgstr ""
+msgstr "低通"
 
 msgid "Low shelf"
 msgstr ""
@@ -3153,22 +2918,22 @@ msgid "Lyrics storage"
 msgstr "歌詞儲存"
 
 msgid "Lyrics will appear here."
-msgstr ""
+msgstr "此處顯示歌詞。"
 
 msgid "Lyrics your library doesn't have"
-msgstr ""
+msgstr "媒體庫中缺失的歌詞"
 
 msgid "Lyrics"
 msgstr "歌詞"
 
 msgid "MP3"
-msgstr ""
+msgstr "MP3"
 
 msgid "Make host"
 msgstr ""
 
 msgid "Make {name} host and leave"
-msgstr ""
+msgstr "讓 {name} 擔任主持，後離開"
 
 #, fuzzy
 #| msgid "Preset"
@@ -3179,10 +2944,10 @@ msgid "Manage"
 msgstr "管理"
 
 msgid "Many"
-msgstr ""
+msgstr "多"
 
 msgid "Mapped Local Path"
-msgstr ""
+msgstr "映射的本機路徑"
 
 msgid "March {year}"
 msgstr "{year} 年 3 月"
@@ -3201,7 +2966,7 @@ msgid "Matching tracks..."
 msgstr "正在匹配曲目…"
 
 msgid "Maximum frequency (Hz)"
-msgstr ""
+msgstr "最高頻率 (Hz)"
 
 #, fuzzy
 #| msgid "Maximum year"
@@ -3218,7 +2983,7 @@ msgid "May {year}"
 msgstr "{year} 年 5 月"
 
 msgid "Members can control playback"
-msgstr ""
+msgstr "成員可控制播放"
 
 msgid "Menu"
 msgstr "選單"
@@ -3229,7 +2994,7 @@ msgid "Menus"
 msgstr "選單"
 
 msgid "Message"
-msgstr ""
+msgstr "訊息"
 
 msgid "Metadata changed before it was saved. Reload it before trying again."
 msgstr ""
@@ -3249,16 +3014,16 @@ msgid "Metadata saved"
 msgstr "元資料來源"
 
 msgid "Metadata was saved, but refreshing the source failed."
-msgstr ""
+msgstr "元資料已儲存，但重新整理來源失敗。"
 
 msgid "Metadata"
 msgstr "元資料"
 
 msgid "Minimize overview"
-msgstr ""
+msgstr "收起概覽"
 
 msgid "Minimum frequency (Hz)"
-msgstr ""
+msgstr "最低頻率 (Hz)"
 
 #, fuzzy
 #| msgid "Minimum year"
@@ -3274,7 +3039,7 @@ msgid "Minimum"
 msgstr "最小年份"
 
 msgid "Minutes"
-msgstr ""
+msgstr "分鐘"
 
 msgid "Mirrored bars"
 msgstr "鏡像柱型"
@@ -3293,13 +3058,13 @@ msgid "Mix (play next)"
 msgstr "任意播放（接續播放）"
 
 msgid "Mix"
-msgstr ""
+msgstr "混合播放"
 
 msgid "Mixed from {from} to {to} channels"
 msgstr ""
 
 msgid "Mixes"
-msgstr ""
+msgstr "動態合輯"
 
 msgid "Mode"
 msgstr "模式"
@@ -3308,13 +3073,13 @@ msgid "Monday"
 msgstr "週一"
 
 msgid "Mono"
-msgstr ""
+msgstr "單聲道"
 
 msgid "Month"
-msgstr ""
+msgstr "月份"
 
 msgid "Monthly"
-msgstr ""
+msgstr "每月"
 
 msgid "Mood tracks"
 msgstr "氛圍曲目"
@@ -3333,7 +3098,7 @@ msgid ""
 msgstr ""
 
 msgid "More"
-msgstr ""
+msgstr "增加"
 
 msgid "Most Played"
 msgstr "最常播放"
@@ -3399,7 +3164,7 @@ msgid "Music folders on the Rufin machine"
 msgstr ""
 
 msgid "Music on this device"
-msgstr "此裝置音樂"
+msgstr "此裝置上的音樂"
 
 #, fuzzy
 #| msgid "MusicBrainz artist ID"
@@ -3439,7 +3204,7 @@ msgid "Muted"
 msgstr "已靜音"
 
 msgid "My music"
-msgstr ""
+msgstr "我的音樂"
 
 #, fuzzy
 #| msgid "Locate Folder"
@@ -3453,13 +3218,13 @@ msgid "Narrow layout threshold"
 msgstr "窄佈局閾值"
 
 msgid "Narrow window"
-msgstr ""
+msgstr "窄窗口"
 
 msgid "Navidrome"
 msgstr "Navidrome"
 
 msgid "Navigate page items"
-msgstr ""
+msgstr "頁面內導航"
 
 msgid "Navigate to Search"
 msgstr "跳轉至搜尋"
@@ -3467,16 +3232,14 @@ msgstr "跳轉至搜尋"
 msgid "Navigation"
 msgstr "導覽"
 
-#, fuzzy
-#| msgid "Next audio device"
 msgid "Nearby devices"
-msgstr "下一個音訊裝置"
+msgstr "附近裝置"
 
 msgid "Nearby discovery"
 msgstr "附近發現"
 
 msgid "Needed to keep running in the background"
-msgstr ""
+msgstr "需要保持背景執行"
 
 msgid "Needs attention"
 msgstr ""
@@ -3490,7 +3253,7 @@ msgid "NetEase"
 msgstr "網易雲音樂"
 
 msgid "Network used to send local and proxied media to casting devices"
-msgstr ""
+msgstr "用於向投放裝置發送本本機和代理媒體的網絡"
 
 msgid "Never Played"
 msgstr "從未播放"
@@ -3569,7 +3332,7 @@ msgid "Next"
 msgstr "下一首"
 
 msgid "No Servers Found"
-msgstr "未找到伺服器"
+msgstr "未發現伺服器"
 
 msgid "No albums from this artist yet"
 msgstr "暫無此藝人的專輯"
@@ -3624,7 +3387,7 @@ msgid "No listening activity in this period"
 msgstr ""
 
 msgid "No local file mapping"
-msgstr ""
+msgstr "未配置本機檔案映射"
 
 msgid "No local files or folders configured"
 msgstr "未配置本機檔案或資料夾"
@@ -3685,7 +3448,7 @@ msgid "No results"
 msgstr "{count} 個結果"
 
 msgid "No servers found, add one manually or try again"
-msgstr ""
+msgstr "未發現伺服器，請手動新增或重試"
 
 msgid "No smart playlists yet"
 msgstr "暫無智慧播放清單"
@@ -3746,7 +3509,7 @@ msgid "Not in your library. Sitting this one out."
 msgstr ""
 
 msgid "Not needed for most servers"
-msgstr ""
+msgstr "通常不需要"
 
 msgid "Not played recently"
 msgstr "最近未播"
@@ -3804,10 +3567,8 @@ msgstr "正在播放通知"
 msgid "Now playing updates"
 msgstr "正在播放更新"
 
-#, fuzzy
-#| msgid "Number of songs"
 msgid "Number of backups"
-msgstr "歌曲數量"
+msgstr "備份數量"
 
 msgid "Number of songs"
 msgstr "歌曲數量"
@@ -3835,10 +3596,8 @@ msgstr ""
 msgid "On other devices"
 msgstr "已連接裝置"
 
-#, fuzzy
-#| msgid "Repeat"
 msgid "On repeat"
-msgstr "重複播放"
+msgstr "循環播放"
 
 #, fuzzy
 #| msgid "Open on Navidrome"
@@ -3917,10 +3676,8 @@ msgstr "開啟全螢幕播放器"
 msgid "Open homepage"
 msgstr ""
 
-#, fuzzy
-#| msgid "Open on Last.fm"
 msgid "Open on Emby"
-msgstr "在 Last.fm 上打開"
+msgstr "在 Emby 上打開"
 
 msgid "Open on Jellyfin"
 msgstr "在 Jellyfin 上打開"
@@ -3934,10 +3691,8 @@ msgstr "在 MusicBrainz 上打開"
 msgid "Open on Navidrome"
 msgstr "在 Navidrome 上打開"
 
-#, fuzzy
-#| msgid "Folder"
 msgid "Open on Plex"
-msgstr "資料夾"
+msgstr "在 Plex 上打開"
 
 #, fuzzy
 #| msgid "Open on Navidrome"
@@ -4071,7 +3826,7 @@ msgid "Pauses when this track ends"
 msgstr ""
 
 msgid "Peak fall speed (% per second)"
-msgstr ""
+msgstr "峰值下降速度 (%/秒)"
 
 msgid "Peak hold (seconds)"
 msgstr ""
@@ -4083,7 +3838,7 @@ msgid "Percent the volume changes per scroll or volume shortcut"
 msgstr ""
 
 msgid "Perceptual for a finer control at low volume; Linear for a direct scale"
-msgstr ""
+msgstr "「感知」在低音量時控制更精細；「線性」為等比例變化"
 
 msgid "Perceptual"
 msgstr ""
@@ -4191,10 +3946,8 @@ msgstr "播放"
 msgid "Played"
 msgstr "已播放"
 
-#, fuzzy
-#| msgid "Played"
 msgid "Player"
-msgstr "已播放"
+msgstr "播放器"
 
 msgid "Playing from {}"
 msgstr "正在播放：{}"
@@ -4265,25 +4018,23 @@ msgstr "在其他裝置上播放此裝置的音樂"
 msgid "Plays"
 msgstr "播放次數"
 
-#, fuzzy
-#| msgid "Play count"
 msgid "Plex Account"
-msgstr "播放次數"
+msgstr "Plex 帳戶"
 
 msgid "Plex"
-msgstr ""
+msgstr "Plex"
 
 msgid "Pop"
 msgstr "流行"
 
 msgid "Port"
-msgstr ""
+msgstr "埠號"
 
 msgid "Position"
 msgstr "位置"
 
 msgid "Preamp"
-msgstr ""
+msgstr "前級"
 
 msgid "Prefer distinct track covers"
 msgstr "優先使用各曲獨立封面"
@@ -4356,10 +4107,8 @@ msgstr "上一首"
 msgid "Privacy & Security"
 msgstr "隱私與安全"
 
-#, fuzzy
-#| msgid "Privacy and Security"
 msgid "Privacy policy"
-msgstr "隱私與安全"
+msgstr "隱私政策"
 
 msgid "Private mode is off"
 msgstr "無痕模式已關閉"
@@ -4388,7 +4137,7 @@ msgid "Providers"
 msgstr "資料夾"
 
 msgid "Proxy casting through Rufin"
-msgstr ""
+msgstr "投放由 Rufin 代理"
 
 msgid "Public relays"
 msgstr ""
@@ -4397,7 +4146,7 @@ msgid "Public"
 msgstr ""
 
 msgid "Purple"
-msgstr ""
+msgstr "紫色"
 
 msgid "Q"
 msgstr ""
@@ -4520,10 +4269,8 @@ msgstr "舊曲重溫"
 msgid "Redo"
 msgstr "重做"
 
-#, fuzzy
-#| msgid "Selection"
 msgid "Reduce motion"
-msgstr "選擇"
+msgstr "減少動畫"
 
 msgid "Refresh automatically"
 msgstr ""
@@ -4595,20 +4342,16 @@ msgid "Remix"
 msgstr ""
 
 msgid "Remixes"
-msgstr ""
+msgstr "混音"
 
 msgid "Remote folders on a Windows share or NAS"
-msgstr ""
+msgstr "Windows 共用或 NAS 遠端資料夾"
 
-#, fuzzy
-#| msgid "Remove folder"
 msgid "Remote folders over WebDAV"
-msgstr "移除資料夾"
+msgstr "WebDAV 遠端資料夾"
 
-#, fuzzy
-#| msgid "Remove folder"
 msgid "Remote folders"
-msgstr "移除資料夾"
+msgstr "遠端資料夾"
 
 msgid "Remote lyrics"
 msgstr "遠端歌詞"
@@ -4726,15 +4469,11 @@ msgstr "從釘選中移除"
 msgid "Rename file"
 msgstr "重新命名"
 
-#, fuzzy
-#| msgid "Remove folder"
 msgid "Rename folder"
-msgstr "移除資料夾"
+msgstr "重新命名資料夾"
 
-#, fuzzy
-#| msgid "Preset"
 msgid "Rename preset"
-msgstr "預設集"
+msgstr "重新命名預設集"
 
 #, fuzzy
 #| msgid "Rename"
@@ -4771,7 +4510,7 @@ msgid "ReplayGain"
 msgstr "回放增益"
 
 msgid "Report an Issue"
-msgstr ""
+msgstr "回報問題"
 
 msgid "Request failed ({status})"
 msgstr "請求失敗 ({status})"
@@ -4800,7 +4539,7 @@ msgid "Reset"
 msgstr "重置"
 
 msgid "Response"
-msgstr ""
+msgstr "響應"
 
 msgid "Restart now"
 msgstr ""
@@ -4833,7 +4572,7 @@ msgid "Resume"
 msgstr "繼續"
 
 msgid "Resync Library"
-msgstr ""
+msgstr "重新同步媒體庫"
 
 msgid "Retry"
 msgstr ""
@@ -4848,7 +4587,7 @@ msgid "Right sidebar"
 msgstr "右側邊欄"
 
 msgid "Rise speed (%)"
-msgstr ""
+msgstr "上升速度 (%)"
 
 msgid "Rock"
 msgstr "搖滾"
@@ -4909,7 +4648,7 @@ msgid "Rufin lets go of it after 10 seconds paused."
 msgstr ""
 
 msgid "Rufin needs local access to {path}"
-msgstr ""
+msgstr "Rufin 需要本機路徑 {path} 的存取權限"
 
 msgid "Rufin's volume sets this device's own level."
 msgstr ""
@@ -4921,7 +4660,7 @@ msgid "Run"
 msgstr ""
 
 msgid "Running in the background"
-msgstr ""
+msgstr "在背景執行"
 
 msgid "SMB / Samba"
 msgstr "SMB / Samba"
@@ -4929,10 +4668,8 @@ msgstr "SMB / Samba"
 msgid "SMB Domain"
 msgstr ""
 
-#, fuzzy
-#| msgid "Play artist"
 msgid "Same artist"
-msgstr "播放藝人"
+msgstr "相同藝人"
 
 msgid "Sample peak"
 msgstr "採樣峰值"
@@ -4944,7 +4681,7 @@ msgid "Saturday"
 msgstr "週六"
 
 msgid "Save Diagnostic Log"
-msgstr ""
+msgstr "儲存診斷日誌"
 
 msgid "Save Lyrics"
 msgstr "儲存歌詞"
@@ -4982,15 +4719,11 @@ msgstr ""
 msgid "Save"
 msgstr "儲存"
 
-#, fuzzy
-#| msgid "Saved to"
 msgid "Saved Plex Login"
-msgstr "儲存至"
+msgstr "已儲存的 Plex 登入"
 
-#, fuzzy
-#| msgid "Saved to"
 msgid "Saved logins"
-msgstr "儲存至"
+msgstr "已儲存的登入資訊"
 
 msgid "Saved mapping. {matched} of {total} server path matches"
 msgid_plural "Saved mapping. {matched} of {total} server paths match"
@@ -5029,28 +4762,26 @@ msgstr "已儲存…"
 msgid "Saving..."
 msgstr "正在儲存..."
 
-#, fuzzy
-#| msgid "No matching tracks"
 msgid "Scanning tracks"
-msgstr "無匹配的曲目"
+msgstr "正在掃描曲目"
 
 msgid "Schedule"
 msgstr ""
 
 msgid "Scheduled Backup Failed"
-msgstr ""
+msgstr "自動備份失敗"
 
 msgid "Scheduled Backup Password"
-msgstr ""
+msgstr "自動備份密碼"
 
 msgid "Scheduled backup password saved"
-msgstr ""
+msgstr "自動備份密碼已儲存"
 
 msgid "Scrobble plays"
 msgstr "記錄播放"
 
 msgid "Scrobbling"
-msgstr ""
+msgstr "播放紀錄"
 
 msgid "Search Again"
 msgstr "重新搜尋"
@@ -5116,7 +4847,7 @@ msgid "Searching AcoustID..."
 msgstr "正在搜尋 AcoustID…"
 
 msgid "Searching Local Network"
-msgstr "正在搜尋本地網絡"
+msgstr "正在搜尋區域網路"
 
 msgid "Searching MusicBrainz..."
 msgstr "正在搜尋 MusicBrainz…"
@@ -5125,7 +4856,7 @@ msgid "Searching for devices..."
 msgstr "正在尋找裝置..."
 
 msgid "Searching for {provider} servers on the local network..."
-msgstr "正在搜尋本地網路上的 {provider} 伺服器…"
+msgstr "正在搜尋區域網路上的 {provider} 伺服器…"
 
 msgid "Searching will start automatically"
 msgstr "搜尋將自動開始"
@@ -5382,10 +5113,8 @@ msgstr "顯示歌詞在右側邊欄"
 msgid "Show sidebar"
 msgstr "顯示側邊欄"
 
-#, fuzzy
-#| msgid "Search Again"
 msgid "Show star ratings"
-msgstr "重新搜尋"
+msgstr "顯示星級評分"
 
 msgid "Show tray icon"
 msgstr ""
@@ -5407,10 +5136,8 @@ msgstr "在右側邊欄顯示視覺效果"
 msgid "Show visualizer"
 msgstr "顯示視覺效果"
 
-#, fuzzy
-#| msgid "Show sidebar"
 msgid "Show whole covers"
-msgstr "顯示側邊欄"
+msgstr "顯示完整封面"
 
 #, fuzzy
 #| msgid "Showcase"
@@ -5456,13 +5183,13 @@ msgid "Sign In in Browser"
 msgstr ""
 
 msgid "Sign In with Password"
-msgstr ""
+msgstr "以密碼登入"
 
 msgid "Sign in again"
 msgstr "重新登入"
 
 msgid "Sign in to Plex first"
-msgstr ""
+msgstr "請先登入 Plex"
 
 msgid "Sign in with Nextcloud"
 msgstr ""
@@ -5508,18 +5235,16 @@ msgid "Size in gigabytes"
 msgstr "快取大小 (GB)"
 
 msgid "Size"
-msgstr ""
+msgstr "大小"
 
 msgid "Skip count"
 msgstr "跳過次數"
 
-#, fuzzy
-#| msgid "Only unplayed tracks"
 msgid "Skip low-rated tracks"
-msgstr "僅未播放過的曲目"
+msgstr "排除低分曲目"
 
 msgid "Skip on the local network"
-msgstr "跳過本地網絡"
+msgstr "區域網絡跳過快取"
 
 msgid "Skip same-album crossfade"
 msgstr "同專輯不淡入淡出"
@@ -5530,13 +5255,13 @@ msgid "Skip unplayable tracks"
 msgstr "僅未播放過的曲目"
 
 msgid "Skip"
-msgstr ""
+msgstr "跳過"
 
 msgid "Skipped by vote"
-msgstr ""
+msgstr "投票跳過"
 
 msgid "Slate"
-msgstr ""
+msgstr "藍灰"
 
 msgid "Sleep timer"
 msgstr "睡眠定時"
@@ -5566,7 +5291,7 @@ msgid "Some playlist entries could not be imported"
 msgstr ""
 
 msgid "Some"
-msgstr ""
+msgstr "中"
 
 msgid "Song and artist links"
 msgstr ""
@@ -5642,7 +5367,7 @@ msgid "Sources, sign-ins, playlists, favorites, history and preferences"
 msgstr "來源、登入資訊、播放清單、最愛、歷史記錄和偏好設定"
 
 msgid "Spacing"
-msgstr ""
+msgstr "間距"
 
 msgid "Spectrum · dBFS"
 msgstr ""
@@ -5654,17 +5379,13 @@ msgid "Spectrum"
 msgstr ""
 
 msgid "Speed"
-msgstr ""
+msgstr "速度"
 
-#, fuzzy
-#| msgid "Play artist"
 msgid "Split featured artists"
-msgstr "播放藝人"
+msgstr "拆分合作藝人"
 
-#, fuzzy
-#| msgid "ListenBrainz"
 msgid "Start Listening"
-msgstr "ListenBrainz"
+msgstr "開始聆聽"
 
 msgid "Start from"
 msgstr "基於"
@@ -5678,10 +5399,8 @@ msgstr ""
 msgid "Start"
 msgstr "開始"
 
-#, fuzzy
-#| msgid "Search Again"
 msgid "Starting page"
-msgstr "重新搜尋"
+msgstr "啟動頁面"
 
 msgid "Starting..."
 msgstr "正在啟動…"
@@ -5719,10 +5438,8 @@ msgstr ""
 msgid "Stop"
 msgstr "停止"
 
-#, fuzzy
-#| msgid "Secret storage"
 msgid "Storage"
-msgstr "私密儲存空間"
+msgstr "儲存"
 
 msgid "Store calculated loudness in supported music files"
 msgstr ""
@@ -5737,10 +5454,8 @@ msgstr "定位資料夾"
 msgid "Stream cache"
 msgstr "定位資料夾"
 
-#, fuzzy
-#| msgid "Stream quality"
 msgid "Stream quality on mobile data"
-msgstr "串流品質"
+msgstr "使用行動數據時串流品質"
 
 msgid "Stream quality"
 msgstr "串流品質"
@@ -5781,15 +5496,13 @@ msgid "Sunday"
 msgstr "週日"
 
 msgid "Swipe left"
-msgstr ""
+msgstr "向左滑"
 
 msgid "Swipe on a row"
 msgstr ""
 
-#, fuzzy
-#| msgid "Copy"
 msgid "Swipe right"
-msgstr "複製"
+msgstr "向右滑"
 
 msgid "Switch Search/Favorites tabs"
 msgstr "切換 搜尋/最愛 標籤頁"
@@ -5828,10 +5541,8 @@ msgstr "系統預設值"
 msgid "System flatpak:"
 msgstr "系統級 Flatpak："
 
-#, fuzzy
-#| msgid "System"
 msgid "System keyring"
-msgstr "系統"
+msgstr "系統金鑰環"
 
 msgid "System"
 msgstr "系統"
@@ -5852,10 +5563,10 @@ msgid "Target loudness"
 msgstr ""
 
 msgid "Teal"
-msgstr ""
+msgstr "青色"
 
 msgid "Techno"
-msgstr ""
+msgstr "電子舞曲"
 
 #, fuzzy
 #| msgid "Connection"
@@ -6010,7 +5721,7 @@ msgid "This source cannot edit this field"
 msgstr ""
 
 msgid "This time last year"
-msgstr ""
+msgstr "去年今日"
 
 msgid "This will remove all configured state. Do you want to continue?"
 msgstr "將清除所有已配置狀態。是否繼續？"
@@ -6066,10 +5777,8 @@ msgstr "專輯藝人"
 msgid "Top genres"
 msgstr "最愛曲風"
 
-#, fuzzy
-#| msgid "Any genre"
 msgid "Top rated"
-msgstr "任何曲風"
+msgstr "高分曲目"
 
 #, fuzzy
 #| msgid "Mood tracks"
@@ -6116,10 +5825,8 @@ msgstr "曲序"
 msgid "Track"
 msgstr "曲目"
 
-#, fuzzy
-#| msgid "Stream quality"
 msgid "Tracks ahead on mobile data"
-msgstr "串流品質"
+msgstr "使用行動數據時緩存曲數"
 
 msgid "Tracks from every playlist"
 msgstr "所有播放清單的曲目"
@@ -6127,10 +5834,8 @@ msgstr "所有播放清單的曲目"
 msgid "Tracks from your five latest albums"
 msgstr "五個最新專輯的曲目"
 
-#, fuzzy
-#| msgid "Track radio"
 msgid "Tracks per refill"
-msgstr "曲目電台"
+msgstr "每次補充曲數"
 
 msgid "Tracks you marked as favorite"
 msgstr "標記為最愛的曲目"
@@ -6142,7 +5847,7 @@ msgid "Transcoded"
 msgstr ""
 
 msgid "Transition mode"
-msgstr ""
+msgstr "過渡模式"
 
 #, fuzzy
 #| msgid "Translation language"
@@ -6164,7 +5869,7 @@ msgid "Tray icon"
 msgstr ""
 
 msgid "Treble"
-msgstr ""
+msgstr "高音"
 
 #, fuzzy
 #| msgid "Verify server certificate"
@@ -6252,7 +5957,7 @@ msgid "Untitled"
 msgstr "曲名"
 
 msgid "Update check interval"
-msgstr ""
+msgstr "更新檢查間隔"
 
 msgid "Update"
 msgstr "更新"
@@ -6272,10 +5977,8 @@ msgstr "使用 API 金鑰"
 msgid "Use Rufin data folder"
 msgstr "使用 Rufin 資料資料夾"
 
-#, fuzzy
-#| msgid "Saved to"
 msgid "Use Saved Login"
-msgstr "儲存至"
+msgstr "使用已儲存的登入資訊"
 
 msgid "Use This Source"
 msgstr ""
@@ -6340,7 +6043,7 @@ msgid "User"
 msgstr "使用者"
 
 msgid "Username and password"
-msgstr ""
+msgstr "用戶名和密碼"
 
 #, fuzzy
 #| msgid "Username"
@@ -6402,7 +6105,7 @@ msgid "Volume Up"
 msgstr ""
 
 msgid "Volume scale"
-msgstr ""
+msgstr "音量曲線"
 
 msgid "Volume step"
 msgstr ""
@@ -6414,7 +6117,7 @@ msgid "Volume"
 msgstr ""
 
 msgid "Vote to skip · {votes} of {needed}"
-msgstr ""
+msgstr "投票跳過 · {votes}/{needed}"
 
 msgid "Waiting for connection"
 msgstr "正在等候連線"
@@ -6432,13 +6135,13 @@ msgid "Warnings"
 msgstr ""
 
 msgid "Waveform seekbar"
-msgstr ""
+msgstr "波形進度條"
 
 msgid "Waveform"
-msgstr ""
+msgstr "波形圖"
 
 msgid "Waveforms"
-msgstr ""
+msgstr "波形圖"
 
 msgid "WebDAV / Nextcloud"
 msgstr ""
@@ -6447,7 +6150,7 @@ msgid "WebDAV"
 msgstr ""
 
 msgid "Website"
-msgstr ""
+msgstr "網站"
 
 msgid "Wednesday"
 msgstr "週三"
@@ -6456,15 +6159,13 @@ msgid "Weekday"
 msgstr ""
 
 msgid "Weekly"
-msgstr ""
+msgstr "每週"
 
 msgid "Weighting"
 msgstr "權重"
 
-#, fuzzy
-#| msgid "Connection"
 msgid "Welcome to Rufin"
-msgstr "連接"
+msgstr "歡迎使用 Rufin"
 
 msgid "What Auto DJ and radio pick"
 msgstr "自動 DJ 與電台選取"
@@ -6476,7 +6177,7 @@ msgid "While Rufin plays, other apps aren't heard on this output."
 msgstr "Rufin 播放時，其他應用程式的聲音不會出現在這個輸出中。"
 
 msgid "Wide"
-msgstr ""
+msgstr "較寬"
 
 msgid "Width unit"
 msgstr ""
@@ -6497,13 +6198,13 @@ msgid "Write EBU R128 tags to files"
 msgstr ""
 
 msgid "Write Ratings to Files?"
-msgstr ""
+msgstr "將評分寫入檔案？"
 
 msgid "Write ratings to files"
-msgstr ""
+msgstr "將評分寫入檔案"
 
 msgid "Write to Files"
-msgstr ""
+msgstr "寫入檔案"
 
 msgid "Year"
 msgstr "年份"
@@ -6552,7 +6253,7 @@ msgid "Your API key"
 msgstr "API 金鑰"
 
 msgid "Your library is ready"
-msgstr ""
+msgstr "您的媒體庫已就緒"
 
 msgid "Your music belongs here"
 msgstr ""
@@ -6909,6 +6610,9 @@ msgid ""
 "\n"
 "Click Finish to finalize Setup."
 msgstr ""
+"Rufin 已安裝至您的電腦。\n"
+"\n"
+"點擊「完成」結束安裝。"
 
 #. Windows installer: WelcomeText.
 msgctxt "Windows installer"
@@ -6921,12 +6625,19 @@ msgid ""
 "\n"
 "Click Next to continue."
 msgstr ""
+"Rufin 是一款原生音樂播放器，支援 Jellyfin、Navidrome/OpenSubsonic、Plex 和 "
+"Emby 伺服器；以及本機資料夾、WebDAV (支援 Nextcloud 網頁端快捷登入)、Samba "
+"和 NAS 共享。\n"
+"\n"
+"此安裝程式將您的電腦上安裝 Rufin。\n"
+"\n"
+"點擊「下一步」繼續。"
 
 #. Windows installer: CleanupFailed.
 msgctxt "Windows installer"
 msgid ""
 "Setup could not remove the existing Rufin files. Close Rufin and try again."
-msgstr ""
+msgstr "安裝程式無法刪除現有的 Rufin 檔案。請關閉 Rufin 並重試。"
 
 #. Windows installer: DirectoryConflict.
 msgctxt "Windows installer"
@@ -6946,7 +6657,7 @@ msgstr "關閉 {app_name}，然後重試解除安裝。"
 #. Windows installer: FinishTitle.
 msgctxt "Windows installer"
 msgid "Completing Rufin Setup"
-msgstr ""
+msgstr "正在完成 Rufin 安裝"
 
 #. Windows installer: DesktopShortcut.
 msgctxt "Windows installer"
@@ -6956,7 +6667,7 @@ msgstr "建立桌面捷徑"
 #. Windows installer: RemoveCache. {app_name} is the application display name.
 msgctxt "Windows installer"
 msgid "Remove {app_name}'s cache"
-msgstr ""
+msgstr "清除 {app_name} 的快取"
 
 #. Windows installer: InstallWriteFailed.
 msgctxt "Windows installer"
