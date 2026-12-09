@@ -3447,11 +3447,6 @@ msgstr[2] ""
 msgid "Local files and folders"
 msgstr "Místní hudební složka"
 
-#, fuzzy
-#| msgid "Local File Access"
-msgid "Local imports and access"
-msgstr "Přístup k místním souborům"
-
 msgid "Local library"
 msgstr "Místní knihovna"
 
@@ -7694,6 +7689,11 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Local File Access"
+#~ msgid "Local imports and access"
+#~ msgstr "Přístup k místním souborům"
 
 #, fuzzy
 #~| msgid "No network devices found"

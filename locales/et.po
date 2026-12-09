@@ -3054,9 +3054,6 @@ msgstr[1] ""
 msgid "Local files and folders"
 msgstr "Kohalikud muusikafailid ja -kaustad"
 
-msgid "Local imports and access"
-msgstr "Kohalik importimine ja ligipääs"
-
 msgid "Local library"
 msgstr "Kohalik meediumikogu"
 
@@ -6922,6 +6919,9 @@ msgstr "Rakenduse automaatse uuenduse seadistus on vigane: {app_name}."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
+
+#~ msgid "Local imports and access"
+#~ msgstr "Kohalik importimine ja ligipääs"
 
 #~ msgid "New release is available"
 #~ msgstr "Rakenduse uus versioon on saadaval"
