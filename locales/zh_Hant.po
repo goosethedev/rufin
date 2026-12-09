@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Rufin\n"
 "Report-Msgid-Bugs-To: https://github.com/rufin-app/rufin/issues\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-09 19:09+0000\n"
+"PO-Revision-Date: 2026-12-09 19:19+0000\n"
 "Last-Translator: ByronJY <byronjy@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/rufin/app/zh_Hant/>\n"
@@ -6095,12 +6095,9 @@ msgstr ""
 msgid "{count} of {total} selected"
 msgstr "已選擇 {count}/{total}"
 
-#, fuzzy
-#| msgid "{count} day ago"
-#| msgid_plural "{count} days ago"
 msgid "{count} play"
 msgid_plural "{count} plays"
-msgstr[0] "{count} 天之前"
+msgstr[0] "{count} 次播放"
 
 msgid "{count} rating is waiting to be written"
 msgid_plural "{count} ratings are waiting to be written"
@@ -6110,23 +6107,17 @@ msgid "{count} result"
 msgid_plural "{count} results"
 msgstr[0] "{count} 個結果"
 
-#, fuzzy
-#| msgid "{count} folder selected"
-#| msgid_plural "{count} folders selected"
 msgid "{count} selected"
 msgid_plural "{count} selected"
-msgstr[0] "已選擇 {count} 個資料夾"
+msgstr[0] "已選擇 {count} 項"
 
 msgid "{count} track"
 msgid_plural "{count} tracks"
 msgstr[0] "{count} 首曲目"
 
-#, fuzzy
-#| msgid "{count} folder selected"
-#| msgid_plural "{count} folders selected"
 msgid "{count} video"
 msgid_plural "{count} videos"
-msgstr[0] "已選擇 {count} 個資料夾"
+msgstr[0] "{count} 部影片"
 
 msgid "{count} week ago"
 msgid_plural "{count} weeks ago"
@@ -6166,10 +6157,8 @@ msgstr ""
 msgid "{name} left"
 msgstr "重新命名"
 
-#, fuzzy
-#| msgid "Select All"
 msgid "{name} played {title}"
-msgstr "全選"
+msgstr "{name} 播放了 {title}"
 
 msgid "{name} wants to add {count} songs"
 msgstr ""
@@ -6189,11 +6178,8 @@ msgstr "{name} 的房間"
 msgid "{n} lines have no time yet"
 msgstr ""
 
-#, fuzzy
-#| msgid "{count} folder selected"
-#| msgid_plural "{count} folders selected"
 msgid "{position} of {total}"
-msgstr "已選擇 {count} 個資料夾"
+msgstr "{position}/{total}"
 
 msgid "{room} can't be reached right now"
 msgstr "目前無法連接房間 {room}"
@@ -6210,12 +6196,9 @@ msgstr ""
 msgid "{stage}: {completed}"
 msgstr ""
 
-#, fuzzy
-#| msgid "{count} folder selected"
-#| msgid_plural "{count} folders selected"
 msgid "{title} and {count} more song"
 msgid_plural "{title} and {count} more songs"
-msgstr[0] "已選擇 {count} 個資料夾"
+msgstr[0] "{title} 和 {count} 曲"
 
 msgid "{title} and {count} more"
 msgstr ""
