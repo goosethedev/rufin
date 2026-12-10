@@ -1706,6 +1706,9 @@ msgstr "Настроить"
 msgid "Cut"
 msgstr "Вырезать"
 
+msgid "DSD over PCM (DoP)"
+msgstr ""
+
 msgid "DTS"
 msgstr ""
 
@@ -6330,6 +6333,9 @@ msgstr "Вы"
 msgid "Your API key"
 msgstr "Ваш собственный ключ API"
 
+msgid "Your DAC decodes"
+msgstr ""
+
 msgid "Your library is ready"
 msgstr "Ваша библиотека готова"
 
@@ -6618,6 +6624,9 @@ msgid_plural "{count} years ago"
 msgstr[0] "{count} год назад"
 msgstr[1] "{count} года назад"
 msgstr[2] "{count} лет назад"
+
+msgid "{dsd} as DoP"
+msgstr ""
 
 msgid "{field} · Different across {count} track"
 msgid_plural "{field} · Different across {count} tracks"

@@ -1680,6 +1680,9 @@ msgstr "Personnaliser"
 msgid "Cut"
 msgstr "Couper"
 
+msgid "DSD over PCM (DoP)"
+msgstr ""
+
 msgid "DTS"
 msgstr ""
 
@@ -6156,6 +6159,9 @@ msgstr "Vous"
 msgid "Your API key"
 msgstr "Votre clé API"
 
+msgid "Your DAC decodes"
+msgstr ""
+
 msgid "Your library is ready"
 msgstr "Votre bibliothèque est prête"
 
@@ -6412,6 +6418,9 @@ msgid "{count} year ago"
 msgid_plural "{count} years ago"
 msgstr[0] "il y a {count} an"
 msgstr[1] "il y a {count} ans"
+
+msgid "{dsd} as DoP"
+msgstr ""
 
 msgid "{field} · Different across {count} track"
 msgid_plural "{field} · Different across {count} tracks"

@@ -1908,6 +1908,9 @@ msgstr "Přizpůsobené"
 msgid "Cut"
 msgstr "Vyjmout"
 
+msgid "DSD over PCM (DoP)"
+msgstr ""
+
 msgid "DTS"
 msgstr ""
 
@@ -7310,6 +7313,9 @@ msgstr ""
 msgid "Your API key"
 msgstr "API klíč"
 
+msgid "Your DAC decodes"
+msgstr ""
+
 msgid "Your library is ready"
 msgstr ""
 
@@ -7618,6 +7624,9 @@ msgid_plural "{count} years ago"
 msgstr[0] "Před {count} rokem"
 msgstr[1] "Před {count} roky"
 msgstr[2] "Před {count} roky"
+
+msgid "{dsd} as DoP"
+msgstr ""
 
 msgid "{field} · Different across {count} track"
 msgid_plural "{field} · Different across {count} tracks"

@@ -503,8 +503,8 @@ msgstr "當剩餘的曲目數量少於此時新增曲目"
 
 msgid "Add up to 50 songs at once and vote to skip. More asks the host."
 msgstr ""
-"一次最多可新增 50 首歌曲，並投票決定是否跳過。若需更多歌曲，請向房主提出要求"
-"。"
+"一次最多可新增 50 首歌曲，並投票決定是否跳過。若需更多歌曲，請向房主提出要"
+"求。"
 
 msgid "Add"
 msgstr "新增"
@@ -1531,6 +1531,9 @@ msgstr "自定"
 
 msgid "Cut"
 msgstr "剪下"
+
+msgid "DSD over PCM (DoP)"
+msgstr ""
 
 msgid "DTS"
 msgstr "DTS"
@@ -5881,6 +5884,9 @@ msgstr ""
 msgid "Your API key"
 msgstr "您的 API 金鑰"
 
+msgid "Your DAC decodes"
+msgstr ""
+
 msgid "Your library is ready"
 msgstr "您的媒體庫已就緒"
 
@@ -6108,6 +6114,9 @@ msgstr[0] "{count} 週之前"
 msgid "{count} year ago"
 msgid_plural "{count} years ago"
 msgstr[0] "{count} 年之前"
+
+msgid "{dsd} as DoP"
+msgstr ""
 
 msgid "{field} · Different across {count} track"
 msgid_plural "{field} · Different across {count} tracks"

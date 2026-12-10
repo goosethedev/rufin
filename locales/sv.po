@@ -35,8 +35,8 @@ msgstr ""
 msgid ""
 "A relay locked with a token takes it at the end of its address: ?token=..."
 msgstr ""
-"En reläserver som skyddas med en token tar emot den i slutet av adressen: "
-"?token=..."
+"En reläserver som skyddas med en token tar emot den i slutet av adressen: ?"
+"token=..."
 
 msgid ""
 "A video plays its subtitles in this language, as its file names it: en, eng, "
@@ -63,7 +63,6 @@ msgid ""
 msgstr ""
 "Säkerhetskopian kan innehålla känslig information. Vill du ange ett lösenord?"
 
-#, rust-format
 msgid ""
 "Backup restored with {entries} skipped playlist entries and {listens} "
 "skipped listens."
@@ -79,8 +78,8 @@ msgstr ""
 "Vill du verkligen fortsätta?"
 
 msgid ""
-"Copied and saved logs start with Rufin\342\200\231s version, the system, "
-"playback settings and library size"
+"Copied and saved logs start with Rufin’s version, the system, playback "
+"settings and library size"
 msgstr ""
 "Kopierade och sparade loggar börjar med Rufins version, systemet, "
 "uppspelningsinställningarna och bibliotekets storlek"
@@ -159,8 +158,7 @@ msgstr ""
 "Musik skickas aldrig via en offentlig reläserver. Den kan skickas via en "
 "reläserver som du själv driver."
 
-msgid ""
-"No results \302\257\\_(\302\260\342\225\255\342\225\256\302\260)_/\302\257"
+msgid "No results ¯\\_(°╭╮°)_/¯"
 msgstr "Inga resultat 302257\\_(302260342225255342225256302260)_/302257"
 
 msgid ""
@@ -242,7 +240,6 @@ msgstr ""
 "Ta bort allt som Rufin sparat om Lokalt, inklusive favoriter, betyg och "
 "låttexter? Musikfilerna tas inte bort."
 
-#, rust-format
 msgid ""
 "Remove everything Rufin keeps about {name}, including its favorites, ratings "
 "and lyrics?"
@@ -250,7 +247,6 @@ msgstr ""
 "Ta bort allt som Rufin sparat om {name}, inklusive favoriter, betyg och "
 "låttexter?"
 
-#, rust-format
 msgid ""
 "Replace the selected contents and remove these configured sources?\n"
 "{sources}\n"
@@ -412,7 +408,6 @@ msgid ""
 msgstr ""
 "Du måste ansluta igen via de klienter du använder med den nya API-nyckeln."
 
-#, rust-format
 msgid ""
 "{name} at {address} will be able to control Rufin and manage your library."
 msgstr "{name} på {address} får styra Rufin och hantera ditt bibliotek."
@@ -516,7 +511,6 @@ msgstr "Åtgärder"
 msgid "Active filters"
 msgstr "Aktiva filter"
 
-#, rust-format
 msgid "Active {when}"
 msgstr "Aktiv {when}"
 
@@ -604,7 +598,6 @@ msgstr "Lägg till i mapp"
 msgid "Add to library"
 msgstr "Lägg till i biblioteket"
 
-#, rust-format
 msgid "Add to {saved_on}"
 msgstr "Lägg till bland sparade {saved_on}"
 
@@ -619,7 +612,6 @@ msgstr ""
 msgid "Add"
 msgstr "Lägg till"
 
-#, rust-format
 msgid "Added by {name}"
 msgstr "Tillagd av {name}"
 
@@ -776,7 +768,6 @@ msgstr "Godkänna den här enheten?"
 msgid "Approve"
 msgstr "Godkänn"
 
-#, rust-format
 msgid "April {year}"
 msgstr "April {year}"
 
@@ -858,7 +849,6 @@ msgstr "Ljud"
 msgid "Audioscrobbler API"
 msgstr "Audioscrobbler-API"
 
-#, rust-format
 msgid "August {year}"
 msgstr "Augusti {year}"
 
@@ -935,11 +925,9 @@ msgstr "Lösenord för säkerhetskopia"
 msgid "Backup exported"
 msgstr "Säkerhetskopian exporterades"
 
-#, rust-format
 msgid "Backup failed: {error}"
 msgstr "Det gick inte att säkerhetskopiera: {error}"
 
-#, rust-format
 msgid "Backup restored with warnings: {warnings}"
 msgstr "Säkerhetskopian återställdes med varningar: {warnings}"
 
@@ -988,7 +976,6 @@ msgstr "Bredvid omslaget"
 msgid "Bit depth"
 msgstr "Bitdjup"
 
-#, rust-format
 msgid "Bit-perfect at {rates} kHz"
 msgstr "Bitperfekt vid {rates} kHz"
 
@@ -1025,7 +1012,6 @@ msgstr "Ramar runt vyer"
 msgid "Brightness (%)"
 msgstr "Ljusstyrka (%)"
 
-#, rust-format
 msgid "Brightness {}"
 msgstr "Ljusstyrka {}"
 
@@ -1113,13 +1099,11 @@ msgstr "Ändra"
 msgid "Changes Found Hourly"
 msgstr "Ändringar hittas varje timme"
 
-#, rust-format
 msgid "Changes apply to {count} track"
 msgid_plural "Changes apply to {count} tracks"
 msgstr[0] "Ändringen gäller {count} spår"
 msgstr[1] "Ändringarna gäller {count} spår"
 
-#, rust-format
 msgid "Changes apply to {count} tracks"
 msgstr "Ändringarna gäller {count} spår"
 
@@ -1129,7 +1113,6 @@ msgstr "Ändringarna börjar gälla när Rufin startas om"
 msgid "Channels"
 msgstr "Kanaler"
 
-#, rust-format
 msgid "Chat ({count})"
 msgstr "Chatt ({count})"
 
@@ -1296,7 +1279,6 @@ msgstr[1] ""
 "Klicka ovanför eller nedanför ett spår för att flytta de {count} markerade "
 "spåren dit."
 
-#, rust-format
 msgid "Click above or below a track to move the {count} picked tracks there."
 msgstr ""
 "Klicka ovanför eller nedanför ett spår för att flytta de {count} markerade "
@@ -1395,7 +1377,6 @@ msgstr "Villkor"
 msgid "Configure another"
 msgstr "Konfigurera en till"
 
-#, rust-format
 msgid "Configured items: {count}"
 msgstr "Konfigurerade objekt: {count}"
 
@@ -1421,7 +1402,6 @@ msgstr "Anslut till Rufin"
 msgid "Connect"
 msgstr "Anslut"
 
-#, rust-format
 msgid "Connected as {username}"
 msgstr "Ansluten som {username}"
 
@@ -1437,7 +1417,6 @@ msgstr "Ansluter enheter"
 msgid "Connecting to music server..."
 msgstr "Ansluter till musikservern …"
 
-#, rust-format
 msgid "Connecting to {device}..."
 msgstr "Ansluter till {device} …"
 
@@ -1474,7 +1453,6 @@ msgstr "Innehållsstorlek"
 msgid "Contents"
 msgstr "Innehåll"
 
-#, rust-format
 msgid "Continue from {device}"
 msgstr "Fortsätt från {device}"
 
@@ -1538,11 +1516,9 @@ msgstr "Det gick inte att skapa en ny inbjudan"
 msgid "Could not open browser"
 msgstr "Det gick inte att öppna webbläsaren"
 
-#, rust-format
 msgid "Could not open file: {error}"
 msgstr "Det gick inte att öppna filen: {error}"
 
-#, rust-format
 msgid "Could not open folder: {error}"
 msgstr "Det gick inte att öppna mappen: {error}"
 
@@ -1558,14 +1534,12 @@ msgstr "Det gick inte att ta emot liveuppdateringar"
 msgid "Could not save diagnostic log"
 msgstr "Det gick inte att spara diagnostikloggen"
 
-#, rust-format
 msgid "Could not share: {error}"
 msgstr "Det gick inte att dela: {error}"
 
 msgid "Could not take over the room"
 msgstr "Det gick inte att ta över rummet"
 
-#, rust-format
 msgid "Could not update Rufin to {version}"
 msgstr "Det gick inte att uppdatera Rufin till {version}"
 
@@ -1584,14 +1558,13 @@ msgstr "Det gick inte att avkoda det här spåret"
 msgid "Couldn't load this folder"
 msgstr "Det gick inte att läsa in den här mappen"
 
-#, rust-format
 msgid "Couldn't open the sign-in page: {error}"
 msgstr "Det gick inte att öppna inloggningssidan: {error}"
 
 msgid "Couldn't search for lyrics"
 msgstr "Det gick inte att söka efter låttexter"
 
-msgid "Couldn\342\200\231t download Japanese dictionary"
+msgid "Couldn’t download Japanese dictionary"
 msgstr "Det gick inte att hämta den japanska ordboken"
 
 msgid "Country"
@@ -1630,7 +1603,8 @@ msgstr "Skapa"
 msgid "Creating a room opens it at this link again"
 msgstr "När du skapar ett rum öppnas det igen via den här länken"
 
-msgid "Credit the artists a tag names after feat. or ft. as artists of their own"
+msgid ""
+"Credit the artists a tag names after feat. or ft. as artists of their own"
 msgstr ""
 "Ange även artisterna som egna artister när en tagg nämner dem efter feat. "
 "eller ft."
@@ -1677,6 +1651,9 @@ msgstr "Anpassa"
 msgid "Cut"
 msgstr "Klipp ut"
 
+msgid "DSD over PCM (DoP)"
+msgstr ""
+
 msgid "DTS"
 msgstr "DTS"
 
@@ -1720,7 +1697,6 @@ msgstr "Dagar före"
 msgid "Debug logging"
 msgstr "Felsökningsloggning"
 
-#, rust-format
 msgid "December {year}"
 msgstr "December {year}"
 
@@ -1745,7 +1721,7 @@ msgstr "Ta bort spellista"
 msgid "Delete Station"
 msgstr "Ta bort station"
 
-#, python-brace-format, rust-format
+#, python-brace-format
 msgid "Delete \"{name}\"?"
 msgstr "Ta bort ”{name}”?"
 
@@ -1767,7 +1743,6 @@ msgstr "Ta bort förinställning"
 msgid "Delete this station?"
 msgstr "Ta bort den här stationen?"
 
-#, rust-format
 msgid "Delete {count} playlist?"
 msgid_plural "Delete {count} playlists?"
 msgstr[0] "Ta bort {count} spellista?"
@@ -1839,7 +1814,6 @@ msgstr "Skivnummer"
 msgid "Disc subtitle"
 msgstr "Skivundertitel"
 
-#, rust-format
 msgid "Disc {number}"
 msgstr "Skiva {number}"
 
@@ -1882,7 +1856,6 @@ msgstr "Skärm"
 msgid "Do not encrypt"
 msgstr "Kryptera inte"
 
-#, rust-format
 msgid "Do you want to apply metadata changes to {count} track?"
 msgid_plural "Do you want to apply metadata changes to {count} tracks?"
 msgstr[0] "Vill du tillämpa metadatändringar på {count} spår?"
@@ -1936,11 +1909,9 @@ msgstr "Nedladdad"
 msgid "Downloading Japanese dictionary..."
 msgstr "Hämtar japansk ordbok …"
 
-#, rust-format
 msgid "Downloading artwork... {count} checked"
 msgstr "Hämtar bildmaterial … {count} kontrollerade"
 
-#, rust-format
 msgid "Downloading lyrics... {count} checked"
 msgstr "Hämtar låttexter … {count} kontrollerade"
 
@@ -2091,7 +2062,6 @@ msgstr "Avsluta"
 msgid "Ended without shutdown"
 msgstr "Avslutades utan avstängning"
 
-#, rust-format
 msgid "Ends around {time}"
 msgstr "Slutar ungefär {time}"
 
@@ -2246,7 +2216,6 @@ msgstr "Favoriter"
 msgid "Featured genres"
 msgstr "Utvalda genrer"
 
-#, rust-format
 msgid "February {year}"
 msgstr "Februari {year}"
 
@@ -2313,7 +2282,6 @@ msgstr "Filtertyp"
 msgid "Filter"
 msgstr "Filter"
 
-#, rust-format
 msgid "Find in {name}"
 msgstr "Sök i {name}"
 
@@ -2329,7 +2297,6 @@ msgstr "Söker efter låttexter …"
 msgid "Finish the last track"
 msgstr "Spela klart det sista spåret"
 
-#, rust-format
 msgid "Finishes the track playing at {time}"
 msgstr "Spåret som spelas upp avslutas vid {time}"
 
@@ -2375,7 +2342,6 @@ msgstr ""
 "Gäller endast den här importen eller exporten. Lämna tomt för ett okrypterat "
 "arkiv."
 
-#, rust-format
 msgid "For {device}"
 msgstr "För {device}"
 
@@ -2409,7 +2375,7 @@ msgstr "Gräns för bildfrekvens"
 msgid "Frames per second"
 msgstr "Bildrutor per sekund"
 
-msgid "Frequency \302\267 Hz"
+msgid "Frequency · Hz"
 msgstr "Frekvens 302267 Hz"
 
 msgid "Frequency scale"
@@ -2421,7 +2387,6 @@ msgstr "Frekvens"
 msgid "Friday"
 msgstr "Fredag"
 
-#, rust-format
 msgid "From {year}"
 msgstr "Från {year}"
 
@@ -2449,7 +2414,7 @@ msgstr "Helskärm"
 msgid "Furigana"
 msgstr "Furigana"
 
-msgid "Gain \302\267 dB"
+msgid "Gain · dB"
 msgstr "Förstärkning 302267 dB"
 
 msgid "Gain"
@@ -2485,7 +2450,6 @@ msgstr "Skaffa en personlig nyckel"
 msgid "Go to Album"
 msgstr "Gå till album"
 
-#, rust-format
 msgid "Go to {artist}"
 msgstr "Gå till {artist}"
 
@@ -2649,7 +2613,6 @@ msgstr "Importera tema"
 msgid "Import"
 msgstr "Importera"
 
-#, rust-format
 msgid "Imported {count} listen."
 msgid_plural "Imported {count} listens."
 msgstr[0] "Importerade {count} lyssningar."
@@ -2717,7 +2680,6 @@ msgstr "Objekt"
 msgid "Its level is fixed: set the volume on your amplifier or headphones."
 msgstr "Nivån är fast: ställ in volymen på förstärkaren eller hörlurarna."
 
-#, rust-format
 msgid "January {year}"
 msgstr "Januari {year}"
 
@@ -2736,18 +2698,15 @@ msgstr "Anslut profil"
 msgid "Join to copy its sources and sign-ins"
 msgstr "Anslut för att kopiera dess källor och inloggningar"
 
-#, rust-format
 msgid "Join {room}?"
 msgstr "Gå med i {room}?"
 
 msgid "Join"
 msgstr "Gå med"
 
-#, rust-format
 msgid "July {year}"
 msgstr "Juli {year}"
 
-#, rust-format
 msgid "June {year}"
 msgstr "Juni {year}"
 
@@ -2831,7 +2790,6 @@ msgstr "Senast spelad"
 msgid "Last year"
 msgstr "Förra året"
 
-#, rust-format
 msgid "Last {count} day"
 msgid_plural "Last {count} days"
 msgstr[0] "Senaste dagen ({count})"
@@ -2979,7 +2937,6 @@ msgstr "Åtkomst till lokala filer har konfigurerats"
 msgid "Local file access is required before these tags can be saved."
 msgstr "Åtkomst till lokala filer krävs innan dessa taggar kan sparas."
 
-#, rust-format
 msgid "Local file mapping: {matched} of {total} server path matches"
 msgid_plural "Local file mapping: {matched} of {total} server paths match"
 msgstr[0] ""
@@ -3098,7 +3055,6 @@ msgstr "MP3"
 msgid "Make host"
 msgstr "Gör till värd"
 
-#, rust-format
 msgid "Make {name} host and leave"
 msgstr "Gör {name} till värd och lämna"
 
@@ -3114,7 +3070,6 @@ msgstr "Många"
 msgid "Mapped Local Path"
 msgstr "Mappad lokal sökväg"
 
-#, rust-format
 msgid "March {year}"
 msgstr "Mars {year}"
 
@@ -3139,7 +3094,6 @@ msgstr "Senaste år"
 msgid "Maximum"
 msgstr "Högsta"
 
-#, rust-format
 msgid "May {year}"
 msgstr "Maj {year}"
 
@@ -3211,7 +3165,6 @@ msgstr "Blanda (spela upp härnäst)"
 msgid "Mix"
 msgstr "Blanda"
 
-#, rust-format
 msgid "Mixed from {from} to {to} channels"
 msgstr "Kanalerna blandades från {from} till {to}"
 
@@ -3245,7 +3198,8 @@ msgstr "Stämningar"
 msgid "More actions"
 msgstr "Fler åtgärder"
 
-msgid "More rates, such as 44.1 kHz. Some phones then need the device replugged."
+msgid ""
+"More rates, such as 44.1 kHz. Some phones then need the device replugged."
 msgstr ""
 "Fler frekvenser, till exempel 44,1 kHz. Vissa telefoner måste då kopplas in "
 "igen."
@@ -3295,7 +3249,6 @@ msgstr "Musikmapp"
 msgid "Music access permission was denied"
 msgstr "Åtkomst till musik nekades"
 
-#, rust-format
 msgid "Music folder is unavailable: {folder}"
 msgstr "Musikmappen är inte tillgänglig: {folder}"
 
@@ -3409,7 +3362,6 @@ msgstr "Ny smart spellista"
 msgid "New and unplayed"
 msgstr "Nya och ospelade"
 
-#, rust-format
 msgid "New code in {time}"
 msgstr "Ny kod om {time}"
 
@@ -3539,7 +3491,6 @@ msgstr "Inga spellistor ännu"
 msgid "No related tracks found"
 msgstr "Inga relaterade spår hittades"
 
-#, rust-format
 msgid "No results for \"{query}\""
 msgstr "Inga resultat för ”{query}”"
 
@@ -3579,7 +3530,6 @@ msgstr "Omfattning för normalisering"
 msgid "Not available while listening together"
 msgstr "Inte tillgängligt när ni lyssnar tillsammans"
 
-#, rust-format
 msgid "Not bit-perfect: {changes}"
 msgstr "Inte bitperfekt: {changes}"
 
@@ -3637,7 +3587,6 @@ msgstr "Inget att spela upp här"
 msgid "Notifications"
 msgstr "Aviseringar"
 
-#, rust-format
 msgid "November {year}"
 msgstr "November {year}"
 
@@ -3656,7 +3605,6 @@ msgstr "Antal säkerhetskopior"
 msgid "Number of songs"
 msgstr "Antal låtar"
 
-#, rust-format
 msgid "October {year}"
 msgstr "Oktober {year}"
 
@@ -3811,7 +3759,6 @@ msgstr "Ursprungligt utgivningsdatum"
 msgid "Original"
 msgstr "Ursprunglig"
 
-#, rust-format
 msgid "Original: {value}"
 msgstr "Ursprunglig: {value}"
 
@@ -3875,7 +3822,6 @@ msgstr "Sökväg"
 msgid "Pause"
 msgstr "Pausa"
 
-#, rust-format
 msgid "Pauses at {time}"
 msgstr "Pausar vid {time}"
 
@@ -3995,7 +3941,6 @@ msgstr "Spelad"
 msgid "Player"
 msgstr "Spelare"
 
-#, rust-format
 msgid "Playing from {}"
 msgstr "Spelar från {}"
 
@@ -4005,7 +3950,6 @@ msgstr "Spelar från"
 msgid "Playing on this device"
 msgstr "Spelar upp på den här enheten"
 
-#, rust-format
 msgid "Playing on {device}"
 msgstr "Spelar upp på {device}"
 
@@ -4318,7 +4262,6 @@ msgstr "Utgåvetyp"
 msgid "Release"
 msgstr "Utgåva"
 
-#, rust-format
 msgid "Released {year}"
 msgstr "Utgiven {year}"
 
@@ -4409,7 +4352,6 @@ msgstr "Ta bort från mapp"
 msgid "Remove from room"
 msgstr "Ta bort från rummet"
 
-#, rust-format
 msgid "Remove from {playlist}"
 msgstr "Ta bort från {playlist}"
 
@@ -4482,14 +4424,12 @@ msgstr "ReplayGain"
 msgid "Report an Issue"
 msgstr "Rapportera ett problem"
 
-#, rust-format
 msgid "Request failed ({status})"
 msgstr "Begäran misslyckades ({status})"
 
 msgid "Require SMB encryption"
 msgstr "Kräv SMB-kryptering"
 
-#, rust-format
 msgid "Resampled from {from} to {to} kHz"
 msgstr "Omsamplad från {from} till {to} kHz"
 
@@ -4586,7 +4526,8 @@ msgstr "Radkanter"
 msgid "Rows"
 msgstr "Rader"
 
-msgid "Rufin Connect stays reachable while the screen is off or Rufin is closed"
+msgid ""
+"Rufin Connect stays reachable while the screen is off or Rufin is closed"
 msgstr ""
 "Rufin Connect är fortfarande åtkomligt när skärmen är släckt eller Rufin är "
 "stängt"
@@ -4615,7 +4556,6 @@ msgstr "Rufin-ikon"
 msgid "Rufin lets go of it after 10 seconds paused."
 msgstr "Rufin släpper den efter 10 sekunders paus."
 
-#, rust-format
 msgid "Rufin needs local access to {path}"
 msgstr "Rufin behöver lokal åtkomst till {path}"
 
@@ -4688,7 +4628,6 @@ msgstr "Sparad Plex-inloggning"
 msgid "Saved logins"
 msgstr "Sparade inloggningar"
 
-#, rust-format
 msgid "Saved mapping. {matched} of {total} server path matches"
 msgid_plural "Saved mapping. {matched} of {total} server paths match"
 msgstr[0] "Mappning sparad. {matched} av {total} sökväg på servern matchar"
@@ -4700,18 +4639,15 @@ msgstr "Sparad förinställning"
 msgid "Saved to"
 msgstr "Sparad i"
 
-#, rust-format
 msgid "Saved today from {client}"
 msgstr "Sparad i dag från {client}"
 
 msgid "Saved today"
 msgstr "Sparad i dag"
 
-#, rust-format
 msgid "Saved {date} from {client}"
 msgstr "Sparad {date} från {client}"
 
-#, rust-format
 msgid "Saved {date}"
 msgstr "Sparad {date}"
 
@@ -4769,7 +4705,6 @@ msgstr "Sök med AcoustID"
 msgid "Search current folder"
 msgstr "Sök i aktuell mapp"
 
-#, rust-format
 msgid "Search for \"{query}\""
 msgstr "Sök efter ”{query}”"
 
@@ -4821,7 +4756,6 @@ msgstr "Söker på MusicBrainz …"
 msgid "Searching for devices..."
 msgstr "Söker efter enheter …"
 
-#, rust-format
 msgid "Searching for {provider} servers on the local network..."
 msgstr "Söker efter {provider}-servrar i det lokala nätverket …"
 
@@ -4849,7 +4783,6 @@ msgstr "Spola framåt"
 msgid "Seek playback"
 msgstr "Sök i uppspelningen"
 
-#, rust-format
 msgid "Seek to {time}"
 msgstr "Sök till {time}"
 
@@ -4883,7 +4816,6 @@ msgstr "Markera alla"
 msgid "Select an entry to show or hide it."
 msgstr "Välj en post för att visa eller dölja den."
 
-#, rust-format
 msgid "Select {title}"
 msgstr "Välj {title}"
 
@@ -4893,7 +4825,6 @@ msgstr "Den valda ljudutgången är inte tillgänglig"
 msgid "Selected folders"
 msgstr "Valda mappar"
 
-#, rust-format
 msgid "Selected items: {count}"
 msgstr "Markerade objekt: {count}"
 
@@ -4912,7 +4843,6 @@ msgstr "Egen skrobblingstjänst"
 msgid "Send"
 msgstr "Skicka"
 
-#, rust-format
 msgid "September {year}"
 msgstr "September {year}"
 
@@ -4943,7 +4873,6 @@ msgstr "Server-URL"
 msgid "Server default"
 msgstr "Serverns standardvärde"
 
-#, rust-format
 msgid "Server discovery failed: {error}"
 msgstr "Serveridentifieringen misslyckades: {error}"
 
@@ -4968,7 +4897,6 @@ msgstr "Ange utifrån den valda raden"
 msgid "Set the Discord activity type to Listening"
 msgstr "Ställ in Discord-aktivitetstypen till Lyssnar"
 
-#, rust-format
 msgid "Set {count} play count."
 msgid_plural "Set {count} play counts."
 msgstr[0] "Ange {count} uppspelning."
@@ -5001,7 +4929,6 @@ msgstr "Delar din kö"
 msgid "Shelf"
 msgstr "Hylla"
 
-#, rust-format
 msgid "Shortened from {from} to {to} bits"
 msgstr "Förkortad från {from} till {to} bitar"
 
@@ -5113,7 +5040,6 @@ msgstr "Blanda"
 msgid "Sidebar Items"
 msgstr "Objekt i sidopanelen"
 
-#, rust-format
 msgid "Sidebar item {position}"
 msgstr "Objekt i sidopanelen {position}"
 
@@ -5286,12 +5212,13 @@ msgid "Sources"
 msgstr "Källor"
 
 msgid "Sources, sign-ins, playlists, favorites, history and preferences"
-msgstr "Källor, inloggningar, spellistor, favoriter, historik och inställningar"
+msgstr ""
+"Källor, inloggningar, spellistor, favoriter, historik och inställningar"
 
 msgid "Spacing"
 msgstr "Mellanrum"
 
-msgid "Spectrum \302\267 dBFS"
+msgid "Spectrum · dBFS"
 msgstr "Spektrum 302267 dBFS"
 
 msgid "Spectrum line"
@@ -5330,7 +5257,6 @@ msgstr "Startar …"
 msgid "Static"
 msgstr "Statisk"
 
-#, rust-format
 msgid "Stations are saved on {saved_on}."
 msgstr "Stationer sparas i {saved_on}."
 
@@ -5451,8 +5377,7 @@ msgstr "System"
 msgid "Tags"
 msgstr "Taggar"
 
-#, rust-format
-msgid "Take back your vote \302\267 {votes} of {needed}"
+msgid "Take back your vote · {votes} of {needed}"
 msgstr "Ta tillbaka din röst {votes} av {needed}"
 
 msgid "Tap a rate to leave it out; tracks at it are converted"
@@ -5511,7 +5436,6 @@ msgstr "Raden som sjungs"
 msgid "The old invite no longer lets anyone in"
 msgstr "Den gamla inbjudan ger inte längre någon åtkomst"
 
-#, rust-format
 msgid "The queue has songs that are not on {server}"
 msgstr "Kön innehåller låtar som inte finns på {server}"
 
@@ -5589,7 +5513,6 @@ msgstr "Den här inställningen är inte avsedd att vara aktiverad hela tiden."
 msgid "This is not one of Rufin's avatars"
 msgstr "Det här är inte en av Rufins avatarer"
 
-#, rust-format
 msgid "This is owned by {source} and synced to it."
 msgstr "Den här ägs av {source} och synkroniseras med den."
 
@@ -5602,7 +5525,6 @@ msgstr "Det finns ingen länk till det här objektet att dela"
 msgid "This output doesn't allow exclusive mode."
 msgstr "Den här ljudutgången tillåter inte exklusivt läge."
 
-#, rust-format
 msgid "This playlist only accepts {source} tracks"
 msgstr "Den här spellistan godtar endast spår från {source}"
 
@@ -5630,7 +5552,6 @@ msgstr "Allt konfigurerat tillstånd tas bort. Vill du fortsätta?"
 msgid "Through public relays"
 msgstr "Via offentliga reläservrar"
 
-#, rust-format
 msgid "Through {relay}"
 msgstr "Via {relay}"
 
@@ -5706,7 +5627,6 @@ msgstr "Spårradio"
 msgid "Track unavailable"
 msgstr "Spåret är inte tillgängligt"
 
-#, rust-format
 msgid "Track {number}"
 msgstr "Spår {number}"
 
@@ -5829,7 +5749,6 @@ msgstr "Ljudet är på"
 msgid "Unplayed"
 msgstr "Ospelad"
 
-#, rust-format
 msgid "Until {year}"
 msgstr "Till och med {year}"
 
@@ -5842,11 +5761,9 @@ msgstr "Intervall för uppdateringskontroll"
 msgid "Update"
 msgstr "Uppdatera"
 
-#, rust-format
 msgid "Updated Rufin to {version}"
 msgstr "Rufin uppdaterades till {version}"
 
-#, rust-format
 msgid "Updating Rufin to {version}..."
 msgstr "Uppdaterar Rufin till {version} …"
 
@@ -5978,15 +5895,13 @@ msgstr "Volymskala"
 msgid "Volume step"
 msgstr "Volymsteg"
 
-#, rust-format
 msgid "Volume {}"
 msgstr "Volym {}"
 
 msgid "Volume"
 msgstr "Volym"
 
-#, rust-format
-msgid "Vote to skip \302\267 {votes} of {needed}"
+msgid "Vote to skip · {votes} of {needed}"
 msgstr "Rösta om att hoppa över {votes} av {needed}"
 
 msgid "Waiting for connection"
@@ -6106,7 +6021,6 @@ msgstr "Gul"
 msgid "Yes"
 msgstr "Ja"
 
-#, rust-format
 msgid "You have {have} of {songs} songs"
 msgstr "Du har {have} av {songs} låtar"
 
@@ -6127,6 +6041,11 @@ msgstr "Du"
 
 msgid "Your API key"
 msgstr "Din API-nyckel"
+
+#, fuzzy
+#| msgid "Your receiver decodes"
+msgid "Your DAC decodes"
+msgstr "Din mottagare avkodar"
 
 msgid "Your library is ready"
 msgstr "Ditt bibliotek är klart"
@@ -6152,11 +6071,9 @@ msgstr "Din mottagare avkodar"
 msgid "Your tops of the month"
 msgstr "Dina populäraste den här månaden"
 
-#, rust-format
 msgid "Your {period} in Rufin"
 msgstr "Ditt {period} i Rufin"
 
-#, rust-format
 msgid "Your {period}"
 msgstr "Ditt {period}"
 
@@ -6166,7 +6083,6 @@ msgstr "Zooma in"
 msgid "Zoom out"
 msgstr "Zooma ut"
 
-#, rust-format
 msgid "above {rating}"
 msgstr "över {rating}"
 
@@ -6179,7 +6095,6 @@ msgstr "efter"
 msgid "all"
 msgstr "alla"
 
-#, rust-format
 msgid "and {count} more"
 msgstr "och {count} till"
 
@@ -6189,7 +6104,6 @@ msgstr "valfri"
 msgid "before"
 msgstr "före"
 
-#, rust-format
 msgid "below {rating}"
 msgstr "under {rating}"
 
@@ -6256,259 +6170,208 @@ msgstr "i dag"
 msgid "yesterday"
 msgstr "i går"
 
-#, rust-format
 msgid "{action} (Shuffle)"
 msgstr "{action} (blanda)"
 
-#, rust-format
 msgid "{bits} bit at {rates} kHz"
 msgstr "{bits} bit vid {rates} kHz"
 
-#, rust-format
 msgid "{bits} bit {rate} kHz"
 msgstr "{bits} bit {rate} kHz"
 
-#, rust-format
 msgid "{browser} on {system}"
 msgstr "{browser} på {system}"
 
-#, rust-format
 msgid "{completed} of {total} ({cached} cached)"
 msgstr "{completed} av {total} ({cached} cachade)"
 
-#, rust-format
 msgid "{count} album"
 msgid_plural "{count} albums"
 msgstr[0] "{count} album"
 msgstr[1] "{count} album"
 
-#, rust-format
 msgid "{count} day ago"
 msgid_plural "{count} days ago"
 msgstr[0] "för {count} dag sedan"
 msgstr[1] "för {count} dagar sedan"
 
-#, rust-format
 msgid "{count} entry matches no track in the library."
 msgid_plural "{count} entries match no track in the library."
 msgstr[0] "{count} post matchar inget spår i biblioteket."
 msgstr[1] "{count} poster matchar inga spår i biblioteket."
 
-#, rust-format
 msgid "{count} entry"
 msgid_plural "{count} entries"
 msgstr[0] "{count} post"
 msgstr[1] "{count} poster"
 
-#, rust-format
 msgid "{count} filter"
 msgid_plural "{count} filters"
 msgstr[0] "{count} filter"
 msgstr[1] "{count} filter"
 
-#, rust-format
 msgid "{count} folder selected"
 msgid_plural "{count} folders selected"
 msgstr[0] "{count} mapp vald"
 msgstr[1] "{count} mappar valda"
 
-#, rust-format
 msgid "{count} folder"
 msgid_plural "{count} folders"
 msgstr[0] "{count} mapp"
 msgstr[1] "{count} mappar"
 
-#, rust-format
 msgid "{count} h"
 msgstr "{count} tim"
 
-#, rust-format
 msgid "{count} line could not be read."
 msgid_plural "{count} lines could not be read."
 msgstr[0] "Det gick inte att läsa {count} rad."
 msgstr[1] "Det gick inte att läsa {count} rader."
 
-#, rust-format
 msgid "{count} listen was already in Rufin."
 msgid_plural "{count} listens were already in Rufin."
 msgstr[0] "{count} lyssning fanns redan i Rufin."
 msgstr[1] "{count} lyssningar fanns redan i Rufin."
 
-#, rust-format
 msgid "{count} listening"
 msgstr "{count} lyssningar"
 
-#, rust-format
 msgid "{count} min"
 msgstr "{count} min"
 
-#, rust-format
 msgid "{count} month ago"
 msgid_plural "{count} months ago"
 msgstr[0] "för {count} månad sedan"
 msgstr[1] "för {count} månader sedan"
 
-#, rust-format
 msgid "{count} more waiting"
 msgstr "{count} väntar till"
 
-#, rust-format
 msgid "{count} of {members} can play this"
 msgstr "{count} av {members} kan spela upp detta"
 
-#, rust-format
 msgid "{count} of {total} selected"
 msgstr "{count} av {total} markerade"
 
-#, rust-format
 msgid "{count} play"
 msgid_plural "{count} plays"
 msgstr[0] "{count} uppspelning"
 msgstr[1] "{count} uppspelningar"
 
-#, rust-format
 msgid "{count} rating is waiting to be written"
 msgid_plural "{count} ratings are waiting to be written"
 msgstr[0] "{count} betyg väntar på att skrivas"
 msgstr[1] "{count} betyg väntar på att skrivas"
 
-#, rust-format
 msgid "{count} result"
 msgid_plural "{count} results"
 msgstr[0] "{count} resultat"
 msgstr[1] "{count} resultat"
 
-#, rust-format
 msgid "{count} selected"
 msgid_plural "{count} selected"
 msgstr[0] "{count} markerad"
 msgstr[1] "{count} markerade"
 
-#, rust-format
 msgid "{count} track"
 msgid_plural "{count} tracks"
 msgstr[0] "{count} spår"
 msgstr[1] "{count} spår"
 
-#, rust-format
 msgid "{count} video"
 msgid_plural "{count} videos"
 msgstr[0] "{count} video"
 msgstr[1] "{count} videor"
 
-#, rust-format
 msgid "{count} week ago"
 msgid_plural "{count} weeks ago"
 msgstr[0] "för {count} vecka sedan"
 msgstr[1] "för {count} veckor sedan"
 
-#, rust-format
 msgid "{count} year ago"
 msgid_plural "{count} years ago"
 msgstr[0] "för {count} år sedan"
 msgstr[1] "för {count} år sedan"
 
-#, rust-format
-msgid "{field} \302\267 Different across {count} track"
-msgid_plural "{field} \302\267 Different across {count} tracks"
+msgid "{dsd} as DoP"
+msgstr ""
+
+msgid "{field} · Different across {count} track"
+msgid_plural "{field} · Different across {count} tracks"
 msgstr[0] "{field} 302267 skiljer sig mellan {count} spår"
 msgstr[1] "{field} 302267 skiljer sig mellan {count} spår"
 
-#, rust-format
 msgid "{filter}: {value}"
 msgstr "{filter}: {value}"
 
-#, rust-format
 msgid "{first} and {last}"
 msgstr "{first} och {last}"
 
-#, rust-format
-msgid "{low}\342\200\223{high}"
+msgid "{low}–{high}"
 msgstr "{low}342200223{high}"
 
-#, rust-format
 msgid "{minutes} min"
 msgstr "{minutes} min"
 
-#, rust-format
 msgid "{name} added {count} songs"
 msgstr "{name} lade till {count} låtar"
 
-#, rust-format
 msgid "{name} added {title}"
 msgstr "{name} lade till {title}"
 
-#, rust-format
 msgid "{name} joined"
 msgstr "{name} gick med"
 
-#, rust-format
 msgid "{name} left"
 msgstr "{name} lämnade"
 
-#, rust-format
 msgid "{name} played {title}"
 msgstr "{name} spelade upp {title}"
 
-#, rust-format
 msgid "{name} wants to add {count} songs"
 msgstr "{name} vill lägga till {count} låtar"
 
-#, rust-format
 msgid "{name} wants to play {count} songs now"
 msgstr "{name} vill spela upp {count} låtar nu"
 
-#, rust-format
 msgid "{name} will need to sign in again."
 msgstr "{name} måste logga in igen."
 
-#, rust-format
 msgid "{name}'s menu"
 msgstr "Menyn för {name}"
 
-#, rust-format
 msgid "{name}'s room"
 msgstr "{name}s rum"
 
-#, rust-format
 msgid "{n} lines have no time yet"
 msgstr "{n} rader saknar tidsangivelse"
 
-#, rust-format
 msgid "{position} of {total}"
 msgstr "{position} av {total}"
 
-#, rust-format
 msgid "{room} can't be reached right now"
 msgstr "Det går inte att nå {room} just nu"
 
-#, rust-format
 msgid "{stage} ({completed} of {total}, {cached} cached)"
 msgstr "{stage} ({completed} av {total}, {cached} cachade)"
 
-#, rust-format
 msgid "{stage} ({count} of {total} tracks)"
 msgstr "{stage} ({count} av {total} spår)"
 
-#, rust-format
 msgid "{stage}: {completed} / {total}"
 msgstr "{stage}: {completed} / {total}"
 
-#, rust-format
 msgid "{stage}: {completed}"
 msgstr "{stage}: {completed}"
 
-#, rust-format
 msgid "{title} and {count} more song"
 msgid_plural "{title} and {count} more songs"
 msgstr[0] "{title} och {count} låt till"
 msgstr[1] "{title} och {count} låtar till"
 
-#, rust-format
 msgid "{title} and {count} more"
 msgstr "{title} och {count} till"
 
-#, rust-format
 msgid "{year}s"
 msgstr "{year}-talet"
 
@@ -6556,13 +6419,11 @@ msgid "Choose a separate installation folder."
 msgstr "Välj en separat installationsmapp."
 
 #. Windows installer: CloseToInstall. {app_name} is the application display name.
-#, rust-format
 msgctxt "Windows installer"
 msgid "Close {app_name} and try the installation again."
 msgstr "Stäng {app_name} och försök installera igen."
 
 #. Windows installer: CloseToUninstall. {app_name} is the application display name.
-#, rust-format
 msgctxt "Windows installer"
 msgid "Close {app_name} and try the uninstall again."
 msgstr "Stäng {app_name} och försök avinstallera igen."
@@ -6578,7 +6439,6 @@ msgid "Create desktop shortcut"
 msgstr "Skapa genväg på skrivbordet"
 
 #. Windows installer: RemoveCache. {app_name} is the application display name.
-#, rust-format
 msgctxt "Windows installer"
 msgid "Remove {app_name}'s cache"
 msgstr "Ta bort cache för {app_name}"
@@ -6589,7 +6449,6 @@ msgid "Setup could not complete the installation. Please try again."
 msgstr "Installationen kunde inte slutföras. Försök igen."
 
 #. Windows installer: InvalidUpdate. {app_name} is the application display name.
-#, rust-format
 msgctxt "Windows installer"
 msgid "The {app_name} automatic update option is invalid."
 msgstr "Det automatiska uppdateringsalternativet för {app_name} är ogiltigt."
