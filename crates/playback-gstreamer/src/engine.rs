@@ -1179,13 +1179,15 @@ impl GstEngine {
                 );
                 let previous_settings = self.settings();
                 // A held output opens anew, and so does the shared one it gives way to; so does
-                // a held one whose rates or lock delay change.
+                // a held one whose rates or lock delay change, or whose DSD stops or starts
+                // passing packed: a converter that plays the packing as noise goes quiet at once.
                 let output_changed = previous_settings.audio_output != settings.audio_output
                     || previous_settings.bit_perfect != settings.bit_perfect
                     || settings.bit_perfect
                         && (previous_settings.bit_perfect_left_out
                             != settings.bit_perfect_left_out
                             || previous_settings.lock_delay_ms != settings.lock_delay_ms
+                            || previous_settings.dop != settings.dop
                             || previous_settings.full_mode != settings.full_mode);
                 if output_changed {
                     // A crossfade tail never moves to the new device.
@@ -1657,7 +1659,10 @@ impl GstEngine {
             SourceClock::from_stream(&item.stream).physical_seek(position_millis)
         };
         let run = item.run;
-        let active = bitstream.is_some();
+        // DSD that passes as it is plays as audio, not as a bitstream for a receiver.
+        let active = bitstream
+            .as_ref()
+            .is_some_and(|format| super::direct::dsd_format(format).is_none());
         let needs_preroll_seek = start_millis > 0
             || (item.stream.end_millis().is_some() && item.stream.time_offset_millis().is_none())
             || (playback_rate != DEFAULT_PLAYBACK_RATE
@@ -1727,7 +1732,7 @@ impl GstEngine {
         } else {
             gst::State::Paused
         };
-        info!(run = %current.run, %format, "passing compressed audio to the output");
+        info!(run = %current.run, %format, "passing audio to the output undecoded");
         // A crossfade prepared before the format was known can't mix with it.
         self.clear_incoming();
         if let Err(error) =
@@ -2030,7 +2035,7 @@ impl GstEngine {
         ) else {
             return;
         };
-        let Some(tuple) = output.tuple() else {
+        let Some(format) = output.format() else {
             return;
         };
         // Each stream that reaches the held output tells what the output is, before what it gets.
@@ -2052,7 +2057,15 @@ impl GstEngine {
                     .ok()
             })
             .unwrap_or(false);
-        let readback = match caps.is_none().then(|| device.readback()).transpose() {
+        let read = || match format {
+            HeldFormat::Dsd { .. } => device
+                .dsd_readback()
+                .map(|running| running.map(|tuple| HeldFormat::Dsd { tuple })),
+            HeldFormat::Pcm { .. } | HeldFormat::Dop { .. } => device
+                .readback()
+                .map(|running| running.map(|tuple| HeldFormat::Pcm { tuple })),
+        };
+        let readback = match caps.is_none().then(read).transpose() {
             Ok(readback) => readback.flatten(),
             Err(reason) => {
                 let failure = BackendFailure::with_kind(FailureKind::Output, reason);
@@ -2061,17 +2074,20 @@ impl GstEngine {
             }
         };
         if let Some(readback) = readback
-            && (readback.format, readback.rate, readback.channels)
-                != (tuple.format, tuple.rate, tuple.channels)
+            && !format.runs_as(&readback)
         {
+            let describe = |format: &HeldFormat| match format {
+                HeldFormat::Pcm { tuple } | HeldFormat::Dop { tuple } => {
+                    format!("{} Hz in {}", tuple.rate, tuple.format.gst_name())
+                }
+                HeldFormat::Dsd { tuple } => format!("DSD at {} Hz", tuple.rate),
+            };
             let failure = BackendFailure::with_kind(
                 FailureKind::Output,
                 format!(
-                    "The output runs at {} Hz in {}, not the {} Hz in {} it accepted",
-                    readback.rate,
-                    readback.format.gst_name(),
-                    tuple.rate,
-                    tuple.format.gst_name()
+                    "The output runs at {}, not the {} it accepted",
+                    describe(&readback),
+                    describe(&format)
                 ),
             );
             self.fail_playback(Some(run), failure);
@@ -2083,7 +2099,7 @@ impl GstEngine {
                 BackendEvent::DirectOutput {
                     run,
                     decoded,
-                    output: tuple,
+                    output: format,
                     readback,
                     own_volume: device.has_own_volume(),
                     core_only,
@@ -2610,7 +2626,11 @@ impl GstEngine {
             &self.events,
             BackendEvent::Transitioned { old_run, new_run },
         );
-        if self.active_pipeline().bitstream_format().is_some() {
+        if self
+            .active_pipeline()
+            .bitstream_format()
+            .is_some_and(|format| super::direct::dsd_format(&format).is_none())
+        {
             push_event(
                 &self.events,
                 BackendEvent::Bitstream {
@@ -4183,6 +4203,7 @@ mod tests {
         };
         *lock_recover(&super::audio::TEST_DIRECT_DEVICE) = Some(Arc::new(TestDevice {
             tuples: vec![tuple(SampleFormat::S16), tuple(SampleFormat::S32)],
+            dsd: Vec::new(),
         }));
         let events = Arc::new(Mutex::new(EventMailbox::default()));
         let mut engine = GstEngine::new(Arc::clone(&events), None);
@@ -4252,7 +4273,7 @@ mod tests {
             BackendEvent::DirectOutput { run, decoded, output, .. }
                 if *run == RunId::new(1)
                     && *decoded == DecodedFormat { float: false, bits: 16, rate: 8_000, channels: 1 }
-                    && *output == tuple(SampleFormat::S32)
+                    && *output == HeldFormat::Pcm { tuple: tuple(SampleFormat::S32) }
         )));
     }
 
@@ -4293,6 +4314,7 @@ mod tests {
         };
         *lock_recover(&super::audio::TEST_DIRECT_DEVICE) = Some(Arc::new(TestDevice {
             tuples: vec![bursts],
+            dsd: Vec::new(),
         }));
         let events = Arc::new(Mutex::new(EventMailbox::default()));
         let mut engine = GstEngine::new(Arc::clone(&events), None);
@@ -4353,7 +4375,7 @@ mod tests {
         assert!(reported.iter().any(|event| matches!(
             event,
             BackendEvent::DirectOutput { run, output, core_only: false, .. }
-                if *run == RunId::new(1) && *output == bursts
+                if *run == RunId::new(1) && *output == HeldFormat::Pcm { tuple: bursts }
         )));
     }
 
@@ -4459,6 +4481,289 @@ mod tests {
         )));
     }
 
+    /// A DSDIFF file of stereo DSD64: `frames` holds a byte of each channel in turn, each
+    /// byte's oldest bit first.
+    fn write_dff(path: &std::path::Path, frames: &[u8]) {
+        let chunk = |id: &[u8; 4], body: &[u8]| {
+            let mut chunk = id.to_vec();
+            chunk.extend_from_slice(&(body.len() as u64).to_be_bytes());
+            chunk.extend_from_slice(body);
+            chunk.resize(chunk.len() + body.len() % 2, 0);
+            chunk
+        };
+        let mut sound = b"SND ".to_vec();
+        sound.extend(chunk(b"FS  ", &2_822_400_u32.to_be_bytes()));
+        sound.extend(chunk(b"CHNL", b"\x00\x02SLFTSRGT"));
+        sound.extend(chunk(b"CMPR", b"DSD \x0enot compressed\x00"));
+        let mut body = b"DSD ".to_vec();
+        body.extend(chunk(b"FVER", &0x0105_0000_u32.to_be_bytes()));
+        body.extend(chunk(b"PROP", &sound));
+        body.extend(chunk(b"DSD ", frames));
+        let mut file = b"FRM8".to_vec();
+        file.extend_from_slice(&(body.len() as u64).to_be_bytes());
+        file.extend(body);
+        std::fs::write(path, file).unwrap();
+    }
+
+    /// A DSF file of stereo DSD64 from whole 4096-byte blocks of each channel, each byte's
+    /// newest bit first as DSF stores it.
+    fn write_dsf(path: &std::path::Path, left: &[u8], right: &[u8]) {
+        assert!(left.len() == right.len() && left.len() % 4096 == 0);
+        let mut data = Vec::new();
+        for (left, right) in left.chunks(4096).zip(right.chunks(4096)) {
+            data.extend_from_slice(left);
+            data.extend_from_slice(right);
+        }
+        let mut file = b"DSD ".to_vec();
+        for value in [28, 28 + 52 + 12 + data.len() as u64, 0] {
+            file.extend_from_slice(&value.to_le_bytes());
+        }
+        file.extend_from_slice(b"fmt ");
+        file.extend_from_slice(&52_u64.to_le_bytes());
+        for value in [1_u32, 0, 2, 2, 2_822_400, 1] {
+            file.extend_from_slice(&value.to_le_bytes());
+        }
+        file.extend_from_slice(&(left.len() as u64 * 8).to_le_bytes());
+        for value in [4096_u32, 0] {
+            file.extend_from_slice(&value.to_le_bytes());
+        }
+        file.extend_from_slice(b"data");
+        file.extend_from_slice(&(12 + data.len() as u64).to_le_bytes());
+        file.extend(data);
+        std::fs::write(path, file).unwrap();
+    }
+
+    /// Plays `current` then `next` on the held test output and returns the caps and bytes that
+    /// reached it, with what the engine reported.
+    fn render_held(
+        settings: BackendAudioSettings,
+        current: &std::path::Path,
+        next: Option<&std::path::Path>,
+        expected: usize,
+    ) -> (gst::Caps, Vec<u8>, Vec<BackendEvent>) {
+        let stream = |path: &std::path::Path| {
+            ResolvedStream::new(gst::glib::filename_to_uri(path, None).unwrap().as_str())
+        };
+        let events = Arc::new(Mutex::new(EventMailbox::default()));
+        let mut engine = GstEngine::new(Arc::clone(&events), None);
+        engine.handle_command(BackendCommand::ConfigureAudio(settings));
+        engine.handle_command(BackendCommand::Start {
+            run: RunId::new(1),
+            current: stream(current).into(),
+            next: next.map(|next| {
+                PreparedNext::new(RunId::new(2), stream(next), NextTransition::Gapless)
+            }),
+            start_position_millis: 0,
+            playback_rate: 1.0,
+        });
+        let (mut output, mut caps, mut reported) = (Vec::new(), None, Vec::new());
+        let deadline = Instant::now() + Duration::from_secs(10);
+        while output.len() < expected {
+            engine.poll_bus();
+            engine.tick();
+            reported.extend(lock_recover(&events).drain());
+            if let Some(error) = reported
+                .iter()
+                .find(|event| matches!(event, BackendEvent::Error { .. }))
+            {
+                panic!("the held output failed: {error:?}");
+            }
+            let sink = engine
+                .active_pipeline()
+                .audio_output()
+                .and_then(|output| output.downcast::<gstreamer_app::AppSink>().ok());
+            while let Some(sample) = sink
+                .as_ref()
+                .and_then(|sink| sink.try_pull_sample(gst::ClockTime::ZERO))
+            {
+                caps = sample.caps().map(|caps| caps.to_owned());
+                output.extend_from_slice(&sample.buffer().unwrap().map_readable().unwrap());
+            }
+            assert!(
+                Instant::now() < deadline,
+                "the held output stopped at {} of {expected} bytes",
+                output.len()
+            );
+            std::thread::sleep(Duration::from_millis(1));
+        }
+        engine.poll_bus();
+        reported.extend(lock_recover(&events).drain());
+        engine.shutdown();
+        (caps.expect("output caps"), output, reported)
+    }
+
+    #[test]
+    fn held_output_takes_dsd_as_it_is_and_goes_on_into_the_same_dsd() {
+        let _device = lock_recover(&super::audio::TEST_DIRECT_DEVICE_USE);
+        use super::direct::TestDevice;
+        ensure_gstreamer_initialized().unwrap();
+        let directory = tempfile::tempdir().unwrap();
+        // Every byte value in both files, so each bit and the order show at the output.
+        let frames = (0..2 * 86 * 4096_u32)
+            .map(|i| (i * 31 % 251) as u8)
+            .collect::<Vec<_>>();
+        let (first, second) = (
+            directory.path().join("first.dff"),
+            directory.path().join("second.dsf"),
+        );
+        write_dff(&first, &frames);
+        let channel = |offset: u32| {
+            (0..43 * 4096_u32)
+                .map(|i| ((i + offset) * 37 % 253) as u8)
+                .collect::<Vec<_>>()
+        };
+        let (left, right) = (channel(0), channel(101));
+        write_dsf(&second, &left, &right);
+        let mut expected = frames.clone();
+        // DSF holds each channel apart with every byte's newest bit first.
+        expected.extend(
+            left.iter()
+                .zip(&right)
+                .flat_map(|(left, right)| [left.reverse_bits(), right.reverse_bits()]),
+        );
+        let dsd = DsdTuple {
+            rate: 2_822_400,
+            channels: 2,
+        };
+        *lock_recover(&super::audio::TEST_DIRECT_DEVICE) = Some(Arc::new(TestDevice {
+            tuples: vec![OutputTuple {
+                format: SampleFormat::S32,
+                valid_bits: 32,
+                rate: 352_800,
+                channels: 2,
+                channel_mask: None,
+            }],
+            dsd: vec![dsd],
+        }));
+        let (caps, output, reported) = render_held(
+            BackendAudioSettings {
+                bit_perfect: true,
+                fade_on_status_change: false,
+                ..BackendAudioSettings::default()
+            },
+            &first,
+            Some(&second),
+            expected.len(),
+        );
+        *lock_recover(&super::audio::TEST_DIRECT_DEVICE) = None;
+
+        assert_eq!(caps.structure(0).unwrap().name(), "audio/x-dsd");
+        assert_eq!(output.len(), expected.len());
+        if let Some(index) = output
+            .iter()
+            .zip(&expected)
+            .position(|(out, dsd)| out != dsd)
+        {
+            panic!("DSD byte {index} changed on its way to the output");
+        }
+        // One session carried both files.
+        assert!(reported.iter().any(|event| matches!(
+            event,
+            BackendEvent::Transitioned { new_run, .. } if *new_run == RunId::new(2)
+        )));
+        assert!(
+            !reported
+                .iter()
+                .any(|event| matches!(event, BackendEvent::Ended { run } if *run == RunId::new(1)))
+        );
+        assert!(reported.iter().any(|event| matches!(
+            event,
+            BackendEvent::DirectOutput { run, decoded, output, .. }
+                if *run == RunId::new(1)
+                    && *decoded == DecodedFormat { float: false, bits: 1, rate: 2_822_400, channels: 2 }
+                    && *output == HeldFormat::Dsd { tuple: dsd }
+        )));
+        assert!(
+            !reported
+                .iter()
+                .any(|event| matches!(event, BackendEvent::Bitstream { active: true, .. }))
+        );
+    }
+
+    #[test]
+    fn held_output_that_takes_only_pcm_gets_dsd_packed_as_dop() {
+        let _device = lock_recover(&super::audio::TEST_DIRECT_DEVICE_USE);
+        use super::direct::TestDevice;
+        ensure_gstreamer_initialized().unwrap();
+        let directory = tempfile::tempdir().unwrap();
+        let frames = (0..2 * 176_400_u32)
+            .map(|i| (i * 31 % 251) as u8)
+            .collect::<Vec<_>>();
+        let path = directory.path().join("packed.dff");
+        write_dff(&path, &frames);
+        // Two bytes of a channel a sample, the older one above, under the marker.
+        let expected = frames
+            .chunks_exact(4)
+            .enumerate()
+            .flat_map(|(sample, dsd)| {
+                let marker = if sample % 2 == 0 { 0x05 } else { 0xfa };
+                [0, dsd[2], dsd[0], marker, 0, dsd[3], dsd[1], marker]
+            })
+            .collect::<Vec<_>>();
+        let tuple = |format: SampleFormat, rate| OutputTuple {
+            format,
+            valid_bits: format.bits(),
+            rate,
+            channels: 2,
+            channel_mask: None,
+        };
+        let tuples = vec![
+            tuple(SampleFormat::S16, 176_400),
+            tuple(SampleFormat::S24Packed, 176_400),
+            tuple(SampleFormat::S32, 176_400),
+            tuple(SampleFormat::S32, 352_800),
+        ];
+        let play = |dop| {
+            *lock_recover(&super::audio::TEST_DIRECT_DEVICE) = Some(Arc::new(TestDevice {
+                tuples: tuples.clone(),
+                dsd: Vec::new(),
+            }));
+            let rendered = render_held(
+                BackendAudioSettings {
+                    bit_perfect: true,
+                    dop,
+                    fade_on_status_change: false,
+                    ..BackendAudioSettings::default()
+                },
+                &path,
+                None,
+                expected.len(),
+            );
+            *lock_recover(&super::audio::TEST_DIRECT_DEVICE) = None;
+            rendered
+        };
+        let layout = |caps: &gst::Caps| {
+            let caps = caps.structure(0).unwrap();
+            (
+                caps.get::<String>("format").unwrap(),
+                caps.get::<i32>("rate").unwrap(),
+            )
+        };
+        let (caps, output, reported) = play(true);
+        let carried = tuple(SampleFormat::S32, 176_400);
+        assert_eq!(layout(&caps), ("S32LE".to_owned(), 176_400));
+        if let Some(index) = output
+            .iter()
+            .zip(&expected)
+            .position(|(out, dop)| out != dop)
+        {
+            panic!("DoP byte {index} is not the file's DSD");
+        }
+        assert!(reported.iter().any(|event| matches!(
+            event,
+            BackendEvent::DirectOutput { output, .. } if *output == HeldFormat::Dop { tuple: carried }
+        )));
+
+        // Without the converter's word for it, the output gets the DSD decoded.
+        let (caps, _, reported) = play(false);
+        assert_eq!(layout(&caps), ("S32LE".to_owned(), 352_800));
+        assert!(reported.iter().any(|event| matches!(
+            event,
+            BackendEvent::DirectOutput { decoded, output, .. }
+                if decoded.float && matches!(output, HeldFormat::Pcm { .. })
+        )));
+    }
+
     #[test]
     fn held_output_continues_gaplessly_only_in_the_same_tuple() {
         let _device = lock_recover(&super::audio::TEST_DIRECT_DEVICE_USE);
@@ -4490,6 +4795,7 @@ mod tests {
         };
         *lock_recover(&super::audio::TEST_DIRECT_DEVICE) = Some(Arc::new(TestDevice {
             tuples: vec![tuple(8_000), tuple(16_000)],
+            dsd: Vec::new(),
         }));
         let render =
             |next: &ResolvedStream| {

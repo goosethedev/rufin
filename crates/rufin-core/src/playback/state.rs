@@ -219,7 +219,7 @@ struct RunContext {
     stalled: bool,
     bitstream: bool,
     verdict: Option<playback::OutputVerdict>,
-    held_format: Option<playback::OutputTuple>,
+    held_format: Option<playback::HeldFormat>,
     fixed_volume: bool,
     picture: Option<playback::PictureSize>,
     /// The tracks and chapters of the file that plays.

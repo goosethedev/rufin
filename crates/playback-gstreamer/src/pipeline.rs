@@ -3,7 +3,8 @@ use super::audio::{
     passthrough_allowed, release_direct_device,
 };
 use super::direct::{
-    DirectDevice, DirectOutput, burst_chain, bursts_for, caps_layout, lossy, output_bursts,
+    DirectDevice, DirectOutput, Undecoded, burst_chain, caps_layout, dsd_format, lossy,
+    output_bursts,
 };
 use super::engine::{
     GaplessPlayback, PipelineId, PreparedRun, SharedBackendState, Slot, WorkerInput,
@@ -23,8 +24,8 @@ pub(super) enum OutputMode {
     Graph,
     /// The shared output takes this compressed format undecoded.
     Bitstream(gst::Caps),
-    /// An output Rufin holds, taking each stream's decoded samples unchanged, or this
-    /// compressed format undecoded for the receiver behind it.
+    /// An output Rufin holds, taking each stream's decoded samples unchanged, or this format
+    /// undecoded: compressed for the receiver behind it, or DSD.
     Direct(Arc<dyn DirectDevice>, Option<gst::Caps>),
 }
 
@@ -1257,7 +1258,7 @@ impl PlayerPipeline {
 
     /// Each stream reaches the held output decoded, in the tuple resolved for it among those the
     /// output's settings allow, after the silence the output needs to lock; or the session's
-    /// compressed `format` passes undecoded.
+    /// `format` passes undecoded.
     fn install_direct_output(
         &mut self,
         device: &Arc<dyn DirectDevice>,
@@ -1268,16 +1269,16 @@ impl PlayerPipeline {
         self.set_lock_delay(
             device.lock_delay() + Duration::from_millis(settings.lock_delay_ms.into()),
         )?;
-        let bursts = format
+        let undecoded = format
             .map(|format| {
-                bursts_for(&**device, &offered, format, &settings.receiver_codecs)
-                    .ok_or("The output no longer takes this compressed audio")
+                Undecoded::of(&**device, &offered, format, settings)
+                    .ok_or("The output no longer takes this audio undecoded")
             })
             .transpose()?;
         let output = DirectOutput::new(
             device,
             offered.clone(),
-            bursts.as_ref(),
+            undecoded.as_ref(),
             &self.audio_output_name(),
         )?;
         let input = output
@@ -1304,7 +1305,9 @@ impl PlayerPipeline {
         let playbin = &self.native()?.0;
         playbin.set_property("audio-sink", output.element());
         self.set_undecoded_format(format)?;
-        lock_recover(&self.gapless).ends_with_stream = bursts.is_some();
+        // Bursts are packed for one stream; DSD goes on into a stream of the same DSD.
+        lock_recover(&self.gapless).ends_with_stream =
+            matches!(undecoded, Some(Undecoded::Bursts(_)));
         self.direct_output = Some(output);
         Ok(())
     }
@@ -1378,7 +1381,7 @@ impl PlayerPipeline {
                     let id = session.load(Ordering::Acquire);
                     started_session.swap(id, Ordering::AcqRel) == id
                 };
-                let (removed, allowed, bursts, active) = {
+                let (removed, allowed, held, active) = {
                     let shared = lock_recover(&shared);
                     let gapless = lock_recover(&gapless);
                     let loudness = match (&gapless.pending, queued) {
@@ -1403,30 +1406,34 @@ impl PlayerPipeline {
                                 loudness.as_ref(),
                             )
                         }),
-                        // A held output passes what the receiver behind it decodes.
-                        format.as_ref().zip(direct.as_ref()).is_some_and(
+                        // A held output passes what the receiver behind it decodes, and DSD.
+                        format.as_ref().zip(direct.as_ref()).and_then(
                             |(format, (offered, device))| {
-                                device.upgrade().is_some_and(|device| {
-                                    bursts_for(
-                                        &*device,
-                                        offered,
-                                        format,
-                                        &shared.settings.receiver_codecs,
-                                    )
-                                    .is_some()
-                                })
+                                Undecoded::of(
+                                    &*device.upgrade()?,
+                                    offered,
+                                    format,
+                                    &shared.settings,
+                                )
                             },
                         ),
                         shared.active == slot,
                     )
                 };
-                let mut undecoded = bursts;
+                let mut undecoded = held.is_some();
                 let switch = format.as_ref().is_some_and(|format| match &direct {
                     // A queued lossless stream continues only where it resolves to the tuple
                     // playing; a lossy one always does, unless it passes undecoded.
-                    Some((offered, _)) => {
-                        bursts
-                            || (!lossy(format)
+                    Some((offered, _)) => match (&held, &passthrough) {
+                        // DSD goes on in the session that plays the same DSD.
+                        (Some(Undecoded::Dsd(_)), Some(playing)) => {
+                            dsd_format(playing) != dsd_format(format)
+                        }
+                        // Anything else undecoded starts a session, and a decoded stream ends
+                        // an undecoded one.
+                        (Some(_), _) | (None, Some(_)) => true,
+                        (None, None) => {
+                            !lossy(format)
                                 && caps_layout(format)
                                     .and_then(|(rate, channels)| {
                                         OutputTuple::resolve(offered, rate, channels)
@@ -1440,8 +1447,9 @@ impl PlayerPipeline {
                                     )
                                     .is_some_and(|(next, (rate, channels))| {
                                         next.rate != rate || next.channels != channels
-                                    }))
-                    }
+                                    })
+                        }
+                    },
                     None => {
                         undecoded = allowed
                             && output.upgrade().is_some_and(|output| {

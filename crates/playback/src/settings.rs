@@ -238,6 +238,10 @@ pub struct BitPerfectOptions {
     /// those formats pass to it undecoded.
     #[serde(default)]
     pub receiver_codecs: Vec<crate::ReceiverCodec>,
+    /// The converter behind it reads DSD packed into PCM samples (DoP), as its user says: no
+    /// output can tell. DSD the output doesn't take as DSD itself then passes packed.
+    #[serde(default)]
+    pub dop: bool,
     /// A USB output that came up in its basic profile plays in its full mode, with more rates.
     #[serde(default)]
     pub full_mode: bool,

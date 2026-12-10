@@ -1,5 +1,5 @@
 use crate::{
-    AudioQuality, DecodedFormat, LoudnessNormalization, LoudnessNormalizationScope, OutputTuple,
+    AudioQuality, DecodedFormat, HeldFormat, LoudnessNormalization, LoudnessNormalizationScope,
     PlaybackSettings, VolumeScale,
 };
 use audio_processing::ResolvedStream;
@@ -177,6 +177,8 @@ pub struct BackendAudioSettings {
     pub lock_delay_ms: u32,
     /// What the receiver behind the held output decodes, where the output can't tell.
     pub receiver_codecs: Vec<crate::ReceiverCodec>,
+    /// The converter behind the held output reads DSD packed into PCM samples (DoP).
+    pub dop: bool,
     /// The held output plays in its full mode, where it has a basic one beside it.
     pub full_mode: bool,
 }
@@ -214,6 +216,7 @@ impl From<PlaybackSettings> for BackendAudioSettings {
             bit_perfect_left_out: held.left_out_rates,
             lock_delay_ms: held.lock_delay_ms,
             receiver_codecs: held.receiver_codecs,
+            dop: held.dop,
             full_mode: held.full_mode && !settings.full_mode_blocked,
         }
     }
@@ -390,13 +393,13 @@ pub enum BackendEvent {
         run: RunId,
         active: bool,
     },
-    /// An output Rufin holds plays this run: what its stream decodes to, the tuple the output
-    /// takes and, once it runs, what the hardware reports.
+    /// An output Rufin holds plays this run: what its stream decodes to, what the output plays
+    /// it as and, once it runs, what the hardware reports.
     DirectOutput {
         run: RunId,
         decoded: DecodedFormat,
-        output: OutputTuple,
-        readback: Option<OutputTuple>,
+        output: HeldFormat,
+        readback: Option<HeldFormat>,
         /// The output has a level of its own, which Rufin's volume sets.
         own_volume: bool,
         /// Compressed audio passes to the receiver with its core only.

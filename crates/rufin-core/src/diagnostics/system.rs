@@ -193,6 +193,7 @@ fn playback(products: &ProductHandles) -> Vec<InformationRow> {
                         (!rates.is_empty()).then(|| format!("skips {}", rates.join(", "))),
                         Some(format!("lock delay {} ms", options.lock_delay_ms)),
                         (!codecs.is_empty()).then(|| format!("passthrough {}", codecs.join(", "))),
+                        options.dop.then(|| "DSD as DoP".to_owned()),
                     ]
                     .into_iter()
                     .flatten(),
