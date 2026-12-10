@@ -34,14 +34,18 @@
   "prHourlyLimit": 0,
   "packageRules": [
     {
-      "description": "Regenerate the Linux Cargo workspace and Flatpak cargo sources after Rust dependency updates.",
+      "description": "Regenerate the Linux Cargo workspace, Flatpak cargo sources and the Japanese dictionary pin after Rust dependency updates.",
       "matchManagers": ["cargo"],
       "postUpgradeTasks": {
-        "commands": ["cargo run --locked -p xtask -- generate flatpak-sources"],
+        "commands": [
+          "cargo run --locked -p xtask -- generate flatpak-sources",
+          "cargo run --locked -p japanese-dictionary"
+        ],
         "fileFilters": [
           "packaging/flatpak/cargo-sources.json",
           "packaging/linux/Cargo.toml",
-          "packaging/linux/Cargo.lock"
+          "packaging/linux/Cargo.lock",
+          "crates/lyrics/src/dictionary.rs"
         ],
         "executionMode": "branch"
       }

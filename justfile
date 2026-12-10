@@ -432,6 +432,7 @@ _generate:
     @cargo fmt --all
     @cargo run --locked -p xtask -- generate i18n-template
     @cargo run --locked -p xtask -- generate flatpak-sources
+    @cargo run --locked -q -p japanese-dictionary
 
 # Check the commits since BASE: whitespace, dependency policy, formatting, the translation template, and Clippy and unused dependencies for the crates they touch.
 lint base="origin/master":
