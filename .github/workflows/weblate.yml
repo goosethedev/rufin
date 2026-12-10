@@ -26,6 +26,13 @@ jobs:
           set -euo pipefail
           number="$(gh pr list --repo "$GITHUB_REPOSITORY" --author weblate --base master --state open \
             --json number,headRefOid --jq ".[] | select(.headRefOid == \"$HEAD_SHA\") | .number")"
-          if [[ -n "$number" ]]; then
-            gh pr merge --auto --repo "$GITHUB_REPOSITORY" "$number"
+          [[ -n "$number" ]] || exit 0
+          # The queue runs the PR's own workflows with secrets, so anything beyond the catalogs waits
+          # for review.
+          other="$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$number/files" \
+            --jq '.[] | .filename, (.previous_filename // empty) | select(startswith("locales/") | not)')"
+          if [[ -n "$other" ]]; then
+            printf 'Not queued, it changes files outside locales/:\n%s\n' "$other"
+            exit 0
           fi
+          gh pr merge --auto --repo "$GITHUB_REPOSITORY" "$number"
