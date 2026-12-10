@@ -240,21 +240,9 @@ class RufinService : MediaLibraryService() {
         runtimeJob = scope.launch { runRuntime() }
     }
 
-    /** The device and how the app came onto it, for the log's system information. */
-    private fun androidSystem(): AndroidSystem {
-        val installer = try {
-            if (Build.VERSION.SDK_INT >= 30) packageManager.getInstallSourceInfo(packageName).installingPackageName
-            else @Suppress("DEPRECATION") packageManager.getInstallerPackageName(packageName)
-        } catch (_: Exception) { null }
-        val store = when (installer) {
-            null, "com.google.android.packageinstaller", "com.android.packageinstaller" -> null
-            "org.fdroid.fdroid", "org.fdroid.basic" -> "F-Droid"
-            "com.android.vending" -> "Google Play"
-            else -> installer
-        }
-        return AndroidSystem("Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})",
-            "${Build.MANUFACTURER} ${Build.MODEL}", if (store == null) "APK" else "APK ($store)")
-    }
+    /** The device, for the log's system information. */
+    private fun androidSystem() = AndroidSystem("Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})",
+        "${Build.MANUFACTURER} ${Build.MODEL}")
 
     // Playback holds the wake lock for as long as it plays and releases it when it stops.
     @SuppressLint("WakelockTimeout")
