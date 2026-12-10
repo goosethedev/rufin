@@ -87,6 +87,9 @@ pub struct PreparedStream {
     pub artwork_path: Option<Arc<PathBuf>>,
     /// The stream is a video's: its picture can play.
     pub video: bool,
+    /// The file holds a video track, whether its picture plays or not. Looked at for a track
+    /// that plays next.
+    pub video_track: bool,
     /// The video's text subtitles show as its lyrics: of the file's own tracks, the player
     /// picks by itself only those it draws as pictures or typeset.
     pub lyrics_subtitles: bool,
@@ -102,6 +105,7 @@ impl PreparedStream {
             row: None,
             artwork_path: None,
             video: false,
+            video_track: false,
             lyrics_subtitles: false,
             tracks: TrackChoice::default(),
         }

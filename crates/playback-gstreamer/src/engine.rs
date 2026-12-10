@@ -3916,12 +3916,13 @@ fn gapless_uses_separate_pipeline(
     next: &PreparedNext,
     several_streams: bool,
 ) -> bool {
-    // A video, and a file of several streams, plays in a player of its own. playbin makes and
-    // takes away an output for each kind of stream a queued file has while the file before
-    // still plays, which stops the player where the two differ. uridecodebin3 (1.28, main)
-    // switches over on each of the queued file's streams at once and releases an input the
-    // queued file leaves over twice.
-    (current.stream.video || next.stream.video || several_streams)
+    // A video, a file that holds a video track, and a file of several streams, play in a
+    // player of its own. playbin makes and takes away an output for each kind of stream a
+    // queued file has while the file before still plays, which stops the player where the two
+    // differ: it picks a queued file's video track whether its picture plays or not.
+    // uridecodebin3 (1.28, main) switches over on each of the queued file's streams at once
+    // and releases an input the queued file leaves over twice.
+    (current.stream.video || next.stream.video || next.stream.video_track || several_streams)
         || (current.stream.window().is_some() || next.stream.window().is_some())
             && (current.stream.window().is_none() || current.stream.uri() != next.stream.uri())
 }

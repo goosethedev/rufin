@@ -329,6 +329,7 @@ pub use file::playlist::{
     PlaylistFolders, import_document_playlist_file, import_local_playlist_file,
     playlist_file_is_non_audio, playlist_file_revision,
 };
+pub use file::remote::reader::holds_video_track;
 pub use file::remote::scan::PARSER_VERSION as REMOTE_PARSER_VERSION;
 pub use file::remote::smb::list_smb_shares;
 pub use file::remote::webdav::nextcloud::authorize_nextcloud;
