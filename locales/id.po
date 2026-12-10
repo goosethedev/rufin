@@ -4111,9 +4111,6 @@ msgstr "Gain output"
 msgid "Output"
 msgstr "Gain output"
 
-msgid "Override server recommendations"
-msgstr "Timpa rekomendasi server"
-
 msgid "Overview"
 msgstr "Ringkasan"
 
@@ -4216,9 +4213,6 @@ msgstr "Putar Berikutnya (acak)"
 
 msgid "Play Next"
 msgstr "Putar Berikutnya"
-
-msgid "Play Rufin's picks instead of the server's own"
-msgstr "Putar pilihan Rufin daripada pilihan server"
 
 #, fuzzy
 #| msgid "Now Playing"
@@ -5312,6 +5306,11 @@ msgid "Server prefix doesn't match"
 msgstr "Awalan server tidak cocok"
 
 #, fuzzy
+#| msgid "Override server recommendations"
+msgid "Server recommendations"
+msgstr "Timpa rekomendasi server"
+
+#, fuzzy
 msgid "Server"
 msgstr "Server"
 
@@ -5346,6 +5345,9 @@ msgid "Shadow"
 msgstr ""
 
 msgid "Share invite"
+msgstr ""
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
 msgstr ""
 
 msgid "Share"
@@ -7007,6 +7009,9 @@ msgstr ""
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr ""
+
+#~ msgid "Play Rufin's picks instead of the server's own"
+#~ msgstr "Putar pilihan Rufin daripada pilihan server"
 
 #~ msgid "Local imports and access"
 #~ msgstr "Impor dan akses lokal"

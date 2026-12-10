@@ -4520,11 +4520,6 @@ msgstr ""
 msgid "Output"
 msgstr ""
 
-#, fuzzy
-#| msgid "Use Jellyfin Instant Mix for recommendations"
-msgid "Override server recommendations"
-msgstr "Pro doporučení použijte Jellyfin Instant Mix"
-
 msgid "Overview"
 msgstr "Přehled"
 
@@ -4636,9 +4631,6 @@ msgstr "Přehrát další"
 
 msgid "Play Next"
 msgstr "Přehrát další"
-
-msgid "Play Rufin's picks instead of the server's own"
-msgstr ""
 
 #, fuzzy
 #| msgid "New Playlist"
@@ -5890,6 +5882,11 @@ msgstr "Server je nedostupný"
 msgid "Server prefix doesn't match"
 msgstr "Prefix serveru se neshoduje"
 
+#, fuzzy
+#| msgid "Use Jellyfin Instant Mix for recommendations"
+msgid "Server recommendations"
+msgstr "Pro doporučení použijte Jellyfin Instant Mix"
+
 msgid "Server"
 msgstr "Server"
 
@@ -5935,6 +5932,9 @@ msgstr ""
 #| msgid "Shared secret"
 msgid "Share invite"
 msgstr "Sdílený tajný klíč"
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
+msgstr ""
 
 msgid "Share"
 msgstr ""

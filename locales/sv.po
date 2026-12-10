@@ -3788,9 +3788,6 @@ msgstr "Utgångsförstärkning"
 msgid "Output"
 msgstr "Utgång"
 
-msgid "Override server recommendations"
-msgstr "Åsidosätt serverns rekommendationer"
-
 msgid "Overview"
 msgstr "Översikt"
 
@@ -3888,9 +3885,6 @@ msgstr "Spela upp härnäst (blanda)"
 
 msgid "Play Next"
 msgstr "Spela upp härnäst"
-
-msgid "Play Rufin's picks instead of the server's own"
-msgstr "Spela upp Rufins urval i stället för serverns eget"
 
 msgid "Play again"
 msgstr "Spela upp igen"
@@ -4887,6 +4881,11 @@ msgstr "Servern går inte att nå"
 msgid "Server prefix doesn't match"
 msgstr "Serverprefixet matchar inte"
 
+#, fuzzy
+#| msgid "Override server recommendations"
+msgid "Server recommendations"
+msgstr "Åsidosätt serverns rekommendationer"
+
 msgid "Server"
 msgstr "Server"
 
@@ -4918,6 +4917,9 @@ msgstr "Skugga"
 
 msgid "Share invite"
 msgstr "Dela inbjudan"
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
+msgstr ""
 
 msgid "Share"
 msgstr "Dela"
@@ -6462,3 +6464,6 @@ msgstr "Det automatiska uppdateringsalternativet för {app_name} är ogiltigt."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Välkommen till Rufin-installationen"
+
+#~ msgid "Play Rufin's picks instead of the server's own"
+#~ msgstr "Spela upp Rufins urval i stället för serverns eget"

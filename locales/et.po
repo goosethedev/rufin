@@ -3910,9 +3910,6 @@ msgstr "Väljundi võimendustegur"
 msgid "Output"
 msgstr "Väljundi võimendustegur"
 
-msgid "Override server recommendations"
-msgstr "Sürjuta/asenda serveri soovutused"
-
 msgid "Overview"
 msgstr "Ülevaade"
 
@@ -4014,9 +4011,6 @@ msgstr "Esita järgmisena (segatuna)"
 
 msgid "Play Next"
 msgstr "Esita järgmisena"
-
-msgid "Play Rufin's picks instead of the server's own"
-msgstr "Serveri valikute asemel esita Rufini omi"
 
 #, fuzzy
 #| msgid "Playing"
@@ -5113,6 +5107,11 @@ msgstr "Server pole leitav"
 msgid "Server prefix doesn't match"
 msgstr "Serveri prefiks ei klapi"
 
+#, fuzzy
+#| msgid "Override server recommendations"
+msgid "Server recommendations"
+msgstr "Sürjuta/asenda serveri soovutused"
+
 msgid "Server"
 msgstr "Server"
 
@@ -5150,6 +5149,9 @@ msgstr "Vari"
 #| msgid "Shared file size"
 msgid "Share invite"
 msgstr "Jagatud failisuurus"
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
+msgstr ""
 
 msgid "Share"
 msgstr "Jaga"
@@ -6896,6 +6898,9 @@ msgstr "Rakenduse automaatse uuenduse seadistus on vigane: {app_name}."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Tere tulemast, see on Rufini paigaldusprogramm"
+
+#~ msgid "Play Rufin's picks instead of the server's own"
+#~ msgstr "Serveri valikute asemel esita Rufini omi"
 
 #~ msgid "Local imports and access"
 #~ msgstr "Kohalik importimine ja ligipääs"

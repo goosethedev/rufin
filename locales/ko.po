@@ -3628,9 +3628,6 @@ msgstr ""
 msgid "Output"
 msgstr ""
 
-msgid "Override server recommendations"
-msgstr ""
-
 msgid "Overview"
 msgstr ""
 
@@ -3725,9 +3722,6 @@ msgid "Play Next (shuffled)"
 msgstr ""
 
 msgid "Play Next"
-msgstr ""
-
-msgid "Play Rufin's picks instead of the server's own"
 msgstr ""
 
 msgid "Play again"
@@ -4723,6 +4717,9 @@ msgstr ""
 msgid "Server prefix doesn't match"
 msgstr ""
 
+msgid "Server recommendations"
+msgstr ""
+
 msgid "Server"
 msgstr ""
 
@@ -4752,6 +4749,9 @@ msgid "Shadow"
 msgstr ""
 
 msgid "Share invite"
+msgstr ""
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
 msgstr ""
 
 msgid "Share"

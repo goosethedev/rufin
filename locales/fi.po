@@ -4073,11 +4073,6 @@ msgstr ""
 msgid "Output"
 msgstr ""
 
-#, fuzzy
-#| msgid "Server Actions"
-msgid "Override server recommendations"
-msgstr "Palvelimen toiminnot"
-
 msgid "Overview"
 msgstr "Yhteenveto"
 
@@ -4183,9 +4178,6 @@ msgstr "Toista seuraava"
 
 msgid "Play Next"
 msgstr "Toista seuraava"
-
-msgid "Play Rufin's picks instead of the server's own"
-msgstr ""
 
 #, fuzzy
 #| msgid "Playing"
@@ -5362,6 +5354,11 @@ msgstr ""
 msgid "Server prefix doesn't match"
 msgstr ""
 
+#, fuzzy
+#| msgid "Server Actions"
+msgid "Server recommendations"
+msgstr "Palvelimen toiminnot"
+
 msgid "Server"
 msgstr "Palvelin"
 
@@ -5402,6 +5399,9 @@ msgstr ""
 #| msgid "Shared secret"
 msgid "Share invite"
 msgstr "Jaettu salaisuus"
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
+msgstr ""
 
 msgid "Share"
 msgstr ""
