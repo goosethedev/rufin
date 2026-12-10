@@ -29,7 +29,9 @@ pub(super) struct AudioGraph {
     // Crossfade gain stays apart from user volume, mute and status fades.
     transition: BaseTransform,
     transition_curve: controller::InterpolationControlSource,
+    /// Where each curve's next change starts: the end of the last buffer its element took in.
     gain_frontier: Arc<AtomicU64>,
+    transition_frontier: Arc<AtomicU64>,
     audio_output: Option<String>,
     processing_output: String,
     state: Arc<Mutex<AudioGraphState>>,
@@ -141,47 +143,8 @@ impl AudioGraph {
             &output,
         ])
         .map_err(|error| error.to_string())?;
-        let gain_frontier = Arc::new(AtomicU64::new(0));
-        let frontier = Arc::clone(&gain_frontier);
-        let curves = [
-            (gain.downgrade(), gain_curve.clone()),
-            (transition.downgrade(), transition_curve.clone()),
-        ];
-        gain.static_pad("src").expect("gain output").add_probe(
-            gst::PadProbeType::EVENT_DOWNSTREAM | gst::PadProbeType::BUFFER,
-            move |pad, info| {
-                if let Some(event) = info.event()
-                    && let gst::EventView::Segment(segment) = event.view()
-                    && let Some(segment) = segment.segment().downcast_ref::<gst::ClockTime>()
-                {
-                    let previous = gst::ClockTime::from_nseconds(frontier.load(Ordering::Acquire));
-                    let start = segment
-                        .position()
-                        .and_then(|position| segment.to_stream_time(position))
-                        .unwrap_or(gst::ClockTime::ZERO);
-                    for (element, curve) in &curves {
-                        if element
-                            .upgrade()
-                            .is_some_and(|element| element.has_active_control_bindings())
-                        {
-                            move_curve(curve, previous, start);
-                        }
-                    }
-                    frontier.store(start.nseconds(), Ordering::Release);
-                }
-                if let Some(buffer) = info.buffer()
-                    && let Some(segment) = pad.sticky_event::<gst::event::Segment>(0)
-                    && let Some(segment) = segment.segment().downcast_ref::<gst::ClockTime>()
-                    && let Some(start) = buffer.pts().and_then(|pts| segment.to_stream_time(pts))
-                {
-                    frontier.store(
-                        (start + buffer.duration().unwrap_or(gst::ClockTime::ZERO)).nseconds(),
-                        Ordering::Release,
-                    );
-                }
-                gst::PadProbeReturn::Ok
-            },
-        );
+        let gain_frontier = curve_frontier(&gain, &gain_curve);
+        let transition_frontier = curve_frontier(&transition, &transition_curve);
         let tempo = prepare_tempo(settings, playback_rate, None)?;
         apply_tempo(&tempo_bin, None, tempo.as_ref());
         let loudness = make_element("volume", "rufin-loudness-normalization")?;
@@ -239,6 +202,7 @@ impl AudioGraph {
             transition,
             transition_curve,
             gain_frontier,
+            transition_frontier,
             audio_output: settings.audio_output.clone(),
             processing_output: format!(
                 "local:{}",
@@ -253,6 +217,7 @@ impl AudioGraph {
             tracing::warn!(%error,"Could not reset audio processing");
         }
         self.gain_frontier.store(0, Ordering::Release);
+        self.transition_frontier.store(0, Ordering::Release);
         self.gain.set_control_binding_disabled("volume", true);
         self.gain_curve.unset_all();
         self.transition.set_control_binding_disabled("volume", true);
@@ -345,7 +310,7 @@ impl AudioGraph {
         end: Option<gst::ClockTime>,
     ) {
         const STEPS: u64 = 16;
-        let start = gst::ClockTime::from_nseconds(self.gain_frontier.load(Ordering::Acquire));
+        let start = gst::ClockTime::from_nseconds(self.transition_frontier.load(Ordering::Acquire));
         let duration = gst::ClockTime::try_from(duration).expect("fade duration");
         let duration = end
             .map_or(duration, |end| duration.min(end.saturating_sub(start)))
@@ -1307,6 +1272,53 @@ fn controlled_volume(
 }
 
 // A new segment moves the rest of an envelope from the old stream position to the new one.
+/// Tracks the end of the last buffer `element` took in, and moves its curve with a new segment.
+/// A buffer the element is still processing then lies wholly before a change starting there,
+/// and GStreamer's volume keeps its plain volume for a buffer before a curve's first point.
+fn curve_frontier(
+    element: &BaseTransform,
+    curve: &controller::InterpolationControlSource,
+) -> Arc<AtomicU64> {
+    let frontier = Arc::new(AtomicU64::new(0));
+    let probe_frontier = Arc::clone(&frontier);
+    let (weak, curve) = (element.downgrade(), curve.clone());
+    element.static_pad("sink").expect("volume input").add_probe(
+        gst::PadProbeType::EVENT_DOWNSTREAM | gst::PadProbeType::BUFFER,
+        move |pad, info| {
+            if let Some(event) = info.event()
+                && let gst::EventView::Segment(segment) = event.view()
+                && let Some(segment) = segment.segment().downcast_ref::<gst::ClockTime>()
+            {
+                let previous =
+                    gst::ClockTime::from_nseconds(probe_frontier.load(Ordering::Acquire));
+                let start = segment
+                    .position()
+                    .and_then(|position| segment.to_stream_time(position))
+                    .unwrap_or(gst::ClockTime::ZERO);
+                if weak
+                    .upgrade()
+                    .is_some_and(|element| element.has_active_control_bindings())
+                {
+                    move_curve(&curve, previous, start);
+                }
+                probe_frontier.store(start.nseconds(), Ordering::Release);
+            }
+            if let Some(buffer) = info.buffer()
+                && let Some(segment) = pad.sticky_event::<gst::event::Segment>(0)
+                && let Some(segment) = segment.segment().downcast_ref::<gst::ClockTime>()
+                && let Some(start) = buffer.pts().and_then(|pts| segment.to_stream_time(pts))
+            {
+                probe_frontier.store(
+                    (start + buffer.duration().unwrap_or(gst::ClockTime::ZERO)).nseconds(),
+                    Ordering::Release,
+                );
+            }
+            gst::PadProbeReturn::Ok
+        },
+    );
+    frontier
+}
+
 fn move_curve(
     curve: &controller::InterpolationControlSource,
     from: gst::ClockTime,
