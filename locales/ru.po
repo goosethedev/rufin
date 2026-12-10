@@ -3935,6 +3935,11 @@ msgstr ""
 msgid "Other releases"
 msgstr "Другие выпуски"
 
+#, fuzzy
+#| msgid "Genre tracks"
+msgid "Other tracks"
+msgstr "Треки по жанрам"
+
 msgid "Otherwise automatic downloads wait for Wi-Fi"
 msgstr ""
 "В противном случае автоматические загрузки будут ждать подключения к Wi-Fi"

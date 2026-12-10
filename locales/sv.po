@@ -3771,6 +3771,11 @@ msgstr "Storlek på övriga rader (%)"
 msgid "Other releases"
 msgstr "Övriga utgåvor"
 
+#, fuzzy
+#| msgid "Genre tracks"
+msgid "Other tracks"
+msgstr "Genre-spår"
+
 msgid "Otherwise automatic downloads wait for Wi-Fi"
 msgstr "Annars väntar automatiska nedladdningar tills Wi-Fi används"
 

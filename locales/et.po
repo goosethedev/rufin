@@ -3891,6 +3891,11 @@ msgstr ""
 msgid "Other releases"
 msgstr "Muud versioonid"
 
+#, fuzzy
+#| msgid "Genre tracks"
+msgid "Other tracks"
+msgstr "Žanri lood"
+
 msgid "Otherwise automatic downloads wait for Wi-Fi"
 msgstr "Muul juhul automaatsed allalaadimised ootavad WiFi võrgu lisandumist"
 

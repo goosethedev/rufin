@@ -4056,6 +4056,11 @@ msgstr ""
 msgid "Other releases"
 msgstr "Muut julkaisut"
 
+#, fuzzy
+#| msgid "Search Lyrics"
+msgid "Other tracks"
+msgstr "Hae sanoituksia"
+
 msgid "Otherwise automatic downloads wait for Wi-Fi"
 msgstr ""
 
@@ -7406,11 +7411,6 @@ msgstr "Tervetuloa Rufinin asennukseen"
 #~| msgid "Server Library"
 #~ msgid "Search library"
 #~ msgstr "Palvelinkirjasto"
-
-#, fuzzy
-#~| msgid "Search Lyrics"
-#~ msgid "Search tracks"
-#~ msgstr "Hae sanoituksia"
 
 #~ msgid "Remove from Pins"
 #~ msgstr "Poista kiinnityksistä"
