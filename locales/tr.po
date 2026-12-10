@@ -3869,9 +3869,6 @@ msgstr "Çıkış kazancı"
 msgid "Output"
 msgstr "Çıkış"
 
-msgid "Override server recommendations"
-msgstr "Sunucu önerilerini geçersiz kıl"
-
 msgid "Overview"
 msgstr "Özet"
 
@@ -3972,9 +3969,6 @@ msgstr "Sıradaki Çal (karışık)"
 
 msgid "Play Next"
 msgstr "Sıradaki Çal"
-
-msgid "Play Rufin's picks instead of the server's own"
-msgstr "Sunucunun kendi seçimleri yerine Rufin'in seçimlerini çal"
 
 #, fuzzy
 #| msgid "Playing"
@@ -5002,6 +4996,11 @@ msgstr "Sunucuya ulaşılamıyor"
 msgid "Server prefix doesn't match"
 msgstr "Sunucu öneki eşleşmiyor"
 
+#, fuzzy
+#| msgid "Override server recommendations"
+msgid "Server recommendations"
+msgstr "Sunucu önerilerini geçersiz kıl"
+
 msgid "Server"
 msgstr "Sunucu"
 
@@ -5033,6 +5032,9 @@ msgstr "Gölge"
 
 msgid "Share invite"
 msgstr "Daveti paylaş"
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
+msgstr ""
 
 msgid "Share"
 msgstr "Paylaş"
@@ -6649,6 +6651,9 @@ msgstr "{app_name} otomatik güncelleme seçeneği geçersiz."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Rufin Kurulumuna Hoş Geldiniz"
+
+#~ msgid "Play Rufin's picks instead of the server's own"
+#~ msgstr "Sunucunun kendi seçimleri yerine Rufin'in seçimlerini çal"
 
 #~ msgid "Local imports and access"
 #~ msgstr "Yerel içe aktarmalar ve erişim"

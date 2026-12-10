@@ -3953,9 +3953,6 @@ msgstr "Выходное усиление"
 msgid "Output"
 msgstr "Вывод"
 
-msgid "Override server recommendations"
-msgstr "Отменить рекомендации сервера"
-
 msgid "Overview"
 msgstr "Обзор"
 
@@ -4059,9 +4056,6 @@ msgstr "Воспроизвести следующим (в случайном п�
 
 msgid "Play Next"
 msgstr "Воспроизвести следующим"
-
-msgid "Play Rufin's picks instead of the server's own"
-msgstr "Воспроизвести подборки Rufin вместо подборок сервера"
 
 #, fuzzy
 #| msgid "Playing"
@@ -5101,6 +5095,11 @@ msgstr "Выбор недоступен"
 msgid "Server prefix doesn't match"
 msgstr "Префикс сервера не совпадает"
 
+#, fuzzy
+#| msgid "Override server recommendations"
+msgid "Server recommendations"
+msgstr "Отменить рекомендации сервера"
+
 msgid "Server"
 msgstr "Сервер"
 
@@ -5133,6 +5132,9 @@ msgstr "Тень"
 
 msgid "Share invite"
 msgstr "Поделиться приглашением"
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
+msgstr ""
 
 msgid "Share"
 msgstr "Поделиться"
@@ -6817,6 +6819,9 @@ msgstr "Параметр автоматического обновления {ap
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Добро пожаловать в программу установки Rufin"
+
+#~ msgid "Play Rufin's picks instead of the server's own"
+#~ msgstr "Воспроизвести подборки Rufin вместо подборок сервера"
 
 #~ msgid "Local imports and access"
 #~ msgstr "Локальные источники и доступ к ним"

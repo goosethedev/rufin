@@ -3643,9 +3643,6 @@ msgstr "輸出增益"
 msgid "Output"
 msgstr "輸出"
 
-msgid "Override server recommendations"
-msgstr ""
-
 msgid "Overview"
 msgstr "總覽"
 
@@ -3743,9 +3740,6 @@ msgstr "下一首播放 (隨機)"
 
 msgid "Play Next"
 msgstr "接續播放"
-
-msgid "Play Rufin's picks instead of the server's own"
-msgstr ""
 
 msgid "Play again"
 msgstr "再次播放"
@@ -4739,6 +4733,11 @@ msgstr ""
 msgid "Server prefix doesn't match"
 msgstr ""
 
+#, fuzzy
+#| msgid "Server Actions"
+msgid "Server recommendations"
+msgstr "伺服器操作"
+
 msgid "Server"
 msgstr ""
 
@@ -4769,6 +4768,9 @@ msgstr "倒影"
 
 msgid "Share invite"
 msgstr "分享邀請"
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
+msgstr ""
 
 msgid "Share"
 msgstr "分享"

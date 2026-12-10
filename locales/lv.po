@@ -4430,11 +4430,6 @@ msgstr ""
 msgid "Output"
 msgstr ""
 
-#, fuzzy
-#| msgid "Use Instant Mix for recommendations"
-msgid "Override server recommendations"
-msgstr "Izmantot funkciju Instant Mix”, lai saņemtu ieteikumus"
-
 msgid "Overview"
 msgstr "Pārskats"
 
@@ -4540,9 +4535,6 @@ msgstr "Atskaņot nākamo (jauktā secībā)"
 
 msgid "Play Next"
 msgstr "Atskaņot nākamo"
-
-msgid "Play Rufin's picks instead of the server's own"
-msgstr ""
 
 #, fuzzy
 #| msgid "New Playlist"
@@ -5732,6 +5724,11 @@ msgstr "Serveris nav pieejams"
 msgid "Server prefix doesn't match"
 msgstr "Servera prefikss neatbilst"
 
+#, fuzzy
+#| msgid "Use Instant Mix for recommendations"
+msgid "Server recommendations"
+msgstr "Izmantot funkciju Instant Mix”, lai saņemtu ieteikumus"
+
 msgid "Server"
 msgstr "Serveris"
 
@@ -5773,6 +5770,9 @@ msgstr ""
 #| msgid "Shared secret"
 msgid "Share invite"
 msgstr "Slepenā atslēga"
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
+msgstr ""
 
 msgid "Share"
 msgstr "Dalīties"

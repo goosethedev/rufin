@@ -3778,9 +3778,6 @@ msgstr "输出增益"
 msgid "Output"
 msgstr "输出"
 
-msgid "Override server recommendations"
-msgstr "覆盖服务器推荐"
-
 msgid "Overview"
 msgstr "概览"
 
@@ -3880,9 +3877,6 @@ msgstr "下一首播放 (随机)"
 
 msgid "Play Next"
 msgstr "下一首播放"
-
-msgid "Play Rufin's picks instead of the server's own"
-msgstr "播放 Rufin 的推荐，而非服务器的"
 
 #, fuzzy
 #| msgid "Playing"
@@ -4910,6 +4904,11 @@ msgstr "无法连接服务器"
 msgid "Server prefix doesn't match"
 msgstr "服务器前缀不匹配"
 
+#, fuzzy
+#| msgid "Override server recommendations"
+msgid "Server recommendations"
+msgstr "覆盖服务器推荐"
+
 msgid "Server"
 msgstr "服务器"
 
@@ -4940,6 +4939,9 @@ msgstr "阴影"
 
 msgid "Share invite"
 msgstr "分享邀请"
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
+msgstr ""
 
 msgid "Share"
 msgstr "分享"
@@ -6557,6 +6559,9 @@ msgstr "{app_name} 的自动更新选项不可用。"
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "欢迎使用 Rufin 安装程序"
+
+#~ msgid "Play Rufin's picks instead of the server's own"
+#~ msgstr "播放 Rufin 的推荐，而非服务器的"
 
 #~ msgid "Local imports and access"
 #~ msgstr "本地导入与访问授权"

@@ -3976,9 +3976,6 @@ msgstr "Ganho de saída"
 msgid "Output"
 msgstr "Ganho de saída"
 
-msgid "Override server recommendations"
-msgstr "Usar Instant Mix para recomendações"
-
 msgid "Overview"
 msgstr "Visão geral"
 
@@ -4080,10 +4077,6 @@ msgstr "Reproduzir em seguida (aleatório)"
 
 msgid "Play Next"
 msgstr "Reproduzir em seguida"
-
-msgid "Play Rufin's picks instead of the server's own"
-msgstr ""
-"Reproduzir as seleções do Rufin em vez das seleções do próprio servidor"
 
 #, fuzzy
 #| msgid "Playing"
@@ -5132,6 +5125,11 @@ msgstr "O servidor está inacessível"
 msgid "Server prefix doesn't match"
 msgstr "O prefixo do servidor não corresponde"
 
+#, fuzzy
+#| msgid "Override server recommendations"
+msgid "Server recommendations"
+msgstr "Usar Instant Mix para recomendações"
+
 msgid "Server"
 msgstr "Servidor"
 
@@ -5165,6 +5163,9 @@ msgstr "Sombra"
 #| msgid "Shared file size"
 msgid "Share invite"
 msgstr "Tamanho de arquivo compartilhado"
+
+msgid "Share of the picks that come from the server; Rufin picks the rest"
+msgstr ""
 
 msgid "Share"
 msgstr "Compartilhar"
@@ -6841,6 +6842,10 @@ msgstr "A opção de atualização automática do {app_name} é inválida."
 msgctxt "Windows installer"
 msgid "Welcome to Rufin Setup"
 msgstr "Bem-vindo à configuração do Rufin"
+
+#~ msgid "Play Rufin's picks instead of the server's own"
+#~ msgstr ""
+#~ "Reproduzir as seleções do Rufin em vez das seleções do próprio servidor"
 
 #~ msgid "Local imports and access"
 #~ msgstr "Importações e acesso locais"
