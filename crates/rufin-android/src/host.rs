@@ -16,15 +16,13 @@ use rufin_core::{
 // Android ends the process without notice, so the log's guard is never dropped.
 static DIAGNOSTICS: OnceLock<(DiagnosticsHandle, LogGuard)> = OnceLock::new();
 
-/// What Android tells the app about the device and how the app came onto it.
+/// What Android tells the app about the device.
 #[derive(uniffi::Record)]
 pub struct AndroidSystem {
     /// The Android release and its API level.
     pub os: String,
     /// The device's maker and model.
     pub device: String,
-    /// The package and what installed it: `APK (F-Droid)`.
-    pub package: String,
 }
 
 /// Records what the app's Kotlin code logs. `false` when the log does not keep it, before it
@@ -234,7 +232,7 @@ impl AndroidRuntime {
                 Build::new(
                     build_info::VERSION,
                     build_info::DESCRIBE,
-                    &system.package,
+                    build_info::PACKAGE,
                     Client::Android,
                 ),
                 settings.load().ui.debug_logging,
