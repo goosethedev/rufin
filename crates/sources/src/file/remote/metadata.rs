@@ -14,19 +14,14 @@ impl FileSource {
         relative: &str,
         track: &mut crate::file::media::ScannedTrack,
     ) -> SourceResult<()> {
-        let mut candidates = self.lyrics_candidates(
+        // A CUE sheet's listing is of the sheet's folder, which need not be the audio's.
+        let candidates = self.lyrics_candidates(
             relative,
             &track.track.metadata.title,
             track.track.cue_path.is_some(),
+            siblings.filter(|_| track.track.cue_path.is_none()),
         );
         let input = self.input().await?;
-        if let Some(siblings) = siblings.filter(|_| track.track.cue_path.is_none()) {
-            let directory = relative.rsplit_once('/').map_or("", |(parent, _)| parent);
-            candidates.retain(|candidate| {
-                let (parent, name) = candidate.rsplit_once('/').unwrap_or(("", candidate));
-                parent != directory || siblings.contains(name)
-            });
-        }
         let sidecar = self.sidecar_lyrics(&input, &candidates).await?;
         let mut bundle = match sidecar {
             Some(text) => lyrics::lyrics_from_edited_text(&text),
@@ -113,7 +108,15 @@ impl FileSource {
         Ok(None)
     }
 
-    pub(crate) fn lyrics_candidates(&self, relative: &str, title: &str, cue: bool) -> Vec<String> {
+    /// The sidecar names for the file at `relative`; with `siblings`, the names a listing of
+    /// its folder found, only those that exist.
+    fn lyrics_candidates(
+        &self,
+        relative: &str,
+        title: &str,
+        cue: bool,
+        siblings: Option<&std::collections::BTreeSet<String>>,
+    ) -> Vec<String> {
         let (parent, name) = relative
             .rsplit_once('/')
             .map_or((String::new(), relative), |(parent, name)| {
@@ -124,6 +127,7 @@ impl FileSource {
             .filter(|stem| !stem.is_empty());
         lyrics::lyrics_sidecar_names(stem, title)
             .into_iter()
+            .filter(|name| siblings.is_none_or(|siblings| siblings.contains(name)))
             .map(|name| format!("{parent}{name}"))
             .collect()
     }
@@ -311,7 +315,30 @@ impl FileSource {
         let relative = self.relative(&file.path)?;
         let input = self.input().await?;
         let cue = playable.cue_path.is_some();
-        let candidates = self.lyrics_candidates(&relative, &track.metadata.title, cue);
+        // A share opens each name over the network, so its folder is listed once and only the
+        // sidecars there are read; documents resolve a name on the device.
+        let siblings = match input.input() {
+            FileInput::Smb(_) | FileInput::WebDav(_) => {
+                let directory = relative.rsplit_once('/').map_or("", |(parent, _)| parent);
+                let entries = crate::file::walk::FileSource::list(
+                    self,
+                    "",
+                    directory,
+                    &crate::file::walk::Entry::default(),
+                )
+                .await?;
+                Some(
+                    entries
+                        .into_iter()
+                        .filter(|entry| !entry.directory)
+                        .map(|entry| entry.name)
+                        .collect(),
+                )
+            }
+            FileInput::Documents(_) | FileInput::Link { .. } => None,
+        };
+        let candidates =
+            self.lyrics_candidates(&relative, &track.metadata.title, cue, siblings.as_ref());
         if let Some(text) = self.sidecar_lyrics(&input, &candidates).await? {
             return Ok(Some(text));
         }
