@@ -622,6 +622,8 @@ jobs:
       - cargo-deny
     if: always()
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
 
     steps:
       - name: Enforce selected jobs
@@ -642,6 +644,26 @@ jobs:
               exit 1
             fi
           done < <(jq -r '.[]' <<< "$SELECTED_JOBS")
+
+      # A job cancelled before its first step never got a runner. The queue would drop the PR for
+      # it, so it goes back in at the end instead; Retry reruns such jobs of other events' runs.
+      - name: Requeue a run that got no runner
+        if: failure() && github.event_name == 'merge_group'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          QUEUE_TOKEN: ${{ secrets.RENOVATE_TOKEN }}
+        run: |
+          set -euo pipefail
+          unstarted="$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" \
+            --jq '.jobs[] | select(.conclusion == "cancelled" and (.steps | length) == 0) | .name')"
+          [[ -n "$unstarted" ]] || exit 0
+          echo "No runner for: $unstarted"
+          number="${GITHUB_REF_NAME##*/pr-}"
+          number="${number%%-*}"
+          export GH_TOKEN="$QUEUE_TOKEN"
+          id="$(gh api "repos/$GITHUB_REPOSITORY/pulls/$number" --jq .node_id)"
+          gh api graphql --silent -f query="mutation { dequeuePullRequest(input: { id: \"$id\" }) { clientMutationId } }"
+          gh pr merge --auto --repo "$GITHUB_REPOSITORY" "$number"
 
   # A saved cache does not replace the entry it was restored from, so each lockfile or toolchain
   # change leaves stale copies that push the repository past its 10 GB. Eviction then drops
