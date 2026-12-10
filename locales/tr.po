@@ -1685,6 +1685,9 @@ msgstr "Özelleştir"
 msgid "Cut"
 msgstr "Kes"
 
+msgid "DSD over PCM (DoP)"
+msgstr ""
+
 msgid "DTS"
 msgstr ""
 
@@ -6201,6 +6204,9 @@ msgstr "Siz"
 msgid "Your API key"
 msgstr "API anahtarınız"
 
+msgid "Your DAC decodes"
+msgstr ""
+
 msgid "Your library is ready"
 msgstr "Kitaplığınız hazır"
 
@@ -6460,6 +6466,9 @@ msgid "{count} year ago"
 msgid_plural "{count} years ago"
 msgstr[0] "{count} yıl önce"
 msgstr[1] "{count} yıllar önce"
+
+msgid "{dsd} as DoP"
+msgstr ""
 
 msgid "{field} · Different across {count} track"
 msgid_plural "{field} · Different across {count} tracks"

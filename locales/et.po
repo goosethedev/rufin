@@ -1665,6 +1665,9 @@ msgstr "Kohenda"
 msgid "Cut"
 msgstr "Lõika"
 
+msgid "DSD over PCM (DoP)"
+msgstr ""
+
 msgid "DTS"
 msgstr ""
 
@@ -6426,6 +6429,9 @@ msgstr ""
 msgid "Your API key"
 msgstr "API võti"
 
+msgid "Your DAC decodes"
+msgstr ""
+
 #, fuzzy
 #| msgid "Cached library ready"
 msgid "Your library is ready"
@@ -6709,6 +6715,9 @@ msgid "{count} year ago"
 msgid_plural "{count} years ago"
 msgstr[0] "{count} aasta tagasi"
 msgstr[1] "{count} aastat tagasi"
+
+msgid "{dsd} as DoP"
+msgstr ""
 
 msgid "{field} · Different across {count} track"
 msgid_plural "{field} · Different across {count} tracks"

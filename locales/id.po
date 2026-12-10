@@ -1746,6 +1746,9 @@ msgstr "Kustomisasi"
 msgid "Cut"
 msgstr "Potong"
 
+msgid "DSD over PCM (DoP)"
+msgstr ""
+
 msgid "DTS"
 msgstr ""
 
@@ -6554,6 +6557,9 @@ msgstr ""
 msgid "Your API key"
 msgstr "Kunci API"
 
+msgid "Your DAC decodes"
+msgstr ""
+
 msgid "Your library is ready"
 msgstr "Pustaka anda siap"
 
@@ -6825,6 +6831,9 @@ msgid "{count} year ago"
 msgid_plural "{count} years ago"
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "{dsd} as DoP"
+msgstr ""
 
 msgid "{field} · Different across {count} track"
 msgid_plural "{field} · Different across {count} tracks"

@@ -1883,6 +1883,9 @@ msgstr "Pielāgots"
 msgid "Cut"
 msgstr "Izgriezt"
 
+msgid "DSD over PCM (DoP)"
+msgstr ""
+
 msgid "DTS"
 msgstr ""
 
@@ -7150,6 +7153,9 @@ msgstr ""
 msgid "Your API key"
 msgstr "API atslēga"
 
+msgid "Your DAC decodes"
+msgstr ""
+
 #, fuzzy
 #| msgid "Cached library ready"
 msgid "Your library is ready"
@@ -7468,6 +7474,9 @@ msgid_plural "{count} years ago"
 msgstr[0] "pirms {count} gadiem"
 msgstr[1] "pirms {count} gada"
 msgstr[2] "pirms {count} gadiem"
+
+msgid "{dsd} as DoP"
+msgstr ""
 
 msgid "{field} · Different across {count} track"
 msgid_plural "{field} · Different across {count} tracks"
