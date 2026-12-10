@@ -201,10 +201,7 @@ impl NativeFile {
                     true
                 };
                 tokio::task::spawn_blocking(move || {
-                    let mut draft = tags::read_metadata_input(
-                        reader,
-                        Path::new(&crate::file::documents::display_path(&relative)),
-                    )?;
+                    let mut draft = tags::read_metadata_input(reader, Path::new(&relative))?;
                     if !writable {
                         for field in &mut draft.fields {
                             field.writable = false;
@@ -1561,12 +1558,7 @@ impl NativeFile {
                 let files = source.file_source(Some(path)).ok_or(Error::Unavailable)?;
                 let relative = files.relative(hint.unwrap_or(path)).map_err(failure)?;
                 files
-                    .location(
-                        crate::file::documents::relative_parts(&relative)
-                            .0
-                            .rsplit_once('/')
-                            .map_or("", |(parent, _)| parent),
-                    )
+                    .location(relative.rsplit_once('/').map_or("", |(parent, _)| parent))
                     .map_err(failure)?
             }
         })
@@ -1627,9 +1619,7 @@ impl NativeFile {
             FileLocation::Remote { source, path } => {
                 let files = source.file_source(Some(path)).ok_or(Error::Unavailable)?;
                 let relative = files.relative(path).map_err(failure)?;
-                let relative = crate::file::remote::metadata::sidecar_path(
-                    crate::file::documents::relative_parts(&relative).0,
-                );
+                let relative = crate::file::remote::metadata::sidecar_path(&relative);
                 let input = files.input().await.map_err(failure)?;
                 let previous = match files.stat(&input, &relative).await {
                     Ok(file) => Some(file.revision),
@@ -1762,10 +1752,7 @@ impl NativeFile {
             FileLocation::Remote { source, path } => {
                 let files = source.file_source(Some(path)).ok_or(Error::Unavailable)?;
                 let relative = files.relative(hint.unwrap_or(path)).map_err(failure)?;
-                let directory = crate::file::documents::relative_parts(&relative)
-                    .0
-                    .rsplit_once('/')
-                    .map_or("", |(parent, _)| parent);
+                let directory = relative.rsplit_once('/').map_or("", |(parent, _)| parent);
                 let mut best = None;
                 let mut count = 0;
                 if hint.is_some() {
@@ -1773,8 +1760,8 @@ impl NativeFile {
                 } else {
                     files
                         .visit_files(directory, "", |(path, _)| {
-                            let display = crate::file::documents::relative_parts(&path).0;
-                            let name = display.rsplit('/').next().unwrap_or(display);
+                            let name = path.rsplit('/').next().unwrap_or(&path).to_owned();
+                            let name = name.as_str();
                             if crate::file::artwork::supported_image(Path::new(name))
                                 && (previous.is_some()
                                     || !crate::file::artwork::is_artist_image(name))
@@ -1813,9 +1800,7 @@ impl NativeFile {
                         storage: crate::ArtworkStorage::Folder,
                         change: crate::ArtworkChange::Replace(Arc::new(crate::ImageBytes {
                             bytes,
-                            content_type: crate::file::artwork::content_type(Path::new(
-                                crate::file::documents::relative_parts(current).0,
-                            )),
+                            content_type: crate::file::artwork::content_type(Path::new(current)),
                         })),
                     }
                 } else {
@@ -1823,11 +1808,7 @@ impl NativeFile {
                 };
                 let mut changed = Vec::new();
                 if let crate::ArtworkChange::Replace(image) = artwork.change {
-                    let name = current
-                        .as_deref()
-                        .map(crate::file::documents::relative_parts)
-                        .map(|(path, _)| Path::new(path))
-                        .and_then(Path::file_name);
+                    let name = current.as_deref().map(Path::new).and_then(Path::file_name);
                     let filename = tags::folder_artwork_filename(
                         name,
                         next.as_deref(),
@@ -1840,9 +1821,7 @@ impl NativeFile {
                     };
                     let destination = current
                         .as_ref()
-                        .filter(|current| {
-                            crate::file::documents::relative_parts(current).0 == destination
-                        })
+                        .filter(|current| **current == destination)
                         .cloned()
                         .unwrap_or(destination);
                     let previous = match files.stat(&input, &destination).await {

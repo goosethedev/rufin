@@ -2214,7 +2214,7 @@ impl Source {
         };
         let (folder, path) = local.document_playlist(path)?;
         let root = folder.location("").ok()?;
-        let relative = crate::file::documents::display_path(&path);
+        let relative = path;
         let roots = local.document_roots();
         tokio::task::spawn_blocking(move || {
             crate::PlaylistFolders::of(&roots).place_in(&root, &relative)
@@ -2230,11 +2230,7 @@ impl Source {
             return None;
         };
         let (folder, path) = local.document_playlist(path)?;
-        Some(format!(
-            "{}/{}",
-            folder.document_access()?.root.name,
-            crate::file::documents::display_path(&path)
-        ))
+        Some(format!("{}/{path}", folder.document_access()?.root.name))
     }
 
     pub fn local_playlist_path(&self, path: &str) -> Option<std::path::PathBuf> {

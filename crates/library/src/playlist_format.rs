@@ -577,7 +577,8 @@ pub(crate) const LOCATED: &str = "CASE WHEN ?2 THEN coalesce((
         SELECT access_uri FROM local_locators
         WHERE media_uri=track.media_uri AND access_uri LIKE 'content:%'
         ORDER BY local_access_file_key LIMIT 1
-    ),details.source_path) END document_locator,
+    ),(SELECT access_uri FROM files
+        WHERE source_key=track.source_key AND path=details.source_path),details.source_path) END document_locator,
     source.object_id mapping_source,details.source_path mapping_path,
     json_extract(details.metadata,'$.audio_properties.size_bytes') mapping_size";
 
@@ -675,10 +676,10 @@ impl<'a, W: Write> PlaylistWriter<'a, W> {
         let entry = PlaylistEntryWrite::from_row(row)?;
         let locator: Option<String> = row.try_get("document_locator")?;
         let locator = locator.filter(|_| crate::cue_media_parts(&entry.track.media_uri).is_none());
-        let direct = locator.as_deref().and_then(|locator| {
-            crate::document_access_uri(locator)
-                .or_else(|| locator.starts_with("content:").then(|| locator.to_owned()))
-        });
+        let direct = locator
+            .as_deref()
+            .filter(|locator| locator.starts_with("content:"))
+            .map(str::to_owned);
         // A mapped document: the server's path under the mapped document tree.
         let mapped = locator.filter(|_| direct.is_none()).and_then(|path| {
             let source: Option<String> = row.try_get("mapping_source").ok()?;
@@ -1330,10 +1331,7 @@ mod tests {
                 .unwrap();
         }
         let provider_document = "content://documents.example/document/23";
-        let source_path = format!(
-            "rufin-document://root/Artist/one.flac#{}",
-            crate::document_locator_fragment("native-track", provider_document)
-        );
+        let source_path = "rufin-document://root/Artist/one.flac".to_owned();
         {
             let mut writer = catalog.writer().await.unwrap();
             sqlx::query("INSERT INTO track_details(track_key,source_path) SELECT track_key,?1 FROM tracks WHERE media_uri=?2 ON CONFLICT(track_key) DO UPDATE SET source_path=excluded.source_path")
@@ -1342,8 +1340,8 @@ mod tests {
                 .execute(&mut *writer)
                 .await
                 .unwrap();
-            sqlx::query("INSERT INTO files(source_key,path,root,relative_path,kind,mtime_ns,native_id,state) SELECT track.source_key,details.source_path,'rufin-document://root/','Artist/one.flac','media',0,'native-track','accepted' FROM tracks track JOIN track_details details USING(track_key) WHERE track.media_uri=?1")
-                .bind(&provider).execute(&mut *writer).await.unwrap();
+            sqlx::query("INSERT INTO files(source_key,path,root,relative_path,kind,mtime_ns,native_id,access_uri,state) SELECT track.source_key,details.source_path,'rufin-document://root/','Artist/one.flac','media',0,'native-track',?2,'accepted' FROM tracks track JOIN track_details details USING(track_key) WHERE track.media_uri=?1")
+                .bind(&provider).bind(provider_document).execute(&mut *writer).await.unwrap();
             sqlx::query("UPDATE sources SET kind='local'")
                 .execute(&mut *writer)
                 .await

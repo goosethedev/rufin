@@ -181,6 +181,7 @@ mod tests {
             picture_index: None,
             artist_pictures: None,
             revision: None,
+            access_uri: None,
             parse_version: Some(1),
             state,
         })

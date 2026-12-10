@@ -617,13 +617,7 @@ impl FileSource {
     }
 
     pub(crate) fn location(&self, relative: &str) -> SourceResult<String> {
-        let (relative, document) = if self.document_access().is_some() {
-            crate::file::documents::relative_parts(relative)
-        } else {
-            (relative, None)
-        };
         let mut url = collection_url(&self.namespace_url)?;
-        url.set_fragment(document);
         {
             let mut parts = url.path_segments_mut().map_err(|_| SourceError::NotFound)?;
             parts.pop_if_empty();
@@ -658,12 +652,7 @@ impl FileSource {
             .map_err(|_| SourceError::NotFound)?
             .into_owned();
         self.location(&relative)?;
-        Ok(
-            match url.fragment().filter(|_| self.document_access().is_some()) {
-                Some(uri) => format!("{}#{uri}", relative.trim_end_matches('/')),
-                None => relative.trim_end_matches('/').into(),
-            },
-        )
+        Ok(relative.trim_end_matches('/').into())
     }
 
     pub(crate) fn input_path(&self, input: &FileInput, relative: &str) -> SourceResult<String> {
@@ -871,10 +860,4 @@ fn referenced_path(cue: &str, value: &str) -> SourceResult<String> {
         }
     }
     Ok(parts.join("/"))
-}
-
-pub(super) fn file_identity(location: &str) -> std::borrow::Cow<'_, str> {
-    library::document_locator_parts(location)
-        .map(|(native_id, _)| std::borrow::Cow::Owned(native_id))
-        .unwrap_or_else(|| std::borrow::Cow::Borrowed(location))
 }

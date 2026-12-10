@@ -751,6 +751,7 @@ impl SourceOwner {
         if setup {
             self.release_selected().await;
         }
+        let before = setup.then(|| self.shared.settings.load().sources.configured.clone());
         let result = restore().await;
         if setup
             && let Err(error) = self
@@ -759,6 +760,27 @@ impl SourceOwner {
                 .await
         {
             self.shared.warn_nonfatal(&error);
+        }
+        // A source the restored settings no longer have is forgotten, as Forget Source does,
+        // so its tracks don't stay listed beside the restored ones.
+        if result.is_ok()
+            && let Some(before) = before
+        {
+            let current = self.shared.settings.load();
+            for gone in before.into_iter().filter(|old| {
+                !current
+                    .sources
+                    .configured
+                    .iter()
+                    .any(|new| new.configuration.source_id == old.configuration.source_id)
+            }) {
+                let source_id = gone.configuration.source_id;
+                if let Err(error) = self.shared.catalog.remove_source(&source_id).await {
+                    self.shared.warn_nonfatal(&error.to_string());
+                }
+                self.remove_source_resources(&source_id, gone.credential)
+                    .await;
+            }
         }
         if result.is_ok() {
             if let Err(error) = self.shared.load_source_counts().await {
@@ -1969,8 +1991,10 @@ impl SourceOwner {
                 .await
                 .map_err(string_error)?
                 .ok_or_else(source_access_unavailable)?;
-            configuration
-                .detail_folder_uri(&first, &last)
+            // A document folder's link may be asked of the device.
+            tokio::task::spawn_blocking(move || configuration.detail_folder_uri(&first, &last))
+                .await
+                .map_err(string_error)?
                 .map_err(string_error)?
                 .ok_or_else(|| SourceError::NotFound.to_string())
         })

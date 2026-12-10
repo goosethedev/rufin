@@ -13,7 +13,7 @@ pub(crate) async fn pragma(
             .await?,
     )
 }
-pub const STORE_VERSION: i64 = 73;
+pub const STORE_VERSION: i64 = 74;
 
 /// Bits of the `flags` column of tracks, albums, artists, tags and folders, copied from the
 /// artwork binding and the details row so the Catalog load reads neither.
@@ -35,7 +35,7 @@ pub(crate) const LINK_GENRE: i64 = 2;
 pub(crate) const LINK_MOOD: i64 = 3;
 pub(crate) const LINK_FOLDER: i64 = 4;
 
-pub(crate) const STORE_SCHEMA: &str = r#"PRAGMA user_version = 73;
+pub(crate) const STORE_SCHEMA: &str = r#"PRAGMA user_version = 74;
 
 CREATE TABLE sources (
     source_key INTEGER PRIMARY KEY,
@@ -254,6 +254,8 @@ CREATE TABLE files (
     birth_ns INTEGER, native_id TEXT, revision TEXT, parse_version INTEGER,
     picture_index INTEGER, artist_pictures TEXT, playlist_identity TEXT,
     state TEXT NOT NULL CHECK (state IN ('accepted', 'rejected', 'unreadable')),
+    -- A document's link, which opens it; a document is named by its path like any file.
+    access_uri TEXT,
     UNIQUE (source_key, path)
 ) STRICT;
 -- Component order: 'a' < 'a/b' < 'a.flac', the order a depth-first walk of name-sorted
