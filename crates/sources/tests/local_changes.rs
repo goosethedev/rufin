@@ -1221,6 +1221,98 @@ async fn local_refresh_after_a_deleted_album_track_removes_it() {
     refresh().await.expect("later refresh");
 }
 
+#[tokio::test]
+async fn a_folder_edit_walks_only_the_folder_it_changed() {
+    let (kept, edited) = (tempfile::tempdir().unwrap(), tempfile::tempdir().unwrap());
+    write_tagged_wav(&kept.path().join("kept.wav"), "Kept", "Artist", "One", "Rock").unwrap();
+    write_tagged_wav(&edited.path().join("edited.wav"), "Edited", "Artist", "Two", "Rock")
+        .unwrap();
+    let store = tempfile::tempdir().unwrap();
+    let catalog = Catalog::open(store.path().join("library.sqlite"))
+        .await
+        .unwrap();
+    let id = SourceId::new("local-folder-edit");
+    let connected = Source::connect(
+        id.clone(),
+        SourceSetup::Local {
+            roots: vec![kept.path().to_path_buf(), edited.path().to_path_buf()],
+        },
+        "",
+    )
+    .await
+    .unwrap();
+    let (mut configuration, source, _) = connected.into_parts();
+    catalog
+        .reconcile_source(&id, &configuration.kind, &configuration.name)
+        .await
+        .unwrap();
+    source
+        .acquire_catalog(
+            &catalog,
+            &|_| {},
+            Arc::new(std::sync::atomic::AtomicBool::new(false)),
+            sources::Refresh::Changed,
+        )
+        .await
+        .unwrap();
+    let media = async || {
+        let mut titles = stored_files(&catalog, id.as_str())
+            .await
+            .into_iter()
+            .filter(|file| file.kind == library::LocalFileKind::Media)
+            .map(|file| file.relative_path)
+            .collect::<Vec<_>>();
+        titles.sort();
+        titles
+    };
+    assert_eq!(media().await, ["edited.wav", "kept.wav"]);
+    for (roots, expected, read) in [
+        (vec![kept.path()], &["kept.wav"][..], 0),
+        (vec![kept.path(), edited.path()], &["edited.wav", "kept.wav"][..], 1),
+    ] {
+        let edit = Source::edit(
+            configuration.clone(),
+            None,
+            sources::SourceSettingsChange::Local {
+                source_id: id.clone(),
+                roots: roots.into_iter().map(Path::to_path_buf).collect(),
+                excluded_folders: None,
+            },
+            None,
+        )
+        .await
+        .unwrap();
+        let sources::SourceEditResult::Connected(connected) = edit else {
+            panic!("a folder edit connects the source again");
+        };
+        let (next, source, _) = connected.into_parts();
+        let folders = source
+            .folder_changes(&configuration, &next)
+            .await
+            .unwrap()
+            .expect("an edit of folders alone");
+        // The folder as the configuration keeps it: Windows saves it canonical (`\\?\`).
+        let [folder] = &folders[..] else {
+            panic!("one folder changed: {folders:?}");
+        };
+        assert!(Path::new(folder).ends_with(edited.path().file_name().unwrap()));
+        let progress = Mutex::new(Vec::new());
+        source
+            .acquire_folders(
+                &catalog,
+                &folders,
+                &|value| progress.lock().unwrap().push(value.completed),
+                Arc::new(std::sync::atomic::AtomicBool::new(false)),
+            )
+            .await
+            .unwrap();
+        assert_eq!(media().await, expected);
+        // The kept folder is not walked again: only the edited folder's track is counted.
+        assert_eq!(progress.lock().unwrap().iter().max().copied().unwrap_or(0), read);
+        configuration = next;
+    }
+}
+
 /// The media files a source holds, as paths under `root`.
 #[cfg(unix)]
 async fn stored_media(catalog: &Catalog, source: &str, root: &Path) -> Vec<String> {

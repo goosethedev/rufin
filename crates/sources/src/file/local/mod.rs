@@ -118,7 +118,7 @@ pub struct LocalSource {
     pub(crate) documents: Vec<crate::file::remote::FileSource>,
     pub(crate) artwork: walk::ArtworkState,
     links: Arc<Links>,
-    walked: walk::Walked,
+    pub(crate) walked: walk::Walked,
     unwatched: tokio::sync::watch::Sender<BTreeSet<PathBuf>>,
 }
 
@@ -416,18 +416,7 @@ impl LocalSource {
                 .iter()
                 .enumerate()
                 .filter(|(other, _)| *other != index)
-                .flat_map(|(_, other)| other)
-                .flat_map(|other| {
-                    own.iter().filter_map(|own| {
-                        let inside = Path::new(&other.path).strip_prefix(&own.path).ok()?;
-                        let inside = inside.to_str().filter(|inside| !inside.is_empty())?;
-                        Some(
-                            format!("{}/{inside}", own.prefix)
-                                .trim_matches('/')
-                                .to_owned(),
-                        )
-                    })
-                })
+                .flat_map(|(_, other)| held_folders(own, other))
                 .collect();
             source.leave(held);
         }
@@ -795,6 +784,133 @@ pub(crate) fn configured_roots(roots: Vec<PathBuf>) -> SourceResult<Vec<PathBuf>
     Ok(configured)
 }
 
+/// The folders a Local edit takes out (`left`) and adds (`joined`): roots, excluded folders
+/// and document folders, and what a document folder leaves to another or takes back from it.
+pub(crate) async fn folder_changes(
+    previous: (&[PathBuf], &[PathBuf], &[crate::DocumentRoot]),
+    next: (&[PathBuf], &[PathBuf], &[crate::DocumentRoot]),
+) -> SourceResult<(Vec<String>, Vec<String>)> {
+    let ((old_roots, old_excluded, old_documents), (roots, excluded, documents)) = (previous, next);
+    let (mut left, mut joined) = (Vec::new(), Vec::new());
+    let text = |path: &PathBuf| path.to_string_lossy().into_owned();
+    left.extend(
+        old_roots
+            .iter()
+            .filter(|root| !roots.contains(root))
+            .map(text),
+    );
+    joined.extend(
+        roots
+            .iter()
+            .filter(|root| !old_roots.contains(root))
+            .map(text),
+    );
+    // A document folder's exclusion names its location; another one is a path, or a name
+    // under every root.
+    let excluded_places = |folders: Vec<&PathBuf>| {
+        folders
+            .into_iter()
+            .flat_map(|folder| {
+                if text(folder).starts_with("rufin-document://") {
+                    vec![text(folder)]
+                } else {
+                    excluded_paths(roots, std::slice::from_ref(folder))
+                        .iter()
+                        .map(text)
+                        .collect()
+                }
+            })
+            .collect::<Vec<_>>()
+    };
+    left.extend(excluded_places(
+        excluded
+            .iter()
+            .filter(|folder| !old_excluded.contains(folder))
+            .collect(),
+    ));
+    joined.extend(excluded_places(
+        old_excluded
+            .iter()
+            .filter(|folder| !excluded.contains(folder))
+            .collect(),
+    ));
+    let removed = old_documents
+        .iter()
+        .filter(|root| !documents.contains(root))
+        .collect::<Vec<_>>();
+    let added = documents
+        .iter()
+        .filter(|root| !old_documents.contains(root))
+        .collect::<Vec<_>>();
+    left.extend(removed.iter().map(|root| root.location()));
+    joined.extend(added.iter().map(|root| root.location()));
+    let kept = documents
+        .iter()
+        .filter(|root| old_documents.contains(root))
+        .cloned()
+        .collect::<Vec<_>>();
+    if kept.is_empty() || removed.is_empty() && added.is_empty() {
+        return Ok((left, joined));
+    }
+    // A kept folder leaves what an added one lists, and lists again what a removed one did:
+    // that folder is walked whole, as the device's media collection lists no folder alone.
+    let changed = removed
+        .iter()
+        .map(|root| (root.uri.clone(), true))
+        .chain(added.iter().map(|root| (root.uri.clone(), false)))
+        .collect::<Vec<_>>();
+    let uris = kept.iter().map(|root| root.uri.clone()).collect::<Vec<_>>();
+    let (kept_places, changed_places) = tokio::task::spawn_blocking(move || {
+        let places =
+            |uri: &String| crate::file::documents::document_folder_places(uri).unwrap_or_default();
+        (
+            uris.iter().map(places).collect::<Vec<_>>(),
+            changed
+                .iter()
+                .map(|(uri, removed)| (places(uri), *removed))
+                .collect::<Vec<_>>(),
+        )
+    })
+    .await
+    .map_err(|error| SourceError::Other(error.to_string()))?;
+    for (root, own) in kept.iter().zip(&kept_places) {
+        for (other, removed) in &changed_places {
+            let folders = held_folders(own, other);
+            if !*removed {
+                left.extend(
+                    folders
+                        .iter()
+                        .map(|folder| format!("{}{folder}", root.location())),
+                );
+            } else if !folders.is_empty() && !joined.contains(&root.location()) {
+                joined.push(root.location());
+            }
+        }
+    }
+    Ok((left, joined))
+}
+
+/// The folders under a document folder that another one, at `other`, lists instead.
+fn held_folders(
+    own: &[crate::file::documents::FolderPlace],
+    other: &[crate::file::documents::FolderPlace],
+) -> Vec<String> {
+    other
+        .iter()
+        .flat_map(|other| {
+            own.iter().filter_map(|own| {
+                let inside = Path::new(&other.path).strip_prefix(&own.path).ok()?;
+                let inside = inside.to_str().filter(|inside| !inside.is_empty())?;
+                Some(
+                    format!("{}/{inside}", own.prefix)
+                        .trim_matches('/')
+                        .to_owned(),
+                )
+            })
+        })
+        .collect()
+}
+
 fn excluded_paths(roots: &[PathBuf], folders: &[PathBuf]) -> Vec<PathBuf> {
     folders
         .iter()
@@ -1156,6 +1272,11 @@ impl walk::FileSource for LocalFiles<'_> {
             return Some((root.to_string_lossy().into_owned(), relative));
         }
         None
+    }
+
+    /// A folder no longer walked was a root: a removed or excluded one, or a document folder.
+    fn former_place(&self, path: &str) -> Option<(String, String)> {
+        (!path.starts_with("content:")).then(|| (path.to_owned(), String::new()))
     }
 
     async fn list(&self, root: &str, relative: &str, _listed: &Entry) -> SourceResult<Vec<Entry>> {

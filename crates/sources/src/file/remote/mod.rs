@@ -221,7 +221,7 @@ pub struct FileSource {
     directory_version: i64,
     input: Mutex<Option<Arc<FileInputServer>>>,
     pub(crate) artwork: crate::file::walk::ArtworkState,
-    walked: crate::file::walk::Walked,
+    pub(crate) walked: crate::file::walk::Walked,
 }
 
 enum FileBackend {

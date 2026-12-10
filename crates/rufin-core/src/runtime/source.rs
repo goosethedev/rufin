@@ -265,6 +265,8 @@ pub fn source_progress_text(progress: &SourceProgress) -> String {
                 ("total", &total.to_string()),
             ],
         ),
+        // A walk that has only removed rows so far has counted nothing to show.
+        _ if progress.completed == 0 => stage,
         _ => localization::tr_with(
             "{stage}: {completed}",
             &[("stage", &stage), ("completed", &completed)],

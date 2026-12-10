@@ -340,6 +340,10 @@ impl walk::FileSource for FileSource {
             .flatten()
     }
 
+    fn former_place(&self, path: &str) -> Option<(String, String)> {
+        Some((self.location("").ok()?, self.relative(path).ok()?))
+    }
+
     /// One directory's entries, as the walk orders and locates them.
     async fn list(&self, _root: &str, relative: &str, listed: &Entry) -> SourceResult<Vec<Entry>> {
         let input = self.input().await?;

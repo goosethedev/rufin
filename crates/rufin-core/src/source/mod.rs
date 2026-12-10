@@ -1209,6 +1209,28 @@ impl SourceOwner {
         result
     }
 
+    /// Walks the folders an edit took out of a file source or added to it.
+    async fn refresh_folders(
+        &self,
+        source_id: &SourceId,
+        source: &Arc<Source>,
+        folders: &[String],
+    ) {
+        if folders.is_empty() {
+            self.publish_operation(SourceOperation::Idle).await;
+            return;
+        }
+        let Some(token) = self.shared.begin_refresh(source_id, true, true) else {
+            return;
+        };
+        self.shared.present_refresh(source_id);
+        let progress = |value| self.shared.refresh_progress(source_id, &token, value);
+        let outcome = source
+            .acquire_folders(&self.shared.catalog, folders, &progress, token.clone())
+            .await;
+        self.finish_source_refresh(source_id, &token, outcome).await;
+    }
+
     /// Ends a refresh. `result` says whether it stored, moved or removed a playlist file.
     pub(crate) async fn finish_source_refresh(
         &self,
@@ -1299,6 +1321,7 @@ impl SourceOwner {
         &self,
         configured: ConfiguredSource,
         connected: Box<sources::ConnectedSource>,
+        saved_login: Option<String>,
     ) -> Result<(), String> {
         let (configuration, mut source, mut credential) = (*connected).into_parts();
         let result = async {
@@ -1350,8 +1373,28 @@ impl SourceOwner {
                 ) => old.excluded_folders != new.excluded_folders,
                 _ => false,
             };
-            if !same_native_input(&previous.configuration, &replacement.configuration)
-                || credential.is_some()
+            // An edit of a file source's folders walks those folders; the rest stays observed,
+            // once a whole walk completed the library.
+            let complete = self
+                .shared
+                .catalog
+                .cached_source(previous.configuration.source_id.as_str())
+                .is_some_and(|source| source.catalog_complete);
+            let folders = source
+                .folder_changes(&previous.configuration, &replacement.configuration)
+                .await
+                .ok()
+                .flatten()
+                .filter(|_| complete && (credential.is_none() || credential == saved_login));
+            // The client this one replaces stops its walk, which this one takes up after.
+            let id = &previous.configuration.source_id;
+            let interrupted = self.shared.is_refreshing(id);
+            if let Some(previous) = self.cached_client(id) {
+                source.continue_walks(&previous);
+            }
+            if folders.is_none()
+                && (!same_native_input(&previous.configuration, &replacement.configuration)
+                    || credential.is_some())
             {
                 self.shared
                     .catalog
@@ -1432,9 +1475,19 @@ impl SourceOwner {
                 let id = source.source_id().clone();
                 let owner = self.clone();
                 self.shared.runtime.spawn(async move {
-                    if owner.configuration(&id).is_some() {
+                    if owner.configuration(&id).is_none() {
+                        return;
+                    }
+                    let Some(folders) = folders else {
                         let _ = owner
                             .refresh_now(&id, &source, false, sources::Refresh::Changed)
+                            .await;
+                        return;
+                    };
+                    owner.refresh_folders(&id, &source, &folders).await;
+                    if interrupted {
+                        let _ = owner
+                            .refresh_now(&id, &source, true, sources::Refresh::Changed)
                             .await;
                     }
                 });
@@ -1567,6 +1620,7 @@ impl SourceOwner {
                 .ok()
                 .flatten()
         });
+        let saved_login = credential.clone();
         let edit = Source::edit(
             configured.configuration.clone(),
             credential,
@@ -1615,7 +1669,8 @@ impl SourceOwner {
                 Ok(())
             }
             sources::SourceEditResult::Connected(connected) => {
-                self.install_connected_edit(configured, connected).await
+                self.install_connected_edit(configured, connected, saved_login)
+                    .await
             }
         }?;
         self.shared.configured();
