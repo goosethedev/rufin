@@ -9,7 +9,7 @@
 
 Rufin is a fast, native music player for local folders, network shares and music servers, on Linux, Windows, macOS and Android. It offers deep customization for its appearance and behavior, rich library browsing and management experience with in-app lyrics/metadata/artwork searching & editing, and a careful playback engine powered by GStreamer with verifiable bit-perfect playback.
 
-Rufin Connect securely syncs your devices and moves playback between them, and Rooms let you listen together and chat with friends; all of them peer-to-peer, private, secure, and without a server. Rufin can also be run headless, be controlled from CLI on desktop, automater apps on Android, or from a Web UI for all of them.
+Rufin Connect syncs your devices and moves playback between them, and Rooms let you listen together and chat with friends; all of them peer-to-peer, private, secure, and without a server. Rufin can also be run headless, be controlled from CLI on desktop, automater apps on Android, or from a Web UI for all of them.
 
 <p align="center">
   <a href="https://flathub.org/apps/app.rufin.rufin"><img height="40" align="middle" alt="Get it on Flathub" src="https://flathub.org/api/badge?svg&locale=en"></a>&nbsp;&nbsp;
@@ -134,7 +134,7 @@ Rufin is greatly influenced by [Feishin](https://github.com/jeffvli/feishin), an
 
 <img alt="Translators of Rufin by language" src="https://raw.githubusercontent.com/rufin-app/rufin/credits/translators.svg">
 
-If you would like to contribute financially, you can do so on [Github](https://github.com/sponsors/screwys) or [buymeacoffee](https://buymeacoffee.com/screwy). I would like to thank everyone who has made a donation:
+If you would like to contribute financially, you can do so on [Github](https://github.com/sponsors/screwys) or [buymeacoffee](https://buymeacoffee.com/screwy). Rufin also wants to contribute back to anything that makes open music standards possible; currently the organization contributes to MetaBrainz $10 every month via GitHub. I would like to thank everyone who has made a donation:
 
 <img alt="GitHub sponsors of Rufin" src="https://raw.githubusercontent.com/rufin-app/rufin/credits/sponsors.svg">
 
