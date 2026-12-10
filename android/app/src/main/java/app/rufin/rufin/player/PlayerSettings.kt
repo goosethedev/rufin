@@ -260,9 +260,13 @@ internal fun PlaybackPreferences(player: PlayerConnection, preferences: Preferen
                 PlaybackTab.AutoDj -> {
                     preferences.applicationSettings?.let { application ->
                         SettingsGroup(description = translate("What Auto DJ and radio pick"), reset = SettingsSection.AUTO_DJ) {
-                            // The choice shows where a configured server recommends; unset reads as on.
-                            if (showsServerRecommendations(sources)) SettingsSwitch(translate("Override server recommendations"), application.overrideServerRecommendations != false,
-                                summary = translate("Play Rufin's picks instead of the server's own")) { preferences.changePreference { setOverrideServerRecommendations(it) } }
+                            // The share shows where a configured server recommends; unset reads as none.
+                            if (showsServerRecommendations(sources)) SettingsSliderNumber(translate("Server recommendations"),
+                                (application.serverRecommendationShare?.toInt() ?: 0).toDouble(), 0.0..100.0, options.serverRecommendationShareStep,
+                                unit = "%", default = preferences.defaultServerRecommendationShare(), marks = options.serverRecommendationShareMarks,
+                                summary = translate("Share of the picks that come from the server; Rufin picks the rest")) {
+                                preferences.changePreference { setServerRecommendationShare(it.toInt().toUByte()) }
+                            }
                             SimilarArtistsSwitch(preferences)
                             SettingsNumber(translate("Auto DJ refill threshold"), application.autoDjRefillThreshold.toDouble(),
                                 options.minAutoDjRefillThreshold.toDouble()..options.maxAutoDjRefillThreshold.toDouble()) {

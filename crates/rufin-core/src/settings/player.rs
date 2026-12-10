@@ -83,6 +83,8 @@ pub struct PlayerPreferenceOptions {
     pub max_auto_dj_refill_threshold: u8,
     pub min_auto_dj_refill_count: u8,
     pub max_auto_dj_refill_count: u8,
+    pub server_recommendation_share_marks: Vec<f64>,
+    pub server_recommendation_share_step: f64,
 }
 
 /// Which playback preference rows show, on every client's playback page and player settings.
@@ -193,6 +195,12 @@ impl SettingsOwner {
             max_auto_dj_refill_threshold: playback::MAX_AUTO_DJ_REFILL_THRESHOLD,
             min_auto_dj_refill_count: playback::MIN_AUTO_DJ_REFILL_COUNT,
             max_auto_dj_refill_count: playback::MAX_AUTO_DJ_REFILL_COUNT,
+            server_recommendation_share_marks: super::app::SERVER_RECOMMENDATION_SHARE_MARKS
+                .map(f64::from)
+                .to_vec(),
+            server_recommendation_share_step: f64::from(
+                super::app::SERVER_RECOMMENDATION_SHARE_STEP,
+            ),
         }
     }
 

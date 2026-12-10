@@ -314,11 +314,12 @@ preference_group!(#[cfg_attr(feature = "bindings", derive(uniffi::Record))] Appl
     /// How many tracks one Auto DJ refill adds.
     #[serde(default = "default_auto_dj_refill_count")]
     auto_dj_refill_count: u8 = DEFAULT_AUTO_DJ_REFILL_COUNT => set_auto_dj_refill_count;
-    /// Whether radio and Auto DJ play Rufin's picks in place of the server's own. Off, the
-    /// server's play first and Rufin's fill what they leave short. Unset until a server that
-    /// recommends well is configured or the user chooses; unset reads as on.
+    /// The percent of radio and Auto DJ picks that are the seed's server's own, spread among
+    /// Rufin's; either side fills what the other leaves short, except that at 100 Rufin picks
+    /// only where the server answers nothing. Unset until a server that recommends well is
+    /// configured or the user chooses; unset reads as none.
     #[serde(default)]
-    override_server_recommendations: Option<bool> = None => set_override_server_recommendations;
+    server_recommendation_share: Option<u8> = None => set_server_recommendation_share;
     /// Whether Rufin's picks ask ListenBrainz for artists similar to the seed's.
     #[serde(default = "default_true")]
     auto_dj_similar_artists: bool = true => set_auto_dj_similar_artists;
@@ -589,10 +590,11 @@ impl Settings {
         self.application.notifications_enabled
     }
 
-    /// Whether radio and Auto DJ play Rufin's picks without asking the seed's server for its
-    /// own.
-    pub fn overrides_server_recommendations(&self) -> bool {
-        self.application.override_server_recommendations != Some(false)
+    /// The percent of radio and Auto DJ picks that are the seed's server's own.
+    pub fn server_recommendation_share(&self) -> u8 {
+        self.application
+            .server_recommendation_share
+            .unwrap_or_default()
     }
 
     /// Whether nothing may go online: private mode is on, or the first run's setup is open.
@@ -636,6 +638,9 @@ impl Settings {
             .application
             .auto_dj_refill_threshold
             .clamp(MIN_AUTO_DJ_REFILL_THRESHOLD, MAX_AUTO_DJ_REFILL_THRESHOLD);
+        if let Some(share) = &mut self.application.server_recommendation_share {
+            *share = (*share).min(100);
+        }
         self.application.auto_dj_refill_count = self
             .application
             .auto_dj_refill_count
@@ -835,6 +840,9 @@ fn dedupe<T: PartialEq + Copy>(providers: &mut Vec<T>) {
     });
 }
 
+/// Where the server share's slider is marked, in percent; it moves in fives.
+pub const SERVER_RECOMMENDATION_SHARE_MARKS: [u8; 5] = [0, 25, 50, 75, 100];
+pub const SERVER_RECOMMENDATION_SHARE_STEP: u8 = 5;
 pub const MIN_VOLUME_STEP: u8 = 1;
 pub const MAX_VOLUME_STEP: u8 = 20;
 pub const DEFAULT_VOLUME_STEP: u8 = 5;

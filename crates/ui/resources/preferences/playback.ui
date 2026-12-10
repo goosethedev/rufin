@@ -195,9 +195,19 @@
       </object>
     </child>
   </object>
-  <object class="AdwSwitchRow" id="server_recommendations_row">
-    <property name="title" translatable="yes">Override server recommendations</property>
-    <property name="subtitle" translatable="yes">Play Rufin's picks instead of the server's own</property>
+  <object class="AdwActionRow" id="server_recommendations_row">
+    <property name="title" translatable="yes">Server recommendations</property>
+    <property name="subtitle" translatable="yes">Share of the picks that come from the server; Rufin picks the rest</property>
+    <child type="suffix">
+      <object class="GtkScale" id="server_share">
+        <property name="orientation">horizontal</property>
+        <property name="width-request">240</property>
+        <property name="valign">center</property>
+        <style>
+          <class name="playback-setting-scale" />
+        </style>
+      </object>
+    </child>
   </object>
   <object class="AdwSwitchRow" id="similar_artists_row">
     <property name="title" translatable="yes">Similar artists from ListenBrainz</property>
