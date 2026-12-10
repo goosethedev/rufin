@@ -222,11 +222,7 @@ pub fn output_verdict(media: Option<&playback::CurrentMedia>) -> Option<VerdictL
             } else {
                 VerdictTone::Plain
             },
-            detail: stream.held_format.map(|format| {
-                localization::tr("{bits} bit {rate} kHz")
-                    .replace("{bits}", &format.valid_bits.to_string())
-                    .replace("{rate}", &kilohertz(format.rate))
-            }),
+            detail: stream.held_format.as_ref().map(held_format_text),
         },
     })
 }
@@ -281,8 +277,47 @@ pub fn verdict_text(verdict: &playback::OutputVerdict) -> String {
     }
 }
 
-/// What a held output plays unchanged: "16 and 24 bit at 44.1, 48 and 96 kHz".
-pub fn output_offers(tuples: &[playback::OutputTuple]) -> String {
+/// What a held output plays a stream as: "24 bit 96 kHz", "DSD64", or "DSD64 as DoP" where it
+/// carries the DSD packed into PCM samples.
+fn held_format_text(format: &playback::HeldFormat) -> String {
+    match format {
+        playback::HeldFormat::Pcm { tuple } => localization::tr("{bits} bit {rate} kHz")
+            .replace("{bits}", &tuple.valid_bits.to_string())
+            .replace("{rate}", &kilohertz(tuple.rate)),
+        playback::HeldFormat::Dsd { tuple } => dsd_name(tuple.rate),
+        playback::HeldFormat::Dop { tuple } => {
+            localization::tr("{dsd} as DoP").replace("{dsd}", &dsd_name(tuple.rate * 16))
+        }
+    }
+}
+
+/// A DSD rate by its multiple of the CD's: "DSD64". The 48 kHz family's rates read the same.
+fn dsd_name(rate: u32) -> String {
+    let base = if rate % 44_100 == 0 { 44_100 } else { 48_000 };
+    format!("DSD{}", rate / base)
+}
+
+/// What a held output plays unchanged: "16 and 24 bit at 44.1, 48 and 96 kHz", then the DSD it
+/// takes as DSD itself: "DSD64 and DSD128".
+pub fn output_offers(held: &playback::HeldOutput) -> String {
+    let tuples = &held.tuples;
+    let pcm = pcm_offers(tuples);
+    let mut dsd = held
+        .dsd
+        .iter()
+        .map(|tuple| tuple.rate)
+        .filter(|rate| rate % 44_100 == 0)
+        .collect::<Vec<_>>();
+    dsd.sort_unstable();
+    dsd.dedup();
+    if dsd.is_empty() {
+        pcm
+    } else {
+        format!("{pcm}, {}", spoken_list(dsd.into_iter().map(dsd_name)))
+    }
+}
+
+fn pcm_offers(tuples: &[playback::OutputTuple]) -> String {
     let mut bits = tuples
         .iter()
         .map(|tuple| tuple.valid_bits)

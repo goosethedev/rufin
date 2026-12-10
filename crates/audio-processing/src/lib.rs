@@ -6,6 +6,8 @@ use std::sync::OnceLock;
 
 mod decode;
 pub use decode::{ContentFailure, DecodeError, content_failure};
+mod dop;
+pub use dop::{DSD_SILENCE, DopPacker};
 pub mod effects;
 mod fingerprint;
 pub use fingerprint::{AudioFingerprint, FINGERPRINT_VERSION, fingerprint_audio};

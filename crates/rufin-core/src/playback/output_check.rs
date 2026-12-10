@@ -125,6 +125,7 @@ impl PlaybackOwner {
                         .unwrap_or_default(),
                     full_mode,
                     asks_receiver: found.as_ref().is_some_and(|found| found.asks_receiver),
+                    asks_dop: found.as_ref().is_some_and(|found| found.asks_dop),
                     receiver_decodes: found
                         .as_ref()
                         .map(|found| found.receiver_codecs.clone())
@@ -286,13 +287,14 @@ fn facts(held: &HeldOutput, result: Option<String>) -> OutputSetupFacts {
     rates.sort_unstable();
     rates.dedup();
     OutputSetupFacts {
-        offers: presentation::output_offers(&held.tuples),
+        offers: presentation::output_offers(held),
         result,
         holding: presentation::output_holding_text(),
         volume: presentation::held_volume_text(held.own_volume),
         rates,
         receiver_codecs: held.receiver_codecs.clone(),
         asks_receiver: held.asks_receiver,
+        asks_dop: !held.dop_rates().is_empty(),
         full_mode: held.full_mode,
     }
 }
