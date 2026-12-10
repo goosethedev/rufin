@@ -247,12 +247,7 @@ impl SourceConfiguration {
                 if let Ok(path) = crate::file::remote::FileSource::documents(self, root, Vec::new())
                     .relative(location)
                 {
-                    // By its names: the file's identity changes when the file is replaced,
-                    // and it is still the same playlist file.
-                    return Some(format!(
-                        "@document:{index}/{}",
-                        crate::file::documents::display_path(&path)
-                    ));
+                    return Some(format!("@document:{index}/{path}"));
                 }
             }
             return crate::file::local::local_file_location(

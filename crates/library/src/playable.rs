@@ -75,6 +75,8 @@ pub struct PlayableFile {
     pub relative_path: String,
     pub size_bytes: Option<i64>,
     pub revision: Option<String>,
+    /// A document's link, which opens it.
+    pub access_uri: Option<String>,
 }
 
 impl Playable {
@@ -112,7 +114,8 @@ impl Playable {
                 .as_ref()
                 .map(|locator| locator.access_uri.clone());
         };
-        crate::document_access_uri(&file.path)
+        file.access_uri
+            .clone()
             .or_else(|| file.path.starts_with("content:").then(|| file.path.clone()))
             .or_else(|| url::Url::from_file_path(&file.path).ok().map(String::from))
     }
@@ -219,7 +222,7 @@ impl Catalog {
         let sql = format!(
             "SELECT track.source_key,track.object_id,track.media_uri,track.source_format,details.source_path,details.cue_path,details.cue_start_millis,
                 CASE WHEN {whole_file} THEN NULL ELSE details.cue_end_millis END,
-                file.path,file.root,file.relative_path,json_array(file.size_bytes,file.revision),
+                file.path,file.root,file.relative_path,json_array(file.size_bytes,file.revision,file.access_uri),
                 (SELECT json_array(path,size,managed,root,CASE WHEN reason='{cached}' THEN quality END) FROM downloads WHERE media_uri=track.media_uri),
                 (SELECT json_array(origin,path,root,relative_path,access_uri) FROM local_locators WHERE media_uri=track.media_uri
                     ORDER BY local_access_file_key LIMIT 1),
@@ -373,7 +376,7 @@ impl Catalog {
                 .zip(root)
                 .zip(relative_path)
                 .map(|((path, root), relative_path)| {
-                    let (size_bytes, revision) = revision
+                    let (size_bytes, revision, access_uri) = revision
                         .and_then(|facts| serde_json::from_str(&facts).ok())
                         .unwrap_or_default();
                     PlayableFile {
@@ -382,6 +385,7 @@ impl Catalog {
                         relative_path,
                         size_bytes,
                         revision,
+                        access_uri,
                     }
                 }),
             window,

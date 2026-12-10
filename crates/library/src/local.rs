@@ -82,6 +82,9 @@ pub struct LocalFileWrite {
     pub birth_ns: Option<i64>,
     pub native_id: Option<String>,
     pub revision: Option<String>,
+    /// A document's link, which opens it; a file opens by its path.
+    #[serde(default)]
+    pub access_uri: Option<String>,
     pub picture_index: Option<i64>,
     pub artist_pictures: Option<String>,
     pub parse_version: Option<i64>,
@@ -92,6 +95,8 @@ pub struct LocalFileWrite {
 #[derive(Clone, Debug, serde::Deserialize)]
 pub struct FileAt {
     pub path: String,
+    /// A document's link, which opens it.
+    pub access_uri: Option<String>,
     pub rejected: bool,
     pub track: Option<String>,
 }
@@ -304,7 +309,7 @@ impl Catalog {
         &self,
         places: &[(String, String)],
     ) -> LibraryResult<Vec<Option<FileAt>>> {
-        const FILE: &str = "json_object('path',file.path,'rejected',json(iif(file.state='rejected','true','false')),'track',(
+        const FILE: &str = "json_object('path',file.path,'access_uri',file.access_uri,'rejected',json(iif(file.state='rejected','true','false')),'track',(
             SELECT track.media_uri FROM track_details details
             CROSS JOIN tracks track ON track.track_key=details.track_key AND track.source_key=file.source_key
             WHERE details.source_path=file.path AND details.cue_path IS NULL AND details.cue_start_millis IS NULL
@@ -392,7 +397,7 @@ impl Catalog {
         media_uri: &str,
     ) -> LibraryResult<Option<(String, Option<String>, Option<LocalFileWrite>)>> {
         let mut connection = self.acquire_reader().await?;
-        let row:Option<(String,Option<String>,Option<String>)>=sqlx::query_as("SELECT track.object_id,details.source_path,CASE WHEN file.file_key IS NOT NULL THEN json_object('path',file.path,'root',file.root,'relative_path',file.relative_path,'kind',file.kind,'size_bytes',file.size_bytes,'mtime_ns',file.mtime_ns,'device_id',file.device_id,'inode',file.inode,'birth_ns',file.birth_ns,'native_id',file.native_id,'revision',file.revision,'picture_index',file.picture_index,'artist_pictures',file.artist_pictures,'parse_version',file.parse_version,'state',file.state) END
+        let row:Option<(String,Option<String>,Option<String>)>=sqlx::query_as("SELECT track.object_id,details.source_path,CASE WHEN file.file_key IS NOT NULL THEN json_object('path',file.path,'root',file.root,'relative_path',file.relative_path,'kind',file.kind,'size_bytes',file.size_bytes,'mtime_ns',file.mtime_ns,'device_id',file.device_id,'inode',file.inode,'birth_ns',file.birth_ns,'native_id',file.native_id,'revision',file.revision,'access_uri',file.access_uri,'picture_index',file.picture_index,'artist_pictures',file.artist_pictures,'parse_version',file.parse_version,'state',file.state) END
             FROM tracks track LEFT JOIN track_details details USING(track_key)
             LEFT JOIN files file ON file.source_key=track.source_key AND file.path=details.source_path
             WHERE track.source_key=?1 AND track.media_uri=?2")

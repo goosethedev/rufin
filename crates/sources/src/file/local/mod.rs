@@ -963,7 +963,6 @@ fn entry(name: String, metadata: &fs::Metadata) -> Entry {
     #[cfg(not(unix))]
     let (device_id, inode, revision) = (None, None, None);
     Entry {
-        native: name.clone(),
         name,
         directory: metadata.is_dir(),
         size: (!metadata.is_dir())
@@ -984,6 +983,8 @@ fn entry(name: String, metadata: &fs::Metadata) -> Entry {
             .and_then(|duration| i64::try_from(duration.as_nanos()).ok()),
         native_id: None,
         revision,
+        access_uri: None,
+        listed_id: None,
     }
 }
 
@@ -1018,6 +1019,7 @@ pub(crate) fn local_row(root: &str, relative: &str, entry: &Entry) -> library::L
         birth_ns: entry.birth_ns,
         native_id: entry.native_id.clone(),
         revision: entry.revision.clone(),
+        access_uri: entry.access_uri.clone(),
         picture_index: None,
         artist_pictures: None,
         parse_version: Some(scan::LOCAL_PARSER_VERSION),
@@ -1079,7 +1081,7 @@ impl walk::FileSource for LocalFiles<'_> {
             .walked()
             .map(|root| Root {
                 root,
-                starts: vec![(String::new(), String::new())],
+                starts: vec![String::new()],
             })
             .collect())
     }
@@ -1106,18 +1108,17 @@ impl walk::FileSource for LocalFiles<'_> {
         &self,
         root: &str,
         relative: &str,
-        _native: &str,
         entry: &Entry,
     ) -> SourceResult<library::LocalFileWrite> {
         Ok(local_row(root, relative, entry))
     }
 
-    fn place(&self, path: &str) -> Option<(String, String, String)> {
+    fn place(&self, path: &str) -> Option<(String, String)> {
         if path.starts_with("content:") {
             return self
                 .imports
                 .contains(&path.to_owned())
-                .then(|| (path.to_owned(), String::new(), String::new()));
+                .then(|| (path.to_owned(), String::new()));
         }
         let roots = self.walked_paths();
         let mut path = PathBuf::from(path);
@@ -1152,17 +1153,13 @@ impl walk::FileSource for LocalFiles<'_> {
             let relative = relative
                 .to_string_lossy()
                 .replace(std::path::MAIN_SEPARATOR, "/");
-            return Some((
-                root.to_string_lossy().into_owned(),
-                relative.clone(),
-                relative,
-            ));
+            return Some((root.to_string_lossy().into_owned(), relative));
         }
         None
     }
 
-    async fn list(&self, root: &str, native: &str) -> SourceResult<Vec<Entry>> {
-        let folder = local_path(root, native);
+    async fn list(&self, root: &str, relative: &str, _listed: &Entry) -> SourceResult<Vec<Entry>> {
+        let folder = local_path(root, relative);
         let links = Arc::clone(&self.local.links);
         let roots = self.walked_paths();
         tokio::task::spawn_blocking(move || {
@@ -1178,7 +1175,7 @@ impl walk::FileSource for LocalFiles<'_> {
         .map_err(|error| SourceError::Other(error.to_string()))?
     }
 
-    async fn stat(&self, root: &str, native: &str) -> SourceResult<Entry> {
+    async fn stat(&self, root: &str, relative: &str) -> SourceResult<Entry> {
         if root.starts_with("content:") {
             let uri = root.to_owned();
             let document = tokio::task::spawn_blocking(move || crate::stat_document(&uri))
@@ -1186,16 +1183,16 @@ impl walk::FileSource for LocalFiles<'_> {
                 .map_err(|error| SourceError::Other(error.to_string()))??;
             return Ok(Entry {
                 mtime_ns: document.modified_ns(),
-                name: document.name.clone(),
-                native: document.name,
+                name: document.name,
                 directory: document.directory,
                 size: document.size.and_then(|size| i64::try_from(size).ok()),
                 native_id: Some(document.native_id),
                 revision: document.revision,
+                access_uri: Some(document.uri),
                 ..Entry::default()
             });
         }
-        let path = local_path(root, native);
+        let path = local_path(root, relative);
         tokio::task::spawn_blocking(move || match stat_path(&path) {
             Ok(entry) => Ok(entry),
             Err(error) if error.kind() == std::io::ErrorKind::NotFound => {
@@ -1210,9 +1207,8 @@ impl walk::FileSource for LocalFiles<'_> {
     async fn read_media(
         &self,
         file: &mut library::LocalFileWrite,
-        _native: &str,
         worker: std::sync::Arc<std::sync::Mutex<crate::file::media::Worker>>,
-        _siblings: Option<&std::collections::BTreeMap<String, String>>,
+        _siblings: Option<&std::collections::BTreeSet<String>>,
     ) -> SourceResult<crate::file::media::MediaRead> {
         if file.path.starts_with("content:") {
             // A document a playlist named, outside the document folders.
@@ -1246,9 +1242,8 @@ impl walk::FileSource for LocalFiles<'_> {
     async fn read_cue(
         &self,
         file: &mut library::LocalFileWrite,
-        _native: &str,
         worker: std::sync::Arc<std::sync::Mutex<crate::file::media::Worker>>,
-        _siblings: Option<&std::collections::BTreeMap<String, String>>,
+        _siblings: Option<&std::collections::BTreeSet<String>>,
     ) -> SourceResult<walk::CueRead> {
         let path = PathBuf::from(&file.path);
         tokio::task::spawn_blocking(move || {
