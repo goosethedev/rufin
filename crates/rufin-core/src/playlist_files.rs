@@ -943,9 +943,11 @@ pub(crate) async fn refresh_links(owner: &SourceOwner, source: Option<&SourceId>
     }
 }
 
-/// Imports the playlist files a file source holds that no playlist is made from yet, and
-/// checks the linked ones. Runs after a refresh that stored, moved or removed a playlist file.
-pub(crate) async fn discover(owner: &SourceOwner, source_id: &SourceId) {
+/// Imports the playlist files a file source holds that no playlist is made from yet: those its
+/// last refresh found, also when it could not reach every folder, and those an earlier one
+/// left. With `changed`, the refresh stored, moved or removed a playlist file, and the linked
+/// ones are checked now rather than at the next check.
+pub(crate) async fn discover(owner: &SourceOwner, source_id: &SourceId, changed: bool) {
     let Some(configuration) = owner
         .configuration(source_id)
         .filter(|source| source.is(library::SourceKind::file_library))
@@ -1031,5 +1033,7 @@ pub(crate) async fn discover(owner: &SourceOwner, source_id: &SourceId) {
             }
         }
     }
-    refresh_links(owner, Some(source_id)).await;
+    if changed {
+        refresh_links(owner, Some(source_id)).await;
+    }
 }

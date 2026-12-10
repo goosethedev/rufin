@@ -1209,8 +1209,7 @@ impl SourceOwner {
         result
     }
 
-    /// Ends a refresh. `result` says whether it stored, moved or removed a playlist file, which
-    /// discovery then imports or checks.
+    /// Ends a refresh. `result` says whether it stored, moved or removed a playlist file.
     pub(crate) async fn finish_source_refresh(
         &self,
         source_id: &SourceId,
@@ -1220,12 +1219,13 @@ impl SourceOwner {
         if !self.shared.refresh_is_current(source_id, token) {
             return;
         }
-        if let Ok(playlist_files) = &result {
+        if result.is_ok() {
             self.fill_release_types();
             self.import_playlist_pins_once(source_id).await;
-            if *playlist_files {
-                crate::playlist_files::discover(self, source_id).await;
-            }
+        }
+        // A refresh that could not reach every folder still stored what it found elsewhere.
+        if !matches!(result, Err(sources::SourceError::Cancelled)) {
+            crate::playlist_files::discover(self, source_id, matches!(result, Ok(true))).await;
         }
         let result = result.map(drop);
         if self
