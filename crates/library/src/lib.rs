@@ -32,8 +32,8 @@ pub use query::{
 };
 mod read;
 pub use read::{
-    AlbumRow, AlbumSpan, ArtistRow, Fetch, Fetched, FolderRead, FolderRow, Header, HeaderKey, Item,
-    Order, PlaylistEntry, Read, Row, TagRow, TrackRow,
+    ARTIST_TRACK_SECTIONS, AlbumRow, AlbumSpan, ArtistRow, Fetch, Fetched, FolderRead, FolderRow,
+    Header, HeaderKey, Item, Order, PlaylistEntry, Read, Row, TagRow, TrackRow,
 };
 mod db;
 mod downloads;

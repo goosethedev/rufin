@@ -1391,6 +1391,7 @@ impl Context<'_> {
             && (!filters.favorites || favorite(record.flags))
             && (!filters.downloaded || record.flags & DOWNLOADED != 0)
             && (!filters.videos || record.flags & (VIDEO | VIDEO_PAIR) != 0)
+            && (!filters.no_album || self.album_of(record).is_none())
             && (filters.genres.is_empty() || self.track_tags(record).any(|slot| kept.genre(slot)))
             && kept.facts(
                 record.year,

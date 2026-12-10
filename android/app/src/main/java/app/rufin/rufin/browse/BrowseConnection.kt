@@ -2,6 +2,7 @@ package app.rufin.rufin.browse
 
 import app.rufin.rufin.shared.library.QueuePlacement
 import app.rufin.rufin.shared.library.SidebarPin
+import app.rufin.rufin.shared.rufin_core.ArtistTrackSection
 import app.rufin.rufin.shared.rufin_core.Changed
 import app.rufin.rufin.shared.rufin_core.Refresh
 import app.rufin.rufin.shared.rufin_core.Route
@@ -64,7 +65,9 @@ internal fun BrowseItem.tile(): Any = Triple(row.key, index, contextTitle)
 internal data class BrowseItem(val row: AndroidBrowseRow, val index: ULong, val view: AndroidView?,
     val displaySettings: AndroidBrowseDisplay? = null,
     val searchResult: Boolean = false, val contextTitle: String? = null,
-    val downloads: Int = 0, val favorite: Boolean = false,
+    val downloads: Int = 0,
+    /** The artist page's track section it shows in, when it does. */
+    val section: ArtistTrackSection? = null,
     /** A Quick mix entry's menu, which its menu offers instead of the row's. */
     val quickMix: QuickMixMenu? = null)
 /** What a search found of one category: its first rows, how many it found so far, and whether its server may
@@ -416,7 +419,7 @@ internal class BrowseConnection(private val connection: RufinConnection, private
         val library = library ?: return@runAction
         // Core decides what the row plays from where it shows.
         connection.connectedService().playRequest {
-            library.play(item.row, item.view, item.favorite, item.index, placement, shuffled, item.contextTitle)
+            library.play(item.row, item.view, item.section, item.index, placement, shuffled, item.contextTitle)
         }
         rememberSearchResult(item)
     }

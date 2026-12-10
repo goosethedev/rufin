@@ -419,7 +419,7 @@ internal fun PlaylistEditHost(edit: PlaylistEdit, model: RufinConnection, player
         try {
             val read = mutableListOf<BrowseItem>()
             while (true) {
-                val rows = view.rows(read.size.toULong(), 256u, false).also { it.reading.close() }.rows
+                val rows = view.rows(read.size.toULong(), 256u, null).also { it.reading.close() }.rows
                 rows.forEach { read += BrowseItem(it, read.size.toULong(), view) }
                 if (rows.size < 256) break
             }
