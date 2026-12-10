@@ -916,6 +916,7 @@ impl PlaybackOwner {
         run: RunId,
         occurrence: Arc<playback::QueueRow>,
         request: StreamRequest,
+        next: bool,
     ) -> tokio::task::JoinHandle<()> {
         // The request names the track's paired video when that plays in the track's place.
         let video =
@@ -927,6 +928,8 @@ impl PlaybackOwner {
                 settings.ui.playback.show_video && settings.ui.playback.video_mode
             };
         let track = self.track_stream(occurrence.track.track_key, video, picture, request);
+        // Only Rufin's own player plays on into the next file.
+        let next = next && self.playback_output().is_local();
         // A cast receiver shows the cover the cache holds.
         let cast_artwork = (!self.playback_output().is_local()).then(|| {
             (
@@ -992,6 +995,15 @@ impl PlaybackOwner {
                 }
                 stream
             });
+            // The player plays on into a track that comes next only when its file holds no
+            // video track. A transcode is audio alone.
+            let result = match result {
+                Ok(mut stream) if next && !stream.video && !stream.transcoded() => {
+                    stream.video_track = sources::holds_video_track(&stream.stream).await;
+                    Ok(stream)
+                }
+                result => result,
+            };
             playback.post(move |player, sample| match result {
                 Ok(stream) => player.stream_resolved(run, stream),
                 Err(error) => player.stream_failed(run, error, sample),

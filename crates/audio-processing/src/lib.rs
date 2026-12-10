@@ -20,6 +20,7 @@ pub use payload_hash::payload_hash;
 mod tls;
 mod transcode;
 mod video_frames;
+mod video_track;
 mod visualizer;
 mod waveform;
 
@@ -28,6 +29,7 @@ pub use loudness::{
 };
 pub use transcode::{TranscodeOptions, TranscodedAudioReader, VisualizerFrame, transcode_audio};
 pub use video_frames::{video_cover, video_frames};
+pub use video_track::holds_video_track;
 pub use waveform::generate_waveform_peaks_cancellable;
 
 pub use visualizer::{

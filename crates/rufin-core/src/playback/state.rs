@@ -3219,7 +3219,7 @@ impl Player {
         });
         let mut request = request;
         request.session_identifier = Some(self.play_id(next_run));
-        self.resolve_stream(next_run, next, request);
+        self.resolve_stream(next_run, next, request, true);
     }
 
     /// A local copy failed to open or decode: the run resolves again past it, from where it
@@ -3238,7 +3238,7 @@ impl Player {
         request.session_identifier = Some(play_id);
         request.failed_local = Some(failed);
         self.dirty = true;
-        self.resolve_stream(run, row, request);
+        self.resolve_stream(run, row, request, false);
     }
 
     /// The prepared next stream's local copy failed to open or decode: the next run resolves
@@ -3255,7 +3255,7 @@ impl Player {
             self.next_plan = None;
             return;
         };
-        self.resolve_stream(next_run, row, request);
+        self.resolve_stream(next_run, row, request, true);
     }
 
     /// Every track with a video plays it: the Video toggle is on while videos are offered.
@@ -3321,7 +3321,7 @@ impl Player {
                 .filter(|current| current.id == run)
                 .map_or_else(|| self.play_id(run), |current| current.play_id.clone()),
         );
-        self.resolve_stream(run, entry.clone(), request);
+        self.resolve_stream(run, entry.clone(), request, false);
     }
 
     fn mark_started(&mut self, sample: &ClockSample) {
@@ -4093,10 +4093,17 @@ impl Player {
         }
     }
 
-    fn resolve_stream(&mut self, run: RunId, row: Arc<QueueRow>, request: StreamRequest) {
+    /// Resolves the run's stream; `next` when the run plays after the current one.
+    fn resolve_stream(
+        &mut self,
+        run: RunId,
+        row: Arc<QueueRow>,
+        request: StreamRequest,
+        next: bool,
+    ) {
         let task = self
             .owner()
-            .resolve_stream(self.playback.clone(), run, row, request);
+            .resolve_stream(self.playback.clone(), run, row, request, next);
         if let Some(previous) = self.stream_tasks.insert(run, task) {
             previous.abort();
         }
