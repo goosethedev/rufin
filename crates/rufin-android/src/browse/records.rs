@@ -121,9 +121,10 @@ pub struct AndroidOpened {
     /// Whether the page read again and keeps the summary it shows, as a reread reads none.
     pub keeps_summary: bool,
     pub groups: Vec<AndroidArtistReleaseGroup>,
-    pub favorite_rows: Vec<AndroidBrowseRow>,
-    /// How many favorite tracks an artist page lists.
-    pub favorite_count: u64,
+    /// An artist page's track sections, in [`ArtistTrackSection`] order.
+    ///
+    /// [`ArtistTrackSection`]: rufin_core::view::ArtistTrackSection
+    pub sections: Vec<AndroidArtistTrackSection>,
     pub home: Vec<AndroidHomeSection>,
     /// What committed while the page read.
     pub reading: Arc<AndroidReading>,
@@ -261,6 +262,15 @@ pub struct AndroidDetailSummary {
 pub struct AndroidGenreLink {
     pub title: String,
     pub route: Route,
+}
+
+/// An artist page's track section: which, its title, its first rows and how many it lists.
+#[derive(uniffi::Record)]
+pub struct AndroidArtistTrackSection {
+    pub section: rufin_core::view::ArtistTrackSection,
+    pub title: String,
+    pub rows: Vec<AndroidBrowseRow>,
+    pub count: u64,
 }
 
 #[derive(uniffi::Record)]

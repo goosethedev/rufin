@@ -561,6 +561,14 @@ pub const ARTIST_RELEASE_TITLES: [&str; library::ARTIST_RELEASE_GROUPS] = [
     msgid("Appears On"),
 ];
 
+/// The title of an artist page's track section, over it and on the page that lists it.
+pub fn artist_track_section_title(section: crate::view::ArtistTrackSection) -> &'static str {
+    match section {
+        crate::view::ArtistTrackSection::Favorites => msgid("Favorite tracks"),
+        crate::view::ArtistTrackSection::Other => msgid("Other tracks"),
+    }
+}
+
 /// The title a list's sort choice shows for `field`.
 pub fn library_sort_title(key: LibraryListKey, field: LibraryField) -> &'static str {
     if key == LibraryListKey::PlaylistTracks && field == LibraryField::RowIndex {

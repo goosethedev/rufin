@@ -917,7 +917,7 @@ internal class BrowseChoiceSource(
                 val page = opened ?: library.open(route, CollectionCategory.TRACKS, filter, LibraryField.TITLE, false, noFilters,
                     null, null, true).also { opened = it }
                 val count = page.count.toInt()
-                val rows = page.view.rows(offset.toULong(), params.loadSize.toUInt(), false).rows
+                val rows = page.view.rows(offset.toULong(), params.loadSize.toUInt(), null).rows
                 LoadResult.Page(items(rows), if (offset == 0) null else (offset - params.loadSize).coerceAtLeast(0),
                     if (offset + rows.size >= count) null else offset + rows.size,
                     itemsBefore = offset, itemsAfter = (count - offset - rows.size).coerceAtLeast(0))

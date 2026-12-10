@@ -98,7 +98,7 @@ async function loadLibrary(token, extra, signal, initialPage, at) {
   content.append(after);
   let total = null, pageHeight = 1, lastHeight = null, pending = null;
   libraryTotal = total;
-  let header = null, showcase = null, favorites = null, timer, resize;
+  let header = null, showcase = null, sections = [], timer, resize;
   signal.addEventListener("abort", () => {
     clearTimeout(timer);
     resize?.disconnect();
@@ -118,7 +118,7 @@ async function loadLibrary(token, extra, signal, initialPage, at) {
   const logicalPosition = () => scrollPosition() * ratio();
   const targetPage = () => Math.min(Math.max(0, pageCount() - 1), Math.floor(logicalPosition() / pageHeight));
   const layout = () => {
-    content.style.minHeight = `${extent() + [header, showcase, favorites].reduce((sum, node) => sum + (node?.getBoundingClientRect().height || 0), 0)}px`;
+    content.style.minHeight = `${extent() + [header, showcase, ...sections].reduce((sum, node) => sum + (node?.getBoundingClientRect().height || 0), 0)}px`;
     const ordered = [...pages.values()].sort((a, b) => a.start - b.start);
     let previous = before;
     for (const page of ordered) {
@@ -167,9 +167,9 @@ async function loadLibrary(token, extra, signal, initialPage, at) {
         libraryTotal = total;
       }
       const count = Number(data.dataset.count);
-      // An artist's favorite tracks are no rows of the page's list.
-      const favorite = node.querySelector(".favorite-tracks");
-      favorite?.remove();
+      // An artist's track sections are no rows of the page's list.
+      const read = [...node.querySelectorAll(".artist-tracks")];
+      read.forEach((section) => section.remove());
       const table = node.querySelector(".track-list");
       if (table && !header) {
         content.setAttribute("role", "grid");
@@ -183,21 +183,22 @@ async function loadLibrary(token, extra, signal, initialPage, at) {
       }
       if (header) content.setAttribute("aria-rowcount", total + 1);
       // The page's header comes with its first rows and stays above the list, and under it
-      // an artist's favorite tracks.
+      // an artist's favorite tracks; their tracks on no album follow the list.
       const lifted = node.querySelector(".detail-showcase");
       if (lifted) {
         showcase?.remove();
-        favorites?.remove();
+        sections.forEach((section) => section.remove());
         // A header being edited stays, with the facts read now.
         const edited = keepEdited(lifted);
         if (edited) lifted.remove();
         showcase = edited || lifted;
-        favorites = favorite;
+        sections = read;
         content.prepend(showcase);
         if (!edited) bindCard(showcase);
-        if (favorites) {
-          showcase.after(favorites);
-          bindFavorites(favorites, signal);
+        for (const section of sections) {
+          if (section.dataset.section === "other") content.append(section);
+          else showcase.after(section);
+          bindTrackSection(section, signal);
         }
         loadCardCovers(content, signal);
       }
@@ -267,7 +268,7 @@ async function loadLibrary(token, extra, signal, initialPage, at) {
     await loadPage(start);
   }
   // What the page showed before stays until these rows replace it.
-  const kept = new Set([before, after, header, showcase, favorites, pages.get(start).node]);
+  const kept = new Set([before, after, header, showcase, ...sections, pages.get(start).node]);
   for (const node of [...content.children]) if (!kept.has(node)) node.remove();
   measure();
   layout();
@@ -798,9 +799,9 @@ function bindTracks(host, signal, own) {
   markCurrent();
 }
 
-// An artist page's favorite tracks: rows of the page their section names, which their heading
-// opens. Four of them show and the rest scroll, as on GTK.
-function bindFavorites(section, signal) {
+// An artist page's track section: rows of the page the section names, which its heading opens.
+// Four of them show and the rest scroll, as on GTK.
+function bindTrackSection(section, signal) {
   const page = JSON.parse(section.dataset.page);
   section.querySelector("h2 a").addEventListener("click", (event) => {
     event.preventDefault();

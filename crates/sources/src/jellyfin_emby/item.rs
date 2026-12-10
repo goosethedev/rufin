@@ -84,8 +84,9 @@ pub(super) fn track_from_item(
         .or_else(|| alternate_primary_image_ref(server, item))
         .or_else(|| backdrop_image_ref(server, item));
     let artists = artist_credits_from_pairs(server, &item["ArtistItems"]);
-    // A music video is a track of its artists, in no album. One without sound is no track,
-    // and one whose only picture is its cover plays as a song.
+    // A music video is a track of its artists, in no album. One whose streams the server lists
+    // without sound is no track, one it has not scanned yet plays as a song until it lists
+    // them, and one whose only picture is its cover plays as a song.
     let streams = items(&item["MediaStreams"]);
     let has = |kind| {
         streams
@@ -93,7 +94,7 @@ pub(super) fn track_from_item(
             .any(|stream| stream["Type"].as_str() == Some(kind))
     };
     let music_video = item["Type"].as_str() == Some("MusicVideo");
-    if music_video && !has("Audio") {
+    if music_video && !streams.is_empty() && !has("Audio") {
         return Ok(None);
     }
     let video = music_video && has("Video");
