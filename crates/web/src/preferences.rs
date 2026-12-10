@@ -121,7 +121,7 @@ const SETTINGS: &[&str] = &[
     "/playback/stream_cache_skips_local",
     "/auto_dj_refill_threshold",
     "/auto_dj_refill_count",
-    "/override_server_recommendations",
+    "/server_recommendation_share",
     "/auto_dj_similar_artists",
     "/auto_dj_same_artist",
     "/auto_dj_skip_low_rated",
@@ -174,6 +174,15 @@ async fn values(products: &ProductHandles) -> Result<Value, Error> {
             defaults.insert((*path).to_owned(), value.clone());
         }
     }
+    // The server share shows what it reads as, and resets to the sources' default.
+    values.insert(
+        "/server_recommendation_share".to_owned(),
+        json!(settings.server_recommendation_share()),
+    );
+    defaults.insert(
+        "/server_recommendation_share".to_owned(),
+        json!(settings.default_server_recommendation_share()),
+    );
     let sections = SECTIONS
         .iter()
         .map(|section| {
@@ -250,6 +259,7 @@ async fn values(products: &ProductHandles) -> Result<Value, Error> {
         "/playback/crossfade_seconds": {"min": playback::MIN_CROSSFADE_SECONDS, "max": playback::MAX_CROSSFADE_SECONDS, "marks": playback::CROSSFADE_MARKS},
         "/playback/playback_rate": {"min": playback::MIN_PLAYBACK_RATE, "max": playback::MAX_PLAYBACK_RATE, "marks": playback::PLAYBACK_RATE_MARKS},
         "/playback/ebu_r128_target_lufs": {"min": playback::MIN_EBU_R128_TARGET_LUFS, "max": playback::MAX_EBU_R128_TARGET_LUFS, "marks": playback::EBU_R128_TARGET_MARKS},
+        "/server_recommendation_share": {"min": 0, "max": 100, "marks": rufin_core::settings::app::SERVER_RECOMMENDATION_SHARE_MARKS},
     });
     let server_recommendations_shown =
         rufin_core::runtime::source::shows_server_recommendations(sources.sources);

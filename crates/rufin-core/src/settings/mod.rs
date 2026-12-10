@@ -290,37 +290,20 @@ impl StoredSettings {
         }
     }
 
-    /// Server recommendations stay once a Navidrome or Plex server is configured, whose
-    /// picks are good, or where a Jellyfin or Emby source was set to its instant mix before
-    /// the choice became one setting. Once set, the choice is the user's.
+    /// Server recommendations take half the picks once a Navidrome or Plex server, whose picks
+    /// are good, is configured. Once set, the choice is the user's.
     fn settle_server_recommendations(&mut self) {
-        if self
-            .ui
-            .application
-            .override_server_recommendations
-            .is_some()
-        {
+        let application = &mut self.ui.application;
+        if application.server_recommendation_share.is_some() {
             return;
         }
         let recommends = self.sources.configured.iter().any(|source| {
-            match library::SourceKind::parse(&source.configuration.kind) {
-                Some(library::SourceKind::Navidrome | library::SourceKind::Plex) => true,
-                Some(library::SourceKind::Jellyfin | library::SourceKind::Emby) => {
-                    serde_json::from_str::<serde_json::Value>(
-                        &source.configuration.provider_payload,
-                    )
-                    .is_ok_and(|payload| {
-                        ["use_instant_mix", "use_jellyfin_instant_mix"]
-                            .iter()
-                            .any(|key| payload[key] == true)
-                    })
-                }
-                _ => false,
-            }
+            matches!(
+                library::SourceKind::parse(&source.configuration.kind),
+                Some(library::SourceKind::Navidrome | library::SourceKind::Plex)
+            )
         });
-        if recommends {
-            self.ui.application.override_server_recommendations = Some(false);
-        }
+        application.server_recommendation_share = recommends.then_some(50);
     }
 
     /// Whether `other` names the same scrobbling accounts and secrets; the switches may
@@ -1353,6 +1336,8 @@ const LEGACY_MIX_KEY: &str = "random_play";
 /// The switch that showed lyrics translations in place of the lyrics, before they could also
 /// show under each line.
 const LEGACY_TRANSLATIONS_KEY: &str = "prefer_translations";
+/// The switch the server share replaced: on played Rufin's picks alone, off the server's first.
+const LEGACY_SERVER_RECOMMENDATIONS_KEY: &str = "override_server_recommendations";
 /// The cover provider Last.fm was, before its API took a paid subscription. A saved list
 /// keeps it in the file and loses it on every read.
 const LEGACY_LASTFM_COVERS: &str = "lastfm";
@@ -1431,6 +1416,16 @@ pub(crate) fn decode_settings(
             serde_json::to_value(choice).map_err(|e| e.to_string())?,
         );
     }
+    if let Some(fields) = migrated.as_object_mut()
+        && let Some(legacy) = fields.remove(LEGACY_SERVER_RECOMMENDATIONS_KEY)
+        && let Some(overrides) = legacy.as_bool()
+        && fields
+            .get("server_recommendation_share")
+            .is_none_or(serde_json::Value::is_null)
+    {
+        let share = if overrides { 0 } else { 100 };
+        fields.insert("server_recommendation_share".into(), share.into());
+    }
     if let Some(providers) = migrated
         .get_mut("cover_providers")
         .and_then(serde_json::Value::as_array_mut)
@@ -1465,6 +1460,7 @@ fn read_startup_settings(path: &Path) -> Result<(StoredSettings, bool), String> 
     }
     let migrated = raw.get(LEGACY_MIX_KEY).is_some()
         || raw.get(LEGACY_TRANSLATIONS_KEY).is_some()
+        || raw.get(LEGACY_SERVER_RECOMMENDATIONS_KEY).is_some()
         || lift_source_ratings(&mut raw.clone())
         || raw.get("equalizer").is_none()
             && raw
@@ -1578,6 +1574,15 @@ pub(crate) fn write_settings(
         fields.insert(
             "translations".into(),
             serde_json::to_value(value.ui.lyrics.preferences.translations)
+                .map_err(|e| e.to_string())?,
+        );
+    }
+    if let Some(fields) = merged.as_object_mut()
+        && fields.remove(LEGACY_SERVER_RECOMMENDATIONS_KEY).is_some()
+    {
+        fields.insert(
+            "server_recommendation_share".into(),
+            serde_json::to_value(value.ui.application.server_recommendation_share)
                 .map_err(|e| e.to_string())?,
         );
     }
@@ -1765,6 +1770,24 @@ mod tests {
         let choices = fs::read_to_string(&path).unwrap();
         assert!(!choices.contains("prefer_translations"));
         assert!(choices.contains("translations = \"instead\""));
+    }
+
+    #[test]
+    fn the_server_recommendations_switch_becomes_the_share_and_leaves_the_file() {
+        for (overrides, share) in [(true, 0), (false, 100)] {
+            let directory = tempfile::tempdir().unwrap();
+            let path = directory.path().join("rufin.toml");
+            fs::write(
+                &path,
+                format!("[auto_dj]\noverride_server_recommendations = {overrides}\n"),
+            )
+            .unwrap();
+            let opened = SettingsFile::open(path.clone()).unwrap().load();
+            assert_eq!(opened.ui.server_recommendation_share(), share);
+            let choices = fs::read_to_string(&path).unwrap();
+            assert!(!choices.contains("override_server_recommendations"));
+            assert!(choices.contains(&format!("server_share = {share}")));
+        }
     }
 
     #[test]

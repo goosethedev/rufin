@@ -183,6 +183,12 @@ impl SubsonicSource {
             tracks
         } else {
             match seed {
+                // A server with sonic analysis picks by how the track sounds.
+                crate::SourceRadioSeed::Track(id)
+                    if self.extension_version("sonicSimilarity").await? >= 1 =>
+                {
+                    self.sonic_similar_tracks(raw_item_id(id), limit).await?
+                }
                 crate::SourceRadioSeed::Track(id)
                 | crate::SourceRadioSeed::Album(id)
                 | crate::SourceRadioSeed::Artist(id) => {
@@ -1569,6 +1575,22 @@ impl SubsonicSource {
         subsonic_json(self.client.get(url)).await.map(|_| ())
     }
 
+    async fn sonic_similar_tracks(&self, raw_id: &str, count: usize) -> SourceResult<Vec<String>> {
+        let body: Value = self
+            .get_json(
+                "getSonicSimilarTracks",
+                &[
+                    ("id", raw_id.to_string()),
+                    ("count", count.clamp(1, 500).to_string()),
+                ],
+            )
+            .await?;
+        Ok(json::items(&body["sonicMatch"])
+            .iter()
+            .filter_map(|matched| json::id(&matched["entry"]["id"]).map(|id| self.id("track", &id)))
+            .collect())
+    }
+
     pub(super) async fn similar_songs(
         &self,
         raw_id: &str,
@@ -2272,6 +2294,64 @@ mod tests {
                 .await
                 .expect("OpenSubsonic recommendations"),
             ["subsonic:track:track-two"]
+        );
+    }
+
+    #[tokio::test]
+    async fn sonic_similarity_picks_for_a_track_seed() {
+        let server = MockServer::start().await;
+        Mock::given(method("GET"))
+            .and(path("/rest/getOpenSubsonicExtensions.view"))
+            .respond_with(ResponseTemplate::new(200).set_body_json(serde_json::json!({
+                "subsonic-response": {
+                    "status": "ok",
+                    "version": "1.16.1",
+                    "openSubsonicExtensions": [{"name": "sonicSimilarity", "versions": [1]}]
+                }
+            })))
+            .mount(&server)
+            .await;
+        Mock::given(method("GET"))
+            .and(path("/rest/getSonicSimilarTracks.view"))
+            .and(query_param("id", "track-one"))
+            .and(query_param("count", "25"))
+            .respond_with(ResponseTemplate::new(200).set_body_json(serde_json::json!({
+                "subsonic-response": {
+                    "status": "ok",
+                    "version": "1.16.1",
+                    "sonicMatch": [
+                        {"entry": {"id": "track-two", "title": "Two"}, "similarity": 0.9},
+                        {"entry": {"id": "track-three", "title": "Three"}, "similarity": 0.4}
+                    ]
+                }
+            })))
+            .expect(1)
+            .mount(&server)
+            .await;
+        let credential = SubsonicCredential::from_password("password").serialize();
+        let source = SubsonicSource::open(
+            SubsonicFlavor::Subsonic,
+            SubsonicSourceConfig {
+                base_url: server.uri(),
+                local_url: None,
+                username: "listener".to_string(),
+                trust_invalid_cert: false,
+                navidrome_library_version: 0,
+                authentication: SubsonicAuthentication::Password,
+            },
+            credential,
+        )
+        .expect("OpenSubsonic source");
+
+        assert_eq!(
+            source
+                .generated_track_object_ids(
+                    &crate::SourceRadioSeed::Track("subsonic:track:track-one".to_string()),
+                    25,
+                )
+                .await
+                .expect("sonic picks"),
+            ["subsonic:track:track-two", "subsonic:track:track-three"]
         );
     }
 

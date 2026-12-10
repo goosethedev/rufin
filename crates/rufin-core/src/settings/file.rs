@@ -181,6 +181,8 @@ pub(super) const CHOICES: &[(&str, &str)] = &[
     ),
     ("auto_dj.refill_threshold", "/auto_dj_refill_threshold"),
     ("auto_dj.refill_count", "/auto_dj_refill_count"),
+    ("auto_dj.server_share", "/server_recommendation_share"),
+    // Read once from before the share replaced the switch; the next save drops it.
     (
         "auto_dj.override_server_recommendations",
         "/override_server_recommendations",

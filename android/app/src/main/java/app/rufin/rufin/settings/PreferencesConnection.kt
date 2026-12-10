@@ -152,6 +152,11 @@ internal class PreferencesConnection(private val connection: RufinConnection, co
         return settings?.settingsSectionIsDefault(section) != false
     }
     fun resetSection(section: SettingsSection) = changePreference { resetSettingsSection(section) }
+    /** The server share a reset leaves, which follows the configured sources; read again with every committed change. */
+    fun defaultServerRecommendationShare(): Double? {
+        connection.preferences ?: return null
+        return settings?.defaultServerRecommendationShare()?.toInt()?.toDouble()
+    }
     fun nativeScrobbling(): ScrobblingOwner = checkNotNull(scrobbling)
     fun selectAccent(accent: AccentPreference) = connection.runAction { withContext(Dispatchers.IO) { settings?.setAccent(accent) } }
     /** Half stars and rating writes, which the sources' owner sets: it publishes the sources again,

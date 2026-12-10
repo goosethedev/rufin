@@ -3714,7 +3714,7 @@ mod refresh_laws {
         });
         let source = Arc::new(Source::open(SourceConfiguration {
             source_id: SourceId::new("retired-jellyfin"), kind:"jellyfin".into(), name:"Music".into(),
-            provider_payload:serde_json::json!({"version":1,"base_url":format!("http://{address}"),"server_id":"server","user_id":"user","username":"listener","trust_invalid_cert":false,"use_jellyfin_instant_mix":false}).to_string(),
+            provider_payload:serde_json::json!({"version":1,"base_url":format!("http://{address}"),"server_id":"server","user_id":"user","username":"listener","trust_invalid_cert":false}).to_string(),
         }, Some("token".into()), Some("device".into()), None).unwrap());
         let weak = Arc::downgrade(&source);
         let feed = source.start_selected_feed(

@@ -182,7 +182,7 @@ internal fun settingsSearchItems(model: RufinConnection, preferences: Preference
         row(translate("Skip on the local network"), translate("Stream cache"), translate("A server reached at its local address is not cached"))
     }
     page(MoreDestination.Playback, PlaybackTab.AutoDj) {
-        row(translate("Override server recommendations"), summary = translate("Play Rufin's picks instead of the server's own"))
+        row(translate("Server recommendations"), summary = translate("Share of the picks that come from the server; Rufin picks the rest"))
         row(translate("Similar artists from ListenBrainz"), summary = translate("Look up the artists that listeners play alongside the current one"))
         rows(null, "Auto DJ refill threshold", "Tracks per refill", "Same artist")
         row(translate("Skip low-rated tracks"), summary = translate("Leave out tracks rated two stars or lower"))
