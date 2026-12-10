@@ -3852,6 +3852,11 @@ msgstr "Diğer satırların boyutu (%)"
 msgid "Other releases"
 msgstr "Diğer sürümler"
 
+#, fuzzy
+#| msgid "Genre tracks"
+msgid "Other tracks"
+msgstr "Tür parçaları"
+
 msgid "Otherwise automatic downloads wait for Wi-Fi"
 msgstr "Aksi halde otomatik indirmeler Wi-Fi bekler"
 

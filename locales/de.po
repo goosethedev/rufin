@@ -3851,6 +3851,11 @@ msgstr "Größe der übrigen Zeilen (%)"
 msgid "Other releases"
 msgstr "Andere Veröffentlichungen"
 
+#, fuzzy
+#| msgid "Genre tracks"
+msgid "Other tracks"
+msgstr "Genre-Titel"
+
 msgid "Otherwise automatic downloads wait for Wi-Fi"
 msgstr "Andernfalls warten automatische Downloads auf WLAN"
 

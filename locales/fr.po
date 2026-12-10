@@ -3840,6 +3840,11 @@ msgstr "Taille des autres lignes (%)"
 msgid "Other releases"
 msgstr "Autres parutions"
 
+#, fuzzy
+#| msgid "Genre tracks"
+msgid "Other tracks"
+msgstr "Morceaux par genre"
+
 msgid "Otherwise automatic downloads wait for Wi-Fi"
 msgstr "Sinon les téléchargements automatiques attendent le Wi-Fi"
 

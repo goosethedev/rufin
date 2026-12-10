@@ -4413,6 +4413,11 @@ msgstr ""
 msgid "Other releases"
 msgstr "Citi izdevumi"
 
+#, fuzzy
+#| msgid "Genre tracks"
+msgid "Other tracks"
+msgstr "Žanra dziesmas"
+
 msgid "Otherwise automatic downloads wait for Wi-Fi"
 msgstr ""
 
