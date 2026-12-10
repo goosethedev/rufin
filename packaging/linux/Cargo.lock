@@ -9670,6 +9670,7 @@ dependencies = [
  "audio-processing",
  "cli",
  "desktop-integration",
+ "gdk4-win32",
  "glib-build-tools",
  "gtk4",
  "libadwaita",
