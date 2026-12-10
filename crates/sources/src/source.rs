@@ -2724,7 +2724,135 @@ impl Source {
             return Err(SourceError::Cancelled);
         }
         self.catalog_operation(catalog, async |changes| {
-            self.acquire_paths(changes, paths, renames, cancelled).await
+            self.acquire_paths(changes, paths, renames, &|_| {}, cancelled)
+                .await
+        })
+        .await
+    }
+
+    /// The folders an edit of this file source from `previous` to `next` took out or added,
+    /// when it changed nothing else: walking them is walking the source. None when it changed
+    /// more, or took out a folder inside one it added or the reverse.
+    pub async fn folder_changes(
+        &self,
+        previous: &SourceConfiguration,
+        next: &SourceConfiguration,
+    ) -> SourceResult<Option<Vec<String>>> {
+        let (left, joined) = match (previous.editable()?, next.editable()?, &self.implementation) {
+            (
+                crate::EditableSource::Local {
+                    roots: old_roots,
+                    excluded_folders: old_excluded,
+                    document_roots: old_documents,
+                    ..
+                },
+                crate::EditableSource::Local {
+                    roots,
+                    excluded_folders,
+                    document_roots,
+                    ..
+                },
+                Implementation::Local(_),
+            ) => {
+                crate::file::local::folder_changes(
+                    (&old_roots, &old_excluded, &old_documents),
+                    (&roots, &excluded_folders, &document_roots),
+                )
+                .await?
+            }
+            (
+                crate::EditableSource::Files { settings: old, .. },
+                crate::EditableSource::Files { settings: new, .. },
+                Implementation::Files(files),
+            ) => {
+                let rest = |settings: &crate::FileSourceSettings| crate::FileSourceSettings {
+                    folders: Vec::new(),
+                    excluded_folders: Vec::new(),
+                    ..settings.clone()
+                };
+                // A share listed whole, then only some folders of it, or the reverse.
+                if rest(&old) != rest(&new) || old.folders.is_empty() != new.folders.is_empty() {
+                    return Ok(None);
+                }
+                let locations = |folders: Vec<&String>| {
+                    folders
+                        .into_iter()
+                        .map(|folder| files.location(folder))
+                        .collect::<SourceResult<Vec<_>>>()
+                };
+                let left = locations(
+                    old.folders
+                        .iter()
+                        .filter(|folder| !new.folders.contains(folder))
+                        .chain(
+                            new.excluded_folders
+                                .iter()
+                                .filter(|folder| !old.excluded_folders.contains(folder)),
+                        )
+                        .collect(),
+                )?;
+                let joined = locations(
+                    new.folders
+                        .iter()
+                        .filter(|folder| !old.folders.contains(folder))
+                        .chain(
+                            old.excluded_folders
+                                .iter()
+                                .filter(|folder| !new.excluded_folders.contains(folder)),
+                        )
+                        .collect(),
+                )?;
+                (left, joined)
+            }
+            _ => return Ok(None),
+        };
+        let inside = |path: &str, folder: &str| {
+            let (path, folder) = (path.trim_end_matches('/'), folder.trim_end_matches('/'));
+            path == folder
+                || path
+                    .strip_prefix(folder)
+                    .is_some_and(|rest| rest.starts_with('/'))
+        };
+        if left.iter().any(|left| {
+            joined
+                .iter()
+                .any(|joined| inside(left, joined) || inside(joined, left))
+        }) {
+            return Ok(None);
+        }
+        Ok(Some(left.into_iter().chain(joined).collect()))
+    }
+
+    /// Keeps when `previous`, the client this one replaces, last walked whole.
+    pub fn continue_walks(&self, previous: &Source) {
+        match (&self.implementation, &previous.implementation) {
+            (Implementation::Local(local), Implementation::Local(previous)) => {
+                local.walked.continue_from(&previous.walked);
+            }
+            (Implementation::Files(files), Implementation::Files(previous)) => {
+                files.walked.continue_from(&previous.walked);
+            }
+            _ => {}
+        }
+    }
+
+    /// Walks the folders a [`Self::folder_changes`] gave. Returns whether it stored, moved or
+    /// removed a playlist file.
+    pub async fn acquire_folders(
+        &self,
+        catalog: &Catalog,
+        paths: &[String],
+        progress: &(dyn Fn(SourceProgress) + Send + Sync),
+        cancelled: Arc<AtomicBool>,
+    ) -> SourceResult<bool> {
+        let cancelled = || cancelled.load(Ordering::Acquire);
+        if self.is_retired() || cancelled() {
+            return Err(SourceError::Cancelled);
+        }
+        self.catalog_operation(catalog, async |changes| {
+            self.acquire_paths(changes, paths, &[], progress, &cancelled)
+                .await?;
+            Ok(changes.playlist_files)
         })
         .await
     }
@@ -2735,6 +2863,7 @@ impl Source {
         changes: &mut library::Observation<'_>,
         paths: &[String],
         renames: &[(String, String)],
+        progress: &(dyn Fn(SourceProgress) + Send + Sync),
         cancelled: &(dyn Fn() -> bool + Send + Sync),
     ) -> SourceResult<()> {
         let cancelled = || self.is_retired() || cancelled();
@@ -2744,10 +2873,10 @@ impl Source {
         let scope = crate::file::walk::WalkScope::Paths { paths, renames };
         match &self.implementation {
             Implementation::Local(local) => {
-                local.walk(changes, scope, &|_| {}, &cancelled).await?;
+                local.walk(changes, scope, progress, &cancelled).await?;
             }
             Implementation::Files(files) => {
-                files.walk(changes, scope, &|_| {}, &cancelled).await?;
+                files.walk(changes, scope, progress, &cancelled).await?;
             }
             _ => {
                 return Err(SourceError::InvalidRequest(

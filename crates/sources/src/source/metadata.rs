@@ -927,6 +927,7 @@ impl FileEditSession {
                                                 observation.as_mut().unwrap(),
                                                 &[path],
                                                 &[],
+                                                &|_| {},
                                                 &|| false,
                                             )
                                             .await
@@ -1019,6 +1020,7 @@ impl FileEditSession {
                                                     observation.as_mut().unwrap(),
                                                     &[directory],
                                                     &[],
+                                                    &|_| {},
                                                     &|| false,
                                                 )
                                                 .await
@@ -1045,6 +1047,7 @@ impl FileEditSession {
                                             observation.as_mut().unwrap(),
                                             &paths,
                                             &[],
+                                            &|_| {},
                                             &|| false,
                                         )
                                         .await

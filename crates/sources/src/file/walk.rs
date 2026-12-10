@@ -33,6 +33,12 @@ impl Walked {
         *self.0.lock().unwrap_or_else(|error| error.into_inner()) = Some(Instant::now());
     }
 
+    /// Takes the last whole walk of the client an edit replaced: an edit walks what it changed.
+    pub(crate) fn continue_from(&self, previous: &Self) {
+        let walked = *previous.0.lock().unwrap_or_else(|error| error.into_inner());
+        *self.0.lock().unwrap_or_else(|error| error.into_inner()) = walked;
+    }
+
     /// Whether the source has gone an hour without a whole walk.
     pub(crate) fn due(&self) -> bool {
         self.0
@@ -92,6 +98,9 @@ pub(crate) trait FileSource: Sync {
     fn row(&self, root: &str, relative: &str, entry: &Entry) -> SourceResult<LocalFileWrite>;
     /// Where a path sits: its root and relative path.
     fn place(&self, path: &str) -> Option<(String, String)>;
+    /// Where the rows of a path the source no longer lists were stored: a folder taken out of
+    /// it or left out.
+    fn former_place(&self, path: &str) -> Option<(String, String)>;
     /// The entries of the directory `listed`, at `relative`.
     fn list(
         &self,
@@ -660,17 +669,28 @@ impl<F: FileSource> Walker<'_, '_, F> {
     }
 
     async fn paths(&mut self, paths: &[String], renames: &[(String, String)]) -> SourceResult<()> {
-        let mut places = paths
-            .iter()
-            .filter_map(|path| self.files.place(path))
-            .collect::<Vec<_>>();
-        places.sort_by(|a, b| (&a.0, walk_key(&a.1)).cmp(&(&b.0, walk_key(&b.1))));
-        places.dedup_by(|later, earlier| {
-            later.0 == earlier.0
-                && (earlier.1.is_empty()
-                    || later.1 == earlier.1
-                    || later.1.starts_with(&format!("{}/", earlier.1)))
-        });
+        let (mut places, mut former) = (Vec::new(), Vec::new());
+        for path in paths {
+            match self.files.place(path) {
+                Some(place) => places.push(place),
+                None => former.extend(self.files.former_place(path)),
+            }
+        }
+        for places in [&mut places, &mut former] {
+            places.sort_by(|a, b| (&a.0, walk_key(&a.1)).cmp(&(&b.0, walk_key(&b.1))));
+            places.dedup_by(|later, earlier| {
+                later.0 == earlier.0
+                    && (earlier.1.is_empty()
+                        || later.1 == earlier.1
+                        || later.1.starts_with(&format!("{}/", earlier.1)))
+            });
+        }
+        // What the source no longer lists goes before what it lists anew.
+        for (root, relative) in former {
+            self.check()?;
+            self.seek(&root, &relative);
+            self.vanish_subtree(&root, &walk_key(&relative)).await?;
+        }
         // A rename the source reported moves the old track's identity and user data even
         // without a file identity to match the paths by.
         for ((old_root, old), (new_root, new)) in renames
