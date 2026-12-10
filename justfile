@@ -592,18 +592,26 @@ _build-flatpak identity:
         manifest="$development_manifest"
     elif [[ "$identity" == nightly ]]; then
         # The sources are copied without the repository, so the build is told its commit, and
-        # the version a Nightly release gave it when there is one.
+        # the version a Nightly release gave it and what changed since the previous one when
+        # there is one.
+        changes=""
+        if [[ -n "${RUFIN_NIGHTLY_CHANGES:-}" ]]; then
+            cp "$RUFIN_NIGHTLY_CHANGES" "${source_dir}/nightly-changes"
+            changes=nightly-changes
+        fi
         nightly_manifest="${source_dir}/packaging/flatpak/${app_id}.json"
         jq --arg app_id "$app_id" \
             --arg commit "$(git describe --tags --long --abbrev=7 --match 'v[0-9]*')" \
-            --arg version "${RUFIN_VERSION:-}" '
+            --arg version "${RUFIN_VERSION:-}" \
+            --arg changes "$changes" '
             .["app-id"] = $app_id
             | .modules |= map(
                 if type == "object" and .name == "rufin" then
                     .["build-commands"] |= map(
                         sub("-DRUFIN_BUILD_IDENTITY=stable";
                             "-DRUFIN_BUILD_IDENTITY=nightly -DRUFIN_COMMIT=" + $commit
-                            + " -DRUFIN_NIGHTLY_VERSION=" + $version))
+                            + " -DRUFIN_NIGHTLY_VERSION=" + $version
+                            + " -DRUFIN_NIGHTLY_CHANGES=" + $changes))
                 else . end)
         ' "$manifest" > "$nightly_manifest"
         manifest="$nightly_manifest"

@@ -10,6 +10,8 @@ set(RUFIN_BUILD_IDENTITY "stable" CACHE STRING "Rufin application identity")
 set_property(CACHE RUFIN_BUILD_IDENTITY PROPERTY STRINGS stable development nightly)
 set(RUFIN_NIGHTLY_VERSION "" CACHE STRING
   "The version of a Nightly build: the last release and the commits since, as 1.2.3.45")
+set(RUFIN_NIGHTLY_CHANGES "" CACHE FILEPATH
+  "A file listing what changed since the previous Nightly, one change per line")
 set(RUFIN_PACKAGE "" CACHE STRING "How the build is packaged, as the app's log names it")
 set(RUFIN_COMMIT "" CACHE STRING "The source's git describe, for a build outside a repository")
 set(RUFIN_CARGO_PROFILE "auto" CACHE STRING "Cargo profile selected by CMake")
@@ -353,6 +355,27 @@ if(UNIX AND NOT APPLE)
       RUFIN_METAINFO_TEXT "${RUFIN_METAINFO_TEXT}")
     string(REPLACE "<name>Rufin</name>" "<name>${RUFIN_DISPLAY_NAME}</name>"
       RUFIN_METAINFO_TEXT "${RUFIN_METAINFO_TEXT}")
+    if(NOT RUFIN_NIGHTLY_VERSION STREQUAL "")
+      # A Nightly release comes first, with what changed since the previous Nightly.
+      string(TIMESTAMP RUFIN_NIGHTLY_DATE "%Y-%m-%d" UTC)
+      set(RUFIN_NIGHTLY_RELEASE
+        "    <release version=\"${RUFIN_NIGHTLY_VERSION}\" date=\"${RUFIN_NIGHTLY_DATE}\">\n")
+      if(NOT RUFIN_NIGHTLY_CHANGES STREQUAL "")
+        set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${RUFIN_NIGHTLY_CHANGES}")
+        file(READ "${RUFIN_NIGHTLY_CHANGES}" RUFIN_NIGHTLY_CHANGES_TEXT)
+        string(REPLACE "&" "&amp;" RUFIN_NIGHTLY_CHANGES_TEXT "${RUFIN_NIGHTLY_CHANGES_TEXT}")
+        string(REPLACE "<" "&lt;" RUFIN_NIGHTLY_CHANGES_TEXT "${RUFIN_NIGHTLY_CHANGES_TEXT}")
+        string(REPLACE ">" "&gt;" RUFIN_NIGHTLY_CHANGES_TEXT "${RUFIN_NIGHTLY_CHANGES_TEXT}")
+        string(REGEX REPLACE "([^\n]+)\n?" "          <li>\\1</li>\n"
+          RUFIN_NIGHTLY_CHANGES_TEXT "${RUFIN_NIGHTLY_CHANGES_TEXT}")
+        string(APPEND RUFIN_NIGHTLY_RELEASE
+          "      <description>\n        <ul>\n${RUFIN_NIGHTLY_CHANGES_TEXT}"
+          "        </ul>\n      </description>\n")
+      endif()
+      string(APPEND RUFIN_NIGHTLY_RELEASE "    </release>\n")
+      string(REPLACE "  <releases>\n" "  <releases>\n${RUFIN_NIGHTLY_RELEASE}"
+        RUFIN_METAINFO_TEXT "${RUFIN_METAINFO_TEXT}")
+    endif()
     set(RUFIN_METAINFO "${CMAKE_CURRENT_BINARY_DIR}/${RUFIN_APP_ID}.metainfo.xml")
     file(WRITE "${RUFIN_METAINFO}" "${RUFIN_METAINFO_TEXT}")
     install(FILES resources/icons/hicolor/scalable/apps/app.rufin.rufin.svg
